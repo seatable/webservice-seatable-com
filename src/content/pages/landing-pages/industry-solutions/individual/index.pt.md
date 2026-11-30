@@ -122,10 +122,18 @@ sections:
       subtitle: 'Integração'
       description: 'Para os processos dentro dos seus dados não precisa de ferramentas adicionais. Se tiverem de entrar outras aplicações, ligue o SeaTable ao Zapier, Make ou n8n – ou diretamente através da API e de webhooks.'
       items:
-          - image: '/images/logos/zapier.svg'
-          - image: '/images/logos/make.svg'
-          - image: '/images/logos/n8n.svg'
-          - image: '/images/logos/seatable-api.svg'
+      - title: Notificação na mudança de estado
+        subtitle: Exemplo 1
+        text: 'Uma equipa recolhe pedidos numa tabela. Quando o estado muda para «Em análise», a pessoa da coluna «Responsável» recebe uma notificação. Quem fez o pedido recebe um e-mail com o ponto de situação. Basta uma automatização: acionador «linha alterada» com uma condição na coluna de estado, ações «enviar notificação» e «enviar e-mail». Guia: [Enviar notificações por automatização]({{< relref "help/base-editor/automationen/benachrichtigungen-per-automation-versenden" >}}).'
+      - title: Aprovação com bloqueio
+        subtitle: Exemplo 2
+        text: 'Um pedido chega por formulário, a chefia da equipa é notificada e muda o estado para «Aprovado» ou «Recusado». Uma segunda automatização bloqueia os registos aprovados e informa quem fez o pedido. É assim que funciona o modelo [Gestão de férias]({{< relref "templates/human-resources/holiday-request-management" >}}). Guia: [Bloquear linhas por automatização]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}).'
+      - title: Processos recorrentes
+        subtitle: Exemplo 3
+        text: 'Todas as segundas-feiras, uma automatização agendada cria as tarefas da semana; no primeiro dia de cada mês, uma automatização gera um PDF a partir de um design de relatório e envia-o por e-mail. Os registos cujo prazo se aproxima lembram o prazo através de uma regra de notificação.'
+      - title: Quando entram outras aplicações
+        subtitle: Exemplo 4
+        text: 'Se um novo registo no SeaTable também deve publicar uma mensagem no Slack ou criar um contacto no CRM, ligue o SeaTable ao [n8n]({{< relref "help/integrationen/n8n" >}}), Zapier ou Make. Para os seus próprios sistemas estão disponíveis [webhooks]({{< relref "help/integrationen/webhooks" >}}) e a API.'
 
     - name: banner-2
       weight: 8

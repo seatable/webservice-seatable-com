@@ -120,10 +120,18 @@ sections:
       subtitle: 'Integration'
       description: 'Für Abläufe innerhalb Ihrer Daten brauchen Sie kein Zusatzwerkzeug. Sollen andere Anwendungen eingebunden werden, verbinden Sie SeaTable mit Zapier, Make oder n8n – oder direkt über API und Webhooks.'
       items:
-          - image: '/images/logos/zapier.svg'
-          - image: '/images/logos/make.svg'
-          - image: '/images/logos/n8n.svg'
-          - image: '/images/logos/seatable-api.svg'
+      - title: Benachrichtigung bei Statusänderung
+        subtitle: Beispiel 1
+        text: 'Ein Team sammelt Anfragen in einer Tabelle. Wechselt der Status auf „In Prüfung“, erhält die Person aus der Spalte „Zuständig“ eine Benachrichtigung. Die anfragende Person bekommt eine E-Mail mit dem aktuellen Stand. Eingerichtet ist das mit einer Automation: Auslöser „Zeile geändert“ mit Bedingung auf die Statusspalte, Aktionen „Benachrichtigung senden“ und „E-Mail senden“. Anleitung: [Benachrichtigungen per Automation versenden]({{< relref "help/base-editor/automationen/benachrichtigungen-per-automation-versenden" >}}).'
+      - title: Freigabe mit Sperre
+        subtitle: Beispiel 2
+        text: 'Ein Antrag kommt per Formular, die Teamleitung wird benachrichtigt und setzt den Status auf „Genehmigt“ oder „Abgelehnt“. Eine zweite Automation sperrt genehmigte Einträge und informiert die antragstellende Person. So funktioniert die Vorlage [Urlaubsverwaltung]({{< relref "templates/human-resources/holiday-request-management" >}}). Anleitung: [Zeilen per Automation sperren]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}).'
+      - title: Wiederkehrende Abläufe
+        subtitle: Beispiel 3
+        text: 'Jeden Montag legt eine geplante Automation die Aufgaben der Woche an, jeden Monatsersten erzeugt eine Automation aus einem Berichtsdesign ein PDF und verschickt es per E-Mail. Einträge, deren Frist abgelaufen ist, erinnern per Benachrichtigungsregel automatisch an die Deadline.'
+      - title: Wenn fremde Apps dazukommen
+        subtitle: Beispiel 4
+        text: 'Soll ein neuer Eintrag in SeaTable auch eine Nachricht in Slack auslösen oder einen Kontakt im CRM anlegen, verbinden Sie SeaTable mit [n8n]({{< relref "help/integrationen/n8n" >}}), Zapier oder Make. Für eigene Systeme stehen [Webhooks]({{< relref "help/integrationen/webhooks" >}}) und die API bereit.'
 
     - name: banner-2
       weight: 8

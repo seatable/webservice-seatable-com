@@ -121,10 +121,18 @@ sections:
       subtitle: 'Intégration'
       description: 'Pour les processus au sein de vos données, aucun outil supplémentaire n’est nécessaire. Si d’autres applications doivent intervenir, connectez SeaTable à Zapier, Make ou n8n, ou directement via l’API et les webhooks.'
       items:
-          - image: '/images/logos/zapier.svg'
-          - image: '/images/logos/make.svg'
-          - image: '/images/logos/n8n.svg'
-          - image: '/images/logos/seatable-api.svg'
+      - title: Notification lors d’un changement de statut
+        subtitle: Exemple 1
+        text: 'Une équipe collecte des demandes dans un tableau. Lorsque le statut passe à « En cours d’examen », la personne indiquée dans la colonne « Responsable » reçoit une notification. La personne à l’origine de la demande reçoit un e-mail avec l’état actuel. Une seule automatisation suffit : déclencheur « ligne modifiée » avec une condition sur la colonne de statut, actions « envoyer une notification » et « envoyer un e-mail ». Guide : [Envoyer des notifications par automatisation]({{< relref "help/base-editor/automationen/benachrichtigungen-per-automation-versenden" >}}).'
+      - title: Validation avec verrouillage
+        subtitle: Exemple 2
+        text: 'Une demande arrive par formulaire, le responsable d’équipe est informé et passe le statut à « Validé » ou « Refusé ». Une seconde automatisation verrouille les enregistrements validés et informe la personne à l’origine de la demande. C’est ainsi que fonctionne le modèle [Gestion des congés]({{< relref "templates/human-resources/holiday-request-management" >}}). Guide : [Verrouiller des lignes par automatisation]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}).'
+      - title: Processus récurrents
+        subtitle: Exemple 3
+        text: 'Chaque lundi, une automatisation planifiée crée les tâches de la semaine ; le premier de chaque mois, une automatisation génère un PDF à partir d’une mise en page de rapport et l’envoie par e-mail. Les enregistrements dont l’échéance approche déclenchent un rappel via une règle de notification.'
+      - title: Quand d’autres applications interviennent
+        subtitle: Exemple 4
+        text: 'Si un nouvel enregistrement dans SeaTable doit aussi publier un message dans Slack ou créer un contact dans le CRM, connectez SeaTable à [n8n]({{< relref "help/integrationen/n8n" >}}), Zapier ou Make. Pour vos propres systèmes, les [webhooks]({{< relref "help/integrationen/webhooks" >}}) et l’API sont disponibles.'
 
     - name: banner-2
       weight: 8
