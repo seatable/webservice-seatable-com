@@ -120,18 +120,10 @@ sections:
       subtitle: 'Integration'
       description: 'For processes within your data you do not need an extra tool. If other applications need to be involved, connect SeaTable with Zapier, Make or n8n – or directly via API and webhooks.'
       items:
-      - title: Notification on status change
-        subtitle: Example 1
-        text: 'A team collects requests in a table. When the status changes to “In review”, the person in the “Owner” column receives a notification. The requester gets an email with the current status. This is set up with one automation: trigger “row modified” with a condition on the status column, actions “send notification” and “send email”. Guide: [Send notifications via automation]({{< relref "help/base-editor/automationen/benachrichtigungen-per-automation-versenden" >}}).'
-      - title: Approval with locking
-        subtitle: Example 2
-        text: 'A request arrives via form, the team lead is notified and sets the status to “Approved” or “Rejected”. A second automation locks approved records and informs the requester. This is how the [leave management]({{< relref "templates/human-resources/holiday-request-management" >}}) template works. Guide: [Lock rows via automation]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}).'
-      - title: Recurring processes
-        subtitle: Example 3
-        text: 'Every Monday a scheduled automation creates the tasks for the week; on the first of each month an automation generates a PDF from a report design and sends it by email. Records whose deadline is approaching trigger a reminder via a notification rule.'
-      - title: When other apps are involved
-        subtitle: Example 4
-        text: 'If a new record in SeaTable should also post a message in Slack or create a contact in your CRM, connect SeaTable with [n8n]({{< relref "help/integrationen/n8n" >}}), Zapier or Make. For your own systems, [webhooks]({{< relref "help/integrationen/webhooks" >}}) and the API are available.'
+          - image: '/images/logos/zapier.svg'
+          - image: '/images/logos/make.svg'
+          - image: '/images/logos/n8n.svg'
+          - image: '/images/logos/seatable-api.svg'
 
     - name: banner-2
       weight: 8

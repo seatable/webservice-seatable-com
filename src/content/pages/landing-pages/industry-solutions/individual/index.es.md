@@ -122,18 +122,10 @@ sections:
       subtitle: 'Integración'
       description: 'Para los procesos dentro de sus datos no necesita ninguna herramienta adicional. Si deben intervenir otras aplicaciones, conecte SeaTable con Zapier, Make o n8n, o directamente mediante API y webhooks.'
       items:
-      - title: Notificación al cambiar el estado
-        subtitle: Ejemplo 1
-        text: 'Un equipo recopila solicitudes en una tabla. Cuando el estado cambia a «En revisión», la persona de la columna «Responsable» recibe una notificación. Quien hizo la solicitud recibe un correo con el estado actual. Se configura con una automatización: desencadenante «fila modificada» con una condición sobre la columna de estado, acciones «enviar notificación» y «enviar correo». Guía: [Enviar notificaciones mediante automatización]({{< relref "help/base-editor/automationen/benachrichtigungen-per-automation-versenden" >}}).'
-      - title: Aprobación con bloqueo
-        subtitle: Ejemplo 2
-        text: 'Una solicitud llega por formulario, la dirección del equipo recibe una notificación y cambia el estado a «Aprobado» o «Rechazado». Una segunda automatización bloquea los registros aprobados e informa a quien hizo la solicitud. Así funciona la plantilla [Gestión de vacaciones]({{< relref "templates/human-resources/holiday-request-management" >}}). Guía: [Bloquear filas mediante automatización]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}).'
-      - title: Procesos recurrentes
-        subtitle: Ejemplo 3
-        text: 'Cada lunes, una automatización programada crea las tareas de la semana; el primer día de cada mes, una automatización genera un PDF a partir de un diseño de informe y lo envía por correo. Los registros cuya fecha límite se acerca recuerdan el plazo mediante una regla de notificación.'
-      - title: Cuando intervienen otras aplicaciones
-        subtitle: Ejemplo 4
-        text: 'Si un nuevo registro en SeaTable debe enviar también un mensaje a Slack o crear un contacto en el CRM, conecte SeaTable con [n8n]({{< relref "help/integrationen/n8n" >}}), Zapier o Make. Para sus propios sistemas dispone de [webhooks]({{< relref "help/integrationen/webhooks" >}}) y de la API.'
+          - image: '/images/logos/zapier.svg'
+          - image: '/images/logos/make.svg'
+          - image: '/images/logos/n8n.svg'
+          - image: '/images/logos/seatable-api.svg'
 
     - name: banner-2
       weight: 8
