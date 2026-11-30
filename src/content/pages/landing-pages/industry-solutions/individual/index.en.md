@@ -65,15 +65,34 @@ sections:
       image: /images/landing-page-individuell-01.png
       image_alt: 'SeaTable workflow: Kanban view with status “waiting for approval”, automation editor with trigger and actions, and statistics'
 
-    - name: "content-5"
+    - name: "content-13"
       weight: 4
+      classes:
+          - curved
+          - bg-gray-100
+      title: No-code approval process
+      subtitle: Step by step
+      description: 'Leave requests, purchase requests, travel expenses, contract drafts: many approvals follow the same pattern. In SeaTable you build it with a form, a status column and two automations – no code and no extra tool. You will find the pattern ready to use in the [leave management]({{< relref "templates/human-resources/holiday-request-management" >}}) template.'
+      box-position: [right!]
+      items:
+      - headline: '1. Submit the request'
+        text: 'The request arrives in the table via web form, with the status “Requested”. A collaborator column defines who approves – fixed or depending on the department.'
+      - headline: '2. Notify the approver'
+        text: 'A notification rule or automation reports every new request to the person in the “Approver” column. A dedicated view shows them only the open requests.'
+      - headline: '3. Decide and lock'
+        text: 'The approver sets the status to “Approved” or “Rejected”. An automation locks approved records so they can no longer be changed ([row locking]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}), from Plus).'
+      - headline: '4. Report the result and keep a record'
+        text: 'The same automation sends the requester an email with the result. The address comes from a column, so this also works for people without a SeaTable account. The change history of each row shows who decided when.'
+
+    - name: "content-5"
+      weight: 5
       items:
       - title: Notification on status change
         subtitle: Example 1
         text: 'A team collects requests in a table. When the status changes to “In review”, the person in the “Owner” column receives a notification. The requester gets an email with the current status. This is set up with one automation: trigger “row modified” with a condition on the status column, actions “send notification” and “send email”. Guide: [Send notifications via automation]({{< relref "help/base-editor/automationen/benachrichtigungen-per-automation-versenden" >}}).'
-      - title: Approval with locking
+      - title: Record timestamps
         subtitle: Example 2
-        text: 'A request arrives via form, the team lead is notified and sets the status to “Approved” or “Rejected”. A second automation locks approved records and informs the requester. This is how the [leave management]({{< relref "templates/human-resources/holiday-request-management" >}}) template works. Guide: [Lock rows via automation]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}).'
+        text: 'When was an order accepted, when was it completed? An automation automatically writes the date and time into a separate column on every status change. Later you can see how long a case spent in each step. Guide: [Record the time of a status change]({{< relref "help/base-editor/automationen/beispiel-zeitpunkte-einer-statusaenderung-mit-einer-automation-erfassen" >}}).'
       - title: Recurring processes
         subtitle: Example 3
         text: 'Every Monday a scheduled automation creates the tasks for the week; on the first of each month an automation generates a PDF from a report design and sends it by email. Records whose deadline is approaching trigger a reminder via a notification rule.'
@@ -82,7 +101,7 @@ sections:
         text: 'If a new record in SeaTable should also post a message in Slack or create a contact in your CRM, connect SeaTable with [n8n]({{< relref "help/integrationen/n8n" >}}), Zapier or Make. For your own systems, [webhooks]({{< relref "help/integrationen/webhooks" >}}) and the API are available.'
 
     - name: 'content-11'
-      weight: 5
+      weight: 6
       classes:
           - curved
           - bg-gray-100
@@ -96,7 +115,7 @@ sections:
       image_alt: 'Whiteboard in SeaTable: a team sketches goal, causes and ideas together in real time'
 
     - name: 'content-10'
-      weight: 6
+      weight: 7
       title: 'Zapier, Make and n8n as a complement'
       subtitle: 'Integration'
       description: 'For processes within your data you do not need an extra tool. If other applications need to be involved, connect SeaTable with Zapier, Make or n8n – or directly via API and webhooks.'
@@ -107,14 +126,14 @@ sections:
           - image: '/images/logos/seatable-api.svg'
 
     - name: banner-2
-      weight: 7
+      weight: 8
       title: Automate your first process – for free
       buttons:
           - label: Sign up and get started
             link: pages/registration
 
     - name: 'content-4'
-      weight: 8
+      weight: 9
       title: Workflow examples with SeaTable
       subtitle: Templates to get started
       text: 'Start with a template and adapt fields, statuses and automations to your process:'
@@ -145,7 +164,7 @@ sections:
             link: pages/landing-pages/industry-solutions/kundenmanagement
 
     - name: 'content-3'
-      weight: 9
+      weight: 10
       title: Cloud or your own server
       subtitle: Deployment
       description: 'SeaTable is available in three variants:'
@@ -164,7 +183,7 @@ sections:
             image_alt: 'SeaTable Dedicated: a dedicated environment for your organization'
 
     - name: "content-4"
-      weight: 10
+      weight: 11
       title: Data protection and security
       subtitle: GDPR
       text: ""
@@ -182,19 +201,19 @@ sections:
         text: "Two-factor authentication for everyone; login via SAML, OAuth or LDAP from Enterprise."
 
     - name: banner-2
-      weight: 11
+      weight: 12
       title: 'Turn your spreadsheet into a workflow – without code'
       buttons:
           - label: Sign up for free
             link: pages/registration
 
     - name: form-contact
-      weight: 12
+      weight: 13
       title: Want to know whether SeaTable fits your process?
       description: Send us a message – we will get back to you shortly!
 
     - name: faq
-      weight: 13
+      weight: 14
       title: FAQ – Workflow management with SeaTable
       items:
         - q: 'What is workflow automation in SeaTable?'
@@ -204,7 +223,7 @@ sections:
           a: 'There are two ways. A [notification rule]({{< relref "help/startseite/benachrichtigungen/benachrichtigungsregel-erstellen" >}}) informs selected users or the people in a collaborator column as soon as a record meets a condition after a change, e.g. “Status = Done”, or when a deadline approaches. An automation with the trigger “row modified” can additionally send an email with values from the row and run further actions. Notifications appear in SeaTable under the bell icon; users receive them by email if they have enabled this in their settings.'
 
         - q: 'Can I map approvals without code?'
-          a: 'Yes, for simple approvals. A request arrives in the table via form, the approver is notified and sets the status. An automation locks approved records (row locking from Plus) and informs the requester by email. Examples are the leave management and travel expense report templates. Multi-level approvals with delegation rules, deadlines and escalation across several systems are the strength of specialized workflow or BPM platforms.'
+          a: 'Yes, for simple approvals – described step by step in the “No-code approval process” section above. A request arrives in the table via form, the approver is notified and sets the status. An automation locks approved records (row locking from Plus) and informs the requester by email. Examples are the leave management and travel expense report templates. Multi-level approvals with delegation rules, deadlines and escalation across several systems are the strength of specialized workflow or BPM platforms.'
 
         - q: 'How many automations are included in the plans?'
           a: 'According to the [pricing page]({{< relref "pages/prices" >}}), per month and user: Free 100 (fixed), Plus 500, Enterprise 5,000, Dedicated unlimited. In addition, each automation can run at most 50 times per minute; this mainly matters for large imports. You can create as many notification rules per base as you like.'
