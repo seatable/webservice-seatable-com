@@ -66,15 +66,34 @@ sections:
       image: /images/landing-page-individuell-01.png
       image_alt: 'Workflow dans SeaTable : vue Kanban avec le statut « waiting for approval », éditeur d’automatisations avec déclencheur et actions, et statistiques'
 
-    - name: "content-5"
+    - name: "content-13"
       weight: 4
+      classes:
+          - curved
+          - bg-gray-100
+      title: Processus de validation sans code
+      subtitle: Étape par étape
+      description: 'Demandes de congé, demandes d’achat, frais de déplacement, projets de contrat : de nombreuses validations suivent le même schéma. Dans SeaTable, vous le construisez avec un formulaire, une colonne de statut et deux automatisations, sans code et sans outil supplémentaire. Vous trouverez ce schéma prêt à l’emploi dans le modèle [Gestion des congés]({{< relref "templates/human-resources/holiday-request-management" >}}).'
+      box-position: [right!]
+      items:
+      - headline: '1. Déposer la demande'
+        text: 'La demande arrive dans le tableau par formulaire web, avec le statut « Demandé ». Une colonne Collaborateur définit qui valide, de façon fixe ou selon le service.'
+      - headline: '2. Informer la personne qui valide'
+        text: 'Une règle de notification ou une automatisation signale chaque nouvelle demande à la personne de la colonne « Validé par ». Une vue dédiée ne lui montre que les demandes en attente.'
+      - headline: '3. Décider et verrouiller'
+        text: 'La personne qui valide passe le statut à « Validé » ou « Refusé ». Une automatisation verrouille les enregistrements validés afin qu’ils ne puissent plus être modifiés ([verrouillage des lignes]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}), à partir de Plus).'
+      - headline: '4. Communiquer le résultat et garder une trace'
+        text: 'La même automatisation envoie un e-mail avec le résultat à la personne à l’origine de la demande. L’adresse provient d’une colonne, cela fonctionne donc aussi pour les personnes sans compte SeaTable. L’historique des modifications de chaque ligne montre qui a décidé et quand.'
+
+    - name: "content-5"
+      weight: 5
       items:
       - title: Notification lors d’un changement de statut
         subtitle: Exemple 1
         text: 'Une équipe collecte des demandes dans un tableau. Lorsque le statut passe à « En cours d’examen », la personne indiquée dans la colonne « Responsable » reçoit une notification. La personne à l’origine de la demande reçoit un e-mail avec l’état actuel. Une seule automatisation suffit : déclencheur « ligne modifiée » avec une condition sur la colonne de statut, actions « envoyer une notification » et « envoyer un e-mail ». Guide : [Envoyer des notifications par automatisation]({{< relref "help/base-editor/automationen/benachrichtigungen-per-automation-versenden" >}}).'
-      - title: Validation avec verrouillage
+      - title: Enregistrer les horodatages
         subtitle: Exemple 2
-        text: 'Une demande arrive par formulaire, le responsable d’équipe est informé et passe le statut à « Validé » ou « Refusé ». Une seconde automatisation verrouille les enregistrements validés et informe la personne à l’origine de la demande. C’est ainsi que fonctionne le modèle [Gestion des congés]({{< relref "templates/human-resources/holiday-request-management" >}}). Guide : [Verrouiller des lignes par automatisation]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}).'
+        text: 'Quand une commande a-t-elle été acceptée, quand a-t-elle été terminée ? Une automatisation inscrit automatiquement la date et l’heure dans une colonne dédiée à chaque changement de statut. Vous voyez ensuite combien de temps un dossier est resté à chaque étape. Guide : [Enregistrer le moment d’un changement de statut]({{< relref "help/base-editor/automationen/beispiel-zeitpunkte-einer-statusaenderung-mit-einer-automation-erfassen" >}}).'
       - title: Processus récurrents
         subtitle: Exemple 3
         text: 'Chaque lundi, une automatisation planifiée crée les tâches de la semaine ; le premier de chaque mois, une automatisation génère un PDF à partir d’une mise en page de rapport et l’envoie par e-mail. Les enregistrements dont l’échéance approche déclenchent un rappel via une règle de notification.'
@@ -83,7 +102,7 @@ sections:
         text: 'Si un nouvel enregistrement dans SeaTable doit aussi publier un message dans Slack ou créer un contact dans le CRM, connectez SeaTable à [n8n]({{< relref "help/integrationen/n8n" >}}), Zapier ou Make. Pour vos propres systèmes, les [webhooks]({{< relref "help/integrationen/webhooks" >}}) et l’API sont disponibles.'
 
     - name: 'content-11'
-      weight: 5
+      weight: 6
       classes:
           - curved
           - bg-gray-100
@@ -97,7 +116,7 @@ sections:
       image_alt: 'Tableau blanc dans SeaTable : une équipe esquisse ensemble en temps réel l’objectif, les causes et les idées'
 
     - name: 'content-10'
-      weight: 6
+      weight: 7
       title: 'Zapier, Make et n8n en complément'
       subtitle: 'Intégration'
       description: 'Pour les processus au sein de vos données, aucun outil supplémentaire n’est nécessaire. Si d’autres applications doivent intervenir, connectez SeaTable à Zapier, Make ou n8n, ou directement via l’API et les webhooks.'
@@ -108,14 +127,14 @@ sections:
           - image: '/images/logos/seatable-api.svg'
 
     - name: banner-2
-      weight: 7
+      weight: 8
       title: Automatisez votre premier processus gratuitement
       buttons:
           - label: S’inscrire et démarrer
             link: pages/registration
 
     - name: 'content-4'
-      weight: 8
+      weight: 9
       title: Exemples de workflows avec SeaTable
       subtitle: Des modèles pour démarrer
       text: 'Commencez avec un modèle et adaptez les champs, les statuts et les automatisations à votre processus :'
@@ -146,7 +165,7 @@ sections:
             link: pages/landing-pages/industry-solutions/kundenmanagement
 
     - name: 'content-3'
-      weight: 9
+      weight: 10
       title: Cloud ou serveur propre
       subtitle: Déploiement
       description: 'SeaTable est disponible en trois variantes :'
@@ -165,7 +184,7 @@ sections:
             image_alt: 'SeaTable Dedicated : environnement dédié pour votre organisation'
 
     - name: "content-4"
-      weight: 10
+      weight: 11
       title: Protection des données et sécurité
       subtitle: RGPD
       text: ""
@@ -183,19 +202,19 @@ sections:
         text: "Authentification à deux facteurs pour tous ; connexion via SAML, OAuth ou LDAP à partir d’Enterprise."
 
     - name: banner-2
-      weight: 11
+      weight: 12
       title: 'Votre tableau devient un workflow, sans code'
       buttons:
           - label: S’inscrire gratuitement
             link: pages/registration
 
     - name: form-contact
-      weight: 12
+      weight: 13
       title: Vous voulez savoir si SeaTable convient à votre processus ?
       description: Envoyez-nous un message, nous vous répondrons rapidement !
 
     - name: faq
-      weight: 13
+      weight: 14
       title: FAQ – Gestion des flux de travail avec SeaTable
       items:
         - q: 'Qu’est-ce que l’automatisation des workflows dans SeaTable ?'
@@ -205,7 +224,7 @@ sections:
           a: 'Il existe deux possibilités. Une [règle de notification]({{< relref "help/startseite/benachrichtigungen/benachrichtigungsregel-erstellen" >}}) informe les utilisateurs sélectionnés ou les personnes d’une colonne Collaborateur dès qu’un enregistrement remplit une condition après une modification, par exemple « Statut = Terminé », ou lorsqu’une échéance approche. Une automatisation avec le déclencheur « ligne modifiée » peut en plus envoyer un e-mail avec des valeurs de la ligne et exécuter d’autres actions. Les notifications apparaissent dans SeaTable sous l’icône de cloche ; elles arrivent par e-mail si les utilisateurs l’ont activé dans leurs paramètres.'
 
         - q: 'Puis-je représenter des validations sans code ?'
-          a: 'Oui, pour des validations simples. Une demande arrive dans le tableau par formulaire, la personne chargée de la validation est informée et change le statut. Une automatisation verrouille les enregistrements validés (verrouillage des lignes à partir de Plus) et informe par e-mail la personne à l’origine de la demande. Les modèles Gestion des congés et Remboursement des dépenses en sont des exemples. Les validations à plusieurs niveaux avec règles de suppléance, délais et escalade entre plusieurs systèmes sont le point fort des plateformes spécialisées de workflow ou de BPM.'
+          a: 'Oui, pour des validations simples ; la section « Processus de validation sans code » ci-dessus les décrit étape par étape. Une demande arrive dans le tableau par formulaire, la personne chargée de la validation est informée et change le statut. Une automatisation verrouille les enregistrements validés (verrouillage des lignes à partir de Plus) et informe par e-mail la personne à l’origine de la demande. Les modèles Gestion des congés et Remboursement des dépenses en sont des exemples. Les validations à plusieurs niveaux avec règles de suppléance, délais et escalade entre plusieurs systèmes sont le point fort des plateformes spécialisées de workflow ou de BPM.'
 
         - q: 'Combien d’automatisations les offres comprennent-elles ?'
           a: 'D’après la [page des tarifs]({{< relref "pages/prices" >}}), par mois et par utilisateur : Free 100 (fixe), Plus 500, Enterprise 5 000, Dedicated illimité. Par ailleurs, chaque automatisation peut s’exécuter au maximum 50 fois par minute ; cela concerne surtout les imports volumineux. Vous pouvez créer autant de règles de notification que vous le souhaitez dans chaque base.'

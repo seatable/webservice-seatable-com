@@ -65,15 +65,34 @@ sections:
       image: /images/landing-page-individuell-01.png
       image_alt: 'SeaTable Workflow: Kanban-Ansicht mit Status „waiting for approval“, Automations-Editor mit Auslöser und Aktionen sowie Statistik'
 
-    - name: "content-5"
+    - name: "content-13"
       weight: 4
+      classes:
+          - curved
+          - bg-gray-100
+      title: Genehmigungsprozess ohne Code
+      subtitle: Schritt für Schritt
+      description: 'Urlaubsanträge, Bestellanforderungen, Reisekosten, Vertragsentwürfe: Viele Freigaben folgen demselben Muster. In SeaTable bauen Sie es mit einem Formular, einer Statusspalte und zwei Automationen – ohne Code und ohne Zusatzwerkzeug. Fertig eingerichtet finden Sie das Muster in der Vorlage [Urlaubsverwaltung]({{< relref "templates/human-resources/holiday-request-management" >}}).'
+      box-position: [right!]
+      items:
+      - headline: '1. Antrag stellen'
+        text: 'Der Antrag kommt per Webformular in die Tabelle, mit Status „Beantragt“. Eine Personenspalte legt fest, wer genehmigt – fest eingetragen oder je nach Abteilung.'
+      - headline: '2. Genehmigende Person informieren'
+        text: 'Eine Benachrichtigungsregel oder Automation meldet jeden neuen Antrag an die Person aus der Spalte „Genehmigt durch“. Eine eigene Ansicht zeigt ihr nur die offenen Anträge.'
+      - headline: '3. Entscheiden und sperren'
+        text: 'Die genehmigende Person setzt den Status auf „Genehmigt“ oder „Abgelehnt“. Eine Automation sperrt genehmigte Einträge, damit sie nicht mehr verändert werden ([Zeilensperre]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}), ab Plus).'
+      - headline: '4. Ergebnis melden und nachweisen'
+        text: 'Dieselbe Automation schickt der antragstellenden Person eine E-Mail mit dem Ergebnis. Die Adresse kommt aus einer Spalte, das funktioniert also auch ohne SeaTable-Konto. Der Änderungsverlauf jeder Zeile zeigt, wer wann entschieden hat.'
+
+    - name: "content-5"
+      weight: 5
       items:
       - title: Benachrichtigung bei Statusänderung
         subtitle: Beispiel 1
-        text: 'Ein Team sammelt Anfragen in einer Tabelle. Wechselt der Status auf „In Prüfung“, erhält die Person aus der Spalte „Zuständig“ eine Benachrichtigung. Die anfragende Person bekommt eine E-Mail mit dem aktuellen Stand. Eingerichtet ist das mit einer Automation: Auslöser „Zeile geändert“ mit Bedingung auf die Statusspalte, Aktionen „Benachrichtigung senden“ und „E-Mail senden“. Anleitung: [Benachrichtigungen per Automation versenden]({{< relref "help/base-editor/automationen/benachrichtigungen-per-automation-versenden" >}}).'
-      - title: Freigabe mit Sperre
+        text: 'Ein Team sammelt Anfragen in einer Tabelle. Wechselt der Status auf „In Prüfung“, erhält die Person aus der Spalte „Zuständig“ eine Benachrichtigung. Die anfragende Person bekommt eine E-Mail mit dem aktuellen Stand; die Adresse kommt direkt aus einer Spalte der Tabelle. Eingerichtet ist das mit einer Automation: Auslöser „Zeile geändert“ mit Bedingung auf die Statusspalte, Aktionen „Benachrichtigung senden“ und „E-Mail senden“. Anleitung: [Benachrichtigungen per Automation versenden]({{< relref "help/base-editor/automationen/benachrichtigungen-per-automation-versenden" >}}).'
+      - title: Zeitpunkte erfassen
         subtitle: Beispiel 2
-        text: 'Ein Antrag kommt per Formular, die Teamleitung wird benachrichtigt und setzt den Status auf „Genehmigt“ oder „Abgelehnt“. Eine zweite Automation sperrt genehmigte Einträge und informiert die antragstellende Person. So funktioniert die Vorlage [Urlaubsverwaltung]({{< relref "templates/human-resources/holiday-request-management" >}}). Anleitung: [Zeilen per Automation sperren]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}).'
+        text: 'Wann wurde ein Auftrag angenommen, wann erledigt? Eine Automation trägt bei jeder Statusänderung automatisch Datum und Uhrzeit in eine eigene Spalte ein. So sehen Sie später, wie lange ein Vorgang in welchem Schritt lag. Anleitung: [Zeitpunkte einer Statusänderung erfassen]({{< relref "help/base-editor/automationen/beispiel-zeitpunkte-einer-statusaenderung-mit-einer-automation-erfassen" >}}).'
       - title: Wiederkehrende Abläufe
         subtitle: Beispiel 3
         text: 'Jeden Montag legt eine geplante Automation die Aufgaben der Woche an, jeden Monatsersten erzeugt eine Automation aus einem Berichtsdesign ein PDF und verschickt es per E-Mail. Einträge, deren Frist abgelaufen ist, erinnern per Benachrichtigungsregel automatisch an die Deadline.'
@@ -82,7 +101,7 @@ sections:
         text: 'Soll ein neuer Eintrag in SeaTable auch eine Nachricht in Slack auslösen oder einen Kontakt im CRM anlegen, verbinden Sie SeaTable mit [n8n]({{< relref "help/integrationen/n8n" >}}), Zapier oder Make. Für eigene Systeme stehen [Webhooks]({{< relref "help/integrationen/webhooks" >}}) und die API bereit.'
 
     - name: 'content-11'
-      weight: 5
+      weight: 6
       classes:
           - curved
           - bg-gray-100
@@ -96,7 +115,7 @@ sections:
       image_alt: 'Whiteboard in SeaTable: Team skizziert Ziel, Ursachen und Ideen gemeinsam in Echtzeit'
 
     - name: 'content-10'
-      weight: 6
+      weight: 7
       title: 'Zapier, Make und n8n als Ergänzung'
       subtitle: 'Integration'
       description: 'Für Abläufe innerhalb Ihrer Daten brauchen Sie kein Zusatzwerkzeug. Sollen andere Anwendungen eingebunden werden, verbinden Sie SeaTable mit Zapier, Make oder n8n – oder direkt über API und Webhooks.'
@@ -107,14 +126,14 @@ sections:
           - image: '/images/logos/seatable-api.svg'
 
     - name: banner-2
-      weight: 7
+      weight: 8
       title: Automatisieren Sie Ihren ersten Ablauf – kostenlos
       buttons:
           - label: Jetzt registrieren und loslegen
             link: pages/registration
 
     - name: 'content-4'
-      weight: 8
+      weight: 9
       title: Beispiele für Workflows mit SeaTable
       subtitle: Vorlagen zum Start
       text: 'Starten Sie mit einer Vorlage und passen Sie Felder, Status und Automationen an Ihren Ablauf an:'
@@ -145,7 +164,7 @@ sections:
             link: pages/landing-pages/industry-solutions/kundenmanagement
 
     - name: 'content-3'
-      weight: 9
+      weight: 10
       title: Cloud oder eigener Server
       subtitle: Bereitstellung
       description: 'SeaTable gibt es in drei Varianten:'
@@ -164,7 +183,7 @@ sections:
             image_alt: 'SeaTable Dedicated: eigene Umgebung für Ihr Unternehmen'
 
     - name: "content-4"
-      weight: 10
+      weight: 11
       title: Datenschutz und Sicherheit
       subtitle: DSGVO
       text: ""
@@ -182,19 +201,19 @@ sections:
         text: "Zwei-Faktor-Authentifizierung für alle; Anmeldung per SAML, OAuth oder LDAP ab Enterprise."
 
     - name: banner-2
-      weight: 11
+      weight: 12
       title: 'Ihre Tabelle als Workflow – ohne Code'
       buttons:
           - label: Jetzt kostenlos registrieren
             link: pages/registration
 
     - name: form-contact
-      weight: 12
+      weight: 13
       title: Sie möchten wissen, ob SeaTable zu Ihrem Ablauf passt?
       description: Schicken Sie uns eine Nachricht – wir melden uns zeitnah!
 
     - name: faq
-      weight: 13
+      weight: 14
       title: FAQ – Workflow Management mit SeaTable
       items:
         - q: 'Was ist Workflow-Automatisierung in SeaTable?'
@@ -204,7 +223,7 @@ sections:
           a: 'Es gibt zwei Wege. Eine [Benachrichtigungsregel]({{< relref "help/startseite/benachrichtigungen/benachrichtigungsregel-erstellen" >}}) informiert ausgewählte Benutzer oder die Personen aus einer Personenspalte, sobald ein Eintrag nach einer Änderung eine Bedingung erfüllt, z. B. „Status = Erledigt“, oder wenn eine Deadline naht. Eine Automation mit dem Auslöser „Zeile geändert“ kann zusätzlich eine E-Mail mit Werten aus der Zeile verschicken und weitere Aktionen ausführen. Benachrichtigungen erscheinen in SeaTable unter dem Glockensymbol; per E-Mail kommen sie, wenn Benutzer das in ihren Einstellungen aktiviert haben.'
 
         - q: 'Kann ich Genehmigungen und Freigaben ohne Code abbilden?'
-          a: 'Ja, für einfache Freigaben. Ein Antrag kommt per Formular in die Tabelle, die genehmigende Person wird benachrichtigt und setzt den Status. Eine Automation sperrt genehmigte Einträge (Zeilensperre ab Plus) und informiert die antragstellende Person per E-Mail. Beispiele sind die Vorlagen Urlaubsverwaltung und Reisekostenabrechnung. Mehrstufige Freigaben mit Vertretungsregeln, Fristen und Eskalation über mehrere Systeme sind die Stärke von spezialisierten Workflow- oder BPM-Plattformen.'
+          a: 'Ja, für einfache Freigaben – Schritt für Schritt beschrieben im Abschnitt „Genehmigungsprozess ohne Code“ oben. Ein Antrag kommt per Formular in die Tabelle, die genehmigende Person wird benachrichtigt und setzt den Status. Eine Automation sperrt genehmigte Einträge (Zeilensperre ab Plus) und informiert die antragstellende Person per E-Mail; die Adresse kommt aus einer Spalte der Tabelle. Beispiele sind die Vorlagen Urlaubsverwaltung und Reisekostenabrechnung. Mehrstufige Freigaben mit Vertretungsregeln, Fristen und Eskalation über mehrere Systeme sind die Stärke von spezialisierten Workflow- oder BPM-Plattformen.'
 
         - q: 'Wie viele Automationen sind in den Tarifen enthalten?'
           a: 'Laut [Preisseite]({{< relref "pages/prices" >}}) pro Monat und Benutzer: Free 100 (fix), Plus 500, Enterprise 5.000, Dedicated unbegrenzt. Unabhängig davon kann jede Automation höchstens 50-mal pro Minute laufen; das betrifft vor allem große Importe. Benachrichtigungsregeln können Sie in jeder Base beliebig viele anlegen.'

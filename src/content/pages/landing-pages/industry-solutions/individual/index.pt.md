@@ -67,15 +67,34 @@ sections:
       image: /images/landing-page-individuell-01.png
       image_alt: 'Fluxo de trabalho no SeaTable: vista Kanban com o estado «waiting for approval», editor de automatizações com acionador e ações, e estatísticas'
 
-    - name: "content-5"
+    - name: "content-13"
       weight: 4
+      classes:
+          - curved
+          - bg-gray-100
+      title: Processo de aprovação sem código
+      subtitle: Passo a passo
+      description: 'Pedidos de férias, requisições de compra, despesas de viagem, minutas de contratos: muitas aprovações seguem o mesmo padrão. No SeaTable constrói-o com um formulário, uma coluna de estado e duas automatizações – sem código e sem ferramentas adicionais. Encontra o padrão já configurado no modelo [Gestão de férias]({{< relref "templates/human-resources/holiday-request-management" >}}).'
+      box-position: [right!]
+      items:
+      - headline: '1. Submeter o pedido'
+        text: 'O pedido chega à tabela por formulário web, com o estado «Pedido». Uma coluna de colaboradores define quem aprova – de forma fixa ou consoante o departamento.'
+      - headline: '2. Avisar quem aprova'
+        text: 'Uma regra de notificação ou automatização comunica cada novo pedido à pessoa da coluna «Aprovado por». Uma vista própria mostra-lhe apenas os pedidos em aberto.'
+      - headline: '3. Decidir e bloquear'
+        text: 'Quem aprova muda o estado para «Aprovado» ou «Recusado». Uma automatização bloqueia os registos aprovados para que já não possam ser alterados ([bloqueio de linhas]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}), a partir do Plus).'
+      - headline: '4. Comunicar o resultado e registar'
+        text: 'A mesma automatização envia a quem fez o pedido um e-mail com o resultado. O endereço vem de uma coluna, por isso funciona também para pessoas sem conta SeaTable. O histórico de alterações de cada linha mostra quem decidiu e quando.'
+
+    - name: "content-5"
+      weight: 5
       items:
       - title: Notificação na mudança de estado
         subtitle: Exemplo 1
         text: 'Uma equipa recolhe pedidos numa tabela. Quando o estado muda para «Em análise», a pessoa da coluna «Responsável» recebe uma notificação. Quem fez o pedido recebe um e-mail com o ponto de situação. Basta uma automatização: acionador «linha alterada» com uma condição na coluna de estado, ações «enviar notificação» e «enviar e-mail». Guia: [Enviar notificações por automatização]({{< relref "help/base-editor/automationen/benachrichtigungen-per-automation-versenden" >}}).'
-      - title: Aprovação com bloqueio
+      - title: Registar momentos
         subtitle: Exemplo 2
-        text: 'Um pedido chega por formulário, a chefia da equipa é notificada e muda o estado para «Aprovado» ou «Recusado». Uma segunda automatização bloqueia os registos aprovados e informa quem fez o pedido. É assim que funciona o modelo [Gestão de férias]({{< relref "templates/human-resources/holiday-request-management" >}}). Guia: [Bloquear linhas por automatização]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}).'
+        text: 'Quando foi aceite uma encomenda, quando foi concluída? Uma automatização regista automaticamente a data e a hora numa coluna própria a cada mudança de estado. Assim vê mais tarde quanto tempo um processo esteve em cada passo. Guia: [Registar o momento de uma mudança de estado]({{< relref "help/base-editor/automationen/beispiel-zeitpunkte-einer-statusaenderung-mit-einer-automation-erfassen" >}}).'
       - title: Processos recorrentes
         subtitle: Exemplo 3
         text: 'Todas as segundas-feiras, uma automatização agendada cria as tarefas da semana; no primeiro dia de cada mês, uma automatização gera um PDF a partir de um design de relatório e envia-o por e-mail. Os registos cujo prazo se aproxima lembram o prazo através de uma regra de notificação.'
@@ -84,7 +103,7 @@ sections:
         text: 'Se um novo registo no SeaTable também deve publicar uma mensagem no Slack ou criar um contacto no CRM, ligue o SeaTable ao [n8n]({{< relref "help/integrationen/n8n" >}}), Zapier ou Make. Para os seus próprios sistemas estão disponíveis [webhooks]({{< relref "help/integrationen/webhooks" >}}) e a API.'
 
     - name: 'content-11'
-      weight: 5
+      weight: 6
       classes:
           - curved
           - bg-gray-100
@@ -98,7 +117,7 @@ sections:
       image_alt: 'Quadro branco no SeaTable: uma equipa esboça em tempo real objetivo, causas e ideias'
 
     - name: 'content-10'
-      weight: 6
+      weight: 7
       title: 'Zapier, Make e n8n como complemento'
       subtitle: 'Integração'
       description: 'Para os processos dentro dos seus dados não precisa de ferramentas adicionais. Se tiverem de entrar outras aplicações, ligue o SeaTable ao Zapier, Make ou n8n – ou diretamente através da API e de webhooks.'
@@ -109,14 +128,14 @@ sections:
           - image: '/images/logos/seatable-api.svg'
 
     - name: banner-2
-      weight: 7
+      weight: 8
       title: Automatize o seu primeiro processo – grátis
       buttons:
           - label: Registar e começar
             link: pages/registration
 
     - name: 'content-4'
-      weight: 8
+      weight: 9
       title: Exemplos de fluxos de trabalho com o SeaTable
       subtitle: Modelos para começar
       text: 'Comece com um modelo e adapte campos, estados e automatizações ao seu processo:'
@@ -147,7 +166,7 @@ sections:
             link: pages/landing-pages/industry-solutions/kundenmanagement
 
     - name: 'content-3'
-      weight: 9
+      weight: 10
       title: Cloud ou servidor próprio
       subtitle: Implementação
       description: 'O SeaTable está disponível em três variantes:'
@@ -166,7 +185,7 @@ sections:
             image_alt: 'SeaTable Dedicated: ambiente próprio para a sua organização'
 
     - name: "content-4"
-      weight: 10
+      weight: 11
       title: Proteção de dados e segurança
       subtitle: RGPD
       text: ""
@@ -184,19 +203,19 @@ sections:
         text: "Autenticação de dois fatores para todos; início de sessão via SAML, OAuth ou LDAP a partir do Enterprise."
 
     - name: banner-2
-      weight: 11
+      weight: 12
       title: 'A sua tabela como fluxo de trabalho – sem código'
       buttons:
           - label: Registar grátis
             link: pages/registration
 
     - name: form-contact
-      weight: 12
+      weight: 13
       title: Quer saber se o SeaTable se adequa ao seu processo?
       description: Envie-nos uma mensagem – responderemos rapidamente!
 
     - name: faq
-      weight: 13
+      weight: 14
       title: FAQ – Gestão de fluxos de trabalho com o SeaTable
       items:
         - q: 'O que é a automatização de fluxos de trabalho no SeaTable?'
@@ -206,7 +225,7 @@ sections:
           a: 'Há duas formas. Uma [regra de notificação]({{< relref "help/startseite/benachrichtigungen/benachrichtigungsregel-erstellen" >}}) informa os utilizadores selecionados ou as pessoas de uma coluna de colaboradores assim que um registo cumpre uma condição após uma alteração, por exemplo «Estado = Concluído», ou quando um prazo se aproxima. Uma automatização com o acionador «linha alterada» pode ainda enviar um e-mail com valores da linha e executar outras ações. As notificações aparecem no SeaTable no ícone do sino; chegam por e-mail se os utilizadores o tiverem ativado nas suas definições.'
 
         - q: 'Posso representar aprovações sem código?'
-          a: 'Sim, para aprovações simples. Um pedido chega à tabela por formulário, a pessoa que aprova é notificada e muda o estado. Uma automatização bloqueia os registos aprovados (bloqueio de linhas a partir do Plus) e informa por e-mail quem fez o pedido. Exemplos são os modelos Gestão de férias e Reembolso de despesas. Aprovações em vários níveis com regras de substituição, prazos e escalonamento entre vários sistemas são o ponto forte de plataformas especializadas de workflow ou BPM.'
+          a: 'Sim, para aprovações simples – descritas passo a passo na secção «Processo de aprovação sem código» acima. Um pedido chega à tabela por formulário, a pessoa que aprova é notificada e muda o estado. Uma automatização bloqueia os registos aprovados (bloqueio de linhas a partir do Plus) e informa por e-mail quem fez o pedido. Exemplos são os modelos Gestão de férias e Reembolso de despesas. Aprovações em vários níveis com regras de substituição, prazos e escalonamento entre vários sistemas são o ponto forte de plataformas especializadas de workflow ou BPM.'
 
         - q: 'Quantas automatizações estão incluídas nos planos?'
           a: 'De acordo com a [página de preços]({{< relref "pages/prices" >}}), por mês e utilizador: Free 100 (fixo), Plus 500, Enterprise 5.000, Dedicated ilimitado. Além disso, cada automatização pode ser executada no máximo 50 vezes por minuto; isto afeta sobretudo grandes importações. Pode criar tantas regras de notificação por base quantas quiser.'
