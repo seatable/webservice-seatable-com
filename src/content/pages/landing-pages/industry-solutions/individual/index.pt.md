@@ -1,10 +1,11 @@
 ---
-title: 'Gestão do fluxo de trabalho: automatize os processos de forma eficiente'
+title: 'Gestão de fluxos de trabalho: automatize os processos onde estão os seus dados'
 description: ''
 seo:
-    title: 'Ferramenta de gestão de fluxos de trabalho com IA: automatize processos de forma inteligente'
-    description: 'Ferramenta de gestão de fluxos de trabalho – utilize automações com IA, análises inteligentes de dados e fluxos de trabalho flexíveis no-code – em conformidade com o RGPD.'
+    title: 'Automatização de fluxos de trabalho sem código | SeaTable'
+    description: 'Automatize fluxos de trabalho em tabelas sem código: notificações na mudança de estado, e-mails, aprovações com bloqueio de linhas e ações de IA. Comece grátis, alojamento na Alemanha, também auto-alojável.'
 date: '2025-04-03'
+lastmod: '2026-11-30'
 url: '/pt/gestao-de-workflow'
 aliases:
   - '/pt/workflow-management/'
@@ -12,214 +13,213 @@ aliases:
 sections:
     - name: hero-5
       weight: 1
-      subtitle: SeaTable para necessidades individuais com o poder da IA
-      title: Gestão do fluxo de trabalho – flexível e simples
-      text: O SeaTable é a sua ferramenta de gestão de fluxo de trabalho fiável e personalizada para a otimização dos seus processos. Crie fluxos de trabalho individuais e automatizados e monitorize-os em tempo real. 
+      subtitle: Gestão de fluxos de trabalho com o SeaTable
+      title: "Automatize os processos onde estão os seus dados"
+      text: Pedidos, encomendas, pedidos de férias, onboarding – muitos processos vivem em tabelas. O SeaTable é uma **base de dados no-code com automatizações integradas**. Quando um estado muda, o SeaTable notifica a pessoa responsável, envia e-mails, bloqueia os registos aprovados ou cria tarefas de seguimento. **Sem código e sem ferramentas adicionais.** Começa gratuitamente. A cloud está alojada na Alemanha, e o SeaTable também pode ser auto-alojado.
       classes:
           - bg-green-100
-      template: 80356f5aa87e4a879b52
+      template: a4065ce03d4d4bd5959c
       buttons:
-          - label: Comece agora
+          - label: Começar grátis
             link: 'pages/registration'
             style: primary
-          - label: Conhecer as funções
+          - label: Conhecer as funcionalidades
             link: pages/functions
 
     - name: "content-4"
       weight: 2
-      title: Gestão de fluxo de trabalho com SeaTable
-      subtitle: Flexível e adaptável
-      text: 
+      title: O que o SeaTable automatiza nos seus fluxos de trabalho
+      subtitle: Acionadores e ações
+      text: 'Cada automatização é composta por um acionador e uma ou mais ações. Ambos são configurados com poucos cliques no editor de automatizações.'
       items:
-          - icon: edit
-            headline: Flexível e intuitivo
-            text: Com o SeaTable, desenhe fluxos de trabalho que se adaptam precisamente aos requisitos específicos da sua empresa.
-          - icon: table
-            headline: Design visual
-            text: A plataforma No-Code de fácil utilização permite-lhe desenhar processos simplesmente através da função arrastar e soltar.
-          - icon: shield
-            headline: Em conformidade com o RGPD
-            text: A SeaTable Cloud e o nosso servidor de IA são alojados exclusivamente em servidores europeus certificados na Alemanha.  
-          - icon: expand
-            headline: Escalável
-            text: O SeaTable escala consigo e com os seus crescentes requisitos. É ideal para digitalizar os seus fluxos de trabalho.  
-          - icon: up-right-and-down-left-from-center
-            headline: Colaboração em tempo real
-            text: Graças às abrangentes funcionalidades de colaboração em tempo real, é possível alcançar a máxima transparência em todos os processos.
+          - icon: wand-magic-sparkles
+            headline: Quatro acionadores
+            text: 'Uma automatização inicia quando uma linha é adicionada ou alterada – se quiser, apenas em determinadas condições, como «Estado = A aguardar aprovação». Ou é executada a uma hora agendada: diária, semanal ou mensalmente.'
+          - icon: list-check
+            headline: 17 ações
+            text: 'Enviar uma notificação, enviar um e-mail com valores de colunas, editar ou bloquear um registo, criar linhas noutras tabelas, gerar um PDF, executar um script Python, gerir eventos no Google Calendar e muito mais.'
+          - icon: bell
+            headline: Regras de notificação
+            text: 'Independentemente das automatizações, as regras de notificação informam a sua equipa quando são adicionados ou alterados registos ou quando um prazo se aproxima. Os destinatários podem vir diretamente de uma coluna de colaboradores, por exemplo a pessoa responsável.'
+          - icon: pencil
+            headline: Formulários como entrada
+            text: 'Pedidos, consultas e encomendas chegam à tabela através de formulários web. Cada novo registo pode acionar de imediato uma automatização, por exemplo uma notificação à chefia da equipa.'
+          - icon: lock
+            headline: Permissões e bloqueio de linhas
+            text: 'Defina quem pode ver ou editar que tabelas, vistas e colunas. Uma automatização bloqueia os registos aprovados para que já não possam ser alterados (a partir do Plus).'
           - icon: robot
-            headline: Automações assistidas por IA
-            text: O SeaTable ajuda-o a automatizar processos recorrentes e a minimizar significativamente as intervenções manuais.     
-    
-    - name: "content-5"
-      weight: 4
-      items:
-      - title: Adaptem-se às mudanças
-        subtitle: Rápido e ágil
-        text: As empresas enfrentam desafios em rápida mudança. Com um **sistema de gestão de fluxo de trabalho flexível e baseado em inteligência artificial**, como o SeaTable, pode responder de forma rápida e ágil a novos requisitos e criar fluxos de trabalho resilientes e inteligentes.
-      - title: Gestão estável do fluxo de trabalho
-        subtitle: Infraestruturas de TI eficientes
-        text: O SeaTable oferece uma plataforma flexível de IA no-code, que dispensa configurações complexas e, ao mesmo tempo, garante total controlo sobre processos e dados. Desta forma, [alivia a carga do seu departamento de TI]({{< relref "posts/it-fachkraeftemangel" >}}) e [capacita os departamentos especializados]({{< relref "posts/20250317-citizen-developer" >}}) para se autoajudarem.
-      - title: Garantir o controlo de dados e a conformidade
-        subtitle: Segurança e inovação
-        text: Aproveite as vantagens da automação moderna do fluxo de trabalho sem comprometer a proteção de dados e mantenha total [soberania sobre os dados]({{< relref "posts/digitale-souveraenitaet" >}}). Crie fluxos de trabalho inovadores de IA sem comprometer a segurança dos dados ou violar as diretrizes internas de TI.
-      - title: Gestão de fluxo de trabalho para empresas 
-        subtitle: Transformação digital
-        text: Com o SeaTable, pode organizar os seus fluxos de trabalho de forma a apoiar a estratégia empresarial e contribuir para impulsionar a sua transformação digital.     
-    
-    - name: banner-2
-      weight: 7
-      title: Crie fluxos de trabalho eficientes
-      buttons:
-          - label: Registe-se agora e comece
-            link: pages/registration       
+            headline: Ações de IA
+            text: 'Resuma ou classifique textos, extraia informações de textos e ficheiros ou reconheça texto em imagens por OCR – como passo de uma automatização. Mais informações na página [automatização com IA]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}).'
 
     - name: content-12
       weight: 3
       classes:
           - curved
-      title: O seu sistema individual de gestão de fluxo de trabalho
-      subtitle: Para o seu fluxo de trabalho
-      description: Com a [solução SeaTable no-code de IA]({{< relref "/" >}}), é possível criar e automatizar fluxos de trabalho personalizados e monitorizar todos os processos em tempo real. Graças à interface intuitiva, pode começar imediatamente, sem precisar escrever uma única linha de código. 
+      title: Quando a tabela se torna um processo
+      subtitle: Para processos baseados em tabelas
+      description: 'Muitos processos começam como uma lista em Excel ou Google Sheets: quem pediu o quê, quem é responsável, em que ponto está? Assim que entram em jogo estados, responsabilidades e aprovações, a folha de cálculo chega ao limite. Na base de dados no-code SeaTable mantém a interface de tabela habitual e acrescenta o que um processo precisa:'
       items:
-          - text: Sem implementação complexa graças ao No-Code 
-          - text: Trabalho colaborativo em tempo real 
-          - text: Automatizações integradas para processos eficientes 
-          - text: Em conformidade com o RGPD 
-          - text: Gestão de autorizações
+          - text: Estado como coluna de seleção, responsáveis como coluna de colaboradores
+          - text: Notificação e e-mail automáticos em cada mudança de estado
+          - text: Vistas por função, por exemplo «Os meus pedidos em aberto»
+          - text: Tabelas ligadas em vez de cópias, por exemplo pedidos e colaboradores
+          - text: Histórico de alterações por linha – quem alterou o quê e quando
       image: /images/landing-page-individuell-01.png
-      image_alt: 'Interface de gestão de fluxos de trabalho do SeaTable com funcionalidades'
+      image_alt: 'Fluxo de trabalho no SeaTable: vista Kanban com o estado «waiting for approval», editor de automatizações com acionador e ações, e estatísticas'
 
-    - name: 'content-10'
-      weight: 6
-      title: 'Conecte o SeaTable às suas ferramentas'
-      subtitle: 'Integração'
-      description: Ligue o SeaTable a todas as aplicações que já utiliza e utilize o SeaTable como ponto central para todos os seus fluxos de trabalho.
+    - name: "content-5"
+      weight: 4
       items:
-          - image: '/images/logos/zapier.svg'
-          - image: '/images/logos/make.svg'
-          - image: '/images/logos/n8n.svg'
-          - image: '/images/logos/seatable-api.svg'
+      - title: Notificação na mudança de estado
+        subtitle: Exemplo 1
+        text: 'Uma equipa recolhe pedidos numa tabela. Quando o estado muda para «Em análise», a pessoa da coluna «Responsável» recebe uma notificação. Quem fez o pedido recebe um e-mail com o ponto de situação. Basta uma automatização: acionador «linha alterada» com uma condição na coluna de estado, ações «enviar notificação» e «enviar e-mail». Guia: [Enviar notificações por automatização]({{< relref "help/base-editor/automationen/benachrichtigungen-per-automation-versenden" >}}).'
+      - title: Aprovação com bloqueio
+        subtitle: Exemplo 2
+        text: 'Um pedido chega por formulário, a chefia da equipa é notificada e muda o estado para «Aprovado» ou «Recusado». Uma segunda automatização bloqueia os registos aprovados e informa quem fez o pedido. É assim que funciona o modelo [Gestão de férias]({{< relref "templates/human-resources/holiday-request-management" >}}). Guia: [Bloquear linhas por automatização]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}).'
+      - title: Processos recorrentes
+        subtitle: Exemplo 3
+        text: 'Todas as segundas-feiras, uma automatização agendada cria as tarefas da semana; no primeiro dia de cada mês, uma automatização gera um PDF a partir de um design de relatório e envia-o por e-mail. Os registos cujo prazo se aproxima lembram o prazo através de uma regra de notificação.'
+      - title: Quando entram outras aplicações
+        subtitle: Exemplo 4
+        text: 'Se um novo registo no SeaTable também deve publicar uma mensagem no Slack ou criar um contacto no CRM, ligue o SeaTable ao [n8n]({{< relref "help/integrationen/n8n" >}}), Zapier ou Make. Para os seus próprios sistemas estão disponíveis [webhooks]({{< relref "help/integrationen/webhooks" >}}) e a API.'
 
     - name: 'content-11'
       weight: 5
       classes:
           - curved
           - bg-gray-100
-      title: Gestão do fluxo de trabalho sem atrasos
-      subtitle: Colaboração em tempo real
+      title: Primeiro esboçar, depois implementar
+      subtitle: Planear processos em equipa
       items:
-          - text: Uma vantagem decisiva do SeaTable é a possibilidade de colaboração em tempo real. Em muitas empresas, fluxos de trabalho atrasados levam a processos ineficientes e oportunidades perdidas. Com o SeaTable, as equipas podem trabalhar em fluxos de trabalho simultaneamente e independentemente da localização. Todas as alterações são sincronizadas em tempo real, para que todos os colaboradores estejam sempre atualizados.
-        
-          - text: Para saber como otimizar o trabalho em equipa com o SeaTable, consulte o nosso [Curso Online 3](https://seatable.com/help/online-course-3/), que apresenta exemplos práticos de aplicação.
+          - text: 'Antes de uma automatização arrancar, o processo tem de estar claro: quem o inicia, que passos tem, quem decide? Esboce o processo em equipa no quadro branco do SeaTable e implemente-o depois na mesma base com tabelas, formulários e automatizações. Todos trabalham em tempo real com os mesmos dados.'
+          - text: 'O nosso [Curso Online 3]({{< relref "help/online-courses/online-kurs-3" >}}) mostra com exemplos práticos como organizar o trabalho em equipa no SeaTable.'
       image: /images/landing-page-individuell-02.png
       image_position: left
-      image_alt: 'Visualização do fluxo de trabalho do SeaTable para colaboração em tempo real na equipa'
+      image_alt: 'Quadro branco no SeaTable: uma equipa esboça em tempo real objetivo, causas e ideias'
+
+    - name: 'content-10'
+      weight: 6
+      title: 'Zapier, Make e n8n como complemento'
+      subtitle: 'Integração'
+      description: 'Para os processos dentro dos seus dados não precisa de ferramentas adicionais. Se tiverem de entrar outras aplicações, ligue o SeaTable ao Zapier, Make ou n8n – ou diretamente através da API e de webhooks.'
+      items:
+          - image: '/images/logos/zapier.svg'
+          - image: '/images/logos/make.svg'
+          - image: '/images/logos/n8n.svg'
+          - image: '/images/logos/seatable-api.svg'
+
+    - name: banner-2
+      weight: 7
+      title: Automatize o seu primeiro processo – grátis
+      buttons:
+          - label: Registar e começar
+            link: pages/registration
 
     - name: 'content-4'
       weight: 8
-      title: Exemplos de fluxos de trabalho personalizados com o SeaTable
-      subtitle: O seu canivete suíço
-      text: 'O SeaTable oferece inúmeras possibilidades para criar fluxos de trabalho personalizados, perfeitamente adaptados às necessidades da sua empresa. Aqui estão alguns exemplos:'
+      title: Exemplos de fluxos de trabalho com o SeaTable
+      subtitle: Modelos para começar
+      text: 'Comece com um modelo e adapte campos, estados e automatizações ao seu processo:'
       items:
-          - icon: puzzle-piece
-            headline: Gestão de Marketing
-            text: 'Centralize processos e dados numa ferramenta única! Da gestão de campanhas aos relatórios – desenhe uma gestão de marketing eficiente e integrada com o SeaTable.'
-            link: pages/landing-pages/industry-solutions/marketing
-          - icon: building
-            headline: Gestão de Projetos
-            text: 'Com o SeaTable, é possível criar planos de projeto e listas de tarefas que são atualizados e automatizados em tempo real. Os prazos e as dependências estão sempre visíveis.'
-            link: pages/landing-pages/industry-solutions/project-management
+          - icon: circle-check
+            headline: Pedidos de férias
+            text: 'Pedir férias por formulário; a chefia da equipa é notificada e aprova. Os dias restantes são recalculados automaticamente.'
+            link: templates/human-resources/holiday-request-management
+          - icon: money-check-dollar
+            headline: Despesas de viagem
+            text: 'Registar viagens de serviço e comprovativos por formulário, calcular ajudas de custo automaticamente e mandar verificar e aprovar a despesa.'
+            link: templates/human-resources/expenses-reimbursement
+          - icon: tag
+            headline: Compras
+            text: 'Encomendas por formulário web a partir de um catálogo central de produtos, com fornecedores e relatórios em tempo real.'
+            link: templates/operations/indirect-procurement
           - icon: people-group
-            headline: Recursos Humanos
-            text: 'O SeaTable auxilia na gestão e automatização dos seus processos de recursos humanos. Permite uma integração perfeita de documentos e a sincronização com outras ferramentas de RH.'
-            link: pages/landing-pages/industry-solutions/hr
-          - icon: code
-            headline: Gestão de Licenças
-            text: 'Acompanhe o estado das licenças, evite violações de conformidade e garanta que a sua empresa esteja sempre em conformidade com as diretrizes mais recentes.'
-            link: pages/landing-pages/industry-solutions/software-development
+            headline: Recrutamento
+            text: 'Acompanhar candidaturas num pipeline, planear entrevistas e configurar notificações nas mudanças de estado.'
+            link: templates/human-resources/hr-recruiting
+          - icon: building
+            headline: Projetos
+            text: 'Planos de projeto e tarefas com estado, responsáveis e prazos – as notificações lembram os prazos que se aproximam.'
+            link: pages/landing-pages/industry-solutions/project-management
           - icon: check
-            headline: Vendas e CRM
-            text: 'Organize os seus processos de vendas e CRM de forma flexível, de acordo com as suas necessidades. Crie processos de vendas automatizados, mapeie pipelines de negócios e fortaleça a fidelização dos clientes.'
+            headline: Vendas
+            text: 'Representar pipelines de negócios e, com automatizações, criar tarefas de seguimento ou avisar a equipa de novos pedidos.'
             link: pages/landing-pages/industry-solutions/kundenmanagement
-          - icon: sack-dollar
-            headline: Gestão Financeira
-            text: 'Gerencie as suas finanças numa ferramenta única – desde o plano de necessidades de capital e financiamento até análises financeiras e relatórios. Crie um fluxo de trabalho de IA para análises automatizadas.'
-            link: pages/landing-pages/industry-solutions/finanzplan-erstellen     
-
-    - name: "content-4"
-      weight: 10
-      title: O seu software em conformidade com o RGPD para fluxos de trabalho automatizados 
-      subtitle: Sem concessões em matéria de proteção de dados
-      text: ""
-      items:
-      - icon: terminal
-        headline: Hospedagem na Alemanha
-        text: "A SeaTable Cloud e o servidor de IA são hospedados na Alemanha. Recursos de IA No-Code em total conformidade com o RGPD."
-
-      - icon: user-plus
-        headline: Configurações de segurança
-        text: Configure direitos de acesso individuais e restrinja dados sensíveis através de permissões granulares de leitura e escrita.
-
-      - icon: fingerprint
-        headline: Autenticação e SSO
-        text: "O SeaTable suporta os padrões comuns, permitindo autenticação de dois fatores e logon único (SSO) para maior segurança."      
 
     - name: 'content-3'
       weight: 9
-      title: A sua escolha para o sistema de fluxo de trabalho ideal
-      subtitle: Nuvem ou servidor próprio
-      description: 'Com o SeaTable, pode escolher entre três opções de implementação eficientes para a sua ferramenta de fluxo de trabalho:'
+      title: Cloud ou servidor próprio
+      subtitle: Implementação
+      description: 'O SeaTable está disponível em três variantes:'
       items:
           - headline: SeaTable Cloud
-            text: Ideal para empresas que pretendem iniciar rapidamente e sem uma infraestrutura de TI extensa – flexível e escalável.
+            text: Comece de imediato sem infraestrutura de TI própria. Alojado na Alemanha, com um plano gratuito para até 25 utilizadores.
             image: /images/template-projektplan.png
-            image_alt: Modelo de plano de projeto SeaTable Cloud para o planeamento de projetos financeiros'
+            image_alt: 'SeaTable Cloud: modelo de plano de projeto'
           - headline: SeaTable Server
-            text: Para empresas que desejam manter o controlo total sobre os seus dados, o SeaTable Server oferece uma opção local.
+            text: Para organizações que querem operar o SeaTable nos seus próprios servidores e manter o controlo total sobre os seus dados.
             image: /images/template-massnahmenplan.jpg
-            image_alt: 'SeaTable Server Modelo de plano de ação para pacotes de medidas financeiras'
+            image_alt: 'SeaTable Server: modelo de plano de medidas'
           - headline: SeaTable Dedicated
-            text: Para empresas que necessitam da simplicidade da nuvem e da flexibilidade de um sistema auto-hospedado.  
+            text: Um ambiente próprio operado pela SeaTable – a simplicidade da cloud com limites próprios.
             image: /images/asana-dedicated.jpg
-            image_alt: 'SeaTable Dedicated: ambiente dedicado para processos financeiros e de planeamento em toda a empresa'
+            image_alt: 'SeaTable Dedicated: ambiente próprio para a sua organização'
 
-    - name: faq
-      weight: 13
-      title: Perguntas frequentes – Gestão de fluxo de trabalho com o SeaTable
+    - name: "content-4"
+      weight: 10
+      title: Proteção de dados e segurança
+      subtitle: RGPD
+      text: ""
       items:
-        - q: 'O que é um fluxo de trabalho e por que é ele crucial para as empresas?'
-          a: 'Um fluxo de trabalho é a sequência sistemática de tarefas e processos que devem ser realizados dentro de uma empresa para atingir determinados objetivos. Através de uma gestão de fluxo de trabalho bem estruturada, as empresas podem economizar tempo, minimizar erros e melhorar significativamente a colaboração em equipa. No entanto, em muitas empresas, grande parte dos fluxos de trabalho ainda é executada manualmente, o que leva a atrasos, erros e ineficiências. É aqui que entra em cena uma ferramenta eficaz de gestão de fluxo de trabalho como o SeaTable. Ela permite digitalizar os seus fluxos de trabalho, automatizá-los com o apoio da IA e integrá-los perfeitamente. Processos recorrentes, como entradas de dados, relatórios de estado ou aprovações, são simplificados por automatizações inteligentes, enquanto as intervenções manuais são reduzidas ao mínimo. Isto significa não só uma economia de tempo significativa, mas também uma redução significativa das fontes de erro. Com uma ferramenta de gestão de fluxo de trabalho flexível e compatível com IA, como o SeaTable, as empresas podem adaptar rapidamente os seus processos para atender às exigências atuais do mercado e, ao mesmo tempo, manter o [controlo sobre a segurança, a conformidade de TI]({{< relref "pages/landing-pages/industry-solutions/software-development" >}}) e a gestão de licenças.'
-        
-        - q: 'Como o SeaTable pode auxiliar a lidar com as rápidas mudanças nas necessidades comerciais?'
-          a: 'O SeaTable é flexível, personalizável e suportado por IA. Como ferramenta de gestão de fluxos de trabalho, permite-lhe adaptar rapidamente os fluxos de trabalho a novas necessidades comerciais, sem a necessidade de alterações complexas de TI. Através da [otimização de processos]({{< relref "pages/landing-pages/industry-solutions/operations" >}}) apoiada por IA, o SeaTable identifica automaticamente os pontos de estrangulamento e sugere ajustes específicos. Desta forma, pode reagir mais rapidamente às mudanças do mercado e garantir a sua competitividade.'
-        
-        - q: 'Como o SeaTable garante a segurança de TI em soluções inovadoras?'
-          a: 'Com o SeaTable, é possível criar fluxos de trabalho inovadores e apoiados por IA sem comprometer a segurança. Através de opções de auto-hospedagem e da conformidade com os mais rigorosos padrões de segurança, todos os dados, incluindo conteúdos processados por IA, permanecem protegidos de acordo com o RGPD. Com o nosso servidor de IA auto-hospedado, também pode criar fluxos de trabalho baseados em IA sem comprometer a conformidade. O SeaTable oferece, assim, a combinação ideal de inovação, soberania de dados e segurança.'
-        
-        - q: 'Como o SeaTable contribui para harmonizar as estratégias de TI e de negócios?'
-          a: 'Com o SeaTable, pode organizar os seus fluxos de trabalho de forma a apoiar ativamente os seus objetivos comerciais. As análises baseadas em IA ajudam a tornar visíveis as dependências entre os processos de TI e os objetivos da empresa. Isso permite-lhe garantir que a sua estratégia digital esteja intimamente ligada aos seus objetivos comerciais e que a TI esteja em perfeita sintonia com as necessidades comerciais.'
-        
-        - q: 'O SeaTable pode auxiliar na integração de novas tecnologias?'
-          a: 'Sim. Graças à sua API flexível e ao suporte a plataformas de automação externas, o SeaTable pode ser facilmente conectado a tecnologias modernas e serviços de IA. Isso permite que você amplie os sistemas existentes, integre novas tecnologias e modernize os seus processos gradualmente, sem aumentar a complexidade do software.'
-        
-        - q: 'Como o SeaTable melhora a gestão de licenças e a conformidade de software?'
-          a: 'Com o SeaTable como software de gestão de fluxo de trabalho, pode manter uma visão geral das suas licenças de software e garantir que a sua TI permanece totalmente em conformidade. Graças à automatização da sua gestão de licenças e à verificação regular da conformidade, pode garantir que todas as licenças de software utilizadas estão sempre em conformidade com os regulamentos atuais.'
-        
-        - q: 'É possível criar fluxos de trabalho e automações personalizados no SeaTable?'
-          a: 'Com o SeaTable, obtém uma ferramenta poderosa sem código que simplifica significativamente a criação de fluxos de trabalho e automações personalizados. Graças às funcionalidades de IA integradas, pode priorizar tarefas automaticamente, otimizar fluxos de trabalho com autoaprendizagem e controlar notificações ou relatórios de forma inteligente. Além da integração de ferramentas de automação comuns, o SeaTable oferece, por meio da API, a possibilidade de integrar seus próprios sistemas e modelos de IA perfeitamente ao seu sistema de gerenciamento de fluxo de trabalho.'
+      - icon: shield
+        headline: Alojamento na Alemanha
+        text: "A SeaTable Cloud está alojada na Alemanha. O modelo de IA das ações de IA também funciona em centros de dados alemães; os seus dados não são enviados a fornecedores de IA externos."
 
-        - q: Como posso processar os meus dados com IA no SeaTable sem que eles sejam transferidos para outros servidores?
-          a: O SeaTable oferece um editor de automação de fluxo de trabalho moderno com função de IA integrada. Para garantir a segurança dos seus dados, hospedamos o nosso próprio modelo de IA num servidor alemão. Quando executa as ações de IA na automação dos seus fluxos de trabalho, os dados são transferidos para o nosso servidor de IA, processados e devolvidos. Não há transferência de dados para outros servidores fora da infraestrutura do SeaTable.   
+      - icon: user-plus
+        headline: Permissões e partilhas
+        text: "Permissões de leitura e escrita para tabelas, vistas e colunas, bem como o bloqueio de linhas, protegem os dados sensíveis e os processos concluídos."
+
+      - icon: fingerprint
+        headline: Início de sessão e SSO
+        text: "Autenticação de dois fatores para todos; início de sessão via SAML, OAuth ou LDAP a partir do Enterprise."
 
     - name: banner-2
       weight: 11
-      title: 'Experimente a solução inteligente para processos inteligentes'
+      title: 'A sua tabela como fluxo de trabalho – sem código'
       buttons:
-          - label: Registe-se gratuitamente agora
+          - label: Registar grátis
             link: pages/registration
 
     - name: form-contact
-      weight: 16
-      title: Quer saber mais sobre como usar o SeaTable para gerenciar seus fluxos com eficiência?
-      description: Envie-nos uma mensagem - responderemos rapidamente
+      weight: 12
+      title: Quer saber se o SeaTable se adequa ao seu processo?
+      description: Envie-nos uma mensagem – responderemos rapidamente!
+
+    - name: faq
+      weight: 13
+      title: FAQ – Gestão de fluxos de trabalho com o SeaTable
+      items:
+        - q: 'O que é a automatização de fluxos de trabalho no SeaTable?'
+          a: 'O SeaTable é uma base de dados no-code com interface de tabela. Os fluxos de trabalho são representados com colunas de estado e de colaboradores, formulários e automatizações. Uma automatização é composta por um acionador (linha adicionada, linha alterada, hora agendada, hora agendada com condição) e uma ou mais de 17 ações, como notificação, e-mail, editar ou bloquear um registo, adicionar uma linha noutra tabela, gerar um PDF ou chamar a IA. O artigo de ajuda [Ações de automatização]({{< relref "help/base-editor/automationen/automations-aktionen" >}}) dá uma visão geral.'
+
+        - q: 'Como configuro uma notificação automática quando um estado muda?'
+          a: 'Há duas formas. Uma [regra de notificação]({{< relref "help/startseite/benachrichtigungen/benachrichtigungsregel-erstellen" >}}) informa os utilizadores selecionados ou as pessoas de uma coluna de colaboradores assim que um registo cumpre uma condição após uma alteração, por exemplo «Estado = Concluído», ou quando um prazo se aproxima. Uma automatização com o acionador «linha alterada» pode ainda enviar um e-mail com valores da linha e executar outras ações. As notificações aparecem no SeaTable no ícone do sino; chegam por e-mail se os utilizadores o tiverem ativado nas suas definições.'
+
+        - q: 'Posso representar aprovações sem código?'
+          a: 'Sim, para aprovações simples. Um pedido chega à tabela por formulário, a pessoa que aprova é notificada e muda o estado. Uma automatização bloqueia os registos aprovados (bloqueio de linhas a partir do Plus) e informa por e-mail quem fez o pedido. Exemplos são os modelos Gestão de férias e Reembolso de despesas. Aprovações em vários níveis com regras de substituição, prazos e escalonamento entre vários sistemas são o ponto forte de plataformas especializadas de workflow ou BPM.'
+
+        - q: 'Quantas automatizações estão incluídas nos planos?'
+          a: 'De acordo com a [página de preços]({{< relref "pages/prices" >}}), por mês e utilizador: Free 100 (fixo), Plus 500, Enterprise 5.000, Dedicated ilimitado. Além disso, cada automatização pode ser executada no máximo 50 vezes por minuto; isto afeta sobretudo grandes importações. Pode criar tantas regras de notificação por base quantas quiser.'
+
+        - q: 'Preciso também do Zapier, Make ou n8n?'
+          a: 'Não para os processos dentro dos seus dados do SeaTable: notificações, e-mails, bloqueios, novos registos e ações de IA são tratados pelas automatizações integradas. O Zapier, Make ou n8n fazem sentido quando entram outras aplicações, por exemplo o Slack, um CRM ou um sistema de contabilidade. O SeaTable liga-se aos três, e também através da API e de webhooks.'
+
+        - q: 'O SeaTable é um software de BPM?'
+          a: 'Não. O SeaTable não oferece modelação de processos BPMN nem um motor de processos. O SeaTable é adequado para processos que se podem representar como uma tabela com estados, responsabilidades, formulários e automatizações. Para processos de toda a empresa e entre sistemas, com modelação, simulação e process mining, as suites de BPM são a ferramenta mais adequada.'
+
+        - q: 'Onde estão alojados os dados e o SeaTable cumpre o RGPD?'
+          a: 'A SeaTable Cloud está alojada na Alemanha; os subcontratantes constam da lista de subcontratantes da SeaTable. O modelo de IA das ações de IA funciona em centros de dados alemães, e os dados não são enviados a fornecedores de IA externos. Se quiser operar o SeaTable nos seus próprios servidores, utilize o SeaTable Server.'
+
+        - q: 'Com que rapidez uma equipa pode começar a usar o SeaTable?'
+          a: 'A interface funciona como uma tabela e, com um modelo, começa com um processo já preparado que depois adapta. O plano Free é gratuito para sempre para até 25 utilizadores e inclui formulários, automatizações e regras de notificação.'
 ---

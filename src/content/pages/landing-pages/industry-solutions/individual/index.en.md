@@ -1,218 +1,223 @@
 ---
-title: 'Workflow management: automate processes efficiently'
+title: 'Workflow management: automate processes where your data lives'
 description: ''
 seo:
-    title: 'Workflow management tool with AI: Automate processes intelligently'
-    description: 'Workflow management tool – Use AI‑powered automation, smart data analytics, and flexible no‑code workflows – GDPR‑compliant.'
+    title: 'No-code workflow automation | SeaTable'
+    description: 'Automate spreadsheet workflows without code: notifications on status changes, emails, approvals with row locking and AI actions. Start for free, hosted in Germany, can also be self-hosted.'
 date: '2025-04-03'
+lastmod: '2026-11-30'
 url: '/workflow-management'
 
 sections:
     - name: hero-5
       weight: 1
-      subtitle: SeaTable for individual requirements with AI power
-      title: Workflow management – flexible and simple
-      text: SeaTable is your reliable and customized workflow management tool for process optimization. Create individual, automated workflows and monitor them in real time. 
+      subtitle: Workflow management with SeaTable
+      title: "Automate processes where your data lives"
+      text: Requests, orders, leave requests, onboarding – many processes live in spreadsheets. SeaTable is a **no-code database with built-in automations**. When a status changes, SeaTable notifies the person in charge, sends emails, locks approved records or creates follow-up tasks. **No code and no extra tool.** You can start for free. The cloud is hosted in Germany, and SeaTable can also be self-hosted.
       classes:
           - bg-green-100
-      template: 80356f5aa87e4a879b52
+      template: a4065ce03d4d4bd5959c
       buttons:
-          - label: Get started now
+          - label: Start for free
             link: 'pages/registration'
             style: primary
-          - label: Get to know the features
+          - label: Explore features
             link: pages/functions
 
     - name: "content-4"
       weight: 2
-      title: Workflow management with SeaTable
-      subtitle: Flexible and adaptable
-      text: 
+      title: What SeaTable automates in your workflows
+      subtitle: Triggers and actions
+      text: 'Every automation consists of a trigger and one or more actions. You set up both with a few clicks in the automation editor.'
       items:
-          - icon: edit
-            headline: Flexible and intuitive
-            text: With SeaTable, you can design workflows that are precisely tailored to your company's requirements. 
-          - icon: table
-            headline: Visual design
-            text: The user-friendly no-code platform allows you to design processes using drag-and-drop.
-          - icon: shield
-            headline: GDPR compliant
-            text: SeaTable Cloud and our SeaTable AI server are hosted exclusively on certified European servers in Germany.  
-          - icon: expand
-            headline: Scalable
-            text: SeaTable scales with you and your growing requirements. Ideal for digitizing workflows.    
-          - icon: up-right-and-down-left-from-center
-            headline: Real-time collaboration
-            text: Thanks to comprehensive real-time collaboration features, you can achieve maximum transparency.
+          - icon: wand-magic-sparkles
+            headline: Four triggers
+            text: 'An automation starts when a row is added or modified – optionally only under certain conditions such as “Status = Awaiting approval”. Or it runs at a scheduled time: daily, weekly or monthly.'
+          - icon: list-check
+            headline: 17 actions
+            text: 'Send a notification, send an email with column values, edit or lock a record, add rows to other tables, generate a PDF, run a Python script, manage Google Calendar events and more.'
+          - icon: bell
+            headline: Notification rules
+            text: 'Independently of automations, notification rules inform your team when records are added or changed or when a deadline approaches. Recipients can come straight from a collaborator column, e.g. the person in charge.'
+          - icon: pencil
+            headline: Forms as input
+            text: 'Requests, applications and orders arrive in the table via web forms. Each new record can trigger an automation right away, for example a notification to the team lead.'
+          - icon: lock
+            headline: Permissions and row locking
+            text: 'Define who may see or edit which tables, views and columns. An automation locks approved records so they can no longer be changed afterwards (from Plus).'
           - icon: robot
-            headline: AI-supported automation
-            text: SeaTable helps you automate recurring processes and minimize manual intervention.     
-    
-    - name: "content-5"
-      weight: 4
-      items:
-      - title: Adapt to change
-        subtitle: Fast and agile
-        text: Companies face rapidly changing challenges. With a flexible, AI-powered workflow management system like SeaTable, you can respond quickly and agilely to new requirements and design resilient, intelligent workflows.
-      - title: Stable workflow management
-        subtitle: Efficient IT infrastructures
-        text: SeaTable offers a flexible AI no-code platform that requires no complex setup and gives you full control over processes and data. This [takes the pressure off your IT department]({{< relref "posts/it-fachkraeftemangel" >}}) and [empowers specialist departments]({{< relref "posts/20250317-citizen-developer" >}}) to help themselves.
-      - title: Establish data control and compliance
-        subtitle: Safety and innovation
-        text: Take advantage of modern workflow automation without compromising data protection and retain full [data sovereignty]({{< relref "posts/digitale-souveraenitaet" >}}). Design innovative AI workflows without compromising data security or violating internal IT policies.
-      - title: Workflow management for businesses 
-        subtitle: Digital transformation
-        text: With SeaTable, you can design your workflows to support your business strategy and help drive your digital transformation.     
-    
-    - name: banner-2
-      weight: 7
-      title: Design streamlined workflows
-      buttons:
-          - label: Register now and get started
-            link: pages/registration       
+            headline: AI actions
+            text: 'Summarize or classify texts, extract information from texts and files, or recognize text in images via OCR – as a step in an automation. More on the [AI automation]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) page.'
 
     - name: content-12
       weight: 3
       classes:
           - curved
-      title: Your customized workflow management system
-      subtitle: For your workflow
-      description: With the [AI no-code solution SeaTable]({{< relref "/" >}}), you can create and automate customized workflows and keep track of all processes in real time. Thanks to the intuitive interface, you can get started right away without having to write a single line of code. 
+      title: When the spreadsheet becomes a process
+      subtitle: For table-based processes
+      description: 'Many processes start as an Excel or Google Sheets list: who requested what, who is responsible, what is the status? Once statuses, responsibilities and approvals come into play, spreadsheets reach their limits. In the no-code database SeaTable you keep the familiar spreadsheet interface and add what a process needs:'
       items:
-          - text: No complex implementation thanks to no-code 
-          - text: Real-time collaborative work 
-          - text: Integrated automation for lean processes 
-          - text: GDPR compliant 
-          - text: Authorization management
+          - text: Status as a single-select column, owners as a collaborator column
+          - text: Automatic notification and email on every status change
+          - text: Views per role, e.g. “My open requests”
+          - text: Linked tables instead of copies, e.g. requests and employees
+          - text: Change history per row – see who changed what and when
       image: /images/landing-page-individuell-01.png
-      image_alt: 'SeaTable Workflow Management Interface with Features'
+      image_alt: 'SeaTable workflow: Kanban view with status “waiting for approval”, automation editor with trigger and actions, and statistics'
 
-    - name: 'content-10'
-      weight: 6
-      title: 'Connect SeaTable with your tools'
-      subtitle: 'Integration'
-      description: Connect SeaTable with all the apps you already use and use SeaTable as the hub for your entire workflow.
+    - name: "content-5"
+      weight: 4
       items:
-          - image: '/images/logos/zapier.svg'
-          - image: '/images/logos/make.svg'
-          - image: '/images/logos/n8n.svg'
-          - image: '/images/logos/seatable-api.svg'
+      - title: Notification on status change
+        subtitle: Example 1
+        text: 'A team collects requests in a table. When the status changes to “In review”, the person in the “Owner” column receives a notification. The requester gets an email with the current status. This is set up with one automation: trigger “row modified” with a condition on the status column, actions “send notification” and “send email”. Guide: [Send notifications via automation]({{< relref "help/base-editor/automationen/benachrichtigungen-per-automation-versenden" >}}).'
+      - title: Approval with locking
+        subtitle: Example 2
+        text: 'A request arrives via form, the team lead is notified and sets the status to “Approved” or “Rejected”. A second automation locks approved records and informs the requester. This is how the [leave management]({{< relref "templates/human-resources/holiday-request-management" >}}) template works. Guide: [Lock rows via automation]({{< relref "help/base-editor/automationen/beispiel-zeilen-per-automation-sperren" >}}).'
+      - title: Recurring processes
+        subtitle: Example 3
+        text: 'Every Monday a scheduled automation creates the tasks for the week; on the first of each month an automation generates a PDF from a report design and sends it by email. Records whose deadline is approaching trigger a reminder via a notification rule.'
+      - title: When other apps are involved
+        subtitle: Example 4
+        text: 'If a new record in SeaTable should also post a message in Slack or create a contact in your CRM, connect SeaTable with [n8n]({{< relref "help/integrationen/n8n" >}}), Zapier or Make. For your own systems, [webhooks]({{< relref "help/integrationen/webhooks" >}}) and the API are available.'
 
     - name: 'content-11'
       weight: 5
       classes:
           - curved
           - bg-gray-100
-      title: Workflow management without delays
-      subtitle: real-time collaboration
+      title: Sketch first, then build
+      subtitle: Plan processes together
       items:
-          - text: A key advantage of SeaTable is its ability to enable real-time collaboration. In many companies, delayed workflows lead to inefficient processes and missed opportunities. With SeaTable, teams can work on workflows simultaneously, regardless of their location. All changes are synchronized in real time, so every employee is always up to date.
-
-          - text: To learn how to optimize teamwork with SeaTable, check out our [Online Course 3](https://seatable.com/help/online-course-3/), which features practical examples.
+          - text: 'Before an automation runs, the process has to be clear: who starts it, what are the steps, who decides? Sketch the process together on the whiteboard in SeaTable, then build it in the same base with tables, forms and automations. Everyone works on the same data in real time.'
+          - text: 'Our [Online Course 3]({{< relref "help/online-courses/online-kurs-3" >}}) shows with practical examples how to organize teamwork in SeaTable.'
       image: /images/landing-page-individuell-02.png
       image_position: left
-      image_alt: 'SeaTable Workflow Management View for Real-Time Team Collaboration'
+      image_alt: 'Whiteboard in SeaTable: a team sketches goal, causes and ideas together in real time'
+
+    - name: 'content-10'
+      weight: 6
+      title: 'Zapier, Make and n8n as a complement'
+      subtitle: 'Integration'
+      description: 'For processes within your data you do not need an extra tool. If other applications need to be involved, connect SeaTable with Zapier, Make or n8n – or directly via API and webhooks.'
+      items:
+          - image: '/images/logos/zapier.svg'
+          - image: '/images/logos/make.svg'
+          - image: '/images/logos/n8n.svg'
+          - image: '/images/logos/seatable-api.svg'
+
+    - name: banner-2
+      weight: 7
+      title: Automate your first process – for free
+      buttons:
+          - label: Sign up and get started
+            link: pages/registration
 
     - name: 'content-4'
       weight: 8
-      title: Examples of customized workflows with SeaTable
-      subtitle: Your Swiss Army knife
-      text: 'SeaTable offers countless possibilities for designing individual workflows that are perfectly tailored to the needs of your company. Here are a few examples:'
+      title: Workflow examples with SeaTable
+      subtitle: Templates to get started
+      text: 'Start with a template and adapt fields, statuses and automations to your process:'
       items:
-          - icon: puzzle-piece
-            headline: Marketing
-            text: 'Whether campaign management, content planning, monitoring, or reporting—with SeaTable, you can design efficient marketing management.'
-            link: pages/landing-pages/industry-solutions/marketing
-          - icon: building
-            headline: Project management
-            text: 'SeaTable allows you to create project plans and task lists that are updated and automated in real time. Deadlines and dependencies are always in view.'
-            link: pages/landing-pages/industry-solutions/project-management
+          - icon: circle-check
+            headline: Leave requests
+            text: 'Request leave via form, the team lead is notified and approves. Remaining leave is recalculated automatically.'
+            link: templates/human-resources/holiday-request-management
+          - icon: money-check-dollar
+            headline: Travel expenses
+            text: 'Record business trips and receipts via form, calculate allowances automatically and have the claim reviewed and approved.'
+            link: templates/human-resources/expenses-reimbursement
+          - icon: tag
+            headline: Procurement
+            text: 'Orders via web form from a central product catalog, with suppliers and real-time reports.'
+            link: templates/operations/indirect-procurement
           - icon: people-group
-            headline: Human Resources
-            text: 'SeaTable supports you in managing and automating your HR processes. It enables seamless document integration and synchronization with other HR tools.'
-            link: pages/landing-pages/industry-solutions/hr
-          - icon: code
-            headline: License management
-            text: 'Track license status, avoid compliance violations, and ensure your business always complies with the latest regulations.'
-            link: pages/landing-pages/industry-solutions/software-development
+            headline: Recruiting
+            text: 'Track applications in a pipeline, schedule interviews and set up notifications on status changes.'
+            link: templates/human-resources/hr-recruiting
+          - icon: building
+            headline: Projects
+            text: 'Project plans and tasks with status, owners and deadlines – notifications remind you of upcoming deadlines.'
+            link: pages/landing-pages/industry-solutions/project-management
           - icon: check
             headline: Sales
-            text: 'Design your sales and CRM processes flexibly according to your requirements. Create automated sales processes, map deal pipelines, and strengthen customer loyalty.'
+            text: 'Map deal pipelines and use automations to create follow-up tasks or notify the team about new inquiries.'
             link: pages/landing-pages/industry-solutions/kundenmanagement
-          - icon: sack-dollar
-            headline: Finance
-            text: 'Manage your finances in a single tool—from capital requirements and financing plans to financial reports. Create an AI workflow for automated analyses.'
-            link: pages/landing-pages/industry-solutions/finanzplan-erstellen     
-
-    - name: "content-4"
-      weight: 10
-      title: Your GDPR-compliant software for automated workflows 
-      subtitle: No compromises when it comes to data protection
-      text: ""
-      items:
-      - icon: terminal
-        headline: Hosting in Germany
-        text: "SeaTable and the SeaTable AI are hosted on licensed servers in Germany. For GDPR-compliant AI functions."
-
-      - icon: user-plus
-        headline: Security settings
-        text: "Set up individual access and editing rights and restrict access to sensitive data."
-
-      - icon: fingerprint
-        headline: Authentication and SSO
-        text: "SeaTable supports all common authentication techniques and enables 2FA and SSO."      
 
     - name: 'content-3'
       weight: 9
-      title: Your choice for the optimal workflow system
-      subtitle: Cloud or your own server
-      description: 'With SeaTable, you can choose between three powerful deployment options for your workflow tool:'
+      title: Cloud or your own server
+      subtitle: Deployment
+      description: 'SeaTable is available in three variants:'
       items:
           - headline: SeaTable Cloud
-            text: Perfect for companies that want to get started quickly and without extensive IT infrastructure—flexible and scalable.
+            text: Start right away without your own IT infrastructure. Hosted in Germany, with a free plan for up to 25 users.
             image: /images/template-projektplan.png
-            image_alt: 'SeaTable Cloud project plan template for planning finance-related projects'
+            image_alt: 'SeaTable Cloud: project plan template'
           - headline: SeaTable Server
-            text: For companies that want to retain full control over their data, SeaTable Server offers an on-premises option.
+            text: For organizations that want to run SeaTable on their own servers and keep full control over their data.
             image: /images/template-massnahmenplan.jpg
-            image_alt: 'SeaTable Server Action plan template for financial action packages'
+            image_alt: 'SeaTable Server: action plan template'
           - headline: SeaTable Dedicated
-            text: For companies that need the simplicity of the cloud and the flexibility of a self-hosted system.  
+            text: Your own environment operated by SeaTable – the simplicity of the cloud with your own limits.
             image: /images/asana-dedicated.jpg
-            image_alt: 'SeaTable Dedicated environment for company-wide financial and planning processes'
+            image_alt: 'SeaTable Dedicated: a dedicated environment for your organization'
 
-    - name: faq
-      weight: 13
-      title: FAQ – Workflow Management with SeaTable
+    - name: "content-4"
+      weight: 10
+      title: Data protection and security
+      subtitle: GDPR
+      text: ""
       items:
-        - q: 'What is a workflow and why is it crucial for businesses?' 
-          a: 'A workflow is the systematic sequence of tasks and processes that must be completed within a company in order to achieve specific goals. Well-structured workflow management enables companies to save time, minimize errors, and significantly improve teamwork. However, in many companies, a large part of the workflows are still carried out manually, which leads to delays, errors, and inefficiencies. This is where an effective workflow management tool like SeaTable comes in. It allows you to digitize your workflows, automate them with AI support, and integrate them seamlessly. Recurring processes such as data entry, status reports, or approvals are simplified through intelligent automation, while manual intervention is reduced to a minimum. This not only saves a considerable amount of time, but also significantly reduces sources of error. With a flexible and AI-enabled workflow management tool like SeaTable, companies can quickly adapt their processes to meet current market requirements while maintaining control over security, IT compliance, and license management.'
-        
-        - q: 'How can SeaTable help manage the rapid change in business requirements?'
-          a: 'SeaTable is flexible, customizable, and AI-powered. As a workflow management tool, it allows you to quickly adapt workflows to new business requirements without the need for complex IT changes. Through AI-powered [process optimization]({{< relref "pages/landing-pages/industry-solutions/operations" >}}), SeaTable automatically detects bottlenecks and suggests targeted adjustments. This allows you to respond more quickly to market changes and secure your competitiveness.' 
-        - q: 'How does SeaTable ensure IT security with innovative solutions?'
-          a: 'With SeaTable, you can create innovative, AI-powered workflows without compromising on security. With self-hosting options and compliance with the strictest security standards, all data, including AI-processed content, remains protected in accordance with GDPR. With our self-hosted AI server, you can also create AI-powered workflows without compromising on compliance. SeaTable thus offers the ideal combination of innovation, data sovereignty, and security.' 
-        - q: 'How does SeaTable help align IT and business strategies?' 
-          a: 'With SeaTable, you can design your workflows to actively support your business goals. AI-based analytics help reveal dependencies between IT processes and business goals. This allows you to ensure that your digital strategy is closely aligned with your business goals and that IT seamlessly harmonizes with business requirements.' 
-        - q: 'Can SeaTable help with the integration of new technologies?'
-          a: 'Yes. With its flexible API and support for external automation platforms, SeaTable can be easily connected to modern technologies and AI services. This allows you to extend existing systems, integrate new technologies, and gradually modernize your processes—without adding software complexity.' 
-        - q: 'How does SeaTable improve license management and software compliance?'
-          a: 'With SeaTable as your workflow management software, you can keep track of your software licenses and ensure that your IT remains fully compliant. By automating your license management and regularly checking for compliance, you can ensure that all software licenses used comply with current regulations at all times.'
-        
-        - q: 'Can I create custom workflows and automations in SeaTable?' 
-          a: 'With SeaTable, you get a powerful no-code tool that greatly simplifies the creation of custom workflows and automations. Thanks to integrated AI functions, you can automatically prioritize tasks, optimize workflows through self-learning, and intelligently control notifications or reports. In addition to integrating common automation tools, SeaTable offers the option of seamlessly integrating your own systems and AI models into your workflow management system via the API.' 
-        - q: How can I process my data with AI in SeaTable without transferring it to other servers? 
-          a: SeaTable offers a modern workflow automation editor with integrated AI functionality. To ensure the security of your data, we host our own AI model on a German server. When you execute AI actions in automated workflows, the data is transferred to our AI server, processed there, and then returned. No data is transferred to other servers outside the SeaTable infrastructure.   
+      - icon: shield
+        headline: Hosted in Germany
+        text: "SeaTable Cloud is hosted in Germany. The AI model for the AI actions also runs in German data centers; your data is not sent to external AI providers."
+
+      - icon: user-plus
+        headline: Permissions and sharing
+        text: "Read and write permissions for tables, views and columns, plus row locking, protect sensitive data and completed records."
+
+      - icon: fingerprint
+        headline: Login and SSO
+        text: "Two-factor authentication for everyone; login via SAML, OAuth or LDAP from Enterprise."
 
     - name: banner-2
       weight: 11
-      title: 'Try out the smart solution for smart processes'
+      title: 'Turn your spreadsheet into a workflow – without code'
       buttons:
-          - label: Register now
+          - label: Sign up for free
             link: pages/registration
 
     - name: form-contact
-      weight: 16
-      title: Would you like to learn more about how you can use SeaTable to automate your workflows efficiently?
-      description: Send us a message – we'll get back to you promptly
+      weight: 12
+      title: Want to know whether SeaTable fits your process?
+      description: Send us a message – we will get back to you shortly!
+
+    - name: faq
+      weight: 13
+      title: FAQ – Workflow management with SeaTable
+      items:
+        - q: 'What is workflow automation in SeaTable?'
+          a: 'SeaTable is a no-code database with a spreadsheet interface. You map workflows with status and collaborator columns, forms and automations. An automation consists of a trigger (row added, row modified, scheduled time, scheduled time with condition) and one or more of 17 actions, such as notification, email, edit or lock a record, add a row to another table, generate a PDF or run AI. The help article [Automation actions]({{< relref "help/base-editor/automationen/automations-aktionen" >}}) gives an overview.'
+
+        - q: 'How do I set up an automatic notification when a status changes?'
+          a: 'There are two ways. A [notification rule]({{< relref "help/startseite/benachrichtigungen/benachrichtigungsregel-erstellen" >}}) informs selected users or the people in a collaborator column as soon as a record meets a condition after a change, e.g. “Status = Done”, or when a deadline approaches. An automation with the trigger “row modified” can additionally send an email with values from the row and run further actions. Notifications appear in SeaTable under the bell icon; users receive them by email if they have enabled this in their settings.'
+
+        - q: 'Can I map approvals without code?'
+          a: 'Yes, for simple approvals. A request arrives in the table via form, the approver is notified and sets the status. An automation locks approved records (row locking from Plus) and informs the requester by email. Examples are the leave management and travel expense report templates. Multi-level approvals with delegation rules, deadlines and escalation across several systems are the strength of specialized workflow or BPM platforms.'
+
+        - q: 'How many automations are included in the plans?'
+          a: 'According to the [pricing page]({{< relref "pages/prices" >}}), per month and user: Free 100 (fixed), Plus 500, Enterprise 5,000, Dedicated unlimited. In addition, each automation can run at most 50 times per minute; this mainly matters for large imports. You can create as many notification rules per base as you like.'
+
+        - q: 'Do I also need Zapier, Make or n8n?'
+          a: 'Not for processes within your SeaTable data: notifications, emails, locking, new records and AI actions are handled by the built-in automations. Zapier, Make or n8n make sense when other applications are involved, e.g. Slack, a CRM or an accounting system. SeaTable connects with all three, as well as via API and webhooks.'
+
+        - q: 'Is SeaTable BPM software?'
+          a: 'No. SeaTable does not offer BPMN process modeling or a process engine. SeaTable is suited to processes that can be mapped as a table with statuses, responsibilities, forms and automations. For company-wide, cross-system processes with modeling, simulation and process mining, BPM suites are the better tool.'
+
+        - q: 'Where is the data hosted, and is SeaTable GDPR-compliant?'
+          a: 'SeaTable Cloud is hosted in Germany; the subprocessors are listed on the [subprocessors]({{< relref "pages/legal/subprocessors" >}}) page. The AI model for the AI actions runs in German data centers, and data is not sent to external AI providers. If you want to run SeaTable on your own servers, use SeaTable Server.'
+
+        - q: 'How quickly can a team get started with SeaTable?'
+          a: 'The interface works like a spreadsheet, and with a template you start with a ready-made process that you adapt. The Free plan is free forever for up to 25 users and includes forms, automations and notification rules.'
 ---
