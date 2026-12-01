@@ -20,7 +20,7 @@ sections:
             link: 'pages/registration'
 
     - name: 'content-9'
-      anchor: banco-de-dados
+      anchor: base-de-dados
       weight: 2
       title: Organize todas as informações em um só lugar
       subtitle: Gestão individual de dados
@@ -58,7 +58,7 @@ sections:
             label: 'Experimente agora'
 
     - name: 'content-12'
-      anchor: trabalho-em-equipe
+      anchor: trabalho-em-equipa
       weight: 4
       title: 'Compartilhe seu trabalho com outras pessoas'
       subtitle: 'Trabalho em equipe'
@@ -89,7 +89,7 @@ sections:
       image_alt: 'Captura do SeaTable com vistas de galeria, calendário e Kanban para visualização de dados'
 
     - name: 'content-13'
-      anchor: automacao
+      anchor: automatizacao
       weight: 6
       classes:
           - curved

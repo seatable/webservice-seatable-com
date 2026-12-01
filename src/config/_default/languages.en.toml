@@ -7,8 +7,6 @@ title = "SeaTable"
 [params]
 displayName = "EN"
 isoCode = "en"
-# New header navigation (docs/navigation-redesign). Without it, the old navigation is rendered.
-newNavigation = true
 dateFormat = "Jan 2, 2006"
 logo = "/images/seatable-logo.svg"
 footerPhrase = "Make powerful processes like thousands of others who use SeaTable daily."

@@ -1500,7 +1500,7 @@ p > .icon > svg {
 
 /* ------------------------------------------------------------------
    Header navigation (new layout, see docs/navigation-redesign/)
-   Markup: layouts/partials/header/navigation-new.html
+   Markup: layouts/partials/header/basic.html
    ------------------------------------------------------------------ */
 .snav {
     --snav-edge: 48px; /* page edge */

@@ -1,14 +1,14 @@
 # Umbau der Navigation
 
-Stand: 2026-12-01. Umgesetzt in Hugo (Branch `navigation-redesign-de`): Deutsch abgenommen, die fünf weiteren Sprachen gebaut, Abnahme steht aus.
+Stand: 2026-12-01. Umgesetzt in Hugo (Branch `navigation-redesign-de`) für alle sechs Sprachen; die alte Navigation ist entfernt.
 `navigation-mockup.html` ist die einzige Quelle für Design, Texte, Icons und Linkziele
 (direkt bearbeiten, es gibt keinen Generator; Schriften und Bilder sind eingebettet).
 Ansehen: Datei im Browser öffnen. Menülinks zeigen auf http://localhost:1313.
 
 ## Vorgehen
-1. Erst nur Deutsch, Desktop und mobil. Andere Sprachen behalten vorerst die alte Navigation (Weiche nötig).
-2. Abnahme durch Christoph auf localhost:1313.
-3. Danach (Vorschlag: zweiter PR) die fünf weiteren Sprachen und der Hilfe-Header.
+1. Deutsch, Desktop und mobil: umgesetzt und abgenommen.
+2. Die fünf weiteren Sprachen: umgesetzt. Portugiesisch durchgehend europäisch (pt-PT).
+3. Offen: Hilfe-Header (`basic-docs.html`), "Alle Alternativen" in den Footer.
 
 ## Entschieden
 - Vorbild airtable.com, in SeaTable-Optik. Hauptpunkte: Plattform, KI, Airtable-Alternative, Lösungen, Ressourcen, Preise.
@@ -41,19 +41,17 @@ Ansehen: Datei im Browser öffnen. Menülinks zeigen auf http://localhost:1313.
 ## Umsetzung
 - Inhalt: `src/config/_default/menus.<lang>.toml` (Menü `main`), in allen sechs Sprachen gleich aufgebaut (gleiche Identifier, Linkziele, Icons, Teaserbilder).
   Deutsch ist die Vorlage; die anderen Sprachen sind Übersetzungen davon. Gruppen, Beschreibung, Icon, Anker und Teaser stehen in `params`.
-- Weiche: `newNavigation = true` in jeder `languages.<lang>.toml`. Ohne den Parameter rendert `header/basic.html` die alte Navigation
-  (nach dem Livegang können die alte Navigation und die Weiche entfernt werden).
-- Markup und JavaScript: `layouts/partials/header/navigation-new.html` (Alpine), Styles: `.snav*` am Ende von `assets/css/styles.css`.
+- Markup und JavaScript: `layouts/partials/header/basic.html` (Alpine), Styles: `.snav*` am Ende von `assets/css/styles.css`.
 - Anker auf der Funktionsseite (neuer Block-Parameter `anchor` in content-9, -12, -13), je Sprache im Menü als `fragment`:
   de datenbank/automatisierung/teamwork, en und ru database/automation/teamwork,
   fr base-de-donnees/automatisation/travail-en-equipe, es base-de-datos/automatizacion/trabajo-en-equipo,
-  pt banco-de-dados/automacao/trabalho-em-equipe.
+  pt base-de-dados/automatizacao/trabalho-em-equipa.
 - Neuer Menüpunkt: in allen sechs `menus.<lang>.toml` mit gleichem Identifier ergänzen. Texte der Navigation (`navigation.*`) in `i18n/<lang>.yaml`.
 - Bei 1280 px passt der Header in allen Sprachen in eine Zeile (knappste: Spanisch). Russisch: Login heißt jetzt kurz "Войти".
 
 ## Hinweise für die Umsetzung
-- Betroffen: `src/themes/seatable/layouts/partials/header/` (basic, navigation-desktop, navigation-mobile) und `src/config/_default/menus.de.toml`.
-- `basic-docs.html` (Hilfe) ist ein eigener Header und bleibt vorerst unverändert.
+- `basic-docs.html` (Hilfe) ist ein eigener Header und bleibt vorerst unverändert. Sein Mobilmenü rendert das `main`-Menü
+  weiter mit dem alten `navigation-mobile.html` (als lange Liste aller Einträge); bei der Überarbeitung des Hilfe-Headers ersetzen.
 - Mehrere Heroes ziehen ihren Hintergrund mit `top-[-120px]` unter den Header: Headerhöhe beachten, alle Seitentypen prüfen.
 - `/de/funktionen` hat nur generische IDs (`content-9`). Für No-Code-Datenbank, Workflow-Automatisierung und Teamwork stabile Anker ergänzen.
 - Der fixierte Lesefortschritt (`baseof.html`) muss über dem Header bleiben. Sprungmarken brauchen Abstand nach oben.
