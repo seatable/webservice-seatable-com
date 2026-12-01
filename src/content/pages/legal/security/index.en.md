@@ -5,6 +5,7 @@ seo:
     title: 'SeaTable Cloud Security & Data Protection'
     description: 'Learn how SeaTable Cloud keeps your data secure, private and always available using best practices and strong infrastructure.'
 date: 2024-10-28
+lastmod: '2026-12-01'
 type: 'legal'
 url: '/security'
 aliases:
@@ -34,7 +35,7 @@ Five principles guide our decisions in terms of architecture and operation of Se
 
 We rely on the infrastructure of [Akenes SA (Exoscale)](https://www.exoscale.com/) for the operation of SeaTable Cloud. Exoscale was founded in 2011 and is headquartered in Lausanne, Switzerland. Since 2017, it is a subsidiary of A1 Digital International GmbH and, as such, a part of the public-stock company [A1 Telekom Austria Group](https://a1.com/).
 
-Exoscale operates [multiple data centers in Germany, Austria, Switzerland, and Bulgaria](https://www.exoscale.com/datacenters/) (as of October 2024). All data centers are [ISO 9001 and 27001 certified](https://www.exoscale.com/compliance) and have N+1 redundancy for all core components such as power supply, cooling, fire detection and suppression. Exoscale’s data centers meet or exceed the Tier III requirements of the [Uptime Institute](https://uptimeinstitute.com/tiers).
+Exoscale operates [multiple data centers in Germany, Austria, Switzerland, Bulgaria, Croatia, and Spain](https://www.exoscale.com/datacenters/) (as of December 2026). All data centers are [ISO 9001 and 27001 certified](https://www.exoscale.com/compliance) and have N+1 redundancy for all core components such as power supply, cooling, fire detection and suppression. Exoscale’s data centers meet or exceed the Tier III requirements of the [Uptime Institute](https://uptimeinstitute.com/tiers).
 
 All user data in SeaTable Cloud, except subscription and payment data, is stored and processed in the DE-FRA-1 and DE-MUC-1 data centers in Frankfurt and Munich, Germany. Your user data never leaves Europe.
 
@@ -96,9 +97,7 @@ More information about the DTABLE file format can be found in the [SeaTable Admi
 
 The data centers of our infrastructure partner Exoscale are ISO 9001 and 27001 certified in addition to some, partly stricter certifications.
 
-In September 2024, the IT security firm SRC Security Research & Consulting GmbH, based in Bonn, Germany, performed a penetration test of SeaTable Server. You can download the management report (in German) [here](/Seatable-2401_Management_Summary_v1.2.pdf). We provide the full report (in German) upon request. Please contact security@seatable.com.
-
-There is currently no certification for SeaTable. A certification of SeaTable Server by the German Federal Office for Information Security (BSI) is planned for the second half of 2025.
+There is no product certification for SeaTable itself. As independent evidence, SeaTable is tested externally: In September 2024, the IT security firm SRC Security Research & Consulting GmbH, based in Bonn, Germany, performed a penetration test of SeaTable Server. You can download the management report (in German) [here](/Seatable-2401_Management_Summary_v1.2.pdf). We provide the full report (in German) upon request. Please contact security@seatable.com.
 
 ## Report a Bug
 

@@ -4,8 +4,9 @@ description: ''
 seo:
     title: 'Ihre Daten sicher in der SeaTable Cloud'
     description: 'Erfahren Sie alles zu Datenschutz, Sicherheit, Infrastruktur und Verfügbarkeit Ihrer Daten in der SeaTable Cloud.'
-date: 2024-10-28
-version: '1.0'
+date: 2026-12-01
+lastmod: '2026-12-01'
+version: '1.1'
 type: 'legal'
 url: '/de/sicherheit'
 ---
@@ -24,7 +25,7 @@ Fünf Grundsätze leiten unsere Entscheidungen in Bezug auf Aufbau und Betrieb v
 
 Für den Betrieb von SeaTable Cloud nutzen wir die Infrastruktur der [Akenes SA (Exoscale)](https://www.exoscale.com/). Exoscale wurde 2011 gegründet und hat seinen Sitz in Lausanne, Schweiz. Seit Jahr 2017 ist es eine Tochter von A1 Digital International GmbH und damit Teil der börsennotierten [A1 Telekom Austria Group](https://a1.com/de/).
 
-Exoscale betreibt [mehrere Rechenzentren](https://www.exoscale.com/datacenters/) im DACH-Raum (Deutschland, Österreich, Schweiz) sowie in Bulgarien (Stand Oktober 2024). Alle Rechenzentren sind nach [ISO 9001 und 27001 zertifiziert](https://www.exoscale.com/compliance/) und verfügen über N+1 Redundanz für alle Kernkomponenten wie Stromversorgung, Kühlung und Branderkennung und -unterdrückung. Damit erfüllen bzw. übertreffen sie die [Tier III Anforderungen des Uptime Institutes](https://uptimeinstitute.com/tiers).
+Exoscale betreibt [mehrere Rechenzentren](https://www.exoscale.com/datacenters/) in Deutschland, Österreich, der Schweiz, Bulgarien, Kroatien und Spanien (Stand Dezember 2026). Alle Rechenzentren sind nach [ISO 9001 und 27001 zertifiziert](https://www.exoscale.com/compliance/) und verfügen über N+1 Redundanz für alle Kernkomponenten wie Stromversorgung, Kühlung und Branderkennung und -unterdrückung. Damit erfüllen bzw. übertreffen sie die [Tier III Anforderungen des Uptime Institutes](https://uptimeinstitute.com/tiers).
 
 Alle Benutzerdaten in SeaTable Cloud, ausgenommen Abonnement- und Zahlungsdaten, werden in den Rechenzentren DE-FRA-1 und DE-MUC-1 in Frankfurt und München gespeichert und verarbeitet. Ihre Nutzerdaten verlassen Europa also nie.
 
@@ -86,9 +87,7 @@ Mehr Informationen über das [DTABLE-Dateiformat]({{< relref "help/startseite/i
 
 Die Rechenzentren unseres Infrastrukturpartners Exoscale sind zertifiziert nach ISO 9001 und 27001 sowie weiterer, teilweise strikterer Anforderungen.
 
-Im September 2024 hat das Prüfinstitut SRC Security Research & Consulting GmbH SeaTable Server einen Penetrationstest unterzogen. Den Managementbericht können Sie [hier](/Seatable-2401_Management_Summary_v1.2.pdf) unterladen. Schreiben Sie an security@seatable.com, um den vollständigen Bericht zu erhalten.
-
-Aktuell liegt für SeaTable keine Zertifizierung vor. Eine Zertifizierung von SeaTable Server durch das [Bundesamt für Sicherheit in der Informationstechnik (BSI)](https://www.bsi.bund.de/DE/Home/home_node.html) ist für die zweite Jahreshälfte 2025 geplant.
+Für SeaTable selbst gibt es keine eigene Produktzertifizierung. Als unabhängigen Nachweis lassen wir SeaTable extern prüfen: Im September 2024 hat das Prüfinstitut SRC Security Research & Consulting GmbH SeaTable Server einem Penetrationstest unterzogen. Den Managementbericht können Sie [hier](/Seatable-2401_Management_Summary_v1.2.pdf) herunterladen. Schreiben Sie an security@seatable.com, um den vollständigen Bericht zu erhalten.
 
 ## Schwachstelle melden
 
