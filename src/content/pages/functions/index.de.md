@@ -17,6 +17,7 @@ sections:
             link: 'pages/registration'
 
     - name: 'content-9'
+      anchor: datenbank
       weight: 2
       title: Organisieren Sie alle Informationen an einem Ort
       subtitle: Individuelles Datenmanagement
@@ -54,6 +55,7 @@ sections:
             label: 'Jetzt ausprobieren'
 
     - name: 'content-12'
+      anchor: teamwork
       weight: 4
       title: 'Teilen Sie Ihre Arbeit mit anderen'
       subtitle: 'Teamwork'
@@ -84,6 +86,7 @@ sections:
       image_alt: 'SeaTable Screenshot mit Galerie-, Kalender- und Kanban-Ansicht zur Datenvisualisierung'
 
     - name: 'content-13'
+      anchor: automatisierung
       weight: 6
       classes:
           - curved

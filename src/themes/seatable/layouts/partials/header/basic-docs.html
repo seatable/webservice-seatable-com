@@ -1,4 +1,4 @@
-<header class="xl:padding-x z-10 w-full px-4 py-8 print:hidden" x-data="{ mobileMenuOpen: false, productMenuOpen: false, solutionMenuOpen: false }">
+<header class="xl:padding-x z-10 w-full px-4 py-8 print:hidden" x-data="{ mobileMenuOpen: false }">
     <nav class="max-container flex items-start justify-between">
         <div class="flex">
             <!-- Logo -->
@@ -81,33 +81,33 @@
 
             <!-- Mobile Menu-->
             <div class="hidden max-lg:block">
-                <button @click="mobileMenuOpen = !mobileMenuOpen" aria-label="Toggle mobile menu">
-                    <img src="/icons/hamburger.svg" alt="Open Mobile Menu" width="25" height="25" />
+                <button @click="mobileMenuOpen = !mobileMenuOpen" aria-label="{{ T "navigation.open_menu" }}">
+                    <img src="/icons/hamburger.svg" alt="" width="25" height="25" />
                 </button>
             </div>
         </div>
     </nav>
 
-    <!-- Mobile menu, show/hide based on menu state. -->
-    <div x-show="mobileMenuOpen" @click.away="mobileMenuOpen = false" id="mobile-menu" class="hidden max-lg:block">
-        <div class="absolute left-0 top-0 z-[99999] min-h-full w-full border-b bg-slate-200 p-9 text-right">
-            <button @click="mobileMenuOpen = !mobileMenuOpen" aria-label="Toggle mobile menu">
-                <img src="/icons/xmark.svg" alt="Close Mobile Menu" width="16" height="16" />
+    <!-- Mobile menu: only login and registration (the language switcher stays in the header). -->
+    <div x-show="mobileMenuOpen" x-cloak @click.away="mobileMenuOpen = false" @keydown.escape.window="mobileMenuOpen = false" id="mobile-menu" class="hidden max-lg:block">
+        <div class="absolute left-0 top-0 z-[99999] w-full border-b bg-slate-200 p-9 text-right">
+            <button @click="mobileMenuOpen = !mobileMenuOpen" aria-label="{{ T "navigation.close_menu" }}">
+                <img src="/icons/xmark.svg" alt="" width="16" height="16" />
             </button>
-            <ul class="mt-4 flex flex-col items-end gap-4">
-                {{ if .Site.Menus.main }}
-                    {{ range .Site.Menus.main }}
-                        {{ partial "header/navigation-mobile.html" . }}
-                    {{ end }}
-                {{ end }}
-            </ul>
             <div class="mt-4 flex flex-col gap-4 text-center">
-                <a href="https://cloud.seatable.io" class="rounded-lg border bg-white px-4 py-2 font-poppins font-bold text-black">
+                <a
+                    href="https://cloud.seatable.io"
+                    class="rounded-lg border bg-white px-4 py-2 font-poppins font-bold text-black"
+                    data-ph-capture-event-name="cloud_login_from_header"
+                    data-ph-capture-attribute-link-name="login"
+                    data-ph-capture-attribute-location="help-mobile-menu">
                     {{ T "navigation.login" }}
                 </a>
                 <a
                     href="{{ with .Site.GetPage "registration" }}{{ .RelPermalink }}{{ end }}"
-                    class="bg-gradient rounded-lg px-4 py-2 font-poppins font-bold text-white">
+                    class="bg-gradient rounded-lg px-4 py-2 font-poppins font-bold text-white"
+                    data-ph-capture-attribute-link-name="registration"
+                    data-ph-capture-attribute-location="help-mobile-menu">
                     {{ T "navigation.registration" }}
                 </a>
             </div>

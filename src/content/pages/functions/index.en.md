@@ -20,6 +20,7 @@ sections:
             link: 'pages/registration'
 
     - name: 'content-9'
+      anchor: database
       weight: 2
       title: Organize all information in one place
       subtitle: Individual data management
@@ -57,6 +58,7 @@ sections:
             label: 'Try it out now'
 
     - name: 'content-12'
+      anchor: teamwork
       weight: 4
       title: 'Share your work with others'
       subtitle: 'Teamwork'
@@ -87,6 +89,7 @@ sections:
       image_alt: 'SeaTable screenshot with gallery, calendar and Kanban view for data visualization'
 
     - name: 'content-13'
+      anchor: automation
       weight: 6
       classes:
           - curved

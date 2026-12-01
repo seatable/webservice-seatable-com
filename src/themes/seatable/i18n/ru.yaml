@@ -1,6 +1,10 @@
 navigation:
-    login: 'Вход в систему'
+    login: 'Войти'
     registration: 'Регистрация'
+    main_label: 'Главная навигация'
+    open_menu: 'Открыть меню'
+    close_menu: 'Закрыть меню'
+    back: 'Назад'
 
 error:
     404_title: 'Страница не найдена :confused:'

@@ -23,7 +23,7 @@
 
 <!-- HTML Block -->
 {{ $classes := .classes | default "" }}
-<section class="{{ delimit $classes " " }} padding" id="{{ .name }}">
+<section class="{{ delimit $classes " " }} padding" id="{{ .anchor | default .name }}">
     <section class="max-container {{ if eq .image_position "left" }}flex-row-reverse{{ end }} flex w-full items-start justify-between gap-16 max-lg:flex-col">
         <div class="basis-1/2 justify-center">
             <img src="{{ .image }}" alt="{{ .image_alt }}" {{ if ne .image_border false }}class="rounded-xl border shadow-xl"{{ end }} />

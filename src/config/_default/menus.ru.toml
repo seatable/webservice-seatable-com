@@ -1,165 +1,636 @@
 # -- Main Menu --
-# The main menu is displayed in the header at the top of the page.
-# Acceptable parameters are name, pageRef, page, url, title, weight.
-# 
-# The simplest menu configuration is to provide:
-#   name = The name to be displayed for this menu link
-#   pageRef = The identifier (relative path below content folder) of the page or section to link to
-#
-# By default the menu is ordered alphabetically. This can be
-# overridden by providing a weight value. The menu will then be
-# ordered by weight from lowest to highest.
+# Header navigation (layout in layouts/partials/header/basic.html).
+# Top-level entries open a panel; entries with children are grouped by params.group
+# (in weight order). A top-level entry without children is a direct link.
+# Top-level params.teaser_* configure the optional teaser on the right of the panel.
+# Child params: description (second line), icon (file name in assets/icons),
+# group (section heading), fragment (anchor appended to the page URL).
 
 [[main]]
-name = "Функции"
-pageRef = "pages/functions"
-weight = 10
+identifier = "platform"
+name = "Платформа"
+weight = 100
+[main.params]
+teaser_title = "Платформа SeaTable"
+teaser_text = "Данные, автоматизации и приложения на одной платформе, без программирования."
+teaser_label = "Узнать о платформе"
+teaser_link = "pages/product/overview"
+teaser_image = "/images/landing-page-individuell-01.png"
 
 [[main]]
-name = "Продукция"
-pageRef = "#0"
-weight = 20
-
-[[main]]
-name = "Обзор"
-parent = "Продукция"
+identifier = "platform-1"
+parent = "platform"
+name = "Сравнение продуктов"
 pageRef = "pages/product/overview"
-weight = 21
+weight = 101
+[main.params]
+group = "Продукты"
+description = "Cloud, Dedicated или Server: что подходит?"
+icon = "layer-group"
 
 [[main]]
+identifier = "platform-2"
+parent = "platform"
 name = "SeaTable Cloud"
-parent = "Продукция"
 pageRef = "pages/product/seatable-cloud"
-weight = 22
+weight = 102
+[main.params]
+group = "Продукты"
+description = "Быстрый старт, хостинг в Германии"
+icon = "globe"
 
 [[main]]
-name = "SeaTable Dedicated"
-parent = "Продукция"
+identifier = "platform-3"
+parent = "platform"
+name = "SeaTable Dedicated (частное облако)"
 pageRef = "pages/product/seatable-dedicated"
-weight = 23
+weight = 103
+[main.params]
+group = "Продукты"
+description = "Собственный экземпляр под управлением SeaTable"
+icon = "lock"
 
 [[main]]
-name = "Сервер SeaTable"
-parent = "Продукция"
+identifier = "platform-4"
+parent = "platform"
+name = "SeaTable Server (on-premises)"
 pageRef = "pages/product/seatable-server"
-weight = 24
+weight = 104
+[main.params]
+group = "Продукты"
+description = "На собственной инфраструктуре"
+icon = "building"
 
 [[main]]
-name = "Pешения"
-pageRef = "#0"
-weight = 30
+identifier = "platform-5"
+parent = "platform"
+name = "No-code база данных"
+pageRef = "pages/functions"
+weight = 105
+[main.params]
+group = "Функции"
+description = "Связанные таблицы, представления, фильтры"
+icon = "table"
+fragment = "database"
 
 [[main]]
-name = "Маркетинг"
-parent = "Pешения"
-pageRef = "pages/landing-pages/industry-solutions/marketing"
-weight = 31
+identifier = "platform-6"
+parent = "platform"
+name = "Автоматизация процессов"
+pageRef = "pages/functions"
+weight = 106
+[main.params]
+group = "Функции"
+description = "Автоматизация без программирования"
+icon = "wand-magic-sparkles"
+fragment = "automation"
 
 [[main]]
+identifier = "platform-7"
+parent = "platform"
+name = "Дашборды и диаграммы"
+pageRef = "help/base-editor/statistiken/statistiken"
+weight = 107
+[main.params]
+group = "Функции"
+description = "Анализ и визуализация данных"
+icon = "chart-simple"
+
+[[main]]
+identifier = "platform-8"
+parent = "platform"
+name = "No-code конструктор приложений"
+pageRef = "pages/landing-pages/use-cases/no-code-app-builder"
+weight = 108
+[main.params]
+group = "Функции"
+description = "Приложения на основе ваших данных"
+icon = "puzzle-piece"
+
+[[main]]
+identifier = "platform-9"
+parent = "platform"
+name = "Онлайн-формы"
+pageRef = "help/base-editor/webformulare/webformulare"
+weight = 109
+[main.params]
+group = "Функции"
+description = "Сбор данных через веб-формы"
+icon = "list-check"
+
+[[main]]
+identifier = "platform-10"
+parent = "platform"
+name = "Командная работа"
+pageRef = "pages/functions"
+weight = 110
+[main.params]
+group = "Функции"
+description = "Совместная работа в реальном времени"
+icon = "people-group"
+fragment = "teamwork"
+
+[[main]]
+identifier = "platform-11"
+parent = "platform"
+name = "Безопасность данных"
+pageRef = "pages/legal/security"
+weight = 111
+[main.params]
+group = "Безопасность и защита данных"
+description = "Дата-центры с сертификацией ISO 27001"
+icon = "shield-halved"
+
+[[main]]
+identifier = "platform-12"
+parent = "platform"
+name = "GDPR и защита данных"
+pageRef = "pages/legal/overview"
+weight = 112
+[main.params]
+group = "Безопасность и защита данных"
+description = "Договор обработки данных (ст. 28 GDPR) для всех клиентов"
+icon = "scale-balanced"
+
+[[main]]
+identifier = "platform-13"
+parent = "platform"
+name = "Цифровой суверенитет"
+pageRef = "posts/digitale-souveraenitaet"
+weight = 113
+[main.params]
+group = "Безопасность и защита данных"
+description = "Европейский провайдер, без US CLOUD Act"
+icon = "fingerprint"
+
+[[main]]
+identifier = "platform-14"
+parent = "platform"
+name = "Права доступа и SSO"
+pageRef = "help/teamverwaltung/sso"
+weight = 114
+[main.params]
+group = "Безопасность и защита данных"
+description = "Права доступа вплоть до уровня строк"
+icon = "user-plus"
+
+[[main]]
+identifier = "platform-15"
+parent = "platform"
+name = "Интеграции"
+pageRef = "pages/integrations"
+weight = 115
+[main.params]
+group = "Интеграции и разработчикам"
+description = "n8n, Zapier, вебхуки и другое"
+icon = "link"
+
+[[main]]
+identifier = "platform-16"
+parent = "platform"
+name = "Документация API"
+url = "https://api.seatable.com"
+weight = 116
+[main.params]
+group = "Интеграции и разработчикам"
+description = "REST API для собственных интеграций"
+icon = "code"
+
+[[main]]
+identifier = "platform-17"
+parent = "platform"
+name = "Скрипты на Python и JavaScript"
+pageRef = "help/skripte"
+weight = 117
+[main.params]
+group = "Интеграции и разработчикам"
+description = "Собственная логика прямо в базе"
+icon = "terminal"
+
+[[main]]
+identifier = "ai"
+name = "ИИ"
+weight = 200
+[main.params]
+teaser_title = "ИИ в SeaTable"
+teaser_text = "Автоматизируйте задачи с помощью ИИ: в облаке или с собственной языковой моделью."
+teaser_label = "Автоматизация с ИИ"
+teaser_link = "pages/landing-pages/use-cases/ai-automations"
+teaser_image = "/images/landing-page-ki-01.png"
+
+[[main]]
+identifier = "ai-1"
+parent = "ai"
+name = "Обзор функций ИИ"
+pageRef = "pages/landing-pages/ai-overview"
+weight = 201
+[main.params]
+description = "Всё, что умеет ИИ в SeaTable"
+icon = "lightbulb"
+
+[[main]]
+identifier = "ai-2"
+parent = "ai"
+name = "Автоматизация с ИИ"
+pageRef = "pages/landing-pages/use-cases/ai-automations"
+weight = 202
+[main.params]
+description = "Классификация, извлечение, резюме, OCR"
+icon = "wand-magic-sparkles"
+
+[[main]]
+identifier = "ai-3"
+parent = "ai"
+name = "ИИ-чат для ваших данных"
+pageRef = "help/ai/ai-chat"
+weight = 203
+[main.params]
+description = "Вопросы на естественном языке"
+icon = "comment"
+
+[[main]]
+identifier = "ai-4"
+parent = "ai"
+name = "ИИ-конструктор приложений"
+pageRef = "help/app-builder/seitentypen-in-universellen-apps/ki-generierte-seiten-in-universellen-apps"
+weight = 204
+[main.params]
+description = "Страницы приложений по промпту"
+icon = "puzzle-piece"
+
+[[main]]
+identifier = "ai-5"
+parent = "ai"
+name = "MCP-сервер для ИИ-агентов"
+pageRef = "help/ai/ai-agents"
+weight = 205
+[main.params]
+description = "Подключение ChatGPT, Claude и Cursor"
+icon = "robot"
+
+[[main]]
+identifier = "ai-6"
+parent = "ai"
+name = "Собственный ИИ (свой LLM)"
+pageRef = "posts/ki-selbst-hosten"
+weight = 206
+[main.params]
+description = "Любая LLM с API, совместимым с OpenAI"
+icon = "building"
+
+[[main]]
+identifier = "airtable"
+name = "Альтернатива Airtable"
+weight = 300
+[main.params]
+teaser_title = "Европейская альтернатива Airtable"
+teaser_text = "Сравните функции, цены и хостинг SeaTable и Airtable."
+teaser_label = "К сравнению"
+teaser_link = "pages/landing-pages/alternatives/airtable-alternative"
+teaser_image = "/images/landing-page-alternativen-01.png"
+
+[[main]]
+identifier = "airtable-1"
+parent = "airtable"
+name = "Airtable и SeaTable: сравнение"
+pageRef = "pages/landing-pages/alternatives/airtable-alternative"
+weight = 301
+[main.params]
+description = "Функции, цены и хостинг в обзоре"
+icon = "scale-balanced"
+
+[[main]]
+identifier = "airtable-2"
+parent = "airtable"
+name = "Переход с Airtable"
+pageRef = "help/startseite/import-von-daten/migration-von-airtable-bases-zu-seatable"
+weight = 302
+[main.params]
+description = "Импорт баз в несколько кликов"
+icon = "download"
+
+[[main]]
+identifier = "airtable-3"
+parent = "airtable"
+name = "Лучшие альтернативы Airtable"
+pageRef = "posts/airtable-alternativen"
+weight = 303
+[main.params]
+description = "Сравнение основных сервисов"
+icon = "award"
+
+[[main]]
+identifier = "airtable-4"
+parent = "airtable"
+name = "Airtable: опыт использования"
+pageRef = "posts/airtable"
+weight = 304
+[main.params]
+description = "Функции, стоимость и защита данных"
+icon = "star"
+
+[[main]]
+identifier = "solutions"
+name = "Решения"
+weight = 400
+[main.params]
+teaser_title = "Подходящее решение для каждой команды"
+teaser_text = "Начните с шаблона и адаптируйте его под свои процессы."
+teaser_label = "Смотреть шаблоны"
+teaser_link = "templates"
+teaser_image = "/images/landing-page-alternativen-03.png"
+
+[[main]]
+identifier = "solutions-1"
+parent = "solutions"
 name = "Управление проектами"
-parent = "Pешения"
 pageRef = "pages/landing-pages/industry-solutions/project-management"
-weight = 32
+weight = 401
+[main.params]
+group = "Для команд"
+description = "Инструмент для проектов без кода"
+icon = "list-check"
 
 [[main]]
-name = "HR"
-parent = "Pешения"
-pageRef = "pages/landing-pages/industry-solutions/hr"
-weight = 33
+identifier = "solutions-2"
+parent = "solutions"
+name = "Маркетинг"
+pageRef = "pages/landing-pages/industry-solutions/marketing"
+weight = 402
+[main.params]
+group = "Для команд"
+description = "Планирование кампаний и контента"
+icon = "bullseye"
 
 [[main]]
-name = "Государственная служба"
-parent = "Pешения"
-pageRef = "pages/landing-pages/industry-solutions/public-service"
-weight = 34
-
-[[main]]
-name = "Разработка программного обеспечения"
-parent = "Pешения"
-pageRef = "pages/landing-pages/industry-solutions/software-development"
-weight = 35
-
-[[main]]
-name = "На заказ"
-parent = "Pешения"
-pageRef = "pages/landing-pages/industry-solutions/individual"
-weight = 36
-
-[[main]]
-name = "Операции"
-parent = "Pешения"
-pageRef = "pages/landing-pages/industry-solutions/operations"
-weight = 37
-
-[[main]]
-name = "Продажи"
-parent = "Pешения"
+identifier = "solutions-3"
+parent = "solutions"
+name = "Продажи и CRM"
 pageRef = "pages/landing-pages/industry-solutions/kundenmanagement"
-weight = 39
+weight = 403
+[main.params]
+group = "Для команд"
+description = "Управление клиентами и лидами"
+icon = "chart-line"
 
 [[main]]
-name = "Финансы"
-parent = "Pешения"
+identifier = "solutions-4"
+parent = "solutions"
+name = "Персонал и HR"
+pageRef = "pages/landing-pages/industry-solutions/hr"
+weight = 404
+[main.params]
+group = "Для команд"
+description = "Цифровизация HR-процессов"
+icon = "people-group"
+
+[[main]]
+identifier = "solutions-5"
+parent = "solutions"
+name = "Финансовое планирование"
 pageRef = "pages/landing-pages/industry-solutions/finanzplan-erstellen"
-weight = 38
+weight = 405
+[main.params]
+group = "Для команд"
+description = "Бюджеты и финансовые планы"
+icon = "sack-dollar"
 
 [[main]]
+identifier = "solutions-6"
+parent = "solutions"
+name = "Управление процессами"
+pageRef = "pages/landing-pages/industry-solutions/operations"
+weight = 406
+[main.params]
+group = "Для команд"
+description = "Управление операциями компании"
+icon = "layer-group"
+
+[[main]]
+identifier = "solutions-7"
+parent = "solutions"
+name = "Управление IT-услугами"
+pageRef = "pages/landing-pages/industry-solutions/software-development"
+weight = 407
+[main.params]
+group = "Для команд"
+description = "Обработка тикетов и IT-запросов"
+icon = "bug"
+
+[[main]]
+identifier = "solutions-8"
+parent = "solutions"
+name = "Государственный сектор"
+pageRef = "pages/landing-pages/industry-solutions/public-service"
+weight = 408
+[main.params]
+group = "Для отраслей"
+description = "Цифровизация административных процессов по GDPR"
+icon = "building"
+
+[[main]]
+identifier = "solutions-9"
+parent = "solutions"
+name = "Вузы и наука"
+pageRef = "pages/landing-pages/industry-solutions/higher-education"
+weight = 409
+[main.params]
+group = "Для отраслей"
+description = "Исследовательские данные и проекты"
+icon = "graduation-cap"
+
+[[main]]
+identifier = "solutions-10"
+parent = "solutions"
+name = "Учёт рабочего времени"
+pageRef = "pages/landing-pages/use-cases/arbeitszeiterfassung"
+weight = 410
+[main.params]
+group = "Сценарии использования"
+description = "Рабочее время в цифровом виде"
+icon = "circle-check"
+
+[[main]]
+identifier = "solutions-11"
+parent = "solutions"
+name = "Управление кандидатами"
+pageRef = "pages/landing-pages/use-cases/bewerbermanagement"
+weight = 411
+[main.params]
+group = "Сценарии использования"
+description = "Структурированная работа с откликами"
+icon = "user-plus"
+
+[[main]]
+identifier = "solutions-12"
+parent = "solutions"
+name = "Планирование мероприятий"
+pageRef = "pages/landing-pages/use-cases/event-management"
+weight = 412
+[main.params]
+group = "Сценарии использования"
+description = "Мероприятия от А до Я"
+icon = "location-dot"
+
+[[main]]
+identifier = "solutions-13"
+parent = "solutions"
+name = "Управление рабочими процессами"
+pageRef = "pages/landing-pages/industry-solutions/individual"
+weight = 413
+[main.params]
+group = "Сценарии использования"
+description = "Собственные процессы без кода"
+icon = "wand-magic-sparkles"
+
+[[main]]
+identifier = "resources"
 name = "Ресурсы"
-pageRef = "#0"
-weight = 40
+weight = 500
+[main.params]
+teaser_title = "Быстрый старт с SeaTable"
+teaser_text = "Создайте первую базу за несколько минут."
+teaser_label = "К краткому руководству"
+teaser_link = "pages/quick-guide"
+teaser_image = "/images/landing-page-alternativen-02.png"
 
 [[main]]
-name = "Шаблоны"
-parent = "Ресурсы"
+identifier = "resources-1"
+parent = "resources"
+name = "Бесплатные шаблоны"
 pageRef = "templates"
-weight = 42
+weight = 501
+[main.params]
+group = "Изучить SeaTable"
+description = "Готовые базы для быстрого старта"
+icon = "table"
 
 [[main]]
-name = "Краткое руководство"
-parent = "Ресурсы"
+identifier = "resources-2"
+parent = "resources"
+name = "Первые шаги в SeaTable"
 pageRef = "pages/quick-guide"
-weight = 43
+weight = 502
+[main.params]
+group = "Изучить SeaTable"
+description = "Первая база за несколько минут"
+icon = "compass"
 
 [[main]]
-name = "Онлайн-курсы"
-parent = "Ресурсы"
-pageRef = "help/online-courses"
-weight = 44
-
-[[main]]
-name = "Pomoshch"
-parent = "Ресурсы"
+identifier = "resources-3"
+parent = "resources"
+name = "Справочный центр"
 pageRef = "help"
-weight = 45
-
-#[[main]]
-#name = "Integrations"
-#parent = "Ресурсы"
-#pageRef = "posts"
-#weight = 46
+weight = 503
+[main.params]
+group = "Изучить SeaTable"
+description = "Все функции шаг за шагом"
+icon = "circle-question"
 
 [[main]]
-name = "Форум"
-parent = "Ресурсы"
+identifier = "resources-4"
+parent = "resources"
+name = "Онлайн-курсы"
+pageRef = "help/online-courses"
+weight = 504
+[main.params]
+group = "Изучить SeaTable"
+description = "Структурированное обучение SeaTable"
+icon = "graduation-cap"
+
+[[main]]
+identifier = "resources-5"
+parent = "resources"
+name = "Видеоуроки"
+url = "https://www.youtube.com/seatable"
+weight = 505
+[main.params]
+group = "Изучить SeaTable"
+description = "SeaTable в видео"
+icon = "youtube"
+
+[[main]]
+identifier = "resources-6"
+parent = "resources"
+name = "Форум сообщества"
 url = "https://forum.seatable.com"
-weight = 47
+weight = 506
+[main.params]
+group = "Сообщество и поддержка"
+description = "Задавайте вопросы, делитесь решениями"
+icon = "comment"
 
 [[main]]
+identifier = "resources-7"
+parent = "resources"
+name = "Поддержка"
+pageRef = "pages/support"
+weight = 507
+[main.params]
+group = "Сообщество и поддержка"
+description = "Прямой контакт с нашей командой"
+icon = "envelope"
+
+[[main]]
+identifier = "resources-8"
+parent = "resources"
+name = "Предложения функций"
+url = "https://ideas.seatable.com"
+weight = 508
+[main.params]
+group = "Сообщество и поддержка"
+description = "Пожелания и идеи"
+icon = "lightbulb"
+
+[[main]]
+identifier = "resources-9"
+parent = "resources"
 name = "Блог"
-parent = "Ресурсы"
 pageRef = "posts"
-weight = 48
+weight = 509
+[main.params]
+group = "Новости"
+description = "Советы, практика и новости"
+icon = "pencil"
 
 [[main]]
-name = "истории успеха"
-parent = "Ресурсы"
+identifier = "resources-10"
+parent = "resources"
+name = "Истории клиентов"
 pageRef = "categories/customer-story"
-weight = 49
+weight = 510
+[main.params]
+group = "Новости"
+description = "Как клиенты используют SeaTable"
+icon = "quote"
 
 [[main]]
+identifier = "resources-11"
+parent = "resources"
+name = "Примечания к выпускам"
+pageRef = "pages/changelog"
+weight = 511
+[main.params]
+group = "Новости"
+description = "Новые функции и версии"
+icon = "bell"
+
+[[main]]
+identifier = "resources-12"
+parent = "resources"
+name = "Рассылка"
+pageRef = "pages/newsletter-subscription"
+weight = 512
+[main.params]
+group = "Новости"
+description = "Новости по электронной почте"
+icon = "email"
+
+[[main]]
+identifier = "prices"
 name = "Цены"
 pageRef = "pages/prices"
-weight = 50
+weight = 600
 
 # -- Footer Menu --
 # The footer menu is displayed at the bottom of the page, just before
