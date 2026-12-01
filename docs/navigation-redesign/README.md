@@ -8,7 +8,8 @@ Ansehen: Datei im Browser öffnen. Menülinks zeigen auf http://localhost:1313.
 ## Vorgehen
 1. Deutsch, Desktop und mobil: umgesetzt und abgenommen.
 2. Die fünf weiteren Sprachen: umgesetzt. Portugiesisch durchgehend europäisch (pt-PT).
-3. Offen: Hilfe-Header (`basic-docs.html`), "Alle Alternativen" in den Footer.
+3. Hilfe-Header: Mobilmenü auf Login und Registrierung gekürzt.
+4. Offen: "Alle Alternativen" in den Footer.
 
 ## Entschieden
 - Vorbild airtable.com, in SeaTable-Optik. Hauptpunkte: Plattform, KI, Airtable-Alternative, Lösungen, Ressourcen, Preise.
@@ -50,8 +51,8 @@ Ansehen: Datei im Browser öffnen. Menülinks zeigen auf http://localhost:1313.
 - Bei 1280 px passt der Header in allen Sprachen in eine Zeile (knappste: Spanisch). Russisch: Login heißt jetzt kurz "Войти".
 
 ## Hinweise für die Umsetzung
-- `basic-docs.html` (Hilfe) ist ein eigener Header und bleibt vorerst unverändert. Sein Mobilmenü rendert das `main`-Menü
-  weiter mit dem alten `navigation-mobile.html` (als lange Liste aller Einträge); bei der Überarbeitung des Hilfe-Headers ersetzen.
+- `basic-docs.html` (Hilfe) ist ein eigener Header ohne Hauptmenü. Sein Mobilmenü enthält nur Login und Registrierung
+  (entschieden 2026-12-01); die Sprachwahl steht im Header, zur Website führt das Logo.
 - Mehrere Heroes ziehen ihren Hintergrund mit `top-[-120px]` unter den Header: Headerhöhe beachten, alle Seitentypen prüfen.
 - `/de/funktionen` hat nur generische IDs (`content-9`). Für No-Code-Datenbank, Workflow-Automatisierung und Teamwork stabile Anker ergänzen.
 - Der fixierte Lesefortschritt (`baseof.html`) muss über dem Header bleiben. Sprungmarken brauchen Abstand nach oben.
