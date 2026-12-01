@@ -3,6 +3,7 @@ title: 'SeaTable Cloud: plataforma sem código para bases de dados | solução e
 description: 'Descubra SeaTable Cloud, a inovadora plataforma sem código. Pode desenvolver soluções personalizadas sem qualquer conhecimento de programação.'
 date: '2025-03-30'
 url: '/pt/cloud'
+lastmod: '2026-12-01'
 seo:
     title: 'Banco de dados Cloud No-Code para empresas e equipes'
     description: 'SeaTable Cloud: área segura, ágil e escalável. Crie soluções, gerencie dados e otimize processos sem programação.'
@@ -45,11 +46,11 @@ sections:
       subtitle: Três assinaturas diferentes
       items:
           - text: Com nosso plano Free, você pode começar a explorar o SeaTable sem custo algum.
-          - text: Equipes ambiciosas vão apreciar os recursos adicionais e limites mais altos do plano Pro, a partir de €7 por mês por usuário.
+          - text: Equipes ambiciosas vão apreciar os recursos adicionais e limites mais altos do plano Plus, a partir de 7 € por usuário por mês.
           - text: Nosso plano Enterprise não tem limites. Ele fornece a plataforma perfeita para todos os seus desafios.
       image: '/images/Product-Page-Cloud_800x500-2.png'
       image_position: left
-      image_alt: 'Vista do SeaTable Cloud com opções Free, Pro e Enterprise'
+      image_alt: 'Funcionário trabalhando em um notebook com o SeaTable Cloud'
       buttons:
           - label: Ver preços
             link: 'pages/prices'
@@ -77,13 +78,29 @@ sections:
       classes:
           - curved
           - bg-white
-      title: Para uma sensação de segurança
+      title: Seus dados permanecem na Alemanha
       subtitle: Proteção de dados
       items:
           - text: O SeaTable Cloud opera nos data centers alemães certificados do provedor suíço Exoscale. Viramos as costas para provedores de serviços americanos.
+          - text: 'Todos os dados do SeaTable Cloud são armazenados e processados nos data centers da Exoscale em Frankfurt e Munique, exceto os dados de assinatura e pagamento. Os data centers possuem certificação ISO 9001 e ISO 27001.'
+          - text: 'Você mesmo cria online o contrato de tratamento de dados conforme o art. 28 do RGPD (formulário em alemão).'
+          - text: 'Como comprovação independente, o SeaTable é testado externamente: em setembro de 2024, a SRC Security Research & Consulting realizou um teste de intrusão. O relatório de gestão está disponível na nossa página de segurança.'
       buttons:
-          - label: Ler o artigo do blog
-            link: 'posts/die-seatable-cloud-wird-europaeischer'
+          - label: Mais sobre segurança
+            link: 'pages/legal/security'
       image: '/images/seatable-1-1024x560-1.png'
-      image_alt: 'Interface do SeaTable Cloud destacando a hospedagem em centros de dados alemães'
+      image_alt: 'Visualização de tabela no SeaTable com campanhas, datas, imagens e responsáveis'
+
+    - name: faq
+      weight: 7
+      title: Perguntas frequentes – SeaTable Cloud
+      items:
+        - q: 'Onde meus dados são armazenados no SeaTable Cloud?'
+          a: 'Nos data centers da Exoscale em Frankfurt e Munique, na Alemanha (DE-FRA-1, DE-MUC-1). Os backups ficam em um data center separado, em outro local. Seus dados não saem da Europa.'
+
+        - q: 'O SeaTable Cloud está em conformidade com o RGPD?'
+          a: 'A SeaTable GmbH tem sede em Mainz, na Alemanha. Os dados ficam na Alemanha, e você cria online o contrato de tratamento de dados conforme o art. 28 do RGPD. Nossa [página de segurança]({{< relref "pages/legal/security" >}}) explica como protegemos os dados.'
+
+        - q: 'Nuvem ou servidor próprio: o que é melhor?'
+          a: 'A nuvem é a forma mais rápida de começar: sem instalação, e nós cuidamos das atualizações e dos backups. Se os seus dados precisam ficar no seu próprio data center ou se você tem requisitos próprios de rede e login (por exemplo, LDAP ou SAML), utilize o SeaTable nos seus próprios servidores. Saiba mais na página [On-Premises]({{< relref "pages/product/seatable-server" >}}).'
 ---
