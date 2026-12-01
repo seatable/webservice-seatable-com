@@ -1,6 +1,6 @@
 # Umbau der Navigation
 
-Stand: 2026-12-01. Deutsch ist in Hugo umgesetzt (Branch `navigation-redesign-de`), Abnahme steht aus.
+Stand: 2026-12-01. Umgesetzt in Hugo (Branch `navigation-redesign-de`): Deutsch abgenommen, die fünf weiteren Sprachen gebaut, Abnahme steht aus.
 `navigation-mockup.html` ist die einzige Quelle für Design, Texte, Icons und Linkziele
 (direkt bearbeiten, es gibt keinen Generator; Schriften und Bilder sind eingebettet).
 Ansehen: Datei im Browser öffnen. Menülinks zeigen auf http://localhost:1313.
@@ -38,12 +38,18 @@ Ansehen: Datei im Browser öffnen. Menülinks zeigen auf http://localhost:1313.
 ## Offen
 - Nichts für den deutschen Bau.
 
-## Umsetzung (Deutsch)
-- Inhalt: `src/config/_default/menus.de.toml` (Menü `main`). Gruppen, Beschreibung, Icon, Anker und Teaser stehen in `params`.
-- Weiche: `newNavigation = true` in `languages.de.toml`. Ohne den Parameter rendert `header/basic.html` die alte Navigation.
+## Umsetzung
+- Inhalt: `src/config/_default/menus.<lang>.toml` (Menü `main`), in allen sechs Sprachen gleich aufgebaut (gleiche Identifier, Linkziele, Icons, Teaserbilder).
+  Deutsch ist die Vorlage; die anderen Sprachen sind Übersetzungen davon. Gruppen, Beschreibung, Icon, Anker und Teaser stehen in `params`.
+- Weiche: `newNavigation = true` in jeder `languages.<lang>.toml`. Ohne den Parameter rendert `header/basic.html` die alte Navigation
+  (nach dem Livegang können die alte Navigation und die Weiche entfernt werden).
 - Markup und JavaScript: `layouts/partials/header/navigation-new.html` (Alpine), Styles: `.snav*` am Ende von `assets/css/styles.css`.
-- Anker auf /de/funktionen: `#datenbank`, `#automatisierung`, `#teamwork` (neuer Block-Parameter `anchor` in content-9, -12, -13).
-- Für weitere Sprachen: Menü in `menus.<lang>.toml` nach demselben Muster, `navigation.*`-Texte in `i18n/<lang>.yaml`, Parameter setzen.
+- Anker auf der Funktionsseite (neuer Block-Parameter `anchor` in content-9, -12, -13), je Sprache im Menü als `fragment`:
+  de datenbank/automatisierung/teamwork, en und ru database/automation/teamwork,
+  fr base-de-donnees/automatisation/travail-en-equipe, es base-de-datos/automatizacion/trabajo-en-equipo,
+  pt banco-de-dados/automacao/trabalho-em-equipe.
+- Neuer Menüpunkt: in allen sechs `menus.<lang>.toml` mit gleichem Identifier ergänzen. Texte der Navigation (`navigation.*`) in `i18n/<lang>.yaml`.
+- Bei 1280 px passt der Header in allen Sprachen in eine Zeile (knappste: Spanisch). Russisch: Login heißt jetzt kurz "Войти".
 
 ## Hinweise für die Umsetzung
 - Betroffen: `src/themes/seatable/layouts/partials/header/` (basic, navigation-desktop, navigation-mobile) und `src/config/_default/menus.de.toml`.

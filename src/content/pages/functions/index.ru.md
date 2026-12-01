@@ -22,6 +22,7 @@ sections:
             link: 'pages/registration'
 
     - name: 'content-9'
+      anchor: database
       weight: 2
       title: Организуйте всю информацию в одном месте
       subtitle: Индивидуальное управление данными
@@ -59,6 +60,7 @@ sections:
             label: 'Попробуйте сейчас'
 
     - name: 'content-12'
+      anchor: teamwork
       weight: 4
       title: 'Делитесь своей работой с другими'
       subtitle: 'Командная работа'
@@ -89,6 +91,7 @@ sections:
       image_alt: 'Скриншот SeaTable с представлениями галереи, календаря и Канбана для визуализации данных'
 
     - name: 'content-13'
+      anchor: automation
       weight: 6
       classes:
           - curved

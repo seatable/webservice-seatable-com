@@ -7,7 +7,7 @@ title = "SeaTable"
 [params]
 displayName = "DE"
 isoCode = "de"
-# New header navigation (docs/navigation-redesign). Other languages still use the old one.
+# New header navigation (docs/navigation-redesign). Without it, the old navigation is rendered.
 newNavigation = true
 dateFormat = "2. January 2006"
 logo = "/images/seatable-logo.svg"

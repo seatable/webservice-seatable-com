@@ -1,5 +1,5 @@
 # -- Main Menu --
-# Header navigation (new layout, enabled via params.newNavigation in languages.de.toml).
+# Header navigation (new layout, enabled via params.newNavigation in languages.<lang>.toml).
 # Top-level entries open a panel; entries with children are grouped by params.group
 # (in weight order). A top-level entry without children is a direct link.
 # Top-level params.teaser_* configure the optional teaser on the right of the panel.
