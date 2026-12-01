@@ -76,6 +76,8 @@ Ein Punkt verdient besondere Aufmerksamkeit. Sie sollten jederzeit in der Lage s
 
 No-Code-Tools unterscheiden sich nicht nur im Funktionsumfang, sondern auch darin, wie gut sie sich im praktischen Einsatz bewähren. In diesem Vergleich stellen wir zehn beliebte No-Code-Tools anhand klar definierter Kriterien gegenüber: Benutzerfreundlichkeit, Integrationen, Datenschutz, Skalierbarkeit und Kosten. So wird schnell sichtbar, welches Tool zu Ihren Anforderungen passt.
 
+Wenn Sie gezielt eine Datenbank suchen, die ohne Code funktioniert, finden Sie in unserem [Vergleich der No-Code-Datenbank-Software]({{< relref "posts/beste-no-code-datenbanken" >}}) sieben Werkzeuge im Detail.
+
 ### Baserow 
 
 Baserow ist eine Open-Source-No-Code-Datenbank, mit der sich Tabellen, Relationen und verschiedene Views wie Grid, Kanban, Galerie, Kalender oder Formulare ohne Programmierkenntnisse modellieren und im Team nutzen lassen. Die Server der Software befinden sich in Amsterdam (Niederlande). Über eine REST-API und Webhooks lassen sich Integrationen umsetzen, zudem stehen einige Templates zur Verfügung. Der Import und Export von Daten ist ebenfalls möglich.  

@@ -122,7 +122,7 @@ Lastly, you have the option of using the [SeaTable]({{< relref "/" >}}) online d
 
 ## Conclusion: There are many online databases - some free of charge, some with test version
 
-Either you do the programming yourself or you choose a solution that can be used without programming knowledge. With programmes like SeaTable, even companies and private individuals without an IT department can store, manage and analyse their data in a relational database.
+Either you do the programming yourself or you choose a solution that can be used without programming knowledge. With programmes like SeaTable, even companies and private individuals without an IT department can store, manage and analyse their data in a relational database. Our [comparison of no-code database software]({{< relref "posts/beste-no-code-datenbanken" >}}) shows seven such tools with their free plans, costs and hosting.
 
 Try two to three solutions to find the right one for your [project]({{< relref "templates/projects/project-plan" >}}). [Start with the free subscription to SeaTable here]({{< relref "pages/registration" >}}).
 
