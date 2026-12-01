@@ -1,165 +1,636 @@
 # -- Main Menu --
-# The main menu is displayed in the header at the top of the page.
-# Acceptable parameters are name, pageRef, page, url, title, weight.
-# 
-# The simplest menu configuration is to provide:
-#   name = The name to be displayed for this menu link
-#   pageRef = The identifier (relative path below content folder) of the page or section to link to
-#
-# By default the menu is ordered alphabetically. This can be
-# overridden by providing a weight value. The menu will then be
-# ordered by weight from lowest to highest.
+# Header navigation (new layout, enabled via params.newNavigation in languages.de.toml).
+# Top-level entries open a panel; entries with children are grouped by params.group
+# (in weight order). A top-level entry without children is a direct link.
+# Top-level params.teaser_* configure the optional teaser on the right of the panel.
+# Child params: description (second line), icon (file name in assets/icons),
+# group (section heading), fragment (anchor appended to the page URL).
 
 [[main]]
-name = "Funktionen"
-pageRef = "pages/functions"
-weight = 10
+identifier = "platform"
+name = "Plattform"
+weight = 100
+[main.params]
+teaser_title = "Die SeaTable-Plattform"
+teaser_text = "Daten, Automationen und Apps auf einer Plattform, ganz ohne Programmierung."
+teaser_label = "Plattform entdecken"
+teaser_link = "pages/product/overview"
+teaser_image = "/images/Landing-Page-Public-Services-Universal-App.png"
 
 [[main]]
-name = "Produkte"
-pageRef = "#0"
-weight = 20
-
-[[main]]
-name = "Übersicht"
-parent = "Produkte"
+identifier = "platform-1"
+parent = "platform"
+name = "Produkte im Vergleich"
 pageRef = "pages/product/overview"
-weight = 21
+weight = 101
+[main.params]
+group = "Produkte"
+description = "Cloud, Dedicated oder Server: welches passt?"
+icon = "layer-group"
 
 [[main]]
+identifier = "platform-2"
+parent = "platform"
 name = "SeaTable Cloud"
-parent = "Produkte"
 pageRef = "pages/product/seatable-cloud"
-weight = 22
+weight = 102
+[main.params]
+group = "Produkte"
+description = "Sofort starten, gehostet in Deutschland"
+icon = "globe"
 
 [[main]]
-name = "SeaTable Dedicated"
-parent = "Produkte"
+identifier = "platform-3"
+parent = "platform"
+name = "SeaTable Dedicated (Private Cloud)"
 pageRef = "pages/product/seatable-dedicated"
-weight = 23
+weight = 103
+[main.params]
+group = "Produkte"
+description = "Eigene Instanz, betrieben von SeaTable"
+icon = "lock"
 
 [[main]]
-name = "SeaTable Server"
-parent = "Produkte"
+identifier = "platform-4"
+parent = "platform"
+name = "SeaTable Server (On-Premises)"
 pageRef = "pages/product/seatable-server"
-weight = 24
+weight = 104
+[main.params]
+group = "Produkte"
+description = "Auf der eigenen Infrastruktur betreiben"
+icon = "building"
 
 [[main]]
+identifier = "platform-5"
+parent = "platform"
+name = "No-Code-Datenbank"
+pageRef = "pages/functions"
+weight = 105
+[main.params]
+group = "Funktionen"
+description = "Tabellen verknüpfen, Ansichten, Filter"
+icon = "table"
+fragment = "datenbank"
+
+[[main]]
+identifier = "platform-6"
+parent = "platform"
+name = "Workflow-Automatisierung"
+pageRef = "pages/functions"
+weight = 106
+[main.params]
+group = "Funktionen"
+description = "Prozesse ohne Programmierung automatisieren"
+icon = "wand-magic-sparkles"
+fragment = "automatisierung"
+
+[[main]]
+identifier = "platform-7"
+parent = "platform"
+name = "Dashboards & Diagramme"
+pageRef = "help/base-editor/statistiken/statistiken"
+weight = 107
+[main.params]
+group = "Funktionen"
+description = "Daten auswerten und visualisieren"
+icon = "chart-simple"
+
+[[main]]
+identifier = "platform-8"
+parent = "platform"
+name = "No-Code-App-Builder"
+pageRef = "pages/landing-pages/use-cases/no-code-app-builder"
+weight = 108
+[main.params]
+group = "Funktionen"
+description = "Apps aus Ihren Daten erstellen"
+icon = "puzzle-piece"
+
+[[main]]
+identifier = "platform-9"
+parent = "platform"
+name = "Online-Formulare"
+pageRef = "help/base-editor/webformulare/webformulare"
+weight = 109
+[main.params]
+group = "Funktionen"
+description = "Daten per Webformular erfassen"
+icon = "list-check"
+
+[[main]]
+identifier = "platform-10"
+parent = "platform"
+name = "Zusammenarbeit im Team"
+pageRef = "pages/functions"
+weight = 110
+[main.params]
+group = "Funktionen"
+description = "Gemeinsam in Echtzeit arbeiten"
+icon = "people-group"
+fragment = "teamwork"
+
+[[main]]
+identifier = "platform-11"
+parent = "platform"
+name = "Datensicherheit"
+pageRef = "pages/legal/security"
+weight = 111
+[main.params]
+group = "Sicherheit & Datenschutz"
+description = "Rechenzentren mit ISO-27001-Zertifizierung"
+icon = "shield-halved"
+
+[[main]]
+identifier = "platform-12"
+parent = "platform"
+name = "DSGVO & Datenschutz"
+pageRef = "pages/legal/overview"
+weight = 112
+[main.params]
+group = "Sicherheit & Datenschutz"
+description = "AVV nach Art. 28 DSGVO für alle Kunden"
+icon = "scale-balanced"
+
+[[main]]
+identifier = "platform-13"
+parent = "platform"
+name = "Digitale Souveränität"
+pageRef = "posts/digitale-souveraenitaet"
+weight = 113
+[main.params]
+group = "Sicherheit & Datenschutz"
+description = "Europäischer Anbieter, kein US CLOUD Act"
+icon = "fingerprint"
+
+[[main]]
+identifier = "platform-14"
+parent = "platform"
+name = "Rechteverwaltung & SSO"
+pageRef = "help/teamverwaltung/sso"
+weight = 114
+[main.params]
+group = "Sicherheit & Datenschutz"
+description = "Zugriffsrechte bis auf Zeilenebene"
+icon = "user-plus"
+
+[[main]]
+identifier = "platform-15"
+parent = "platform"
+name = "Integrationen"
+pageRef = "pages/integrations"
+weight = 115
+[main.params]
+group = "Integrationen & Entwickler"
+description = "n8n, Zapier, Webhooks und mehr"
+icon = "link"
+
+[[main]]
+identifier = "platform-16"
+parent = "platform"
+name = "API-Dokumentation"
+url = "https://api.seatable.com"
+weight = 116
+[main.params]
+group = "Integrationen & Entwickler"
+description = "REST-API für eigene Anbindungen"
+icon = "code"
+
+[[main]]
+identifier = "platform-17"
+parent = "platform"
+name = "Python- & JavaScript-Skripte"
+pageRef = "help/skripte"
+weight = 117
+[main.params]
+group = "Integrationen & Entwickler"
+description = "Eigene Logik direkt in der Base"
+icon = "terminal"
+
+[[main]]
+identifier = "ai"
+name = "KI"
+weight = 200
+[main.params]
+teaser_title = "KI in SeaTable"
+teaser_text = "Automatisieren Sie Aufgaben mit KI, in der Cloud oder mit Ihrem eigenen Sprachmodell."
+teaser_label = "KI-Automatisierung ansehen"
+teaser_link = "pages/landing-pages/use-cases/ai-automations"
+teaser_image = "/images/landing-page-ki-01.png"
+
+[[main]]
+identifier = "ai-1"
+parent = "ai"
+name = "KI-Funktionen im Überblick"
+pageRef = "pages/landing-pages/ai-overview"
+weight = 201
+[main.params]
+description = "Alles, was KI in SeaTable kann"
+icon = "lightbulb"
+
+[[main]]
+identifier = "ai-2"
+parent = "ai"
+name = "KI-Automatisierung"
+pageRef = "pages/landing-pages/use-cases/ai-automations"
+weight = 202
+[main.params]
+description = "Klassifizieren, extrahieren, zusammenfassen, OCR"
+icon = "wand-magic-sparkles"
+
+[[main]]
+identifier = "ai-3"
+parent = "ai"
+name = "KI-Chat für Ihre Daten"
+pageRef = "help/ai/ai-chat"
+weight = 203
+[main.params]
+description = "Fragen in natürlicher Sprache stellen"
+icon = "comment"
+
+[[main]]
+identifier = "ai-4"
+parent = "ai"
+name = "KI-App-Builder"
+pageRef = "help/app-builder/seitentypen-in-universellen-apps/ki-generierte-seiten-in-universellen-apps"
+weight = 204
+[main.params]
+description = "App-Seiten per Prompt erstellen"
+icon = "puzzle-piece"
+
+[[main]]
+identifier = "ai-5"
+parent = "ai"
+name = "MCP-Server für KI-Agenten"
+pageRef = "help/ai/ai-agents"
+weight = 205
+[main.params]
+description = "ChatGPT, Claude und Cursor anbinden"
+icon = "robot"
+
+[[main]]
+identifier = "ai-6"
+parent = "ai"
+name = "KI selbst hosten (eigenes LLM)"
+pageRef = "posts/ki-selbst-hosten"
+weight = 206
+[main.params]
+description = "Jedes LLM mit OpenAI-kompatibler API"
+icon = "building"
+
+[[main]]
+identifier = "airtable"
+name = "Airtable-Alternative"
+weight = 300
+[main.params]
+teaser_title = "Die europäische Airtable-Alternative"
+teaser_text = "Vergleichen Sie Funktionen, Preise und Hosting von SeaTable und Airtable."
+teaser_label = "Zum Vergleich"
+teaser_link = "pages/landing-pages/alternatives/airtable-alternative"
+teaser_image = "/images/landing-page-alternativen-01.png"
+
+[[main]]
+identifier = "airtable-1"
+parent = "airtable"
+name = "Airtable vs. SeaTable im Vergleich"
+pageRef = "pages/landing-pages/alternatives/airtable-alternative"
+weight = 301
+[main.params]
+description = "Funktionen, Preise und Hosting im Überblick"
+icon = "scale-balanced"
+
+[[main]]
+identifier = "airtable-2"
+parent = "airtable"
+name = "Von Airtable migrieren"
+pageRef = "help/startseite/import-von-daten/migration-von-airtable-bases-zu-seatable"
+weight = 302
+[main.params]
+description = "Bases mit wenigen Klicks importieren"
+icon = "download"
+
+[[main]]
+identifier = "airtable-3"
+parent = "airtable"
+name = "Die besten Airtable-Alternativen"
+pageRef = "posts/airtable-alternativen"
+weight = 303
+[main.params]
+description = "Die wichtigsten Anbieter im Vergleich"
+icon = "award"
+
+[[main]]
+identifier = "airtable-4"
+parent = "airtable"
+name = "Airtable Erfahrungen"
+pageRef = "posts/airtable"
+weight = 304
+[main.params]
+description = "Funktionen, Kosten und Datenschutz"
+icon = "star"
+
+[[main]]
+identifier = "solutions"
 name = "Lösungen"
-pageRef = "#0"
-weight = 30
+weight = 400
+[main.params]
+teaser_title = "Für jedes Team die passende Lösung"
+teaser_text = "Starten Sie mit einer Vorlage und passen Sie sie an Ihre Abläufe an."
+teaser_label = "Vorlagen ansehen"
+teaser_link = "templates"
+teaser_image = "/images/landing-page-alternativen-03.png"
 
 [[main]]
-name = "Marketing"
-parent = "Lösungen"
-pageRef = "pages/landing-pages/industry-solutions/marketing"
-weight = 31
-
-[[main]]
+identifier = "solutions-1"
+parent = "solutions"
 name = "Projektmanagement"
-parent = "Lösungen"
 pageRef = "pages/landing-pages/industry-solutions/project-management"
-weight = 32
+weight = 401
+[main.params]
+group = "Für Teams"
+description = "Projektmanagement-Tool ohne Code"
+icon = "list-check"
 
 [[main]]
-name = "Human Resources"
-parent = "Lösungen"
-pageRef = "pages/landing-pages/industry-solutions/hr"
-weight = 33
+identifier = "solutions-2"
+parent = "solutions"
+name = "Marketing"
+pageRef = "pages/landing-pages/industry-solutions/marketing"
+weight = 402
+[main.params]
+group = "Für Teams"
+description = "Kampagnen und Content planen"
+icon = "bullseye"
 
 [[main]]
-name = "Öffentlicher Dienst"
-parent = "Lösungen"
-pageRef = "pages/landing-pages/industry-solutions/public-service"
-weight = 34
-
-[[main]]
-name = "Softwareentwicklung"
-parent = "Lösungen"
-pageRef = "pages/landing-pages/industry-solutions/software-development"
-weight = 35
-
-[[main]]
-name = "Individuell"
-parent = "Lösungen"
-pageRef = "pages/landing-pages/industry-solutions/individual"
-weight = 36
-
-[[main]]
-name = "Operations"
-parent = "Lösungen"
-pageRef = "pages/landing-pages/industry-solutions/operations"
-weight = 37
-
-[[main]]
-name = "Sales"
-parent = "Lösungen"
+identifier = "solutions-3"
+parent = "solutions"
+name = "Vertrieb & CRM"
 pageRef = "pages/landing-pages/industry-solutions/kundenmanagement"
-weight = 39
+weight = 403
+[main.params]
+group = "Für Teams"
+description = "Kunden und Leads verwalten"
+icon = "chart-line"
 
 [[main]]
-name = "Finance"
-parent = "Lösungen"
+identifier = "solutions-4"
+parent = "solutions"
+name = "Personal & HR"
+pageRef = "pages/landing-pages/industry-solutions/hr"
+weight = 404
+[main.params]
+group = "Für Teams"
+description = "HR-Prozesse digitalisieren"
+icon = "people-group"
+
+[[main]]
+identifier = "solutions-5"
+parent = "solutions"
+name = "Finanzplanung"
 pageRef = "pages/landing-pages/industry-solutions/finanzplan-erstellen"
-weight = 38
+weight = 405
+[main.params]
+group = "Für Teams"
+description = "Budgets und Finanzpläne erstellen"
+icon = "sack-dollar"
 
 [[main]]
+identifier = "solutions-6"
+parent = "solutions"
+name = "Prozessmanagement"
+pageRef = "pages/landing-pages/industry-solutions/operations"
+weight = 406
+[main.params]
+group = "Für Teams"
+description = "Abläufe im Unternehmen steuern"
+icon = "layer-group"
+
+[[main]]
+identifier = "solutions-7"
+parent = "solutions"
+name = "IT-Service-Management"
+pageRef = "pages/landing-pages/industry-solutions/software-development"
+weight = 407
+[main.params]
+group = "Für Teams"
+description = "Tickets und IT-Anfragen bearbeiten"
+icon = "bug"
+
+[[main]]
+identifier = "solutions-8"
+parent = "solutions"
+name = "Digitale Verwaltung"
+pageRef = "pages/landing-pages/industry-solutions/public-service"
+weight = 408
+[main.params]
+group = "Für Branchen"
+description = "Verwaltungsprozesse DSGVO-konform digitalisieren"
+icon = "building"
+
+[[main]]
+identifier = "solutions-9"
+parent = "solutions"
+name = "Hochschulen & Forschung"
+pageRef = "pages/landing-pages/industry-solutions/higher-education"
+weight = 409
+[main.params]
+group = "Für Branchen"
+description = "Forschungsdaten und Projekte organisieren"
+icon = "graduation-cap"
+
+[[main]]
+identifier = "solutions-10"
+parent = "solutions"
+name = "Arbeitszeiterfassung"
+pageRef = "pages/landing-pages/use-cases/arbeitszeiterfassung"
+weight = 410
+[main.params]
+group = "Anwendungsfälle"
+description = "Arbeitszeiten digital erfassen"
+icon = "circle-check"
+
+[[main]]
+identifier = "solutions-11"
+parent = "solutions"
+name = "Bewerbermanagement"
+pageRef = "pages/landing-pages/use-cases/bewerbermanagement"
+weight = 411
+[main.params]
+group = "Anwendungsfälle"
+description = "Bewerbungen strukturiert bearbeiten"
+icon = "user-plus"
+
+[[main]]
+identifier = "solutions-12"
+parent = "solutions"
+name = "Eventplanung"
+pageRef = "pages/landing-pages/use-cases/event-management"
+weight = 412
+[main.params]
+group = "Anwendungsfälle"
+description = "Veranstaltungen von A bis Z planen"
+icon = "location-dot"
+
+[[main]]
+identifier = "solutions-13"
+parent = "solutions"
+name = "Workflow-Management"
+pageRef = "pages/landing-pages/industry-solutions/individual"
+weight = 413
+[main.params]
+group = "Anwendungsfälle"
+description = "Eigene Workflows ohne Code abbilden"
+icon = "wand-magic-sparkles"
+
+[[main]]
+identifier = "resources"
 name = "Ressourcen"
-pageRef = "#0"
-weight = 40
+weight = 500
+[main.params]
+teaser_title = "Schnell starten mit SeaTable"
+teaser_text = "In wenigen Minuten erstellen Sie Ihre erste Base."
+teaser_label = "Zur Kurzanleitung"
+teaser_link = "pages/quick-guide"
+teaser_image = "/images/landing-page-alternativen-02.png"
 
 [[main]]
-name = "Vorlagen"
-parent = "Ressourcen"
+identifier = "resources-1"
+parent = "resources"
+name = "Kostenlose Vorlagen"
 pageRef = "templates"
-weight = 42
+weight = 501
+[main.params]
+group = "SeaTable lernen"
+description = "Fertige Bases für den sofortigen Start"
+icon = "table"
 
 [[main]]
-name = "Kurzanleitung"
-parent = "Ressourcen"
+identifier = "resources-2"
+parent = "resources"
+name = "Erste Schritte mit SeaTable"
 pageRef = "pages/quick-guide"
-weight = 43
+weight = 502
+[main.params]
+group = "SeaTable lernen"
+description = "In wenigen Minuten zur ersten Base"
+icon = "compass"
 
 [[main]]
-name = "Online Kurse"
-parent = "Ressourcen"
-pageRef = "help/online-courses"
-weight = 44
-
-[[main]]
-name = "Hilfe"
-parent = "Ressourcen"
+identifier = "resources-3"
+parent = "resources"
+name = "Hilfe-Center & Anleitungen"
 pageRef = "help"
-weight = 45
-
-#[[main]]
-#name = "Integrationen"
-#parent = "Ressourcen"
-#pageRef = "posts"
-#weight = 46
+weight = 503
+[main.params]
+group = "SeaTable lernen"
+description = "Alle Funktionen Schritt für Schritt erklärt"
+icon = "circle-question"
 
 [[main]]
-name = "Forum"
-parent = "Ressourcen"
+identifier = "resources-4"
+parent = "resources"
+name = "Online-Kurse"
+pageRef = "help/online-courses"
+weight = 504
+[main.params]
+group = "SeaTable lernen"
+description = "SeaTable strukturiert lernen"
+icon = "graduation-cap"
+
+[[main]]
+identifier = "resources-5"
+parent = "resources"
+name = "Video-Tutorials"
+url = "https://www.youtube.com/seatable"
+weight = 505
+[main.params]
+group = "SeaTable lernen"
+description = "SeaTable im Video erklärt"
+icon = "youtube"
+
+[[main]]
+identifier = "resources-6"
+parent = "resources"
+name = "Community-Forum"
 url = "https://forum.seatable.com"
-weight = 47
+weight = 506
+[main.params]
+group = "Community & Support"
+description = "Fragen stellen, Lösungen teilen"
+icon = "comment"
 
 [[main]]
+identifier = "resources-7"
+parent = "resources"
+name = "Support"
+pageRef = "pages/support"
+weight = 507
+[main.params]
+group = "Community & Support"
+description = "Direkter Kontakt zu unserem Team"
+icon = "envelope"
+
+[[main]]
+identifier = "resources-8"
+parent = "resources"
+name = "Feature Requests"
+url = "https://ideas.seatable.com"
+weight = 508
+[main.params]
+group = "Community & Support"
+description = "Wünsche und Ideen einreichen"
+icon = "lightbulb"
+
+[[main]]
+identifier = "resources-9"
+parent = "resources"
 name = "Blog"
-parent = "Ressourcen"
 pageRef = "posts"
-weight = 48
+weight = 509
+[main.params]
+group = "Neuigkeiten"
+description = "Tipps, Praxiswissen und Neuigkeiten"
+icon = "pencil"
 
 [[main]]
-name = "Customer Stories"
-parent = "Ressourcen"
+identifier = "resources-10"
+parent = "resources"
+name = "Erfahrungsberichte"
 pageRef = "categories/customer-story"
-weight = 49
+weight = 510
+[main.params]
+group = "Neuigkeiten"
+description = "So nutzen Kunden SeaTable"
+icon = "quote"
 
 [[main]]
+identifier = "resources-11"
+parent = "resources"
+name = "Release Notes"
+pageRef = "pages/changelog"
+weight = 511
+[main.params]
+group = "Neuigkeiten"
+description = "Neue Funktionen und Versionen"
+icon = "bell"
+
+[[main]]
+identifier = "resources-12"
+parent = "resources"
+name = "Newsletter"
+pageRef = "pages/newsletter-subscription"
+weight = 512
+[main.params]
+group = "Neuigkeiten"
+description = "Neuigkeiten per E-Mail"
+icon = "email"
+
+[[main]]
+identifier = "prices"
 name = "Preise"
 pageRef = "pages/prices"
-weight = 50
+weight = 600
 
 # -- Footer Menu --
 # The footer menu is displayed at the bottom of the page, just before

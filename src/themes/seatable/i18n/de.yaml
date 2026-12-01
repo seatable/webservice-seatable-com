@@ -1,6 +1,10 @@
 navigation:
     login: 'Login'
     registration: 'Registrierung'
+    main_label: 'Hauptnavigation'
+    open_menu: 'Menü öffnen'
+    close_menu: 'Menü schließen'
+    back: 'Zurück'
 
 error:
     404_title: 'Seite nicht gefunden :confused:'

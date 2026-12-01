@@ -1,6 +1,6 @@
 # Umbau der Navigation
 
-Stand: 2026-12-01. Noch nichts in Hugo umgesetzt, bisher nur Mockup.
+Stand: 2026-12-01. Deutsch ist in Hugo umgesetzt (Branch `navigation-redesign-de`), Abnahme steht aus.
 `navigation-mockup.html` ist die einzige Quelle für Design, Texte, Icons und Linkziele
 (direkt bearbeiten, es gibt keinen Generator; Schriften und Bilder sind eingebettet).
 Ansehen: Datei im Browser öffnen. Menülinks zeigen auf http://localhost:1313.
@@ -36,6 +36,13 @@ Ansehen: Datei im Browser öffnen. Menülinks zeigen auf http://localhost:1313.
 
 ## Offen
 - Nichts für den deutschen Bau.
+
+## Umsetzung (Deutsch)
+- Inhalt: `src/config/_default/menus.de.toml` (Menü `main`). Gruppen, Beschreibung, Icon, Anker und Teaser stehen in `params`.
+- Weiche: `newNavigation = true` in `languages.de.toml`. Ohne den Parameter rendert `header/basic.html` die alte Navigation.
+- Markup und JavaScript: `layouts/partials/header/navigation-new.html` (Alpine), Styles: `.snav*` am Ende von `assets/css/styles.css`.
+- Anker auf /de/funktionen: `#datenbank`, `#automatisierung`, `#teamwork` (neuer Block-Parameter `anchor` in content-9, -12, -13).
+- Für weitere Sprachen: Menü in `menus.<lang>.toml` nach demselben Muster, `navigation.*`-Texte in `i18n/<lang>.yaml`, Parameter setzen.
 
 ## Hinweise für die Umsetzung
 - Betroffen: `src/themes/seatable/layouts/partials/header/` (basic, navigation-desktop, navigation-mobile) und `src/config/_default/menus.de.toml`.

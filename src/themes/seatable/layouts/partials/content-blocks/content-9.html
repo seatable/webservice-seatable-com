@@ -26,7 +26,7 @@
 <!-- HTML Block -->
 {{ $defaultClasses := slice "curved" "bg-gray-100" }}
 {{ $classes := .classes | default $defaultClasses }}
-<section class="{{ delimit $classes " " }} padding relative" id="{{ .name }}" {{ with .xshow }}x-show="{{ . }}"{{ end }}>
+<section class="{{ delimit $classes " " }} padding relative" id="{{ .anchor | default .name }}" {{ with .xshow }}x-show="{{ . }}"{{ end }}>
     <section class="max-container">
         <div class="mx-auto max-w-3xl text-center">
             <p class="gradient font-poppins text-2xl font-bold">{{ .subtitle }}</p>
