@@ -31,7 +31,8 @@ Ansehen: Datei im Browser öffnen. Menülinks zeigen auf http://localhost:1313.
 - "Zugriffsrechte bis auf Zeilenebene" bleibt so.
 - Teaser-Texte und Icons bleiben wie im Mockup. Teaser-Bilder aus `src/themes/seatable/static/images/`:
   KI landing-page-ki-01, Airtable-Alternative landing-page-alternativen-01,
-  Lösungen landing-page-alternativen-03, Ressourcen landing-page-alternativen-02.
+  Lösungen landing-page-alternativen-03, Ressourcen landing-page-alternativen-02,
+  Plattform landing-page-individuell-01.
 - "Alle Alternativen im Vergleich" (/de/alternativen) kommt in einem späteren Schritt in den Footer.
 
 ## Offen

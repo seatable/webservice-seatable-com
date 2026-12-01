@@ -15,7 +15,7 @@ teaser_title = "Die SeaTable-Plattform"
 teaser_text = "Daten, Automationen und Apps auf einer Plattform, ganz ohne Programmierung."
 teaser_label = "Plattform entdecken"
 teaser_link = "pages/product/overview"
-teaser_image = "/images/Landing-Page-Public-Services-Universal-App.png"
+teaser_image = "/images/landing-page-individuell-01.png"
 
 [[main]]
 identifier = "platform-1"
