@@ -122,7 +122,7 @@ Enfin, vous avez la possibilité d'utiliser gratuitement la base de données en 
 
 ## Conclusion : il existe de nombreuses bases de données en ligne, certaines gratuites, d'autres avec une version d'essai.
 
-Soit vous mettez la main à la pâte et programmez vous-même, soit vous choisissez une solution qui peut être utilisée sans connaissances en programmation. Des programmes comme SeaTable permettent aux entreprises et aux particuliers sans service informatique de stocker, de gérer et d'analyser leurs données dans une base de données relationnelle.
+Soit vous mettez la main à la pâte et programmez vous-même, soit vous choisissez une solution qui peut être utilisée sans connaissances en programmation. Des programmes comme SeaTable permettent aux entreprises et aux particuliers sans service informatique de stocker, de gérer et d'analyser leurs données dans une base de données relationnelle. Notre [comparatif des logiciels de base de données no-code]({{< relref "posts/beste-no-code-datenbanken" >}}) présente sept de ces outils avec leurs versions gratuites, leurs coûts et leur hébergement.
 
 Testez deux ou trois solutions pour trouver celle qui convient le mieux à votre [projet]({{< relref "templates/projects/project-plan" >}}). [Commencez par vous abonner gratuitement à SeaTable ici]({{< relref "pages/registration" >}}).
 

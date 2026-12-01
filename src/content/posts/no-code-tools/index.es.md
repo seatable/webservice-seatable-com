@@ -76,6 +76,8 @@ Hay un aspecto que merece especial atención. Debe poder exportar sus datos en c
 
 Las herramientas sin código no solo se diferencian en cuanto a su gama de funciones, sino también en cuanto a su eficacia en la práctica. En esta comparación, comparamos diez herramientas sin código populares según criterios claramente definidos: facilidad de uso, integraciones, protección de datos, escalabilidad y costes. De este modo, se puede ver rápidamente qué herramienta se adapta mejor a sus necesidades.
 
+Si busca específicamente una base de datos que funcione sin código, nuestra [comparativa de software de base de datos no-code]({{< relref "posts/beste-no-code-datenbanken" >}}) analiza en detalle siete herramientas.
+
 ### Baserow 
 
 Baserow es una base de datos de código abierto sin código que permite modelar tablas, relaciones y diferentes vistas, como cuadrículas, kanban, galerías, calendarios o formularios, sin necesidad de conocimientos de programación, y utilizarlas en equipo. Los servidores del software se encuentran en Ámsterdam (Países Bajos). Las integraciones se pueden implementar a través de una API REST y webhooks, y también hay varias plantillas disponibles. También es posible importar y exportar datos.  
