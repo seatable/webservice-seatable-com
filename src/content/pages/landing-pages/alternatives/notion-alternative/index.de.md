@@ -5,6 +5,7 @@ seo:
     title: 'Entdecken Sie die beste Notion-Alternative'
     description: 'Verbessern Sie Ihre Arbeitsabläufe mit der besten Notion-Alternative auf dem Markt. Testen Sie es jetzt und arbeiten Sie effizienter!'
 date: '2026-04-23'
+lastmod: '2026-12-01'
 url: '/de/notion-alternative'
 
 sections:
@@ -211,10 +212,10 @@ sections:
             a: Ja, SeaTable bietet neben umfangreichen Hilfe-Artikeln und [YouTube-Tutorials](https://www.youtube.com/@SeaTable) auch einen kostenfreien Support über unser Forum. Sie können uns auch direkt über unser Kontaktformular oder per E-Mail kontaktieren. 
             
           - q: "Ist SeaTable wirklich DSGVO-konform?"
-            a: 'Ja, SeaTable ist ein deutsches Unternehmen und hostet die SeaTable Cloud ausschließlich auf Servern der Schweizer Firma Exoscale in einem Frankfurter Rechenzentrum. Unser SeaTable KI-Server wird auf deutschen Servern gehostet. Damit ist SeaTable die vollkommen DSGVO-konforme Lösung unter den Notion-Alternativen am Markt.'  
+            a: 'Ja. Die SeaTable GmbH hat ihren Sitz in Mainz und hostet die SeaTable Cloud ausschließlich bei der Schweizer Firma Exoscale in Rechenzentren in Frankfurt und München. Auch das KI-Modell von SeaTable läuft in deutschen Rechenzentren. Den Vertrag zur Auftragsverarbeitung (AVV) nach Art. 28 DSGVO erstellen Sie online selbst.'
           
           - q: Ist SeaTable open-source?
-            a: SeaTable Server ist teilweise als Notion-Alternative open-source. Die selbst-gehostete SeaTable-Version basiert auf einem Open-Core-Modell, bei dem der Kern der Plattform quelloffen und auf GitHub einsehbar ist, während erweiterte Enterprise-Funktionen proprietär sind. Wer SeaTable als Alternative zu Notion self-hosted betreiben möchte, kann den Quellcode prüfen, anpassen und die Plattform vollständig unter eigener Kontrolle betreiben. 
+            a: 'SeaTable folgt einem Open-Core-Ansatz: Die Developer Edition ist kostenlos selbst hostbar, Teile des Quellcodes sowie SDKs und Plugins sind auf GitHub verfügbar. Erweiterte Funktionen für größere Organisationen bietet die Enterprise Edition. So betreiben Sie SeaTable auf eigenen Servern und behalten Ihre Daten vollständig unter eigener Kontrolle.'
 
           - q: 'Wie schneidet Notion im Vergleich zu Airtable und anderen No-Code-Datenbanken ab?'
             a: 'Notion ist stark bei Dokumenten und Wikis, als Datenbank aber schwächer, besonders bei Verknüpfungen und großen Datenmengen. Wie Notion, SeaTable, Airtable, Baserow und weitere Werkzeuge bei Preis, Hosting und Funktionen abschneiden, zeigt unser [Vergleich der 8 besten Airtable-Alternativen]({{< relref "posts/airtable-alternativen" >}}).'
