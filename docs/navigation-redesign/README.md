@@ -9,7 +9,7 @@ Ansehen: Datei im Browser öffnen. Menülinks zeigen auf http://localhost:1313.
 1. Deutsch, Desktop und mobil: umgesetzt und abgenommen.
 2. Die fünf weiteren Sprachen: umgesetzt. Portugiesisch durchgehend europäisch (pt-PT).
 3. Hilfe-Header: Mobilmenü auf Login und Registrierung gekürzt.
-4. Offen: "Alle Alternativen" in den Footer.
+4. Nicht Teil dieses Umbaus: Der Footer wird in einem eigenen PR umgebaut (dort auch "Alle Alternativen im Vergleich").
 
 ## Entschieden
 - Vorbild airtable.com, in SeaTable-Optik. Hauptpunkte: Plattform, KI, Airtable-Alternative, Lösungen, Ressourcen, Preise.
@@ -34,7 +34,7 @@ Ansehen: Datei im Browser öffnen. Menülinks zeigen auf http://localhost:1313.
   KI landing-page-ki-01, Airtable-Alternative landing-page-alternativen-01,
   Lösungen landing-page-alternativen-03, Ressourcen landing-page-alternativen-02,
   Plattform landing-page-individuell-01.
-- "Alle Alternativen im Vergleich" (/de/alternativen) kommt in einem späteren Schritt in den Footer.
+- "Alle Alternativen im Vergleich" (/de/alternativen) kommt in den Footer; der Footer wird in einem eigenen PR umgebaut.
 
 ## Offen
 - Nichts für den deutschen Bau.
