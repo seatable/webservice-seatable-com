@@ -5,6 +5,7 @@ seo:
     title: 'Découvrez la meilleure alternative à Notion'
     description: 'Optimisez vos processus de travail grâce à la meilleure alternative à Notion disponible sur le marché. Testez-la dès maintenant et travaillez plus efficacement !'
 date: '2026-04-23'
+lastmod: '2026-12-01'
 url: '/fr/alternative-a-notion'
 
 sections:
@@ -211,8 +212,8 @@ sections:
             a: Oui, outre de nombreux articles d'aide et des [tutoriels YouTube](https://www.youtube.com/@SeaTable), SeaTable propose également une assistance gratuite via notre forum. Vous pouvez également nous contacter directement via notre formulaire de contact ou par e-mail. 
             
           - q: "SeaTable est-il vraiment conforme au RGPD ?"
-            a: 'Oui, SeaTable est une entreprise allemande qui héberge SeaTable Cloud exclusivement sur les serveurs de la société suisse Exoscale, dans un centre de données situé à Francfort. Notre serveur SeaTable AI est hébergé sur des serveurs allemands. SeaTable est donc la solution parmi les alternatives à Notion disponibles sur le marché qui est entièrement conforme au RGPD.'  
+            a: 'Oui. SeaTable GmbH a son siège à Mayence (Allemagne) et héberge SeaTable Cloud exclusivement chez la société suisse Exoscale, dans des centres de données à Francfort et Munich. Le modèle d’IA de SeaTable fonctionne lui aussi dans des centres de données allemands. Vous créez vous-même en ligne le contrat de sous-traitance selon l’art. 28 du RGPD.'
           
           - q: SeaTable est-il un logiciel libre ?
-            a: SeaTable Server est en partie une alternative open source à Notion. La version auto-hébergée de SeaTable repose sur un modèle « open-core », dans lequel le cœur de la plateforme est open source et accessible sur GitHub, tandis que les fonctionnalités avancées destinées aux entreprises sont propriétaires. Si vous souhaitez utiliser SeaTable en tant qu'alternative auto-hébergée à Notion, vous pouvez examiner et modifier le code source, et exploiter la plateforme en gardant un contrôle total sur celle-ci. 
+            a: 'SeaTable suit une approche open core : la Developer Edition peut être auto-hébergée gratuitement, et une partie du code source ainsi que des SDK et des plugins sont disponibles sur GitHub. L’Enterprise Edition propose des fonctionnalités avancées pour les grandes organisations. Vous exploitez ainsi SeaTable sur vos propres serveurs et gardez un contrôle total sur vos données.'
 ---
