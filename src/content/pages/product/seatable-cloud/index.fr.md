@@ -3,6 +3,7 @@ title: 'SeaTable Cloud : Plate-forme No-Code pour bases de données | Solution C
 description: 'Découvrez SeaTable Cloud, la plateforme innovante sans code. Sans aucune connaissance en programmation, vous pouvez développer des solutions sur mesure.'
 date: '2025-03-30'
 url: '/fr/cloud'
+lastmod: '2026-12-01'
 seo:
     title: 'Base de données cloud No-Code pour équipes & entreprises'
     description: 'Cloud No-Code SeaTable : flexible, rapide, sécurisé. Gérez vos bases, collaborez et développez sans coder, en toute simplicité.'
@@ -45,11 +46,11 @@ sections:
       subtitle: Trois abonnements différents
       items:
           - text: Avec notre offre Free, vous pouvez découvrir SeaTable gratuitement.
-          - text: Les équipes ambitieuses apprécieront les fonctionnalités supplémentaires et limites plus élevées de l'offre Pro, à partir de 7€ par mois et par utilisateur.
+          - text: Les équipes ambitieuses apprécieront les fonctionnalités supplémentaires et les limites plus élevées de l'offre Plus, à partir de 7 € par utilisateur et par mois.
           - text: Notre offre Enterprise n'a aucune limite. Elle fournit la plateforme parfaite pour tous vos défis.
       image: '/images/Product-Page-Cloud_800x500-2.png'
       image_position: left
-      image_alt: 'Vue SeaTable Cloud présentant les options Free, Pro et Enterprise'
+      image_alt: 'Employé travaillant sur un ordinateur portable avec SeaTable Cloud'
       buttons:
           - label: Voir les tarifs
             link: 'pages/prices'
@@ -77,13 +78,29 @@ sections:
       classes:
           - curved
           - bg-white
-      title: Pour une sécurité optimale
+      title: Vos données restent en Allemagne
       subtitle: Protection des données
       items:
           - text: SeaTable Cloud fonctionne dans les centres de données allemands certifiés du fournisseur suisse Exoscale. Nous avons tourné le dos aux prestataires de services américains.
+          - text: 'Toutes les données de SeaTable Cloud sont stockées et traitées dans les centres de données d’Exoscale à Francfort et Munich, à l’exception des données d’abonnement et de paiement. Les centres de données sont certifiés ISO 9001 et ISO 27001.'
+          - text: 'Vous créez vous-même en ligne le contrat de sous-traitance selon l’art. 28 du RGPD (formulaire en allemand).'
+          - text: 'Comme preuve indépendante, SeaTable est contrôlé par des tiers : en septembre 2024, SRC Security Research & Consulting a réalisé un test d’intrusion. Vous trouverez le rapport de synthèse sur notre page sécurité.'
       buttons:
-          - label: Lire l'article du blog
-            link: 'posts/die-seatable-cloud-wird-europaeischer'
+          - label: En savoir plus sur la sécurité
+            link: 'pages/legal/security'
       image: '/images/seatable-1-1024x560-1.png'
-      image_alt: 'Interface SeaTable Cloud mettant en avant l’hébergement dans des centres de données allemands'
+      image_alt: 'Vue tableau dans SeaTable avec campagnes, dates, images et responsables'
+
+    - name: faq
+      weight: 7
+      title: FAQ – SeaTable Cloud
+      items:
+        - q: 'Où mes données sont-elles stockées dans SeaTable Cloud ?'
+          a: 'Dans les centres de données d’Exoscale à Francfort et Munich, en Allemagne (DE-FRA-1, DE-MUC-1). Les sauvegardes sont conservées dans un centre de données distinct situé ailleurs. Vos données ne quittent pas l’Europe.'
+
+        - q: 'SeaTable Cloud est-il conforme au RGPD ?'
+          a: 'SeaTable GmbH a son siège à Mayence, en Allemagne. Les données sont stockées en Allemagne et vous créez en ligne le contrat de sous-traitance selon l’art. 28 du RGPD. Notre [page sécurité]({{< relref "pages/legal/security" >}}) explique comment nous protégeons les données.'
+
+        - q: 'Cloud ou serveur propre : que choisir ?'
+          a: 'Le cloud est le moyen le plus rapide de démarrer : aucune installation, et nous nous occupons des mises à jour et des sauvegardes. Si vos données doivent rester dans votre propre centre de données ou si vous avez vos propres exigences en matière de réseau et de connexion (p. ex. LDAP ou SAML), exploitez SeaTable sur vos propres serveurs. Plus d’informations sur la page [On-Premises]({{< relref "pages/product/seatable-server" >}}).'
 ---
