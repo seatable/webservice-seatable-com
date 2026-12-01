@@ -19,7 +19,7 @@ register:
 ---
 ## Lo más importante sobre Notion
 
-Notion es una de las herramientas de productividad más comentadas de los últimos años. Esta empresa estadounidense, fundada en 2016, promete ofrecer un **espacio de trabajo digital «todo en uno»** que permite a los usuarios combinar documentos, [bases de datos]({{< relref "posts/relationale-datenbank" >}}), gestión de tareas, [gestión del conocimiento]({{< relref "posts/gestion-del-conocimiento" >}}) y la planificación de proyectos en una única solución. El núcleo de la herramienta lo constituyen las **páginas basadas en bloques**, en las que se pueden crear documentos, imágenes, texto o tablas, y que los usuarios pueden estructurar y vincular entre sí a su antojo.
+Notion es una de las herramientas de productividad más comentadas de los últimos años. Esta empresa estadounidense, fundada en 2016, promete ofrecer un **espacio de trabajo digital «todo en uno»** que permite a los usuarios combinar documentos, [bases de datos]({{< relref "posts/relationale-datenbank" >}}), gestión de tareas, [gestión del conocimiento]({{< relref "posts/wissensmanagement" >}}) y la planificación de proyectos en una única solución. El núcleo de la herramienta lo constituyen las **páginas basadas en bloques**, en las que se pueden crear documentos, imágenes, texto o tablas, y que los usuarios pueden estructurar y vincular entre sí a su antojo.
 
 *   Notion ofrece espacios de trabajo con páginas basadas en bloques, que se pueden diseñar de forma flexible y personalizada mediante la función de arrastrar y soltar.
     
@@ -33,7 +33,7 @@ Notion es una de las herramientas de productividad más comentadas de los últim
 
 ## ¿Cómo valoran Notion los usuarios reales?
 
-Probablemente, pocas herramientas hayan generado tantos exusuarios frustrados como fans entusiastas. Pero, ¿qué es lo que realmente puede hacer Notion y para quién es adecuado? Para responder a esta pregunta, hemos analizado **opiniones reales sobre Notion** procedentes de *Capterra*, *G2* y *OMR Reviews*. Si bien la mayoría de los clientes destacan positivamente su versatilidad, el servicio de asistencia, la complejidad y la escalabilidad reciben valoraciones críticas. A continuación, analizaremos con más detalle cómo valoran los usuarios de Notion las ventajas y desventajas del software, antes de profundizar en determinados aspectos seleccionados.
+Probablemente, pocas herramientas hayan generado tantos exusuarios frustrados como fans entusiastas. Pero, ¿qué es lo que realmente puede hacer Notion y para quién es adecuado? Para responder a esta pregunta, hemos analizado **opiniones reales sobre Notion** procedentes de *Capterra*, *G2* y *OMR Reviews*. Si bien la mayoría de los clientes destacan positivamente su versatilidad, el servicio de asistencia, la complejidad y la escalabilidad reciben valoraciones críticas. A continuación, analizaremos con más detalle cómo valoran los usuarios de Notion las ventajas y desventajas del software, antes de profundizar en determinados aspectos seleccionados.  (Datos de todas las comparativas de precios y prestaciones: mayo de 2026)
 
 ### ¿Qué aspectos valoran positivamente los usuarios de Notion?
 
@@ -70,9 +70,7 @@ No obstante, los usuarios critican que:
 
 *   **no existe una función de chat verdaderamente integrada** y, por ello, se siguen utilizando herramientas externas
  
-*   **no hay permisos de acceso granulares** y el acceso solo se puede gestionar a nivel de página
-    
-*   no existe **sincronización de datos en tiempo real**, sino que, en última instancia, cada uno trabaja en una copia de trabajo de la página.
+*   **no hay permisos de acceso granulares** y el acceso solo se puede gestionar a nivel de página.
  
 
 ## Notion AI a prueba: ¿cómo valoran realmente los usuarios las nuevas funciones de IA?
@@ -104,7 +102,7 @@ La propia Notion confirma incluso estas críticas en su [página web](https://ww
 
 ## Digresión sobre Notion y la protección de datos: lo que deben saber los usuarios
 
-La [soberanía digital]({{< relref "posts/digitale-souveraenitaet" >}}) y la protección de datos se están convirtiendo en criterios cada vez más importantes para las empresas. ¿Cómo se posiciona Notion en este ámbito? La empresa [cuenta con servidores](https://www.notion.com/de/help/data-residency) en EE. UU. y Europa, y a partir de 2026 también en Asia Oriental; sin embargo, almacena los datos de forma predeterminada en EE. UU. **La empresa solo ofrece una opción de residencia de datos en el plan Enterprise**, con los correspondientes precios elevados de Notion, que muchas pequeñas y medianas empresas y equipos difícilmente podrán permitirse. Sin embargo, incluso en ese caso, **determinados metadatos seguirán almacenándose en EE. UU.**. Y, al ser una empresa estadounidense, Notion está sujeta de todos modos a la Ley de la Nube de EE. UU. (Cloud Act), por lo que, en caso de duda, la residencia de datos en Europa no protegerá sus datos. 
+La [soberanía digital]({{< relref "posts/digitale-souveraenitaet" >}}) y la protección de datos se están convirtiendo en criterios cada vez más importantes para las empresas. ¿Cómo se posiciona Notion en este ámbito? La empresa [cuenta con servidores](https://www.notion.com/de/help/data-residency) en EE. UU. y Europa, y a partir de 2026 también en Asia Oriental; sin embargo, almacena los datos de forma predeterminada en EE. UU. L'entreprise **ne propose une option de résidence des données qu'avec son forfait Enterprise**, dont les tarifs Notion sont en conséquence élevés, ce que de nombreuses petites et moyennes entreprises ainsi que de nombreuses équipes ne seront probablement pas disposées à payer. Même dans ce cas, cependant, **certaines métadonnées seront toujours stockées aux États-Unis**. De plus, en tant qu’entreprise américaine, Notion est de toute façon soumise au Cloud Act américain ; la résidence des données en Europe ne garantit donc pas nécessairement la protection de vos données contre un accès en vertu de la législation américaine. 
 
 El autoalojamiento como alternativa no es posible, en principio. Por lo tanto, las empresas con requisitos de cumplimiento normativo estrictos deberían evaluar muy cuidadosamente si Notion es una opción para ellas, o bien optar por un proveedor que cumpla con el RGPD y ofrezca alojamiento exclusivamente europeo o una solución local, como, por ejemplo, **SeaTable**.
 
@@ -122,7 +120,7 @@ Notion no es adecuado para usted si
 
 * no desea tener que elegir entre flexibilidad y gestión estructurada de datos.
 * le importa que el rendimiento sea estable.
-* Desea trabajar en equipo de forma colaborativa y sin pérdidas durante la sincronización.
+* deben conservar sus datos exclusivamente en la UE.
 
 ## ¿Busca una alternativa potente?
 
@@ -136,26 +134,26 @@ Quien busque una [alternativa a Notion]({{< relref "pages/landing-pages/alternat
 Notion, al ser una empresa estadounidense, está sujeta a la Ley de la Nube de EE. UU. (US Cloud Act) y, además, almacena todos los datos en centros de datos de AWS. Si bien la empresa ofrece desde 2025 a sus clientes empresariales la residencia de datos en la UE, se reserva el derecho de almacenar, por ejemplo, la información de los usuarios y los datos de facturación en EE. UU. De este modo, aunque la empresa cumple formalmente los requisitos del Marco de Protección de Datos UE-EE. UU., puede que no satisfaga los requisitos más estrictos en función de la evaluación de riesgos.
 {{< /faq >}}
 
-{{< faq «¿Se pueden migrar los datos de Notion?» >}}
+{{< faq "¿Se pueden migrar los datos de Notion?" >}}
 Sí, Notion permite exportar las páginas creadas en formato HTML, Markdown o CSV; esta última opción es la recomendada si desea migrar sus datos a SeaTable. No obstante, algunos usuarios informan de que, en el caso de espacios de trabajo de gran tamaño, la exportación puede resultar incompleta o interrumpirse.
 {{< /faq >}}
 
-{{< faq «¿Notion también es adecuado para equipos grandes?»>}}
+{{< faq "¿Notion también es adecuado para equipos grandes?" >}}
 No, más bien no. Notion funciona bastante bien para personas individuales o equipos pequeños de hasta unas 10 personas. En muchas experiencias con Notion, los usuarios señalan que, en equipos más grandes, las estructuras de permisos rudimentarias, la colaboración en tiempo real limitada y el rendimiento del sistema se convierten en un problema.
 {{< /faq >}}
 
-{{< faq «¿Se puede utilizar Notion como base de datos?» >}}
+{{< faq "¿Se puede utilizar Notion como base de datos?" >}}
 Sí, pero con limitaciones significativas. Notion ofrece las denominadas «bases de datos», aunque, en esencia, se trata de tablas con posibilidades de vinculación limitadas. Sin embargo, en cuanto desee crear relaciones de datos algo más complejas con múltiples vínculos, rollups o integridad referencial de los datos, la herramienta llega a sus límites. Por lo tanto, si necesita una herramienta de base de datos completa y escalable, debería considerar directamente alternativas como SeaTable.  
 {{< /faq >}}
 
-{{< faq «¿Qué alternativas existen a Notion?» >}}
+{{< faq "¿Qué alternativas existen a Notion?" >}}
 Notion es una herramienta polivalente y la alternativa más adecuada para usted dependerá del uso que le vaya a dar. Para la gestión de proyectos, puede utilizar Asana o ClickUp; como herramienta de CRM y gestión de marketing, [HubSpot]({{< relref "posts/hubspot-erfahrungen" >}}) o Pipedrive; y para la gestión estructurada del conocimiento, por ejemplo, Confluence. Si busca una alternativa «todo en uno», las herramientas sin código, como SeaTable, son las más adecuadas. 
 {{< /faq >}}
 
-{{< faq «¿Merece la pena la versión gratuita de Notion?» >}}
+{{< faq "¿Merece la pena la versión gratuita de Notion?" >}}
 Si se toman como referencia las numerosas opiniones sobre Notion de [G2](https://www.g2.com/de/products/notion/reviews) y [Capterra](https://www.capterra.com/p/186596/Notion/) como referencia, la respuesta depende de cómo utilice Notion. Los particulares pueden gestionar perfectamente su organización personal y proyectos sencillos con el plan gratuito. Los estudiantes se benefician además de *Notion Student* y obtienen todas las funciones del plan Plus de forma gratuita. *Notion* Student también puede ser utilizado por organizaciones estudiantiles. Sin embargo, si desea utilizar Notion en equipo, las limitaciones se notan claramente y no tendrá más remedio que optar por un plan de pago. Dado que Notion calcula los precios por usuario, los precios de Notion se convierten rápidamente en un factor decisivo.
 {{< /faq >}}
 
-{{< faq «¿Ofrece Notion plantillas?» >}}
+{{< faq "¿Ofrece Notion plantillas?" >}}
 Sí, puede utilizar plantillas de Notion ya preparadas y, de hecho, para los principiantes es recomendable empezar con ellas. Las plantillas de Notion, al igual que las de SeaTables, se pueden personalizar.
 {{< /faq >}}
