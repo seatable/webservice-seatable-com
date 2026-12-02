@@ -85,7 +85,7 @@ sections:
       - text: '**Évolutif :** ajoutez des colonnes pour les heures hebdomadaires, les qualifications ou les équipements et reliez d''autres tables à mesure que votre entreprise grandit.'
       - text: '**Relié à l''intégration et au recrutement :** vous reprenez les nouvelles recrues depuis le [recrutement RH]({{< relref "templates/human-resources/hr-recruiting" >}}) et planifiez leur arrivée avec le [plan d''intégration]({{< relref "templates/human-resources/employee-onboarding" >}}).'
       image_position: [left]
-      image: '/images/template_page_mitarbeiterverzeichnis_galerie.jpg'
+      image: '/images/template_page_employee_directory_01.png'
       image_alt: 'Galerie « Employee Profiles » avec photos, site et poste de tout le personnel'
 
     - name: "content-25"
@@ -95,19 +95,19 @@ sections:
       items:
       - headline: 'Table « Employee directory » : toutes les données du personnel'
         text: 'Chaque personne de l''entreprise figure sur une ligne avec ses données : nom, photo, site, date d''entrée, poste et statut. Les statuts de carrière et de travail tiennent la liste à jour. Via la colonne du département, vous choisissez le département concerné, et la colonne suivante se remplit automatiquement avec les informations de la table « Departments ».'
-        image: '/images/Landing-Page_HR_Personalakte.png'
+        image: '/images/template_page_employee_directory_02.png'
         image_alt: 'Fiche d''une employée avec nom, site, photo, date d''entrée, poste, statut et département'
       - headline: 'Table « Departments » : départements et supérieurs'
         text: 'La deuxième table contient vos départements avec les supérieurs et les directions de département. Grâce au lien, chaque personne apparaît dans le bon département, et une formule de lien compte le personnel par département. Vous voyez ainsi la structure de votre entreprise sans tenir un organigramme à la main.'
-        image: '/images/Landing-Page_HR_Personalakte.png'
+        image: '/images/template_page_employee_directory_03.png'
         image_alt: 'Fiche avec département lié dans le modèle de répertoire des employés'
       - headline: 'Galerie et cartes de visite par plugin'
         text: 'Le plugin Galerie affiche tout le personnel avec photo sous forme de cartes – pratique pour les nouvelles recrues. Avec le plugin de conception de pages, vous glissez-déposez les données dans une mise en page et créez par exemple pour chaque personne une carte de visite ou une fiche du personnel.'
-        image: '/images/template_page_mitarbeiterverzeichnis_galerie.jpg'
+        image: '/images/template_page_employee_directory_04.png'
         image_alt: 'Vue Galerie avec photos, sites et postes du personnel'
       - headline: 'Gérer les arrêts maladie avec un modèle dédié'
         text: 'Pour les arrêts maladie, utilisez le modèle [Gestion des arrêts maladie](https://cloud.seatable.io/copy-template/?template_link_token=66efdfd13de84a9a96a9) : le personnel indique dans le formulaire web le premier et le dernier jour d''absence prévu et télécharge l''arrêt de travail. Seules les personnes qui gèrent la base voient et modifient les déclarations. Un bouton e-mail prévient les supérieurs, le plugin Calendrier affiche toutes les absences, et des règles de notification signalent chaque nouvel arrêt maladie ainsi que plus de 30 jours d''absence par personne. Dans la table « Employees », les jours d''absence sont additionnés par personne et marqués en rouge à partir de 30 jours.'
-        image: '/images/template_page_krankenstaende.jpg'
+        image: '/images/template_page_employee_directory_05.png'
         image_alt: 'Personne avec une jambe plâtrée en fauteuil roulant, symbole des arrêts maladie'
 
     - name: "content-29"
@@ -137,7 +137,7 @@ sections:
       subtitle:
       items:
       - text: 'Grâce à l''App Builder intégré, vous transformez le modèle de répertoire des employés en votre propre application du personnel : un annuaire téléphonique avec photos pour tous, une vue d''ensemble des départements pour la direction d''équipe et une vue complète des données du personnel pour les RH. Avec un filtre prédéfini sur l''utilisateur actuel, chaque personne ne voit dans l''application que son propre profil ; les droits par page et par personne sont inclus dans l''abonnement Enterprise.'
-      image: '/images/Landing-Page_HR_Personalakte.png'
+      image: '/images/template_page_employee_directory_06.png'
       image_alt: 'Profil d''une employée avec données du personnel et département'
 
     - name: "banner-3"

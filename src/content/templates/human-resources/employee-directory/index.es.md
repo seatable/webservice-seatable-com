@@ -85,7 +85,7 @@ sections:
       - text: '**Crece con usted:** añada columnas para horas semanales, cualificaciones o equipos y vincule otras tablas a medida que crece su empresa.'
       - text: '**Conectado con onboarding y selección:** incorpore a las nuevas personas desde [HR Recruiting]({{< relref "templates/human-resources/hr-recruiting" >}}) y planifique su inicio con el [plan de incorporación]({{< relref "templates/human-resources/employee-onboarding" >}}).'
       image_position: [left]
-      image: '/images/template_page_mitarbeiterverzeichnis_galerie.jpg'
+      image: '/images/template_page_employee_directory_01.png'
       image_alt: 'Galería «Employee Profiles» con fotos, sede y puesto de toda la plantilla'
 
     - name: "content-25"
@@ -95,19 +95,19 @@ sections:
       items:
       - headline: 'Tabla «Employee directory»: todos los datos del personal'
         text: 'Cada persona de la empresa ocupa una fila con sus datos: nombre, foto, sede, fecha de incorporación, puesto y estado. El estado profesional y laboral mantiene la lista al día. En la columna de departamento selecciona el departamento correspondiente, y la columna siguiente se rellena automáticamente con datos de la tabla «Departments».'
-        image: '/images/Landing-Page_HR_Personalakte.png'
+        image: '/images/template_page_employee_directory_02.png'
         image_alt: 'Registro de una empleada con nombre, sede, foto, fecha de incorporación, puesto, estado y departamento'
       - headline: 'Tabla «Departments»: departamentos y superiores'
         text: 'En la segunda tabla figuran sus departamentos con superiores y direcciones de departamento. Gracias al vínculo, cada persona aparece en el departamento correcto, y una fórmula de vínculo cuenta las personas por departamento. Así ve la estructura de su empresa sin mantener un organigrama a mano.'
-        image: '/images/Landing-Page_HR_Personalakte.png'
+        image: '/images/template_page_employee_directory_03.png'
         image_alt: 'Registro con departamento vinculado en la plantilla de directorio de empleados'
       - headline: 'Galería y tarjetas de visita con plugins'
         text: 'El plugin de galería muestra a toda la plantilla con foto en forma de tarjetas, algo práctico para las nuevas incorporaciones. Con el plugin de diseño de páginas arrastra los datos a un diseño y crea, por ejemplo, una tarjeta de visita o una ficha de personal para cada persona.'
-        image: '/images/template_page_mitarbeiterverzeichnis_galerie.jpg'
+        image: '/images/template_page_employee_directory_04.png'
         image_alt: 'Vista de galería con fotos, sedes y puestos del personal'
       - headline: 'Gestionar las bajas con una plantilla propia'
         text: 'Para las bajas por enfermedad utilice la plantilla [Gestión de las bajas por enfermedad](https://cloud.seatable.io/copy-template/?template_link_token=66efdfd13de84a9a96a9): el personal introduce en el formulario web el primer y el previsible último día de ausencia y sube el parte médico. Solo quien administra la base ve y edita las bajas. Un botón de correo electrónico informa a superiores, el plugin de calendario muestra todas las ausencias y las reglas de notificación avisan de cada nueva baja y de más de 30 días de ausencia por persona. En la tabla «Employees» se suman los días de ausencia por persona y se marcan en rojo a partir de 30 días.'
-        image: '/images/template_page_krankenstaende.jpg'
+        image: '/images/template_page_employee_directory_05.png'
         image_alt: 'Persona con una pierna escayolada en silla de ruedas como símbolo de las bajas por enfermedad'
 
     - name: "content-29"
@@ -137,7 +137,7 @@ sections:
       subtitle:
       items:
       - text: 'Con el App Builder integrado, convierte la plantilla de directorio de empleados en su propia app de personal: una guía telefónica con fotos para todo el mundo, un resumen de los departamentos para responsables de equipo y una vista completa de los datos del personal para RR. HH. Con un filtro predefinido por el usuario actual, cada persona ve en la app solo su propio perfil; los permisos por página para cada persona están disponibles en la suscripción Enterprise.'
-      image: '/images/Landing-Page_HR_Personalakte.png'
+      image: '/images/template_page_employee_directory_06.png'
       image_alt: 'Perfil de una empleada con datos personales y departamento'
 
     - name: "banner-3"
