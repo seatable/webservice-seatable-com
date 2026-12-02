@@ -83,7 +83,7 @@ sections:
       - text: '**Grows with you:** Add columns for weekly hours, qualifications, or equipment and link additional tables as your company grows.'
       - text: '**Connected to onboarding and recruiting:** You transfer new employees from [HR Recruiting]({{< relref "templates/human-resources/hr-recruiting" >}}) and plan their start with the [onboarding plan]({{< relref "templates/human-resources/employee-onboarding" >}}).'
       image_position: [left]
-      image: '/images/template_page_mitarbeiterverzeichnis_galerie.jpg'
+      image: '/images/template_page_employee_directory_01.png'
       image_alt: '"Employee Profiles" gallery with photos, location, and position of all employees'
 
     - name: "content-25"
@@ -93,19 +93,19 @@ sections:
       items:
       - headline: '"Employee directory" table: all personnel data'
         text: 'Each person in the company has one row with their personnel data: name, photo, location, start date, position, and status. Career and work status keep the list up to date. In the department column, you select the matching department, and the next column fills automatically with details from the "Departments" table.'
-        image: '/images/Landing-Page_HR_Personalakte.png'
+        image: '/images/template_page_employee_directory_02.png'
         image_alt: 'Employee record with name, location, photo, start date, position, status, and department'
       - headline: '"Departments" table: departments and managers'
         text: 'The second table lists your departments with managers and department heads. Thanks to the link, each person appears in the right department, and a link formula counts the employees per department. This lets you see the structure of your company without maintaining an org chart by hand.'
-        image: '/images/Landing-Page_HR_Personalakte.png'
+        image: '/images/template_page_employee_directory_03.png'
         image_alt: 'Record with linked department in the employee directory template'
       - headline: 'Gallery and business cards via plugin'
         text: 'The Gallery plugin shows all employees with their photo as cards – handy for new colleagues. With the Page Design plugin, you drag and drop the details into a layout and use it to create, for example, a business card or personnel sheet for each person.'
-        image: '/images/template_page_mitarbeiterverzeichnis_galerie.jpg'
+        image: '/images/template_page_employee_directory_04.png'
         image_alt: 'Gallery view with photos, locations, and positions of the employees'
       - headline: 'Manage sick leave with a dedicated template'
         text: 'For sick notes, use the [Sick Leave Management](https://cloud.seatable.io/copy-template/?template_link_token=66efdfd13de84a9a96a9) template: employees enter the first and the expected last day of absence in the web form and upload their sick note. Only those who manage the base can see and edit the reports. An email button notifies the managers, the Calendar plugin shows all absences, and notification rules report every new sick note as well as more than 30 days of absence per person. In the "Employees" table, the days of absence are totaled per person and highlighted in red from 30 days on.'
-        image: '/images/template_page_krankenstaende.jpg'
+        image: '/images/template_page_employee_directory_05.png'
         image_alt: 'Person with a leg cast in a wheelchair as a symbol for sick notes'
 
     - name: "content-29"
@@ -135,7 +135,7 @@ sections:
       subtitle:
       items:
       - text: 'With the built-in App Builder, you turn the employee directory template into your own employee app: a phone book with photos for everyone, an overview of departments for team leads, and a complete view of personnel data for HR. With a preset filter for the current user, each person sees only their own profile in the app; page permissions per person are available with the Enterprise subscription.'
-      image: '/images/Landing-Page_HR_Personalakte.png'
+      image: '/images/template_page_employee_directory_06.png'
       image_alt: 'Employee profile with personnel data and department'
 
     - name: "banner-3"

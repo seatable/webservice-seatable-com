@@ -84,7 +84,7 @@ sections:
       - text: '**Mitwachsend:** Ergänzen Sie Spalten für Wochenstunden, Qualifikationen oder Geräte und verknüpfen Sie weitere Tabellen, wenn Ihr Unternehmen wächst.'
       - text: '**Verbunden mit Onboarding und Recruiting:** Neue Mitarbeitende übernehmen Sie aus dem [HR Recruiting]({{< relref "templates/human-resources/hr-recruiting" >}}) und planen ihren Start mit dem [Einarbeitungsplan]({{< relref "templates/human-resources/employee-onboarding" >}}).'
       image_position: [left]
-      image: '/images/template_page_mitarbeiterverzeichnis_galerie.jpg'
+      image: '/images/template_page_employee_directory_01.png'
       image_alt: 'Galerie „Employee Profiles“ mit Fotos, Standort und Position aller Mitarbeitenden'
 
     - name: "content-25"
@@ -94,19 +94,19 @@ sections:
       items:
       - headline: 'Tabelle „Employee directory“: alle Personaldaten'
         text: 'Jede Person im Unternehmen steht mit ihren Personaldaten in einer Zeile: Name, Foto, Standort, Eintrittsdatum, Position und Status. Karriere- und Arbeitsstatus halten die Liste aktuell. Über die Spalte für die Abteilung wählen Sie die passende Abteilung aus, und die nächste Spalte füllt sich automatisch mit Angaben aus der Tabelle „Departments“.'
-        image: '/images/Landing-Page_HR_Personalakte.png'
+        image: '/images/template_page_employee_directory_02.png'
         image_alt: 'Datensatz einer Mitarbeiterin mit Name, Standort, Foto, Eintrittsdatum, Position, Status und Abteilung'
       - headline: 'Tabelle „Departments“: Abteilungen und Vorgesetzte'
         text: 'In der zweiten Tabelle stehen Ihre Abteilungen mit Vorgesetzten und Abteilungsleitungen. Durch die Verknüpfung erscheint jede Person in der richtigen Abteilung, und eine Link-Formel zählt die Mitarbeitenden pro Abteilung. So sehen Sie die Struktur Ihres Unternehmens, ohne ein Organigramm von Hand zu pflegen.'
-        image: '/images/Landing-Page_HR_Personalakte.png'
+        image: '/images/template_page_employee_directory_03.png'
         image_alt: 'Datensatz mit verknüpfter Abteilung in der Mitarbeiterverzeichnis Vorlage'
       - headline: 'Galerie und Visitenkarten per Plugin'
         text: 'Das Galerie-Plugin zeigt alle Mitarbeitenden mit Foto als Karten – praktisch für neue Kolleginnen und Kollegen. Mit dem Seitendesign-Plugin ziehen Sie die Angaben per Drag-and-drop in ein Layout und erstellen daraus zum Beispiel für jede Person eine Visitenkarte oder ein Personalblatt.'
-        image: '/images/template_page_mitarbeiterverzeichnis_galerie.jpg'
+        image: '/images/template_page_employee_directory_04.png'
         image_alt: 'Galerie-Ansicht mit Fotos, Standorten und Positionen der Mitarbeitenden'
       - headline: 'Krankenstände mit eigener Vorlage verwalten'
         text: 'Für Krankmeldungen nutzen Sie die Vorlage [Krankenstände verwalten](https://cloud.seatable.io/copy-template/?template_link_token=66efdfd13de84a9a96a9): Mitarbeitende tragen im Webformular den ersten und den voraussichtlich letzten Fehltag ein und laden die Krankschreibung hoch. Nur wer die Base verwaltet, sieht und bearbeitet die Meldungen. Ein E-Mail-Button informiert die Vorgesetzten, das Kalender-Plugin zeigt alle Abwesenheiten, und Benachrichtigungsregeln melden jede neue Krankmeldung sowie mehr als 30 Fehltage pro Person. In der Tabelle „Employees“ werden die Fehltage je Person summiert und ab 30 Tagen rot markiert.'
-        image: '/images/template_page_krankenstaende.jpg'
+        image: '/images/template_page_employee_directory_05.png'
         image_alt: 'Person mit Gipsbein im Rollstuhl als Symbol für Krankmeldungen'
 
     - name: "content-29"
@@ -136,7 +136,7 @@ sections:
       subtitle:
       items:
       - text: 'Mit dem integrierten App Builder machen Sie aus der Mitarbeiterverzeichnis Vorlage eine eigene Mitarbeiter-App: ein Telefonbuch mit Fotos für alle, eine Übersicht der Abteilungen für die Teamleitung und eine vollständige Ansicht der Personaldaten für HR. Mit einem voreingestellten Filter auf den aktuellen Benutzer sieht jede Person in der App nur das eigene Profil; Seitenberechtigungen pro Person gibt es im Enterprise-Abo.'
-      image: '/images/Landing-Page_HR_Personalakte.png'
+      image: '/images/template_page_employee_directory_06.png'
       image_alt: 'Profil einer Mitarbeiterin mit Personaldaten und Abteilung'
 
     - name: "banner-3"
