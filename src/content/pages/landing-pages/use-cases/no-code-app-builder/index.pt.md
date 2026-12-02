@@ -63,7 +63,7 @@ sections:
         - text: '**Automações incluídas:** notificações, regras e automações de IA funcionam sobre os mesmos dados'
         - text: '**Começar pequeno:** o App Builder está incluído em todos os planos, também no SeaTable Free'
         - text: '**Na nuvem ou auto-hospedado:** alojamento na Alemanha ou nos seus próprios servidores'
-      image: /images/landing_page_operations_app.jpg
+      image: /images/landing-page-no-code-app-builder-01.png
       image_alt: 'App „Warehouse Management“ com navegação e vista geral dos artigos em galeria'
 
     - name: content-25
@@ -73,15 +73,15 @@ sections:
       items:
       - headline: 'Listas de Excel tornam-se uma app de equipa'
         text: 'Importa as suas listas existentes, escolhe o tipo de página adequado para cada tarefa – por exemplo, um formulário para novos registos, uma tabela para a vista geral e um calendário para marcações – e partilha a app com a sua equipa. Com um filtro predefinido para o utilizador atual, cada pessoa vê e edita apenas os seus próprios registos.'
-        image: /images/landing_page_no-code-app-builder_seitentypen.jpg
+        image: /images/landing-page-no-code-app-builder-02.png
         image_alt: 'Diálogo „Add page“ com os tipos de página do App Builder'
       - headline: 'Tratar pedidos e tickets'
         text: 'Os pedidos chegam à base através de um formulário, no Kanban vê o que está em aberto, em curso ou concluído, e uma base de conhecimento está mesmo ao lado. Assim, cria um sistema de tickets para pedidos internos de TI ou pedidos de clientes, sem introduzir um software de helpdesk próprio.'
-        image: /images/Software-Development_Universal-App.png
+        image: /images/landing-page-no-code-app-builder-03.png
         image_alt: 'App „Ticketing System“ com Kanban dos tickets por estado'
       - headline: 'Vistas gerais para a direção'
         text: 'As páginas de dashboard mostram indicadores das suas tabelas em gráficos, e as páginas individuais reúnem tudo sobre um projeto ou processo. A direção obtém uma visão organizada dos dados sem ter de entrar na base.'
-        image: /images/Projektmanagement_Universal-App_7.png
+        image: /images/landing-page-no-code-app-builder-04.png
         image_alt: 'App de projetos com navegação e dashboard „Projects by department over time“'
     - name: banner-2
       weight: 5
@@ -119,7 +119,7 @@ sections:
         - text: 'Descrever a página em linguagem natural, aperfeiçoá-la no chat e publicá-la'
         - text: 'Definir as fontes de dados e as permissões por tabela'
         - text: 'Os dados da sua base não chegam ao modelo de IA'
-      image: /images/landing_page_ki_uebersicht_ki-app-builder.png
+      image: /images/landing-page-no-code-app-builder-05.png
       image_alt: 'Gerador de páginas no App Builder com prompt e pré-visualização de um dashboard'
       buttons:
           - label: Mais sobre a IA no SeaTable
@@ -133,7 +133,7 @@ sections:
       subtitle: 'Não começar do zero'
       items:
           - text: 'Alguns [modelos]({{< relref "templates" >}}) do SeaTable já incluem uma app que pode adotar e adaptar – por exemplo, o [Portefólio de projetos]({{< relref "templates/projects/project-portfolio" >}}) com formulário para novas ideias de projeto, vistas gerais de projetos e dashboard, ou o [HR Recruiting]({{< relref "templates/human-resources/hr-recruiting" >}}) com calendário de entrevistas para os departamentos. O nosso guia [Criar uma app sem código]({{< relref "posts/20250318-app-erstellen" >}}) mostra, passo a passo, como criar a sua própria app.'
-      image: /images/Landing-Page-Public-Services-Universal-App.png
+      image: /images/landing-page-no-code-app-builder-06.png
       image_position: left
       image_alt: 'App de projetos com navegação e dashboard sobre custos e tempo de projeto por departamento'
 

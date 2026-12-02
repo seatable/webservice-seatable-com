@@ -63,7 +63,7 @@ sections:
         - text: '**Automations included:** notifications, rules and AI automations run on the same data'
         - text: '**Start small:** the App Builder is included in all plans, including SeaTable Free'
         - text: '**Cloud or self-hosted:** hosting in Germany or on your own servers'
-      image: /images/landing_page_operations_app.jpg
+      image: /images/landing-page-no-code-app-builder-01.png
       image_alt: '“Warehouse Management” app with navigation and an item overview as a gallery'
 
     - name: content-25
@@ -73,15 +73,15 @@ sections:
       items:
       - headline: 'Turn Excel lists into a team app'
         text: 'You import your existing lists, choose the right page type for each task – for example, a form for new entries, a table for the overview and a calendar for appointments – and share the app with your team. With a preset filter on the current user, each person sees and edits only their own entries.'
-        image: /images/landing_page_no-code-app-builder_seitentypen.jpg
+        image: /images/landing-page-no-code-app-builder-02.png
         image_alt: '“Add page” dialog with the page types of the App Builder'
       - headline: 'Handle requests and tickets'
         text: 'Requests reach the base via a form, the Kanban shows you what is open, in progress or done, and a knowledge base sits right next to it. This way, you build a ticketing system for internal IT requests or customer inquiries without introducing separate help desk software.'
-        image: /images/Software-Development_Universal-App.png
+        image: /images/landing-page-no-code-app-builder-03.png
         image_alt: '“Ticketing System” app with a Kanban of tickets by status'
       - headline: 'Overviews for management'
         text: 'Dashboard pages show key figures from your tables as charts, and single record pages bring together everything about a project or process. Management gets a clear view of the data without having to open the base.'
-        image: /images/Projektmanagement_Universal-App_7.png
+        image: /images/landing-page-no-code-app-builder-04.png
         image_alt: 'Project app with navigation and the dashboard “Projects by department over time”'
     - name: banner-2
       weight: 5
@@ -119,7 +119,7 @@ sections:
         - text: 'Describe a page in natural language, refine it in the chat and publish it'
         - text: 'Define data sources and permissions for each table'
         - text: 'The data in your base is not sent to the AI model'
-      image: /images/landing_page_ki_uebersicht_ki-app-builder.png
+      image: /images/landing-page-no-code-app-builder-05.png
       image_alt: 'Page generator in the App Builder with a prompt and a preview of a dashboard'
       buttons:
           - label: More about AI in SeaTable
@@ -133,7 +133,7 @@ sections:
       subtitle: 'Don''t start from scratch'
       items:
           - text: 'Some SeaTable [templates]({{< relref "templates" >}}) already include an app that you can adopt and customize – for example, the [Project Portfolio]({{< relref "templates/projects/project-portfolio" >}}) with a form for new project ideas, project overviews and a dashboard, or [HR Recruiting]({{< relref "templates/human-resources/hr-recruiting" >}}) with an interview calendar for the hiring departments. Our guide [Create an app without code]({{< relref "posts/20250318-app-erstellen" >}}) shows you step by step how to set up your own app.'
-      image: /images/Landing-Page-Public-Services-Universal-App.png
+      image: /images/landing-page-no-code-app-builder-06.png
       image_position: left
       image_alt: 'Project app with navigation and a dashboard of project costs and project time by department'
 
