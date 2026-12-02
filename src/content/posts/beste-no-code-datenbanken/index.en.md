@@ -5,7 +5,7 @@ date: 2026-12-01
 lastmod: '2026-12-01'
 author: 'cdb'
 url: '/best-no-code-database-software'
-color: '#7cc3da'
+color: '#82dbed'
 categories:
     - 'best-practice'
 tags:
