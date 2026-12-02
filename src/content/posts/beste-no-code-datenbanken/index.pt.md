@@ -5,7 +5,7 @@ date: 2026-12-01
 lastmod: '2026-12-01'
 author: 'cdb'
 url: '/pt/melhor-software-base-dados-no-code'
-color: '#7cc3da'
+color: '#82dbed'
 categories:
     - 'best-practice'
 tags:

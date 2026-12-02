@@ -5,7 +5,7 @@ date: 2026-12-01
 lastmod: '2026-12-01'
 author: 'cdb'
 url: '/fr/meilleur-logiciel-base-donnees-no-code'
-color: '#7cc3da'
+color: '#82dbed'
 categories:
     - 'best-practice'
 tags:

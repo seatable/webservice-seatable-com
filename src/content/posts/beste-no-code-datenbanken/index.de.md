@@ -5,7 +5,7 @@ date: 2026-12-01
 lastmod: '2026-12-01'
 author: 'cdb'
 url: '/de/beste-no-code-datenbanken'
-color: '#dee0e6'
+color: '#82dbed'
 categories:
     - 'best-practice'
 tags:
