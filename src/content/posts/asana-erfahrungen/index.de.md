@@ -204,7 +204,7 @@ Das Asana Pricing staffelt sich nach Nutzerzahl und Plänen, wobei viele wichtig
 {{< /faq >}}
 
 {{< faq "Welche Alternativen gibt es zu Asana?" >}} 
-Es gibt zahlreiche Alternativen auf dem Markt. Die meisten sind jedoch im Kern auf spezielle Anwendungsfälle spezialisiert – z. B. monday.com oder Jira für Projekt- und Aufgabenmanagement oder [Notion]({{< relref "posts/notion-erfahrungen" >}}) für Wissensmanagement – und kommen als umfassende Workmanagement-Lösung an Grenzen. Hier bieten sich eher flexible No-Code-Tools wie SeaTable an, die maßgeschneidert für verschiedenste Anwendungsfälle genutzt werden können.
+Es gibt zahlreiche Alternativen auf dem Markt. Die meisten sind jedoch im Kern auf spezielle Anwendungsfälle spezialisiert – z. B. monday.com oder Jira für Projekt- und Aufgabenmanagement oder [Notion]({{< relref "posts/notion-erfahrungen" >}}) für Wissensmanagement – und kommen als umfassende Workmanagement-Lösung an Grenzen. Hier bieten sich eher flexible No-Code-Tools wie SeaTable an, die maßgeschneidert für verschiedenste Anwendungsfälle genutzt werden können. Einen Überblick über zehn Alternativen nach Einsatzzweck finden Sie in unserem Vergleich [Die 10 besten Asana-Alternativen]({{< relref "posts/beste-asana-alternativen" >}}).
 {{< /faq >}}
 
 {{< faq "Können Daten aus Asana migriert werden?" >}} 

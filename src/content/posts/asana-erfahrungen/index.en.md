@@ -204,7 +204,7 @@ Asana's pricing is tiered based on the number of users and plans, with many key 
 {{< /faq >}}
  
 {{< faq "What alternatives are there to Asana?" >}}
-There are numerous alternatives on the market. However, most are essentially specialized for specific use cases—e.g., monday.com or Jira for project and task management, or [Notion]({{< relref "posts/notion-erfahrungen" >}}) for knowledge management—and reach their limits as comprehensive work management solutions. In this case, flexible no-code tools like SeaTable are a better fit, as they can be tailored to a wide variety of use cases.
+There are numerous alternatives on the market. However, most are essentially specialized for specific use cases—e.g., monday.com or Jira for project and task management, or [Notion]({{< relref "posts/notion-erfahrungen" >}}) for knowledge management—and reach their limits as comprehensive work management solutions. In this case, flexible no-code tools like SeaTable are a better fit, as they can be tailored to a wide variety of use cases. For an overview of ten alternatives by use case, see our comparison [The 10 best Asana alternatives]({{< relref "posts/beste-asana-alternativen" >}}).
 {{< /faq >}}
  
 {{< faq "Can data be migrated from Asana?" >}}
