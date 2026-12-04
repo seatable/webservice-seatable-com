@@ -78,7 +78,7 @@ sections:
       weight: 3 
       title: 'Der Mehrwert von SeaTable gegenüber Asana'
       subtitle: 'Die ideale Asana Alternative' 
-      text: 'In der modernen, von Daten getriebenen Arbeitswelt sind leistungsstarke und integrierte Tools unverzichtbar. Nur so können Unternehmen Arbeitsabläufe transparent darstellen und kollaboratives Arbeiten in Echtzeit ermöglichen. Ein beliebtes Tool dafür ist die Projektmanagement Software Asana. Auch SeaTable hat sich mit einem sehr klaren Fokus auf Datenschutz, Datensicherheit und Flexibilität in diesem Bereich erfolgreich etabliert. Als Asana Alternative setzt SeaTable vor allem auf Datenschutz und Flexibilität.'
+      text: 'In der modernen, von Daten getriebenen Arbeitswelt sind leistungsstarke und integrierte Tools unverzichtbar. Nur so können Unternehmen Arbeitsabläufe transparent darstellen und kollaboratives Arbeiten in Echtzeit ermöglichen. Ein beliebtes Tool dafür ist die Projektmanagement Software Asana. Auch SeaTable hat sich mit einem sehr klaren Fokus auf Datenschutz, Datensicherheit und Flexibilität in diesem Bereich erfolgreich etabliert. Als Asana Alternative setzt SeaTable vor allem auf Datenschutz und Flexibilität. Einen Vergleich mit weiteren Asana-Alternativen finden Sie in unserer Übersicht [Die 10 besten Asana-Alternativen]({{< relref "posts/beste-asana-alternativen" >}}).'
       items:
         - headline: 'Kollaboratives Arbeiten in Echtzeit'
           text: 'SeaTable ist ein dynamisches Management-Tool. Ihre Teams können Prozesse aufsetzen, Tasks managen und gemeinsam in Echtzeit arbeiten – ohne Verzögerungen oder Datenverlust.'

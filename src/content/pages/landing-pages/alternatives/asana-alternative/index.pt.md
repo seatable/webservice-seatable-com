@@ -78,7 +78,7 @@ sections:
       weight: 3
       title: O valor acrescentado do SeaTable em comparação com a Asana
       subtitle: A alternativa ideal à Asana
-      text: No mundo do trabalho moderno e orientado por dados, são indispensáveis ferramentas poderosas e integradas. Esta é a única forma de as empresas apresentarem fluxos de trabalho de forma transparente e permitirem o trabalho colaborativo em tempo real. Uma ferramenta popular para isso é o software de gestão de projectos Asana. O SeaTable também se estabeleceu com sucesso nesta área, com um foco muito claro na proteção de dados, segurança de dados e flexibilidade. Como alternativa ao Asana, o SeaTable aposta sobretudo na proteção de dados e na flexibilidade.
+      text: 'No mundo do trabalho moderno e orientado por dados, são indispensáveis ferramentas poderosas e integradas. Esta é a única forma de as empresas apresentarem fluxos de trabalho de forma transparente e permitirem o trabalho colaborativo em tempo real. Uma ferramenta popular para isso é o software de gestão de projectos Asana. O SeaTable também se estabeleceu com sucesso nesta área, com um foco muito claro na proteção de dados, segurança de dados e flexibilidade. Como alternativa ao Asana, o SeaTable aposta sobretudo na proteção de dados e na flexibilidade. Encontra uma comparação com outras alternativas ao Asana na nossa visão geral [As 10 melhores alternativas ao Asana]({{< relref "posts/beste-asana-alternativen" >}}).'
       items:
           - headline: 'Trabalho colaborativo em tempo real'
             text: 'O SeaTable é uma ferramenta de gestão dinâmica. As suas equipas podem criar processos, gerir tarefas e trabalhar em conjunto em tempo real - sem atrasos ou perda de dados.'
