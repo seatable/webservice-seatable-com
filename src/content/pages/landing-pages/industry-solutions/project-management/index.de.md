@@ -5,6 +5,7 @@ seo:
     title: 'Projektmanagement Tool mit KI | flexibel & skalierbar'
     description: 'SeaTable – das flexible Projektmanagement-Tool: Projekte als Tabelle, Kanban, Kalender oder Zeitleiste planen, im Team kommentieren, automatisieren. Free bis 25 Nutzer, Hosting in Deutschland.'
 date: '2025-04-03'
+lastmod: '2026-12-04'
 url: '/de/projektmanagement-tools'
 
 sections:
@@ -148,7 +149,7 @@ sections:
         image: /images/landing-page-projectmanagement-05.png
         image_alt: 'SeaTable Projektportfolio Ansicht für mehrere parallele Projekte'
       - headline: Projektmanagement App
-        text: Mit dem No-Code-App-Builder von SeaTable erstellen Sie webbasierte Apps – ganz ohne Programmierkenntnisse. In einer solchen Projektmanagement-App legen Sie fest, welche Seiten und Ansichten es gibt. Mit einem Filter auf den angemeldeten Nutzer sieht jedes Teammitglied oder jeder Kunde nur die eigenen Projekte.
+        text: Mit dem No-Code-App-Builder von SeaTable erstellen Sie webbasierte Apps – ganz ohne Programmierkenntnisse. In einer solchen Projektmanagement-App legen Sie fest, welche Seiten und Ansichten es gibt. Mit einem Filter auf den angemeldeten Nutzer sieht jedes Teammitglied nur die eigenen Projekte. Kunden geben Sie über ein [Kundenportal]({{< relref "pages/landing-pages/use-cases/kundenportal" >}}) Einblick in ihre Projekte.
         image: /images/landing-page-projectmanagement-06.png
         image_alt: 'SeaTable Projektmanagement App als webbasierte Projektplanungsoberfläche'
         # TODO: doppelte Bilder mit (1) entfernen.   
@@ -199,7 +200,7 @@ sections:
           - q: Gibt es Benachrichtigungen und Erinnerungen?
             a: 'Ja. In den Kommentaren zu einer Aufgabe markieren Sie Teammitglieder mit @, und sie werden benachrichtigt. Mit [Benachrichtigungsregeln]({{< relref "help/startseite/benachrichtigungen/benachrichtigungsregel-erstellen" >}}) informiert SeaTable automatisch über neue oder geänderte Einträge und erinnert, wenn eine Deadline naht. Über einen Filter auf den aktuellen Nutzer sieht jedes Teammitglied seine eigenen Aufgaben.'
           - q: Kann ich meinen Projektplan an Externe freigeben?
-            a: 'Ja. Für reinen Lesezugriff teilen Sie eine Ansicht per externem Link – dafür braucht niemand ein Konto. Sollen Kunden oder Partner nur ihre eigenen Projekte sehen oder Daten bearbeiten, laden Sie sie in eine App ein: Mit einem voreingestellten Filter auf den angemeldeten Nutzer sieht jeder nur die ihm zugeordneten Einträge. Dafür brauchen die Externen ein SeaTable-Konto.'
+            a: 'Ja. Für reinen Lesezugriff teilen Sie eine Ansicht per externem Link – dafür braucht niemand ein Konto. Sollen Kunden oder Partner nur ihre eigenen Projekte sehen oder Daten bearbeiten, laden Sie sie in eine eigene App ein, deren Seiten auf ihre Projekte gefiltert sind; den Filter können sie nicht ändern. Dafür legen die Externen ein kostenloses SeaTable-Konto an, das nicht als Nutzer Ihres Teams zählt. Wie das geht, zeigt unsere Seite zum [Kundenportal]({{< relref "pages/landing-pages/use-cases/kundenportal" >}}).'
           - q: Welches Abo brauche ich für ein effizientes Projektmanagement?
             a: 'Das hängt von Ihren Anforderungen ab. Das kostenlose Free-Abo enthält für bis zu 25 Nutzer alle Ansichten, Kommentare, Benachrichtigungen, den App-Builder und 100 Automationen je Monat und Nutzer. Mit dem Plus-Abo kommen private Ansichten, die Freigabe von Ansichten, Berechtigungen für Tabellen, Ansichten und Spalten, gesperrte Zeilen und mehr Automationen hinzu. Das Enterprise-Abo bietet zusätzlich Seitenberechtigungen in Apps, den Big-Data-Speicher und noch höhere Limits. Details finden Sie auf der [Preisseite]({{< relref "pages/prices" >}}).'
           - q: Wie kann ich meine Daten zu SeaTable migrieren?

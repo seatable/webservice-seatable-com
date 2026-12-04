@@ -5,6 +5,7 @@ seo:
     title: 'Project management tool flexible & scalable | SeaTable'
     description: 'SeaTable – the flexible project management tool: plan projects as a table, Kanban board, calendar or timeline, comment as a team, automate. Free for up to 25 users, hosted in Germany (EU).'
 date: '2025-04-03'
+lastmod: '2026-12-04'
 url: '/projectmanagement-tools'
 aliases:
     - '/en/projektmanagement-tools/'
@@ -151,7 +152,7 @@ sections:
         image: /images/landing-page-projectmanagement-05.png
         image_alt: 'SeaTable project portfolio view for multiple parallel projects'
       - headline: Project management app
-        text: With SeaTable's no-code app builder, you can create web-based apps without any programming knowledge. In such a project management app, you decide which pages and views exist. With a filter on the logged-in user, every team member or client only sees their own projects.
+        text: With SeaTable's no-code app builder, you can create web-based apps without any programming knowledge. In such a project management app, you decide which pages and views exist. With a filter on the logged-in user, every team member only sees their own projects. You give clients insight into their projects via a [client portal]({{< relref "pages/landing-pages/use-cases/kundenportal" >}}).
         image: /images/landing-page-projectmanagement-06.png
         image_alt: 'SeaTable project management app as a web-based project planning interface'
         # TODO: doppelte Bilder mit (1) entfernen.   
@@ -202,7 +203,7 @@ sections:
           - q: Are there notifications and reminders?
             a: 'Yes. In the comments on a task, you mention team members with @, and they are notified. With [notification rules]({{< relref "help/startseite/benachrichtigungen/benachrichtigungsregel-erstellen" >}}), SeaTable automatically informs you about new or changed records and sends a reminder when a deadline is approaching. With a filter on the current user, every team member sees their own tasks.'
           - q: Can I share my project plan with external parties?
-            a: 'Yes. For read-only access, share a view via an external link – nobody needs an account for that. If clients or partners should only see their own projects or edit data, invite them to an app: with a preset filter on the logged-in user, everyone only sees the records assigned to them. For this, external users need a SeaTable account.'
+            a: 'Yes. For read-only access, share a view via an external link – nobody needs an account for that. If clients or partners should only see their own projects or edit data, invite them to their own app whose pages are filtered to their projects; they can''t change the filter. For this, external users create a free SeaTable account that doesn''t count as a user of your team. Our [client portal]({{< relref "pages/landing-pages/use-cases/kundenportal" >}}) page shows how it works.'
           - q: Which subscription do I need for efficient project management?
             a: 'That depends on your requirements. The Free plan includes all views, comments, notifications, the app builder, and 100 automations per month and user for up to 25 users. The Plus plan adds private views, sharing of views, permissions for tables, views, and columns, locked rows, and more automations. The Enterprise plan also offers page permissions in apps, big data storage, and even higher limits. You can find details on the [pricing page]({{< relref "pages/prices" >}}).'
           - q: How can I migrate my data to SeaTable?

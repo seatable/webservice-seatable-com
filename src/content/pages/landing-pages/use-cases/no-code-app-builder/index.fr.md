@@ -5,7 +5,7 @@ seo:
     title: 'No-Code App Builder avec sa propre base de données | SeaTable'
     description: 'Des applications internes sans développeurs : vos tables deviennent une application avec formulaires, rôles et vues, dans laquelle chaque personne ne voit que ses propres entrées. Base de données et application en un, hébergement en Allemagne ou auto-hébergé.'
 date: '2026-11-27'
-lastmod: '2026-11-27'
+lastmod: '2026-12-04'
 url: '/fr/createur-app-no-code'
 
 sections:
@@ -35,7 +35,7 @@ sections:
         text: 'Tableau, Formulaire, Galerie, Calendrier, Kanban, Chronologie, Requête, Enregistrement unique et Tableau de bord : vous choisissez un type de page, le reliez à une table et obtenez en quelques minutes une page qui travaille avec vos données.'
       - icon: people-group
         headline: 'Rôles et droits'
-        text: 'Vous créez des rôles, invitez des personnes et définissez pour chaque page qui peut voir, ajouter, modifier ou supprimer. Un filtre prédéfini sur l''utilisateur actuel garantit que chaque personne ne voit que ses propres entrées.'
+        text: 'Vous créez des rôles, invitez des personnes et, à partir de l''offre Enterprise, définissez pour chaque page qui peut voir, ajouter, modifier ou supprimer. Un filtre prédéfini sur l''utilisateur actuel garantit que chaque membre de l''équipe ne voit que ses propres entrées ; vos clients reçoivent leur propre application filtrée, par exemple sous forme de [portail client]({{< relref "pages/landing-pages/use-cases/kundenportal" >}}).'
       - icon: globe
         headline: 'Aussi pour les personnes externes'
         text: 'Les applications peuvent être partagées publiquement ou via un lien d''invitation protégé par mot de passe. Pour utiliser une application publique, aucun compte SeaTable n''est nécessaire – par exemple pour la clientèle, les partenaires ou les personnes candidates.'

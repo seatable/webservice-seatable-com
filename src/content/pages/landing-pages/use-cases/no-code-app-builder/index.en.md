@@ -5,7 +5,7 @@ seo:
     title: 'No-Code App Builder with its own database | SeaTable'
     description: 'Internal apps without developers: turn tables into an app with forms, roles and views where everyone sees only their own entries. Database and app in one, hosted in Germany or self-hosted.'
 date: '2026-11-27'
-lastmod: '2026-11-27'
+lastmod: '2026-12-04'
 url: '/no-code-app-builder'
 
 sections:
@@ -35,7 +35,7 @@ sections:
         text: 'Table, form, gallery, calendar, Kanban, timeline, query, single record and dashboard: you choose a page type, connect it to a table and, within minutes, have a page that works with your data.'
       - icon: people-group
         headline: 'Roles and permissions'
-        text: 'You create roles, invite people and control for each page who can view, add, edit or delete. A preset filter on the current user ensures that each person sees only their own entries.'
+        text: 'You create roles, invite people and, from the Enterprise plan, control for each page who can view, add, edit or delete. A preset filter on the current user ensures that each team member sees only their own entries; clients get their own filtered app, for example as a [client portal]({{< relref "pages/landing-pages/use-cases/kundenportal" >}}).'
       - icon: globe
         headline: 'For external users, too'
         text: 'Apps can be shared publicly or via an invitation link with a password. Anyone who uses a public app doesn''t need a SeaTable account – customers, partners or applicants, for example.'
