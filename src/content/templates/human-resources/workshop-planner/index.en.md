@@ -80,7 +80,7 @@ sections:
       - text: '**Grows with you:** Add columns for budget, room, catering, or number of participants as your training program grows.'
       - text: '**Connected to HR:** Combine the template with the [employee directory]({{< relref "templates/human-resources/employee-directory" >}}) and the [onboarding plan]({{< relref "templates/human-resources/employee-onboarding" >}}), for example for mandatory trainings for new employees.'
       image_position: [left]
-      image: '/images/template_page_workshop_planer_01.jpg'
+      image: '/images/template_page_workshop_planer_01.png'
       image_alt: '"Workshops" table with dates grouped by month, coach, duration, qualifications, venue, and participants'
 
     - name: "content-25"
@@ -90,19 +90,19 @@ sections:
       items:
       - headline: 'Registration via web form'
         text: 'Employees register via the "Workshop registration" form and enter their name, department, email, manager, and cost center. The registration lands in the "Participants" table and is directly linked to the selected workshop. This way, you immediately see in the "Workshops" table who is taking part.'
-        image: '/images/template_page_workshop_planer_02.jpg'
+        image: '/images/template_page_workshop_planer_02.png'
         image_alt: '"Workshop registration" web form with name, department, email, manager, cost center, and workshop'
       - headline: 'Coaches with profiles'
         text: 'In the "Coaches" table, you record internal and external coaches with photo, contact details, qualification, and areas of focus. Linked columns show which workshops a coach leads and which feedback has been received. With the Page Design plugin, you turn this into a profile that you save as a PDF or share with participants.'
-        image: '/images/template_page_workshop_planer_03.jpg'
+        image: '/images/template_page_workshop_planer_03.png'
         image_alt: 'Coach profile with photo, areas of focus, and contact details, created with the Page Design plugin'
       - headline: 'Feedback on workshop and coach'
         text: 'After the workshop, participants fill out a feedback form. The "Feedback" table contains separate star ratings and free texts for the workshop and for the coach. In the status bar, you display the average and see which formats are well received.'
-        image: '/images/template_page_workshop_planer_04.jpg'
+        image: '/images/template_page_workshop_planer_04.png'
         image_alt: '"Feedback" table with star ratings and comments on workshop and coach'
       - headline: 'Participation certificates via plugin'
         text: 'With the Page Design plugin, you create a certificate once. SeaTable automatically inserts the name, department, and workshop of each participant, and you save the certificate as a PDF. This gives employees proof of participation, and HR sees in the base who has acquired which qualification.'
-        image: '/images/template_page_workshop_planer_05.jpg'
+        image: '/images/template_page_workshop_planer_05.png'
         image_alt: 'Participation certificate with name, workshop, and acquired skills in the Page Design plugin'
 
     - name: "content-6"
@@ -114,7 +114,7 @@ sections:
       subtitle:
       items:
       - text: 'With the Calendar plugin, everyone involved sees the training dates in a monthly, weekly, or daily view, color-coded by subject area. With the built-in App Builder, you can turn this into a custom training app if needed: a calendar and the registration form for all employees, a participant list for the coaches, and the feedback evaluation for HR.'
-      image: '/images/template_page_workshop_planer_06.jpg'
+      image: '/images/template_page_workshop_planer_06.png'
       image_alt: 'Calendar plugin with the workshop dates of one month'
 
     - name: "banner-3"

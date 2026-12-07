@@ -85,7 +85,7 @@ sections:
       - text: '**Escalável:** Comece com poucas vagas em aberto e amplie o modelo, se necessário, com mais posições, localizações ou etapas de seleção.'
       - text: '**Ligado ao onboarding:** Após a aceitação, transfira a pessoa para o [plano de integração]({{< relref "templates/human-resources/employee-onboarding" >}}) e para o [diretório de funcionários]({{< relref "templates/human-resources/employee-directory" >}}).'
       image_position: [left]
-      image: '/images/Landing-Page_HR_Bewerbermanagement.png'
+      image: '/images/template_page_hr_recruiting_01.png'
       image_alt: 'Quadro Kanban «Job pipeline» do modelo de recrutamento de RH com candidaturas por fase de entrevista'
 
     - name: "content-25"
@@ -95,19 +95,19 @@ sections:
       items:
       - headline: 'Candidaturas em aberto por fase'
         text: 'Na tabela «Applicants», cada candidatura ocupa uma linha própria – com fotografia, anexos, a vaga e a data de candidatura. Cada candidatura começa com o estado «Applied», seguindo-se duas fases de entrevista e uma fase de avaliação. Atribua a cada candidatura uma pessoa responsável; a vista «Open Applicants» agrupa todas as candidaturas em curso por fase. Reúna as informações para a equipa em comentários ou na coluna «Tasks».'
-        image: '/images/1 bewerbermanagement-zentrale-datenbank.jpg'
+        image: '/images/template_page_hr_recruiting_02.png'
         image_alt: 'Vista «Open Applicants» com candidaturas por fase, avaliação, fotografia e anexos'
       - headline: 'Job pipeline: candidaturas no Kanban'
         text: 'No Kanban «Job pipeline», cada fase é uma coluna. Uma pessoa responsável da equipa de recrutamento avança os cartões assim que uma entrevista tenha sido realizada ou uma decisão tenha sido tomada. As estrelas no cartão mostram a avaliação atual.'
-        image: '/images/Landing-Page-HR_Template_Recruiting.png'
+        image: '/images/template_page_hr_recruiting_03.png'
         image_alt: 'Kanban com colunas para candidaturas recebidas, primeira e segunda entrevista'
       - headline: 'Os melhores talentos por vaga'
         text: 'A vista «Best talents» agrupa as candidaturas por vaga e avaliação. Assim, compara para cada posição as candidaturas mais fortes e vê, ao mesmo tempo, a fase, as tarefas e as datas das entrevistas.'
-        image: '/images/bewerbermanagement-talenmanagement.jpg'
+        image: '/images/template_page_hr_recruiting_04.png'
         image_alt: 'Vista «Best talents» com candidaturas agrupadas por vaga e avaliação por estrelas'
       - headline: 'Planear e documentar entrevistas'
         text: 'Na tabela «Interviews», documente todas as entrevistas. Após cada entrevista, atribua uma avaliação, para identificar rapidamente as candidaturas mais adequadas. Na Universal App, os departamentos especializados veem as próximas datas e registam as suas notas diretamente. Para as próprias entrevistas, utilize também o modelo [Entrevistas de emprego](https://cloud.seatable.io/copy-template/?template_link_token=66531bee1fad490b940d); mais abaixo, pode experimentar ambos os modelos.'
-        image: '/images/landing-page-bewerbermanagement-1.png'
+        image: '/images/template_page_hr_recruiting_05.png'
         image_alt: 'Kanban das candidaturas e calendário com entrevistas agendadas'
 
     - name: "content-29"
@@ -137,7 +137,7 @@ sections:
       subtitle:
       items:
       - text: 'O modelo já inclui uma Universal App, na qual os colaboradores veem as próximas entrevistas e registam as suas notas. Com o App Builder integrado, pode transformá-la na sua própria aplicação de recrutamento: um formulário para candidaturas, um Kanban para a equipa de recrutamento, um calendário de entrevistas para os departamentos especializados e uma visão geral das vagas em aberto. Cada função vê apenas as páginas de que necessita – assim, os RH e os departamentos especializados trabalham num processo comum, sem abrir a base inteira.'
-      image: '/images/landing-page-bewerbermanagement-1.png'
+      image: '/images/template_page_hr-recruiting_06.png'
       image_alt: 'Aplicação de recrutamento com Kanban das candidaturas e calendário de entrevistas'
 
     - name: "banner-3"
