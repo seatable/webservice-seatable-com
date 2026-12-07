@@ -5,7 +5,7 @@ seo:
     title: 'Excel Alternative for Teams: a Database with a Spreadsheet Interface | SeaTable'
     description: 'Outgrown Excel? SeaTable is a database that feels like a spreadsheet: linked tables instead of VLOOKUP, real-time collaboration, permissions, hosting in Germany or on your own server.'
 date: '2025-03-30'
-lastmod: '2026-10-14'
+lastmod: '2026-12-07'
 sitemap:
     priority: 0.9
 url: '/excel-alternative'
@@ -204,6 +204,8 @@ sections:
             a: 'Not within the base, where permissions apply to tables, views and columns. That is what apps are for: with the app builder, you create an interface with preset filters that app users cannot change, and share only this app.'
           - q: 'Can SeaTable analyse my data with AI?'
             a: 'Yes, in two ways. In the AI chat, you ask questions about an entire table in plain language, for example about distributions or deadlines. AI automations process each record individually: they summarise, categorise or, with a custom prompt, comment on the key figures of a record. You create charts and pivot tables yourself in the statistics module.'
+          - q: 'We want to move away from Microsoft 365. What should our team use instead of shared Excel lists?'
+            a: 'That depends on what your Excel files do. For calculation models and classic spreadsheets, a spreadsheet application such as LibreOffice Calc, OnlyOffice or Collabora Online is enough; the latter two can also be self-hosted together with Nextcloud. If your files are really shared lists – customers, projects, equipment, deadlines, often in Microsoft Lists as well – a database like SeaTable is the better fit: you import the Excel file, everyone works on it at the same time, and forms, reminders and automations are built in. SeaTable Cloud runs in data centres in Frankfurt and Munich, operated by SeaTable GmbH, based in Mainz, Germany; alternatively, you run SeaTable on your own servers. SeaTable does not replace email, documents or chat – you will still need separate tools for those.'
           - q: 'Is SeaTable GDPR compliant?'
             a: 'Data in SeaTable Cloud is processed exclusively in data centres in Germany, continuously monitored and backed up regularly. If you prefer to keep your data in-house, you run SeaTable Server yourself. Details can be found in the privacy policy.'
           - q: 'What Excel alternatives are there besides SeaTable?'
