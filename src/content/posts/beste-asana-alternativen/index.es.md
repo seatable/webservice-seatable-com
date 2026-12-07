@@ -4,7 +4,7 @@ description: '¿Qué alternativa a Asana se adapta a su equipo? Comparamos Click
 date: 2026-12-04
 lastmod: '2026-12-04'
 url: '/es/mejores-alternativas-asana'
-color: '#b8bbde'
+color: '#f4b7a4'
 categories:
     - 'best-practice'
 tags:

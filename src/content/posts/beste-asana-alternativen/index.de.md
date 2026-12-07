@@ -4,7 +4,7 @@ description: 'Welche Asana-Alternative passt zu Ihrem Team? Wir vergleichen Clic
 date: 2026-12-04
 lastmod: '2026-12-04'
 url: '/de/beste-asana-alternativen'
-color: '#b8bbde'
+color: '#f4b7a4'
 categories:
     - 'best-practice'
 tags:
