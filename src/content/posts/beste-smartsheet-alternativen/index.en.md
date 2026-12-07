@@ -4,7 +4,7 @@ description: 'Which Smartsheet alternative suits your team? We compare Airtable,
 date: 2026-12-07
 lastmod: '2026-12-07'
 url: '/best-smartsheet-alternatives'
-color: '#a8dcc8'
+color: '#a1b9c1'
 categories:
     - 'best-practice'
 tags:

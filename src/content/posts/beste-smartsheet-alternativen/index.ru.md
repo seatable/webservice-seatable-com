@@ -4,7 +4,7 @@ description: 'Какая альтернатива Smartsheet подойдёт В
 date: 2026-12-07
 lastmod: '2026-12-07'
 url: '/ru/luchshie-alternativy-smartsheet'
-color: '#a8dcc8'
+color: '#a1b9c1'
 categories:
     - 'best-practice'
 tags:
