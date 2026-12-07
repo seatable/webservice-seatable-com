@@ -4,7 +4,7 @@ description: 'Какая альтернатива Asana подойдёт Ваш�
 date: 2026-12-04
 lastmod: '2026-12-04'
 url: '/ru/luchshie-alternativy-asana'
-color: '#b8bbde'
+color: '#f4b7a4'
 categories:
     - 'best-practice'
 tags:

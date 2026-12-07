@@ -4,7 +4,7 @@ description: 'Quelle alternative à Asana convient à votre équipe ? Nous compa
 date: 2026-12-04
 lastmod: '2026-12-04'
 url: '/fr/meilleures-alternatives-asana'
-color: '#b8bbde'
+color: '#f4b7a4'
 categories:
     - 'best-practice'
 tags:

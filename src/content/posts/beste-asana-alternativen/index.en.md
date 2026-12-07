@@ -4,7 +4,7 @@ description: 'Which Asana alternative suits your team? We compare ClickUp, monda
 date: 2026-12-04
 lastmod: '2026-12-04'
 url: '/best-asana-alternatives'
-color: '#b8bbde'
+color: '#f4b7a4'
 categories:
     - 'best-practice'
 tags:
