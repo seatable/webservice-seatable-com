@@ -139,6 +139,8 @@ Smartsheet sieht aus wie eine Tabellenkalkulation und arbeitet wie ein Projektma
 
 **Preis:** Pro ab 9 $ pro Nutzer und Monat bei jährlicher Abrechnung (12 $ monatlich), für 1 bis 10 Nutzer; Business ab 19 $
 
+Wer von Smartsheet selbst wechseln möchte, findet Optionen in unseren [Smartsheet-Alternativen]({{< relref "posts/beste-smartsheet-alternativen" >}}).
+
 ## Einfach und übersichtlich
 
 ### 7. Trello – einfache Kanban-Boards
