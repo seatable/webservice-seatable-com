@@ -139,6 +139,8 @@ Smartsheet looks like a spreadsheet and works like a project management tool: Ga
 
 **Price:** Pro from $9 per user per month billed annually ($12 monthly), for 1 to 10 users; Business from $19
 
+If you want to switch away from Smartsheet itself, see our [Smartsheet alternatives]({{< relref "posts/beste-smartsheet-alternativen" >}}).
+
 ## Simple and clear
 
 ### 7. Trello – simple Kanban boards

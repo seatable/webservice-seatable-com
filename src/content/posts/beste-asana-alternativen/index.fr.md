@@ -139,6 +139,8 @@ Smartsheet ressemble à un tableur et fonctionne comme un outil de gestion de pr
 
 **Prix :** Pro à partir de 9 $ par utilisateur et par mois en facturation annuelle (12 $ en mensuel), pour 1 à 10 utilisateurs ; Business à partir de 19 $
 
+Si vous souhaitez quitter Smartsheet, vous trouverez des options dans nos [alternatives à Smartsheet]({{< relref "posts/beste-smartsheet-alternativen" >}}).
+
 ## Simple et clair
 
 ### 7. Trello – tableaux Kanban simples

@@ -300,7 +300,7 @@ In vielen Listen mit Airtable-Alternativen tauchen weitere Werkzeuge auf. Wir ha
 
 - **Teable:** eine junge Open-Source-Alternative (AGPL-3.0) auf Basis von PostgreSQL. Interessant für technische Teams, aber noch nicht so ausgereift wie die Werkzeuge in unserem Vergleich. Wir beobachten die Entwicklung.
 - **Coda:** verbindet Dokumente mit Tabellen und Bausteinen für kleine Anwendungen. Ähnlich wie Notion eher ein Dokumentenwerkzeug als eine Datenbank.
-- **ClickUp, monday.com, Asana und Smartsheet:** Werkzeuge für Projekt- und Aufgabenmanagement. Sie eignen sich, wenn Sie Airtable vor allem für Projekte genutzt haben, aber nicht als allgemeine Datenbank.
+- **ClickUp, monday.com, Asana und Smartsheet:** Werkzeuge für Projekt- und Aufgabenmanagement. Sie eignen sich, wenn Sie Airtable vor allem für Projekte genutzt haben, aber nicht als allgemeine Datenbank. Einen Vergleich aus Sicht von Smartsheet-Nutzern finden Sie in unseren [Smartsheet-Alternativen]({{< relref "posts/beste-smartsheet-alternativen" >}}).
 - **Zoho Creator:** eine Low-Code-Plattform für eigene Geschäftsanwendungen. Mächtig, aber deutlich näher an der Softwareentwicklung als Airtable.
 - **Microsoft Excel:** keine Datenbank, sondern eine Tabellenkalkulation. Den Unterschied erklären wir in den FAQ.
 
