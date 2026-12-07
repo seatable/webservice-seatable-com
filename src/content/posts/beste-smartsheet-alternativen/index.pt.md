@@ -4,7 +4,7 @@ description: 'Que alternativa ao Smartsheet se adequa à sua equipa? Comparamos 
 date: 2026-12-07
 lastmod: '2026-12-07'
 url: '/pt/melhores-alternativas-smartsheet'
-color: '#a8dcc8'
+color: '#a1b9c1'
 categories:
     - 'best-practice'
 tags:
