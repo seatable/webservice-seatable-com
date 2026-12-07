@@ -82,7 +82,7 @@ sections:
       - text: '**Crece con usted:** Añada columnas para presupuesto, sala, catering o número de participantes cuando crezca su oferta de formación.'
       - text: '**Conectado con RR. HH.:** Combine la plantilla con el [directorio de empleados]({{< relref "templates/human-resources/employee-directory" >}}) y el [plan de incorporación]({{< relref "templates/human-resources/employee-onboarding" >}}), por ejemplo para las formaciones obligatorias de las nuevas incorporaciones.'
       image_position: [left]
-      image: '/images/template_page_workshop_planer_01.jpg'
+      image: '/images/template_page_workshop_planer_01.png'
       image_alt: 'Tabla «Workshops» con fechas agrupadas por mes, coach, duración, cualificaciones, lugar y participantes'
 
     - name: "content-25"
@@ -92,19 +92,19 @@ sections:
       items:
       - headline: 'Inscripción por formulario web'
         text: 'El personal se inscribe mediante el formulario «Workshop registration» e introduce nombre, departamento, correo electrónico, superior y centro de coste. La inscripción llega a la tabla «Participants» y queda vinculada directamente con el taller elegido. Así ve al instante en la tabla «Workshops» quién participa.'
-        image: '/images/template_page_workshop_planer_02.jpg'
+        image: '/images/template_page_workshop_planer_02.png'
         image_alt: 'Formulario web «Workshop registration» con nombre, departamento, correo electrónico, superior, centro de coste y taller'
       - headline: 'Coaches con ficha de perfil'
         text: 'En la tabla «Coaches» registra a coaches internos y externos con foto, datos de contacto, cualificación y especialidades. Las columnas vinculadas muestran qué talleres imparte cada coach y qué feedback se ha recibido. Con el plugin de diseño de páginas crea a partir de ello una ficha de perfil que puede guardar en PDF o entregar a las personas participantes.'
-        image: '/images/template_page_workshop_planer_03.jpg'
+        image: '/images/template_page_workshop_planer_03.png'
         image_alt: 'Ficha de perfil de un coach con foto, especialidades y datos de contacto, creada con el plugin de diseño de páginas'
       - headline: 'Feedback sobre taller y coach'
         text: 'Después del taller, las personas participantes rellenan un formulario de feedback. En la tabla «Feedback» figuran valoraciones con estrellas y textos libres por separado para el taller y para el coach. En la barra de estado puede mostrar la media y ver qué formatos tienen buena acogida.'
-        image: '/images/template_page_workshop_planer_04.jpg'
+        image: '/images/template_page_workshop_planer_04.png'
         image_alt: 'Tabla «Feedback» con valoraciones con estrellas y comentarios sobre el taller y el coach'
       - headline: 'Certificados de participación con plugin'
         text: 'Con el plugin de diseño de páginas crea un certificado una sola vez. SeaTable inserta automáticamente el nombre, el departamento y el taller de cada participante, y usted guarda el certificado en PDF. Así el personal dispone de un justificante, y RR. HH. ve en la base quién ha adquirido cada cualificación.'
-        image: '/images/template_page_workshop_planer_05.jpg'
+        image: '/images/template_page_workshop_planer_05.png'
         image_alt: 'Certificado de participación con nombre, taller y conocimientos adquiridos en el plugin de diseño de páginas'
 
     - name: "content-6"
@@ -116,7 +116,7 @@ sections:
       subtitle:
       items:
       - text: 'Con el plugin de calendario, todas las personas implicadas ven las fechas de formación en vista mensual, semanal o diaria, con colores por área temática. Con el App Builder integrado puede convertirlo, si lo necesita, en una app de formación propia: un calendario y el formulario de inscripción para todo el personal, una lista de participantes para los coaches y la evaluación del feedback para RR. HH.'
-      image: '/images/template_page_workshop_planer_06.jpg'
+      image: '/images/template_page_workshop_planer_06.png'
       image_alt: 'Plugin de calendario con las fechas de los talleres de un mes'
 
     - name: "banner-3"

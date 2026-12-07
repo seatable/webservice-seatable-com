@@ -82,7 +82,7 @@ sections:
       - text: '**Escalável:** Acrescente colunas para orçamento, sala, catering ou número de participantes à medida que a sua oferta de formação cresce.'
       - text: '**Ligado aos RH:** Combine o modelo com o [Diretório de funcionários]({{< relref "templates/human-resources/employee-directory" >}}) e o [plano de integração]({{< relref "templates/human-resources/employee-onboarding" >}}), por exemplo para formações obrigatórias de novos colaboradores.'
       image_position: [left]
-      image: '/images/template_page_workshop_planer_01.jpg'
+      image: '/images/template_page_workshop_planer_01.png'
       image_alt: 'Tabela «Workshops» com datas agrupadas por mês, coach, duração, qualificações, local e participantes'
 
     - name: "content-25"
@@ -92,19 +92,19 @@ sections:
       items:
       - headline: 'Inscrição por formulário web'
         text: 'Os colaboradores inscrevem-se através do formulário «Workshop registration» e indicam nome, departamento, e-mail, superior e centro de custo. A inscrição fica na tabela «Participants» e é ligada diretamente ao workshop escolhido. Assim, vê de imediato na tabela «Workshops» quem participa.'
-        image: '/images/template_page_workshop_planer_02.jpg'
+        image: '/images/template_page_workshop_planer_02.png'
         image_alt: 'Formulário web «Workshop registration» com nome, departamento, e-mail, superior, centro de custo e workshop'
       - headline: 'Coaches com ficha de apresentação'
         text: 'Na tabela «Coaches», regista coaches internos e externos com foto, contactos, qualificação e áreas de especialização. Colunas ligadas mostram que workshops cada coach dá e que feedback foi recebido. Com o plugin de design de páginas, cria a partir daí uma ficha de apresentação, que pode guardar em PDF ou partilhar com os participantes.'
-        image: '/images/template_page_workshop_planer_03.jpg'
+        image: '/images/template_page_workshop_planer_03.png'
         image_alt: 'Ficha de apresentação de um coach com foto, áreas de especialização e contactos, criada com o plugin de design de páginas'
       - headline: 'Feedback sobre workshop e coach'
         text: 'Após o workshop, os participantes preenchem um formulário de feedback. Na tabela «Feedback» constam avaliações com estrelas e textos livres separados para o workshop e para o coach. Na barra de estado, vê a média e identifica que formatos são bem recebidos.'
-        image: '/images/template_page_workshop_planer_04.jpg'
+        image: '/images/template_page_workshop_planer_04.png'
         image_alt: 'Tabela «Feedback» com avaliações com estrelas e comentários sobre o workshop e o coach'
       - headline: 'Certificados de participação por plugin'
         text: 'Com o plugin de design de páginas, cria um certificado uma única vez. O SeaTable insere automaticamente o nome, o departamento e o workshop de cada participante, e guarda o certificado em PDF. Assim, os colaboradores têm um comprovativo e os RH veem na base quem adquiriu cada qualificação.'
-        image: '/images/template_page_workshop_planer_05.jpg'
+        image: '/images/template_page_workshop_planer_05.png'
         image_alt: 'Certificado de participação com nome, workshop e conhecimentos adquiridos no plugin de design de páginas'
 
     - name: "content-6"
@@ -116,7 +116,7 @@ sections:
       subtitle:
       items:
       - text: 'Com o plugin de calendário, todos os envolvidos veem as datas das formações em vista mensal, semanal ou diária, com cores por área temática. Com o App Builder integrado, pode criar a partir daí, se necessário, uma aplicação de formação própria: um calendário e o formulário de inscrição para todos os colaboradores, uma lista de participantes para os coaches e a avaliação do feedback para os RH.'
-      image: '/images/template_page_workshop_planer_06.jpg'
+      image: '/images/template_page_workshop_planer_06.png'
       image_alt: 'Plugin de calendário com as datas dos workshops de um mês'
 
     - name: "banner-3"

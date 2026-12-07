@@ -82,7 +82,7 @@ sections:
       - text: '**Évolutif :** ajoutez des colonnes pour le budget, la salle, la restauration ou le nombre de participants à mesure que votre offre de formation s''étoffe.'
       - text: '**Relié aux RH :** combinez le modèle avec le [Répertoire des employés]({{< relref "templates/human-resources/employee-directory" >}}) et le [plan d''intégration]({{< relref "templates/human-resources/employee-onboarding" >}}), par exemple pour les formations obligatoires des nouvelles recrues.'
       image_position: [left]
-      image: '/images/template_page_workshop_planer_01.jpg'
+      image: '/images/template_page_workshop_planer_01.png'
       image_alt: 'Table « Workshops » avec les dates regroupées par mois, coach, durée, qualifications, lieu et participants'
 
     - name: "content-25"
@@ -92,19 +92,19 @@ sections:
       items:
       - headline: 'Inscription par formulaire web'
         text: 'Le personnel s''inscrit via le formulaire « Workshop registration » en indiquant nom, département, e-mail, supérieur et centre de coûts. L''inscription arrive dans la table « Participants » et est directement liée à l''atelier choisi. Vous voyez ainsi aussitôt dans la table « Workshops » qui participe.'
-        image: '/images/template_page_workshop_planer_02.jpg'
+        image: '/images/template_page_workshop_planer_02.png'
         image_alt: 'Formulaire web « Workshop registration » avec nom, département, e-mail, supérieur, centre de coûts et atelier'
       - headline: 'Coachs avec fiche de présentation'
         text: 'Dans la table « Coaches », vous enregistrez coachs internes et externes avec photo, coordonnées, qualification et domaines de spécialité. Des colonnes liées montrent quels ateliers anime un coach et quel feedback a été reçu. Avec le plugin de conception de pages, vous en tirez une fiche de présentation que vous enregistrez en PDF ou transmettez aux participants.'
-        image: '/images/template_page_workshop_planer_03.jpg'
+        image: '/images/template_page_workshop_planer_03.png'
         image_alt: 'Fiche de présentation d''un coach avec photo, domaines de spécialité et coordonnées, créée avec le plugin de conception de pages'
       - headline: 'Feedback sur l''atelier et le coach'
         text: 'Après l''atelier, les participants remplissent un formulaire de feedback. La table « Feedback » contient des évaluations par étoiles et des textes libres distincts pour l''atelier et pour le coach. Dans la barre d''état, vous affichez la moyenne et repérez les formats qui plaisent.'
-        image: '/images/template_page_workshop_planer_04.jpg'
+        image: '/images/template_page_workshop_planer_04.png'
         image_alt: 'Table « Feedback » avec évaluations par étoiles et commentaires sur l''atelier et le coach'
       - headline: 'Certificats de participation par plugin'
         text: 'Avec le plugin de conception de pages, vous créez une seule fois un certificat. SeaTable insère automatiquement le nom, le département et l''atelier de chaque participant, et vous enregistrez le certificat en PDF. Le personnel dispose ainsi d''un justificatif, et les RH voient dans la base qui a acquis quelle qualification.'
-        image: '/images/template_page_workshop_planer_05.jpg'
+        image: '/images/template_page_workshop_planer_05.png'
         image_alt: 'Certificat de participation avec nom, atelier et connaissances acquises dans le plugin de conception de pages'
 
     - name: "content-6"
@@ -116,7 +116,7 @@ sections:
       subtitle:
       items:
       - text: 'Avec le plugin Calendrier, toutes les personnes concernées voient les dates de formation par mois, semaine ou jour, en couleur selon le thème. Grâce à l''App Builder intégré, vous en faites au besoin votre propre application de formation : un calendrier et le formulaire d''inscription pour tout le personnel, une liste des participants pour les coachs et l''analyse du feedback pour les RH.'
-      image: '/images/template_page_workshop_planer_06.jpg'
+      image: '/images/template_page_workshop_planer_06.png'
       image_alt: 'Plugin Calendrier avec les dates des ateliers d''un mois'
 
     - name: "banner-3"

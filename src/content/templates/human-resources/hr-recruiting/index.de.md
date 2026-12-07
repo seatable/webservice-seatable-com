@@ -84,7 +84,7 @@ sections:
       - text: '**Mitwachsend:** Sie starten mit wenigen offenen Stellen und erweitern die Vorlage bei Bedarf um weitere Positionen, Standorte oder Auswahlschritte.'
       - text: '**Verbunden mit Onboarding:** Nach der Zusage übernehmen Sie die Person in den [Einarbeitungsplan]({{< relref "templates/human-resources/employee-onboarding" >}}) und das [Mitarbeiterverzeichnis]({{< relref "templates/human-resources/employee-directory" >}}).'
       image_position: [left]
-      image: '/images/Landing-Page_HR_Bewerbermanagement.png'
+      image: '/images/template_page_hr_recruiting_01.png'
       image_alt: 'Kanban-Board „Job pipeline“ der HR Recruiting Vorlage mit Bewerbungen nach Interviewphase'
 
     - name: "content-25"
@@ -94,19 +94,19 @@ sections:
       items:
       - headline: 'Offene Bewerbungen nach Phase'
         text: 'In der Tabelle „Applicants“ steht jede Bewerbung in einer eigenen Zeile – mit Foto, Anhängen, der Stelle und dem Bewerbungsdatum. Jede Bewerbung startet mit dem Status „Applied“, danach folgen zwei Interviewphasen und eine Bewertungsphase. Sie weisen jeder Bewerbung eine verantwortliche Person zu; die Ansicht „Open Applicants“ gruppiert alle laufenden Bewerbungen nach Phase. Informationen für das Team sammeln Sie in Kommentaren oder in der Spalte „Tasks“.'
-        image: '/images/1 bewerbermanagement-zentrale-datenbank.jpg'
+        image: '/images/template_page_hr_recruiting_02.png'
         image_alt: 'Ansicht „Open Applicants“ mit Bewerbungen nach Phase, Bewertung, Foto und Anhängen'
       - headline: 'Job pipeline: Bewerbungen im Kanban'
         text: 'Im Kanban „Job pipeline“ ist jede Phase eine Spalte. Eine verantwortliche Person aus dem Recruiting-Team schiebt die Karten weiter, sobald ein Gespräch geführt oder eine Entscheidung gefallen ist. Die Sterne auf der Karte zeigen die bisherige Bewertung.'
-        image: '/images/Landing-Page-HR_Template_Recruiting.png'
+        image: '/images/template_page_hr_recruiting_03.png'
         image_alt: 'Kanban mit Spalten für Bewerbungseingang, erstes und zweites Interview'
       - headline: 'Die besten Talente pro Stelle'
         text: 'Die Ansicht „Best talents“ gruppiert die Bewerbungen nach Stelle und Bewertung. So vergleichen Sie für jede Position die stärksten Bewerbenden und sehen gleichzeitig Phase, Aufgaben und Interviewtermine.'
-        image: '/images/bewerbermanagement-talenmanagement.jpg'
+        image: '/images/template_page_hr_recruiting_04.png'
         image_alt: 'Ansicht „Best talents“ mit Bewerbungen gruppiert nach Stelle und Sterne-Bewertung'
       - headline: 'Interviews planen und dokumentieren'
         text: 'In der Tabelle „Interviews“ dokumentieren Sie alle Gespräche. Nach jedem Interview vergeben Sie eine Bewertung, damit Sie die passendsten Bewerbenden schnell erkennen. In der Universellen App sehen die Fachabteilungen die anstehenden Termine und tragen ihre Notizen direkt ein. Für die Gespräche selbst nutzen Sie zusätzlich die Vorlage [Einstellungsgespräche](https://cloud.seatable.io/copy-template/?template_link_token=66531bee1fad490b940d); weiter unten können Sie beide Vorlagen ausprobieren.'
-        image: '/images/landing-page-bewerbermanagement-1.png'
+        image: '/images/template_page_hr_recruiting_05.png'
         image_alt: 'Kanban der Bewerbungen und Kalender mit geplanten Interviews'
 
     - name: "content-29"
@@ -136,7 +136,7 @@ sections:
       subtitle:
       items:
       - text: 'Die Vorlage enthält bereits eine Universelle App, in der Mitarbeitende die anstehenden Interviews sehen und ihre Notizen eintragen. Mit dem integrierten App Builder bauen Sie sie zu Ihrer eigenen Recruiting-App aus: ein Formular für Bewerbungen, ein Kanban für das Recruiting-Team, ein Interviewkalender für die Fachabteilungen und eine Übersicht der offenen Stellen. Jede Rolle sieht nur die Seiten, die sie braucht – so arbeiten HR und Fachabteilungen in einem gemeinsamen Ablauf, ohne die ganze Base zu öffnen.'
-      image: '/images/landing-page-bewerbermanagement-1.png'
+      image: '/images/template_page_hr-recruiting_06.png'
       image_alt: 'Recruiting-App mit Kanban der Bewerbungen und Interviewkalender'
 
     - name: "banner-3"

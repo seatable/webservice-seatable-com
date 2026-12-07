@@ -82,7 +82,7 @@ sections:
       - text: '**Mitwachsend:** Ergänzen Sie Spalten für Budget, Raum, Catering oder Teilnehmerzahl, wenn Ihr Schulungsangebot wächst.'
       - text: '**Verbunden mit HR:** Kombinieren Sie die Vorlage mit dem [Mitarbeiterverzeichnis]({{< relref "templates/human-resources/employee-directory" >}}) und dem [Einarbeitungsplan]({{< relref "templates/human-resources/employee-onboarding" >}}), etwa für Pflichtschulungen neuer Mitarbeitender.'
       image_position: [left]
-      image: '/images/template_page_workshop_planer_01.jpg'
+      image: '/images/template_page_workshop_planer_01.png'
       image_alt: 'Tabelle „Workshops“ mit Terminen gruppiert nach Monat, Coach, Dauer, Qualifikationen, Ort und Teilnehmenden'
 
     - name: "content-25"
@@ -92,19 +92,19 @@ sections:
       items:
       - headline: 'Anmeldung per Webformular'
         text: 'Mitarbeitende melden sich über das Formular „Workshop registration“ an und tragen Name, Abteilung, E-Mail, Vorgesetzte und Kostenstelle ein. Die Anmeldung landet in der Tabelle „Participants“ und ist direkt mit dem gewählten Workshop verknüpft. So sehen Sie in der Tabelle „Workshops“ sofort, wer teilnimmt.'
-        image: '/images/template_page_workshop_planer_02.jpg'
+        image: '/images/template_page_workshop_planer_02.png'
         image_alt: 'Webformular „Workshop registration“ mit Name, Abteilung, E-Mail, Vorgesetzten, Kostenstelle und Workshop'
       - headline: 'Coaches mit Steckbrief'
         text: 'In der Tabelle „Coaches“ halten Sie interne und externe Coaches mit Foto, Kontaktdaten, Qualifikation und Schwerpunkten fest. Verknüpfte Spalten zeigen, welche Workshops ein Coach hält und welches Feedback dazu eingegangen ist. Mit dem Seitendesign-Plugin erstellen Sie daraus einen Steckbrief, den Sie als PDF speichern oder an die Teilnehmenden weitergeben.'
-        image: '/images/template_page_workshop_planer_03.jpg'
+        image: '/images/template_page_workshop_planer_03.png'
         image_alt: 'Coach-Steckbrief mit Foto, Schwerpunkten und Kontaktdaten, erstellt mit dem Seitendesign-Plugin'
       - headline: 'Feedback zu Workshop und Coach'
         text: 'Nach dem Workshop füllen die Teilnehmenden ein Feedback-Formular aus. In der Tabelle „Feedback“ stehen getrennte Sterne-Bewertungen und Freitexte für den Workshop und für den Coach. In der Statuszeile lassen Sie sich den Durchschnitt anzeigen und erkennen, welche Formate gut ankommen.'
-        image: '/images/template_page_workshop_planer_04.jpg'
+        image: '/images/template_page_workshop_planer_04.png'
         image_alt: 'Tabelle „Feedback“ mit Sterne-Bewertungen und Kommentaren zu Workshop und Coach'
       - headline: 'Teilnahmezertifikate per Plugin'
         text: 'Mit dem Seitendesign-Plugin legen Sie ein Zertifikat einmal an. SeaTable setzt Name, Abteilung und Workshop jeder teilnehmenden Person automatisch ein, und Sie speichern das Zertifikat als PDF. So haben Mitarbeitende einen Nachweis, und HR sieht in der Base, wer welche Qualifikation erworben hat.'
-        image: '/images/template_page_workshop_planer_05.jpg'
+        image: '/images/template_page_workshop_planer_05.png'
         image_alt: 'Teilnahmezertifikat mit Name, Workshop und erworbenen Kenntnissen im Seitendesign-Plugin'
 
     - name: "content-6"
@@ -116,7 +116,7 @@ sections:
       subtitle:
       items:
       - text: 'Mit dem Kalender-Plugin sehen alle Beteiligten die Schulungstermine in Monats-, Wochen- oder Tagesansicht, farbig nach Themenbereich. Mit dem integrierten App Builder machen Sie daraus bei Bedarf eine eigene Schulungs-App: ein Kalender und das Anmeldeformular für alle Mitarbeitenden, eine Teilnehmerliste für die Coaches und die Auswertung des Feedbacks für HR.'
-      image: '/images/template_page_workshop_planer_06.jpg'
+      image: '/images/template_page_workshop_planer_06.png'
       image_alt: 'Kalender-Plugin mit den Workshop-Terminen eines Monats'
 
     - name: "banner-3"
