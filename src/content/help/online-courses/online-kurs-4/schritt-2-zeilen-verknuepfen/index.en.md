@@ -1,7 +1,7 @@
 ---
 title: 'Step 2: Link the lines automatically'
 date: 2026-07-02
-lastmod: '2026-08-27'
+lastmod: '2026-12-08'
 categories:
     - 'online-kurs-4'
 author: 'bha'
@@ -32,7 +32,7 @@ You build it in your base, with the online courses plugin as your companion. [Ac
 
 It starts by asking whether you would like a hand. Go it alone and it sends you straight to a check of your finished automation, matched against the summary above. Choose the guided path and it walks you through the stages below, one page at a time, confirming each before you move to the next — the very stages laid out here, so you can follow along on the course as well.
 
-1. **Create the automation.** Open the `Automations editor` and add a new one. Name it and leave it there for a moment: the plugin confirms that a fresh automation now exists and remembers it for the checks that follow.
+1. **Create the automation.** Open the `Automations editor` and add a new rule — [Creating an automation]({{< relref "help/base-editor/automationen/anlegen-einer-automation/" >}}) shows where to find it. Name it and leave it there for a moment: the plugin confirms that a fresh automation now exists and remembers it for the checks that follow.
 
 2. **Set the trigger — and guard it.** Choose `When a row is added`, so every line appearing in `Line items` sets the automation off. Then add two conditions, so it only runs on lines it can actually link: `Product reference` is not empty and `Document reference` is not empty. A line missing one of them would send the next actions searching for nothing; the conditions keep that from happening. The plugin checks the trigger and both conditions.
 
