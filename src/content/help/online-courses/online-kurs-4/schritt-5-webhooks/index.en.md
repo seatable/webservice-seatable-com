@@ -1,7 +1,7 @@
 ---
 title: 'Step 5: Notify the outside world'
 date: 2026-07-02
-lastmod: '2026-08-27'
+lastmod: '2026-12-08'
 categories:
     - 'online-kurs-4'
 author: 'bha'
@@ -26,7 +26,14 @@ You are standing in SeaTable, so outbound here means SeaTable calling the outsid
 
 SeaTable can trigger an outbound webhook without any code: you give it a URL, and on every event, it sends a message there. But a message to where? To observe it, the simplest way is to send it first to a test endpoint.
 
-Open [webhooks.cc/go](https://webhooks.cc/go): the service assigns you a unique URL and displays, live, everything it receives. Copy the provided endpoint, and set up a native webhook — from the three-dots menu of your base on the Homepage — pointing to that URL. Then put that page and your base side by side — a split view, or two windows on one screen — with your base open on the `Step 5a - Webhook` view of `Products`, because that is where the change is about to happen. That view exists to keep it in sight: the catalog runs to hundreds of products, and in the ordinary view the plugin's row would land somewhere below the fold — taking everything that happens to it next with it. Now let the plugin give the webhook something to say: open the online courses plugin, select **Step 5a** and click `Make a change`, and it will add a row there, edit it a few seconds later, then delete it again. The row arrives colored, so it is hard to miss. Three ordinary changes, spaced so you can watch each one leave the base and land at the other end. And if nothing appears there, try moving the two pages into the same browser window before suspecting your webhook: the free Guest endpoint belongs to the browser that opened it, and it does not always follow to a second window.
+1. Open [webhooks.cc](https://webhooks.cc): it creates a temporary endpoint for you, with no sign-up, and displays, live, everything it receives. Copy its URL, which looks like `https://go.webhooks.cc/w/…` — the button next to it copies it in one click.
+2. [Create a webhook]({{< relref "help/integrationen/webhooks/anlegen-eines-webhooks/" >}}) for this base using the URL you just copied.
+3. Put the webhooks.cc page and your base side by side — a split view, or two windows on one screen — with your base open on the `Step 5a - Webhook` view of `Products`.
+4. Open the online courses plugin, select **Step 5a** and click `Make a change`.
+
+![The webhooks.cc page with a temporary endpoint ready, its URL next to a copy button, waiting for the first request](images/lvl4-webhooks-cc-endpoint.png)
+
+The view is there because that is where the change is about to happen, and it keeps it in sight: the catalog runs to hundreds of products, and in the ordinary view the plugin's row would land somewhere below the fold — taking everything that happens to it next with it. The plugin adds a row there, edits it a few seconds later, then deletes it again. The row arrives colored, so it is hard to miss. Three ordinary changes, spaced so you can watch each one leave the base and land at the other end.
 
 What arrives is the **payload**: the packet of data SeaTable sends to describe what has just happened. Here is the first of the three:
 
@@ -88,9 +95,11 @@ Three requests for one small errand, each about as talkative as the one above �
 
 So the round trip is yours to make and nothing is checked in the plugin this time — that is the lesson. But keep that catch in mind, because the rest of this step answers it.
 
-{{< warning headline="A webhook address is not a secret" text="Anything that knows the address can post to it, and whatever it points at can read what your base sends — which is fine for a throwaway endpoint catching three test changes, and not fine for a warehouse. In production, set a secret key on the webhook: SeaTable then signs every request with it and adds an X-SeaTable-Signature header. The receiving service recomputes that signature and drops anything that does not match, so a stranger who has guessed your URL cannot make your systems act on an event that never happened. The sender can prove where a message came from; only the receiver can refuse the ones that cannot." />}}
+{{< warning headline="A webhook address is not a secret" text="Anything that knows the address can post to it, and whatever it points at can read what your base sends — which is fine for a throwaway endpoint catching three test changes, and not fine for a warehouse. In production, set a secret key on the webhook: SeaTable then signs every request with it and adds an x-seatable-signature header. The receiving service recomputes that signature and drops anything that does not match, so a stranger who has guessed your URL cannot make your systems act on an event that never happened. The sender can prove where a message came from; only the receiver can refuse the ones that cannot." />}}
 
-If you would rather see it than take our word for it: set a secret key on your webhook, let the plugin stage one more change, and look at the headers of the request that arrives. Change the key and do it again — same payload, different signature.
+If you would rather see it than take our word for it: set a secret key on your webhook, let the plugin stage one more change, and look at the headers of the request that arrives — `x-seatable-signature` is the last one. Change the key and do it again — same payload, different signature.
+
+![A request received on webhooks.cc, Headers tab open, with the x-seatable-signature header highlighted at the bottom of the list](images/lvl4-webhooks-cc-signature.png)
 
 ## A real notification: ntfy
 

@@ -1,7 +1,7 @@
 ---
 title: 'Step 3: Receive the delivery'
 date: 2026-07-02
-lastmod: '2026-08-27'
+lastmod: '2026-12-08'
 categories:
     - 'online-kurs-4'
 author: 'bha'
@@ -89,7 +89,7 @@ There is no searching to do here: the `{{< seatable-icon icon="dtable-icon-link-
 
 {{< warning headline="Keep your credentials out of the code" text="In a SeaTable script, never hard-code a token. Going through context.api_token and context.server_url means the secret never exists in the file itself, so it cannot escape through an export, a screenshot or a snippet you paste somewhere. That is not the same as hiding it from whoever opens the script — anyone allowed to run it could print the token. Where the secret lives, and who may run the code, are two separate questions, and the second one is answered by access rights, not by the code." />}}
 
-Those three pieces are one script. Here it is whole, which is what goes into the editor:
+Those three pieces are one script. Here it is whole. In your base, create a new Python script, name it `Validate line`, and paste this code into it ([Creating a script]({{< relref "help/skripte/allgemein/anlegen-und-loeschen-eines-skriptes/" >}})):
 
 ```python
 from seatable_api import Base, context
@@ -123,7 +123,7 @@ else:
 
 ## Run it at the right moment
 
-A script can be started in several ways; here you tie it to a button. `Line items` already carries one, `{{< seatable-icon icon="dtable-icon-button" >}} Validate` — the receiving page of your app shows it, so it had to be there from the start, and a button cannot exist without an action. The one it arrived with does nothing but open a web page. Open the column's settings, delete that placeholder, and add a `Run Python script` action in its place, pointing at the script you have just written. The operator checks a line, clicks `Validate`, and the stock follows.
+A script can be started in several ways; here you tie it to a button. `Line items` already carries one, `{{< seatable-icon icon="dtable-icon-button" >}} Validate` — the receiving page of your app shows it, so it had to be there from the start, and a button cannot exist without an action. The one it arrived with does nothing but open a web page. Open the column's settings, delete that placeholder, and add a `Run Python script` action in its place, pointing at `Validate line`. The operator checks a line, clicks `Validate`, and the stock follows.
 
 Before you press it, open `Products` and note the `Stock` of the product your line refers to: you will want to know where you started from. Back in `Line items`, click `Validate` on that line, then follow its `{{< seatable-icon icon="dtable-icon-link-other-record" >}} Product` link through to the product. The stock has risen by exactly what you counted.
 
@@ -141,21 +141,21 @@ Now, the thing worth learning here. You cannot start an automation from that col
 
 So you do not react. You **sweep**: a scheduled automation that passes over your documents, keeps the ones matching a condition, and acts on those.
 
-> Trigger: At a given time, for the records that match a condition
+> Trigger: At scheduled time for records that match condition(s)
 >
 > Execution frequency: Every day, at whichever hour suits you
 >
 > Condition: `Lines to review` is greater than 0
 >
-> Action: Assign a `Reviewer`
+> Action: Modify record — set `Reviewer` to yourself
+
+On your own base you are alone, so you assign the delivery to yourself. In a real team — as you saw in [Online Course 3 – Collaboration]({{< relref "help/online-courses/online-kurs-3/level-drei-einfuehrung/" >}}) — this would be the buyer who placed the order, the one person who calls the supplier once and settles every line of that delivery in a single conversation. SeaTable tells that person because the `Reviewer` column of your base is set to notify collaborators when they are added — an option in the column's settings ([Notification of the collaborator when adding]({{< relref "help/base-editor/spaltentypen/die-mitarbeiter-spalte/#notification-of-the-collaborator-when-adding" >}})). Without it, the reviewer would be set and nobody told.
 
 Build it exactly like that, then use `Run now` in the automation editor rather than waiting for the night: the delivery you flagged earlier gets its reviewer.
 
 Now press `Run now` again. You are notified a second time, for a dispute that is already assigned — and it would happen again every single night. Nothing in your rule says the document has been dealt with. Add a second condition, `Reviewer` is empty, and run it once more: silence. The document has left the set.
 
 {{< warning headline="A scheduled rule needs a way out" text="An event-driven rule runs once, when something happens. A scheduled rule goes over your records again and again, so it has to know what takes a record out of the set — otherwise it keeps acting on work that is already done. For every scheduled automation you write, ask the question the other way round: what makes a record stop matching?" />}}
-
-On your own base you are alone, so you assign the delivery to yourself. In a real team — as you saw in [Online Course 3 – Collaboration]({{< relref "help/online-courses/online-kurs-3/level-drei-einfuehrung/" >}}) — this would be the buyer who placed the order, the one person who calls the supplier once and settles every line of that delivery in a single conversation.
 
 Now open the online courses plugin in your base, select **Step 3** and click `Prepare the delivery`. It starts by giving your rule something to find: it puts a discrepancy on another line, then asks you for a `Run now`. What it verifies afterwards is not only that a reviewer is there, but that an automation, and not you, is the one that put it there — which you would otherwise have to go and dig out of the row's history.
 

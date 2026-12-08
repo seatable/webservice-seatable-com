@@ -1,7 +1,7 @@
 ---
 title: 'Step 4: Let AI read the delivery note'
 date: 2026-07-02
-lastmod: '2026-08-28'
+lastmod: '2026-12-08'
 categories:
     - 'online-kurs-4'
 author: 'bha'
@@ -18,7 +18,7 @@ In step 2, the delivery lines simply appeared, already typed up, as if the suppl
 
 Now you are going to let SeaTable do that work for you: read the photo and pull out the line items, all on its own. What is worth noticing is not so much what the AI does — a long enough Python script and some image analysis could get there too — but what the difficult half costs you here: a few sentences of plain language. Turning its answer into line items still takes a script, and this one we hand you; but reading a photographed slip of paper and making sense of it, you simply ask for. How little that asking costs is also what makes it tempting to lean on, which is why this is the step to stay clear-eyed about what AI can, and cannot, do.
 
-It all happens in an automation triggered when a new document arrives, in three steps: **read**, **extract**, **create**. Your base does not ship with it either — build it on `Documents`, the way you built your first one in step 2:
+It all happens in an automation triggered when a new document arrives, in three steps: **read**, **extract**, **create**. Your base does not ship with this automation: open the `Automations editor` and create a new rule on the `Documents` table, as you did in step 2:
 
 > Trigger: New row in the `Documents` table
 >
@@ -119,7 +119,7 @@ One line of plain text, double quotes, quantities as numbers: exactly what the i
 
 ## Create the line items
 
-You already know, from step 3, what a script can do. This one reads the JSON produced by the AI and creates one line per product in `Line items`. It is provided to you, and it comes first: the action you are about to add asks which script to run, so the script has to exist before you can point at it.
+You already know, from step 3, what a script can do. This one reads the JSON produced by the AI and creates one line per product in `Line items`. It is provided to you, and it comes first: the action you are about to add asks which script to run, so the script has to exist before you can point at it. Create a new Python script named `Create line items` and paste this code into it:
 
 ```python
 from seatable_api import Base, context
@@ -146,7 +146,7 @@ Now your rule can be finished. Add its third and last action:
 
 > Action: Run Python script
 >
-> Script: the one you have just created
+> Script: `Create line items`
 
 And here is the elegance of the whole thing: each line created sets off the automation you built in step 2. The new lines attach themselves to their product and their document, without you touching that rule again. From a photo to linked line items, with not one manual entry.
 
