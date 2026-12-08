@@ -5,6 +5,7 @@ seo:
     title: "Airtable c'est quoi | Airtable Pricing | Airtable RGPD"
     description: "Airtable, c'est quoi ? Cet article examine l'utilisation d'Airtable, l'Airtable Pricing et la conformité d'Airtable au RGPD."
 date: 2025-08-21
+lastmod: '2026-12-08'
 categories:
     - 'best-practice'
 tags:
@@ -92,13 +93,13 @@ Airtable, comme la plupart des fournisseurs de cloud, utilise un modèle de **pa
 | ------------------------------ | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- |
 | **Prix par utilisateur/mois** | – | 24 USD | 54 USD | individuel |
 | **Nombre maximum d'utilisateurs** | 5 | illimité | illimité | illimité |
-| **Enregistrements par base** | 1.000 | 50.000 | 125.000 | 500.000 |
-| **Espace de stockage par base** | 1 Go | 20 Go | 100 Go | 1.000 Go |
-| **Exécutions d'automation par mois** | 100 | 25.000 | 100.000 | 500.000 |
+| **Enregistrements par base** | 1.000 | 50.000 | 125.000 | non publié |
+| **Espace de stockage par base** | 1 Go | 20 Go | 100 Go | non publié |
+| **Exécutions d'automation par mois** | 100 | 25.000 | 100.000 | non publié |
 | **Historique des changements** | 2 semaines | 1 an | 2 ans | 3 ans |
 | **Crédit IA** | 500 | 15.000 | 20.000 | 25.000 |
 
-Ce tableau présente les principales limites qui pourraient vous inciter à effectuer une mise à niveau. Si vous souhaitez savoir plus précisément quelles fonctionnalités Airtable sont incluses dans quel abonnement, vous pouvez consulter la tarification Airtable en détail sur le site web de l'entreprise.
+Ce tableau présente les principales limites qui pourraient vous inciter à effectuer une mise à niveau. Si vous souhaitez savoir plus précisément quelles fonctionnalités Airtable sont incluses dans quel abonnement, vous pouvez consulter la tarification Airtable en détail sur le site web de l'entreprise. Que faire quand une base est pleine et quelles alternatives acceptent plus d’enregistrements : [limites d’enregistrements d’Airtable]({{< relref "posts/airtable-record-limits" >}}).
 
 ### Comment utiliser Airtable gratuitement
 

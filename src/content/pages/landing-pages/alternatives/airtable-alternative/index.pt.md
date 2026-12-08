@@ -432,7 +432,7 @@ sections:
             a: 'Sim. Entre em contacto connosco e teremos todo o prazer em dar-lhe mais informações sobre os nossos descontos.'
 
           - q: 'Em que medida os preços do SeaTable diferem dos preços do Airtable?'
-            a: 'O plano pago de nível básico SeaTable Plus custa 7 € por utilizador e mês, o SeaTable Enterprise 14 € (ambos com faturação anual). O Airtable Team custa 20 dólares americanos e o Airtable Business 45 dólares americanos por utilizador e mês (em outubro de 2026). Os planos gratuitos também diferem: o SeaTable Free permite até 10.000 linhas e 25 utilizadores, o Airtable Free 1.000 registos por base e, no máximo, 5 editores.'
+            a: 'O plano pago de nível básico SeaTable Plus custa 7 € por utilizador e mês, o SeaTable Enterprise 14 € (ambos com faturação anual). O Airtable Team custa 20 dólares americanos e o Airtable Business 45 dólares americanos por utilizador e mês (em outubro de 2026). Os planos gratuitos também diferem: o SeaTable Free permite até 10.000 linhas e 25 utilizadores, o Airtable Free 1.000 registos por base e, no máximo, 5 editores. O que fazer quando uma base está cheia: [Limites de registos do Airtable]({{< relref "posts/airtable-record-limits" >}}).'
 
           - q: 'O SeaTable oferece assistência técnica?'
             a: 'Sim, a nossa equipa de apoio está disponível para todas as questões sobre o SeaTable, e o nosso fórum da comunidade oferece muitas respostas e tutoriais.'
