@@ -5,6 +5,7 @@ seo:
     title: 'Administración digital para organismos y municipios'
     description: 'Administración eficiente gracias a la IA y al «no-code»: SeaTable ofrece a las autoridades soluciones flexibles y conformes con el RGPD en la nube o en las instalaciones.'
 date: '2025-04-03'
+lastmod: '2026-12-08'
 url: '/es/gobierno-digital'
 aliases:
     - '/es/digitale-verwaltung/'
@@ -19,7 +20,7 @@ sections:
       text: Las soluciones para la administración digital suelen fracasar debido a integraciones técnicas, obstáculos legales y estructuras complejas. SeaTable combina estructuras flexibles no-code con una potente IA **para digitalizar y automatizar los procesos administrativos de conformidad con el RGPD**, ya sea **en la nube o en su propio servidor**.
       classes:
           - bg-orange-100
-      template: 1acd19d97c8f4ed3ad38
+      template: b119bb39340842419781
       buttons:
           - label: Empiecen ahora mismo
             link: 'pages/registration'
@@ -75,21 +76,21 @@ sections:
       subtitle: Plantillas para su administración digital
       description: 'Ya sea para la gestión de solicitudes, archivos electrónicos, planificación presupuestaria o colaboración entre autoridades: SeaTable hace que la **digitalización en el sector público sea sencilla y legalmente segura**. Importe plantillas prefabricadas a su cuenta de SeaTable con un solo clic. Utilice la lógica integrada y las [funciones de IA]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) para empezar de inmediato.'
       items:
-          - headline: 'Cartera de proyectos'
-            text: proyectos
-            image: /images/Landing-Page-Public-Services_Projektportfolio.png
-            image_alt: 'Plantilla de cartera de proyectos SeaTable para proyectos en el sector público'
-          - headline: Gestión inmobiliaria
-            text: Bienes inmuebles
-            image: /images/Landing-Page-Public-Sector_Property-Management_Template.png
-            image_alt: 'Plantilla SeaTable para la gestión municipal de inmuebles y propiedades inmobiliarias'
-          - headline: Registro de horas trabajadas
-            text: Recursos humanos
-            image: /images/Landing-Page-Public-Sector_Time-Tracker.png
-            image_alt: 'Plantilla SeaTable para el registro del tiempo de trabajo en el sector público'
+          - headline: 'Navegador de guarderías'
+            text: 'Gestión de guarderías'
+            image: /images/Landing-Page-Public-Sector_Kita-Navigator.png
+            image_alt: 'Plantilla de SeaTable Navegador de guarderías para la gestión municipal de guarderías'
+          - headline: 'Tarjeta de residente'
+            text: 'Atención ciudadana'
+            image: /images/Landing-Page-Public-Sector_Bewohnerparkausweis.png
+            image_alt: 'Plantilla de SeaTable para gestionar tarjetas de aparcamiento de residentes'
+          - headline: 'Gestión de smart cities'
+            text: 'Smart city'
+            image: /images/Landing-Page-Public-Sector_Innenstadt-Management.png
+            image_alt: 'Plantilla de SeaTable para un sistema digital de gestión del centro urbano'
       buttons:
-          - label: 'Más plantillas'
-            link: 'templates'
+          - label: 'Plantillas para el sector público'
+            link: 'templates/public-sector'
             style: secondary
 
     - name: content-25
@@ -99,14 +100,14 @@ sections:
       text: SeaTable permite la digitalización en organismos públicos y municipios con una plataforma no-code fácil de usar. Sin necesidad de conocimientos de programación, se pueden **representar fácilmente procesos administrativos complejos**. Con la interfaz de arrastrar y soltar, puede digitalizar procesos administrativos de forma rápida y sencilla.
       items:
           - headline: 'Flujos de trabajo de IA personalizados'
-            text: Cree flujos de trabajo que no solo almacenen datos, sino que también los comprendan. Ya sea para la [gestión inmobiliaria]({{< relref "posts/20250318-liegenschaftsverwaltung" >}}), la **planificación presupuestaria** o las consultas ciudadanas, las posibilidades son infinitas. SeaTable se integra a la perfección en las estructuras existentes y simplifica la digitalización sin necesidad de grandes inversiones en TI.
+            text: Cree flujos de trabajo que no solo almacenen datos, sino que también los comprendan. Ya sea para la [gestión inmobiliaria]({{< relref "posts/20250318-liegenschaftsverwaltung" >}}), la [gestión de guarderías]({{< relref "posts/kita-portal-verwaltung" >}}), la [gestión del aparcamiento]({{< relref "posts/parkraumbewirtschaftung" >}}), la [smart city]({{< relref "posts/smart-city" >}}), la **planificación presupuestaria** o las consultas ciudadanas, las posibilidades son infinitas. SeaTable se integra a la perfección en las estructuras existentes y simplifica la digitalización sin necesidad de grandes inversiones en TI.
             image: /images/landing-page-oeffentlicher-dienst-02.png
             image_alt: 'Opciones de SeaTable para la automatización y la inteligencia artificial'
 
           - headline: 'Aplicaciones fáciles de usar'
             text: Con SeaTable [App Builder]({{< relref "pages/landing-pages/use-cases/no-code-app-builder" >}}), puede crear fácilmente aplicaciones fáciles de usar. Los empleados se familiarizan rápidamente con ellas, lo que aumenta su aceptación y hace que la digitalización sea más eficiente. Optimice sus procesos administrativos y **cumpla con los requisitos modernos de la administración digital**.
             image: /images/landing-page-oeffentlicher-dienst-03.png
-            image_alt: 'Aplicación SeaTable Universal para aplicaciones de gestión fáciles de usar'
+            image_alt: 'SeaTable No-Code App Builder para aplicaciones de gestión fáciles de usar'
 
     - name: banner-2
       weight: 6
@@ -165,6 +166,48 @@ sections:
             image: /images/asana-dedicated.jpg
             image_alt: 'Entorno SeaTable Dedicated para procesos financieros y de planificación a nivel empresarial'
 
+    - name: content-4
+      weight: 10
+      title: 'En uso en la administración pública'
+      subtitle: 'SeaTable en organismos públicos y entidades locales'
+      text:
+      items:
+          - icon: building
+            headline: 'Conseil Départemental de la Manche (Francia)'
+            text: 'La dirección de TI del departamento probó SeaTable primero en un entorno de pruebas y después lo implantó en su propio servidor de producción: para el inventario de TI, la gestión de proyectos y los informes, con permisos finamente graduados.'
+            link: posts/20241021-customer-story-fr-la-manche
+          - icon: graduation-cap
+            headline: 'Hcéres (Francia)'
+            text: 'La autoridad independiente para la evaluación de universidades e investigación sustituyó sus hojas de Excel por SeaTable: primero como piloto en un departamento, hoy en varios departamentos de evaluación.'
+            link: posts/20241021-customer-story-hceres
+
+    - name: content-4
+      weight: 10.5
+      title: 'Plantillas para municipios y organismos públicos'
+      subtitle: 'Importar y adaptar al instante'
+      text:
+      items:
+          - icon: people-group
+            headline: 'Navegador de guarderías'
+            text: 'Registrar inscripciones, coordinar plazas libres y conectar a los proveedores.'
+            link: templates/public-sector/childcare-center-management
+          - icon: building
+            headline: 'Inmuebles municipales'
+            text: 'Inmuebles, contratos, pagos y proyectos vinculados en un solo lugar.'
+            link: templates/public-sector/municipal-property-management
+          - icon: signature
+            headline: 'Tarjeta de residente'
+            text: 'Recibir solicitudes en línea, revisarlas y seguir su estado.'
+            link: templates/public-sector/resident-parking-permit
+          - icon: location-dot
+            headline: 'Gestión de smart cities'
+            text: 'Equipamientos urbanos, obras y participación ciudadana en una base de datos.'
+            link: templates/public-sector/smart-city
+          - icon: table
+            headline: 'Sustituir listas de Excel'
+            text: 'Convertir listas compartidas en una base de datos con permisos y formularios.'
+            link: pages/landing-pages/alternatives/excel-alternative
+
     - name: faq
       weight: 12
       title: 'Preguntas frecuentes: administración digital con SeaTable'
@@ -174,6 +217,12 @@ sections:
 
           - q: '¿Qué medidas de seguridad ofrece SeaTable para la digitalización en la administración?'
             a: 'SeaTable ofrece los más altos estándares de seguridad y un entorno conforme al RGPD tanto para soluciones en la nube como locales. Todos los datos se almacenan en centros de datos alemanes certificados de un proveedor suizo y existen amplias posibilidades para la gestión digital de los derechos de acceso y el registro de los accesos a los datos. De este modo, SeaTable permite la digitalización integral de sus procesos administrativos, sin grandes proyectos de TI, sin conocimientos de programación y con un control total sobre sus datos.'
+
+          - q: '¿Podemos sustituir las listas de Excel de nuestro organismo por SeaTable?'
+            a: 'Sí, es el uso más habitual de SeaTable en la administración pública. Los archivos de Excel y CSV existentes se pueden importar y las listas se convierten en tablas vinculadas. Cada persona ve y edita solo lo que le está permitido, y las nuevas entradas llegan mediante formularios en lugar de archivos enviados por correo electrónico. La autoridad francesa [Hcéres]({{< relref "posts/20241021-customer-story-hceres" >}}) siguió este camino. Más información en nuestra página [SeaTable como alternativa a Excel]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}).'
+
+          - q: '¿Podemos utilizar SeaTable en nuestro propio centro de datos?'
+            a: 'Sí. SeaTable Server funciona en su propia infraestructura o en la de su proveedor municipal de TI y es compatible con Active Directory/LDAP, SAML, OAuth, Shibboleth, inicio de sesión único y autenticación de dos factores. Para SeaTable Cloud puede celebrar un contrato de encargo del tratamiento. La seguridad ha sido verificada mediante una [prueba de penetración]({{< relref "posts/20250129-pentest" >}}) externa.'
 
           - q: '¿Qué papel desempeña la IA en la digitalización de los municipios y las autoridades públicas con SeaTable?'
             a: 'SeaTable utiliza la IA para analizar textos, clasificar automáticamente las solicitudes y automatizar las tareas rutinarias. Esto complementa a la perfección las herramientas clásicas no-code para acelerar la digitalización de los procesos administrativos de conformidad con el RGPD.'
