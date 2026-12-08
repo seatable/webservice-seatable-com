@@ -432,7 +432,7 @@ sections:
             a: 'Oui. N''hésitez pas à nous contacter, nous serons ravis de vous en dire plus sur nos réductions.'
 
           - q: En quoi les tarifs de SeaTable diffèrent-ils de ceux d'Airtable ?
-            a: 'L''abonnement payant d''entrée de gamme SeaTable Plus coûte 7 € par utilisateur et par mois, SeaTable Enterprise 14 € (avec facturation annuelle dans les deux cas). Airtable Team coûte 20 dollars américains, Airtable Business 45 dollars américains par utilisateur et par mois (état : octobre 2026). Les formules gratuites diffèrent également : SeaTable Free permet jusqu''à 10 000 lignes et 25 utilisateurs, Airtable Free 1 000 enregistrements par base et 5 éditeurs au maximum.'
+            a: 'L''abonnement payant d''entrée de gamme SeaTable Plus coûte 7 € par utilisateur et par mois, SeaTable Enterprise 14 € (avec facturation annuelle dans les deux cas). Airtable Team coûte 20 dollars américains, Airtable Business 45 dollars américains par utilisateur et par mois (état : octobre 2026). Les formules gratuites diffèrent également : SeaTable Free permet jusqu''à 10 000 lignes et 25 utilisateurs, Airtable Free 1 000 enregistrements par base et 5 éditeurs au maximum. Que faire quand une base est pleine : [limites d’enregistrements d’Airtable]({{< relref "posts/airtable-record-limits" >}}).'
 
           - q: SeaTable propose-t-il un service d'assistance ?
             a: 'Oui, notre équipe d''assistance répond à toutes vos questions sur SeaTable, et notre forum communautaire propose de nombreuses réponses et de nombreux tutoriels.'

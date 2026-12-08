@@ -5,6 +5,7 @@ seo:
     title: 'Airtable Erfahrungen | Airtable Pricing | Airtable kostenlos'
     description: 'Was ist Airtable und wie schneidet Airtable im Test ab? Dieser Artikel betrachtet die Airtable Erfahrungen anderer Nutzer, das Airtable Pricing und ob Airtable die DSGVO erfüllt.'
 date: 2025-08-21
+lastmod: '2026-12-08'
 categories:
     - 'best-practice'
 tags:
@@ -92,13 +93,13 @@ Airtable setzt wie die meisten Cloud-Anbieter auf ein **Pay-as-you-go-Modell**. 
 | ------------------------------ | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- |
 | **Preis pro Nutzer/Monat**     | –                             | 24 USD                        | 54 USD                        | individuell                   |
 | **Maximale Benutzerzahl**      | 5                             | unbegrenzt                    | unbegrenzt                    | unbegrenzt                    |
-| **Datensätze pro Base**        | 1.000                         | 50.000                        | 125.000                       | 500.000                       |
-| **Speicherplatz pro Base**     | 1 GB                          | 20 GB                         | 100 GB                        | 1.000 GB                      |
-| **Automationsläufe pro Monat** | 100                           | 25.000                        | 100.000                       | 500.000                       |
+| **Datensätze pro Base**        | 1.000                         | 50.000                        | 125.000                       | nicht veröffentlicht |
+| **Speicherplatz pro Base**     | 1 GB                          | 20 GB                         | 100 GB                        | nicht veröffentlicht |
+| **Automationsläufe pro Monat** | 100                           | 25.000                        | 100.000                       | nicht veröffentlicht |
 | **Änderungshistorie**          | 2 Wochen                      | 1 Jahr                        | 2 Jahre                       | 3 Jahre                       |
 | **KI-Guthaben**                | 500                           | 15.000                        | 20.000                        | 25.000                        |
 
-In dieser Tabelle sind die wichtigsten Limits aufgeführt, die Sie zu einem Upgrade veranlassen könnten. Wenn Sie sich genauer dafür interessieren, welche Airtable Funktionen in welchem Abonnement enthalten sind, können Sie das Airtable Pricing im Detail auf der Webseite des Unternehmens nachlesen.
+In dieser Tabelle sind die wichtigsten Limits aufgeführt, die Sie zu einem Upgrade veranlassen könnten. Wenn Sie sich genauer dafür interessieren, welche Airtable Funktionen in welchem Abonnement enthalten sind, können Sie das Airtable Pricing im Detail auf der Webseite des Unternehmens nachlesen. Was Sie tun können, wenn eine Base voll ist, und welche Alternativen mehr Zeilen erlauben, lesen Sie in [Airtable-Zeilenlimit]({{< relref "posts/airtable-record-limits" >}}).
 
 ### Wie Sie Airtable kostenlos nutzen können
 

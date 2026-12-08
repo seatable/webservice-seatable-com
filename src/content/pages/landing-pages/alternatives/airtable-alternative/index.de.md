@@ -124,7 +124,7 @@ sections:
     - name: 'price-comparision'
       weight: 8
       title: Was kostet SeaTable im Vergleich zu Airtable?
-      description: 'Hier sehen Sie exemplarisch die Cloud-Versionen von Airtable Team und SeaTable Enterprise im Vergleich (Stand: Oktober 2026). SeaTable Enterprise vergleichen wir mit Airtable Team, weil beide die Tarife sind, die Teams für den produktiven Einsatz wählen. **SeaTable bietet Cloud-Server in Deutschland** und zudem eine selbstgehostete Version, was es zur logischen Airtable Alternative für höhere Sicherheitsanforderungen macht.'
+      description: 'Hier sehen Sie exemplarisch die Cloud-Versionen von Airtable Team und SeaTable Enterprise im Vergleich (Stand: Oktober 2026). SeaTable Enterprise vergleichen wir mit Airtable Team, weil beide die Tarife sind, die Teams für den produktiven Einsatz wählen. **SeaTable bietet Cloud-Server in Deutschland** und zudem eine selbstgehostete Version, was es zur logischen Airtable Alternative für höhere Sicherheitsanforderungen macht. Was Sie tun können, wenn eine Base voll ist: [Airtable-Zeilenlimit]({{< relref "posts/airtable-record-limits" >}}).'
       competitor:
           - logo: /tmp/Airtable2.png
             title: Airtable Team
