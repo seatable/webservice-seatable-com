@@ -1,8 +1,8 @@
 ---
-title: 'The 8 Best Airtable Alternatives in 2026: GDPR, Self-Hosting & No-Code Compared'
-description: 'Since September 2026, Airtable has been owned by Bending Spoons. It is a US provider and cannot be self-hosted. We compare eight Airtable alternatives by price, hosting, GDPR, self-hosting and import from Airtable.'
+title: 'The 8 Best Airtable Alternatives in 2026: Pricing, Limits & Features Compared'
+description: 'Since September 2026, Airtable has been owned by Bending Spoons. It is a US provider and cannot be self-hosted. We compare eight Airtable alternatives by price, limits, features, hosting, self-hosting and import from Airtable.'
 date: 2026-09-30
-lastmod: '2026-10-05'
+lastmod: '2026-12-08'
 author: 'cdb'
 url: '/best-airtable-alternatives'
 color: '#7cc3da'
@@ -13,18 +13,18 @@ tags:
     - 'When Excel is no longer sufficient'
 seo:
     title: 'The 8 Best Airtable Alternatives in 2026 Compared'
-    description: 'Airtable alternatives 2026: SeaTable, Baserow, NocoDB, Grist, SmartSuite, Notion, Microsoft Lists and Google Sheets compared – with pricing, hosting, GDPR and self-hosting.'
+    description: 'Airtable alternatives 2026: SeaTable, Baserow, NocoDB, Grist, SmartSuite, Notion, Microsoft Lists and Google Sheets compared – with pricing, record limits, features, hosting and self-hosting.'
 register:
    show: true
 ---
 
 **As of October 5, 2026.** We last checked all prices and limits on the vendors' official websites on October 5, 2026.
 
-> **About this comparison:** We are the makers of SeaTable and know the market for no-code databases first-hand. Our focus is on teams in Europe: hosting, GDPR, self-hosting and cost. By these criteria, SeaTable comes out on top. Where other tools are better, we say so in every section.
+> **About this comparison:** We are the makers of SeaTable and know the market for no-code databases first-hand. We compare by what matters when you leave Airtable: price and limits, features, switching, hosting and self-hosting. Where other tools are better, we say so in every section.
 
 ## In a nutshell
 
-- **Best Airtable alternative for companies and public authorities with GDPR requirements:** SeaTable. Provider based in Mainz, servers in Germany, can also run on your own servers.
+- **Best overall Airtable alternative:** SeaTable. It works like Airtable, gives you more rows and features for less money, and runs in the cloud or on your own servers. Also the strongest choice if your data has to stay in the EU.
 - **Best open-source alternative for self-hosting:** Baserow (MIT license) or Grist (Apache 2.0).
 - **Best interface for an existing SQL database:** NocoDB.
 - **If documents are at the center:** Notion.
@@ -44,7 +44,7 @@ register:
 
 | Tool | Best for | Free in the cloud | Price from (per user/month, annual) | Provider and hosting | Self-hosting | Import from Airtable |
 |---|---|---|---|---|---|---|
-| **SeaTable** | Companies and public authorities with GDPR requirements | yes, 10,000 rows, 25 users | €7 | Germany, servers in Frankfurt and Munich | yes, Enterprise free for up to 3 users | yes |
+| **SeaTable** | Teams replacing Airtable that want more for less | yes, 10,000 rows, 25 users | €7 | Germany, servers in Frankfurt and Munich | yes, Enterprise free for up to 3 users | yes |
 | **Baserow** | Open source for self-hosting | yes, 3,000 rows | $10 | Netherlands, servers in Germany | yes, no row limit, core under MIT license | yes |
 | **NocoDB** | Interface on top of existing SQL databases | yes, 1,000 records | $12 | USA, cloud on AWS | yes, no row limit, Sustainable Use License | yes |
 | **Grist** | Tables with Python formulas | yes, 5,000 records per document | $8 | USA, cloud on AWS in the US | yes, no license limits, Apache 2.0 | yes |
@@ -64,23 +64,24 @@ We compared all eight tools based on the vendors' official pricing pages, docume
 5. **Switching:** import from Airtable, what is transferred and what is not
 6. **Automations, scripts and AI**
 
-## 1. SeaTable – the Airtable alternative with servers in Germany
+## 1. SeaTable – the closest Airtable alternative, with more for less
 
 ![SeaTable as an Airtable alternative: SeaTable and Airtable compared](seatable-vs-airtable.jpg)
 
 SeaTable is a no-code database from SeaTable GmbH, based in Mainz, Germany. Bases, tables, views and column types work just like in Airtable, so Airtable users find their way around immediately. The cloud runs in data centers in Germany, and if you want, you can run SeaTable on your own servers. Its users include the German Armed Forces (Bundeswehr), Humboldt University of Berlin, the Max Planck Society and the French evaluation agency Hcéres.
 
-**Best for:** companies, universities and public authorities looking for a database like Airtable that need to keep their data in Germany or on their own servers.
+**Best for:** teams that want to keep Airtable's way of working while getting more rows, Python and lower prices, in the cloud or on their own servers.
 
 **Where SeaTable beats Airtable:**
-- Provider based in Germany. SeaTable Cloud runs at Exoscale in Frankfurt am Main and Munich (ISO 27001). A [data processing agreement]({{< relref "pages/legal/avv" >}}) is available for all customers.
-- Three deployment options: SeaTable Cloud, a [dedicated system]({{< relref "pages/product/seatable-dedicated" >}}) or [SeaTable Server]({{< relref "pages/product/seatable-server" >}}) on your own infrastructure. Self-hosted, the Enterprise Edition is free for up to 3 users.
-- Cheaper: SeaTable Enterprise costs €14 per user per month, Airtable Team 20 US dollars. A base holds 100,000 rows in SeaTable Enterprise, 50,000 in Airtable Team.
+- Cheaper: SeaTable Enterprise costs €14 per user per month, Airtable Team 20 US dollars. Plus costs €7.
+- More rows: A base holds 100,000 rows in SeaTable Enterprise, 50,000 in Airtable Team, with no row limit per team. A big data backend handles millions of rows.
 - Python and JavaScript directly in the base, without add-ons. Airtable only supports JavaScript.
-- A big data backend for large data volumes and a dedicated AI server in Germany for AI automations.
+- A larger free plan: 10,000 rows and 25 users, compared to 1,000 records per base in Airtable Free.
+- Three deployment options: SeaTable Cloud, a [dedicated system]({{< relref "pages/product/seatable-dedicated" >}}) or [SeaTable Server]({{< relref "pages/product/seatable-server" >}}) on your own infrastructure. Self-hosted, the Enterprise Edition is free for up to 3 users.
+- Provider based in Germany. SeaTable Cloud runs at Exoscale in Frankfurt am Main and Munich (ISO 27001), with a dedicated AI server for AI automations. A [data processing agreement]({{< relref "pages/legal/avv" >}}) is available for all customers.
 
 **Where Airtable is better:**
-- **AI:** Airtable offers much more AI support. With Omni, you can create apps and agents from a description, and Field Agents fill in fields automatically. So far, SeaTable mainly uses AI in automations and scripts. With the upcoming version 7.0, the AI will also be able to create tables and fields.
+- **AI:** Airtable offers much more AI support. With Omni, you can create apps and agents from a description, and Field Agents fill in fields automatically. In SeaTable, the AI chat edits and analyzes records in existing bases (cloud and dedicated), and the App Builder creates pages from a description. Creating tables and fields with AI is not possible yet.
 - **Column types:** Airtable has 28, SeaTable 26.
 - **Support:** Airtable offers optional corporate support with SLAs, SeaTable does not.
 - **Ecosystem:** There are more third-party integrations, templates and tutorials for Airtable.
@@ -91,7 +92,7 @@ SeaTable is a no-code database from SeaTable GmbH, based in Mainz, Germany. Base
 
 **Price:** Free (10,000 rows, 25 users), Plus €7, Enterprise €14 per user per month with annual billing. All details on the [pricing page]({{< relref "pages/prices" >}}).
 
-**Verdict:** The obvious choice if you want to replace Airtable and keep your data in Germany or on your own servers. Learn more on our page [SeaTable as an Airtable alternative]({{< relref "pages/landing-pages/alternatives/airtable-alternative" >}}).
+**Verdict:** The obvious choice if you want to replace Airtable without changing how you work, and pay less for more rows and features. Also the strongest option if your data has to stay in the EU or on your own servers. Learn more on our page [SeaTable as an Airtable alternative]({{< relref "pages/landing-pages/alternatives/airtable-alternative" >}}).
 
 ## 2. Baserow – the open-source alternative from the Netherlands
 
@@ -259,7 +260,7 @@ Google Sheets is a spreadsheet, AppSheet turns it into apps without code. Both a
 | Free version | ✅ | ✅ | ✅ | ✅ | – | ✅ | ✅ | ✅ |
 | Import from Airtable | ✅ | ✅ | ✅ | ✅ | ✅ | – | – | – |
 | Python scripts or formulas in the base | ✅ | – | – | ✅ | – | – | – | – |
-| AI builds tables and fields | with version 7.0 | ✅ | from Plus | ✅ | ✅ | from Business | with Copilot license | via AppSheet |
+| AI builds tables and fields | – | ✅ | from Plus | ✅ | ✅ | from Business | with Copilot license | via AppSheet |
 | Apps and interfaces | ✅ App Builder | ✅ Application Builder | from Plus | pages with widgets | dashboards | – | via Power Apps | ✅ AppSheet |
 | Automations | ✅ | ✅ | ✅ | from Business | ✅ | from Plus | via Power Automate | via AppSheet |
 | Column- or row-level permissions | columns from Plus, rows via apps | roles from Advanced | fields from Business, rows from Scale | ✅ | fields from Professional, records from Enterprise | rows from Business | ✅ | via AppSheet |
@@ -306,6 +307,7 @@ Many lists of Airtable alternatives include other tools. We deliberately left th
 
 ## Which Airtable alternative is right for you?
 
+- **You want more rows and features for less money, without relearning:** SeaTable.
 - **You need hosting in Germany and a contractual partner in the EU:** SeaTable, alternatively Baserow.
 - **You need to self-host and want a finished product with support:** SeaTable Server.
 - **You need to self-host, and the software must be open source:** Baserow or Grist.
@@ -365,7 +367,7 @@ Excel is a spreadsheet, Airtable is a relational database with a spreadsheet int
 
 ## Conclusion
 
-The best Airtable alternative depends on what you want to replace in Airtable. If data sovereignty is your priority, meaning a provider in the EU, servers in Germany and the option to self-host, SeaTable is the right choice. If you need a true open-source license, choose Baserow or Grist. And if you mainly value Airtable's AI features, there is currently no equivalent replacement.
+The best Airtable alternative depends on what you want to replace in Airtable. For most teams, SeaTable is the right choice: it works like Airtable, costs less, holds more rows and adds Python, a larger free plan and the option to self-host. It is also the strongest choice if data sovereignty is your priority, meaning a provider in the EU and servers in Germany. If you need a true open-source license, choose Baserow or Grist. And if you mainly value Airtable's AI features, there is currently no equivalent replacement.
 
 [Try SeaTable for free]({{< relref "pages/registration" >}}) and import your first Airtable base in just a few minutes.
 
@@ -373,5 +375,6 @@ The best Airtable alternative depends on what you want to replace in Airtable. I
 
 We review prices, limits and features regularly and record changes here.
 
+- **December 8, 2026:** Reworked the SeaTable section around price, limits and features; updated SeaTable's AI features to version 7.0.
 - **October 5, 2026:** Checked all prices and limits on the vendors' websites. Added the cost comparison for 10 users, features for apps, automations, permissions and single sign-on, and the price of Microsoft 365.
 - **September 30, 2026:** First version.

@@ -2,7 +2,7 @@
 title: 'Les 8 meilleures alternatives à Airtable en 2026 : RGPD, auto-hébergement et no-code comparés'
 description: "Depuis septembre 2026, Airtable appartient à Bending Spoons. C'est un fournisseur américain et il ne peut pas être auto-hébergé. Nous comparons huit alternatives à Airtable selon le prix, l'hébergement, le RGPD, l'auto-hébergement et l'import depuis Airtable."
 date: 2026-09-30
-lastmod: '2026-10-05'
+lastmod: '2026-12-08'
 author: 'cdb'
 url: '/fr/meilleures-alternatives-airtable'
 color: '#7cc3da'
@@ -80,7 +80,7 @@ SeaTable est une base de données no-code de la société SeaTable GmbH, basée 
 - Un backend Big Data pour les grands volumes de données et un serveur d'IA dédié en Allemagne pour les automatisations basées sur l'IA.
 
 **Là où Airtable fait mieux :**
-- **IA :** Airtable offre nettement plus d'assistance par l'IA. Avec Omni, vous créez des applications et des agents à partir d'une description, et les Field Agents remplissent automatiquement des champs. Jusqu'à présent, SeaTable utilise l'IA surtout dans les automatisations et les scripts. Avec la prochaine version 7.0, l'IA pourra également créer des tables et des champs.
+- **IA :** Airtable offre nettement plus d'assistance par l'IA. Avec Omni, vous créez des applications et des agents à partir d'une description, et les Field Agents remplissent automatiquement des champs. Dans SeaTable, le chat IA modifie et analyse les enregistrements de bases existantes (cloud et Dedicated), et l'App Builder crée des pages à partir d'une description. Créer des tables et des champs avec l'IA n'est pas encore possible.
 - **Types de colonnes :** Airtable en compte 28, SeaTable 26.
 - **Support :** Airtable propose en option un support entreprise avec SLA, SeaTable non.
 - **Écosystème :** Il existe davantage d'intégrations tierces, de modèles et de tutoriels pour Airtable.
@@ -259,7 +259,7 @@ Google Sheets est un tableur, AppSheet permet d'en faire des applications sans c
 | Version gratuite | ✅ | ✅ | ✅ | ✅ | – | ✅ | ✅ | ✅ |
 | Import depuis Airtable | ✅ | ✅ | ✅ | ✅ | ✅ | – | – | – |
 | Scripts ou formules Python dans la base | ✅ | – | – | ✅ | – | – | – | – |
-| L'IA crée des tables et des champs | avec la version 7.0 | ✅ | à partir de Plus | ✅ | ✅ | à partir de Business | avec licence Copilot | via AppSheet |
+| L'IA crée des tables et des champs | – | ✅ | à partir de Plus | ✅ | ✅ | à partir de Business | avec licence Copilot | via AppSheet |
 | Applications et interfaces | ✅ App Builder | ✅ Application Builder | à partir de Plus | pages avec widgets | tableaux de bord | – | via Power Apps | ✅ AppSheet |
 | Automatisations | ✅ | ✅ | ✅ | à partir de Business | ✅ | à partir de Plus | via Power Automate | via AppSheet |
 | Droits au niveau des colonnes ou des lignes | colonnes à partir de Plus, lignes via les applications | rôles à partir d'Advanced | champs à partir de Business, lignes à partir de Scale | ✅ | champs à partir de Professional, enregistrements à partir d'Enterprise | lignes à partir de Business | ✅ | via AppSheet |
@@ -373,5 +373,6 @@ La meilleure alternative à Airtable dépend de ce que vous voulez remplacer dan
 
 Nous vérifions régulièrement les prix, les limites et les fonctionnalités et consignons ici les modifications.
 
+- **8 décembre 2026 :** Fonctions d'IA de SeaTable mises à jour pour la version 7.0.
 - **5 octobre 2026 :** Vérification de tous les prix et limites sur les sites des éditeurs. Ajout du comparatif des coûts pour 10 utilisateurs, des fonctionnalités relatives aux applications, aux automatisations, aux droits et au single sign-on, ainsi que du prix de Microsoft 365.
 - **30 septembre 2026 :** Première version.

@@ -5,7 +5,7 @@ seo:
     title: 'Alternative à Airtable : conforme au RGPD, cloud et sur site | SeaTable'
     description: 'SeaTable est l''alternative à Airtable venue d''Allemagne : serveurs à Francfort et à Munich, import de vos bases Airtable, également disponible en auto-hébergement. Commencez gratuitement.'
 date: '2025-05-02'
-lastmod: '2026-10-05'
+lastmod: '2026-12-08'
 sitemap:
     priority: 0.9
 url: '/fr/alternative-airtable/'
@@ -193,7 +193,7 @@ sections:
       items:
       - icon: robot
         headline: L'IA pour créer des bases
-        text: 'Airtable offre nettement plus d''assistance par l''IA. Avec Omni, vous créez des applications et des agents à partir d''une description en langage naturel, et les « Field Agents » remplissent automatiquement des champs, par exemple grâce à l''analyse de documents ou à des recherches sur le Web. Jusqu''à présent, SeaTable utilise l''IA surtout dans les automatisations et les scripts, mais avec son propre modèle de langage en Allemagne.'
+        text: 'Airtable offre nettement plus d''assistance par l''IA. Avec Omni, vous créez des applications et des agents à partir d''une description en langage naturel, et les « Field Agents » remplissent automatiquement des champs, par exemple grâce à l''analyse de documents ou à des recherches sur le Web. Dans SeaTable, le chat IA modifie et analyse les enregistrements de bases existantes (cloud et Dedicated), et l''App Builder crée des pages à partir d''une description, avec son propre modèle de langage en Allemagne. Créer des tables et des champs avec l''IA n''est pas encore possible.'
       - icon: expand
         headline: Davantage de types de colonnes
         text: 'Airtable propose 28 types de colonnes, SeaTable 26.'

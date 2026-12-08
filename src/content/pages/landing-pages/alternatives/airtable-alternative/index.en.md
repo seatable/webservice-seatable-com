@@ -1,11 +1,11 @@
 ---
-title: 'Airtable Alternative with Servers in Germany (Cloud and On-Premises)'
+title: 'The Airtable Alternative That Gives You More for Less'
 description: ''
 seo:
-    title: 'Airtable Alternative: GDPR-Compliant, Cloud & On-Premises | SeaTable'
-    description: 'SeaTable is the Airtable alternative from Germany: servers in Frankfurt and Munich, import of your Airtable bases, also available for self-hosting. Start for free.'
+    title: 'Airtable Alternative: More Rows, More Features, Lower Price | SeaTable'
+    description: 'SeaTable works like Airtable but costs less: 10,000 rows and 25 users free, up to 100,000 rows per base, Python and JavaScript built in. Import your Airtable bases in minutes – in the cloud or self-hosted.'
 date: '2025-05-02'
-lastmod: '2026-10-05'
+lastmod: '2026-12-08'
 url: '/airtable-alternative'
 sitemap:
     priority: 0.9
@@ -13,8 +13,8 @@ sitemap:
 sections:
     - name: hero-5
       weight: 1
-      title: The powerful Airtable alternative – GDPR-compliant
-      text: Airtable quickly becomes expensive for growing teams, and since September 2026 the company has been owned by the software group Bending Spoons. The Airtable alternative SeaTable gives you the same database power, **with fair prices and more features right from the start**. With servers in Germany and, if you like, **also as a self-hosted solution**.
+      title: The Airtable alternative that gives you more for less
+      text: SeaTable works the way you know from Airtable, **at €7 instead of $20 per user and month**. Start with 10,000 rows and 25 users for free, grow to 100,000 rows per base and to millions with the Big Data backend, and automate with **Python and JavaScript**. Import your Airtable bases in minutes, in the cloud or on your own server.
       classes:
           - bg-gray-200
       template: 1acd19d97c8f4ed3ad38
@@ -33,25 +33,25 @@ sections:
         headline: Simple base migration
         text: "To migrate Airtable bases to SeaTable, all you need is an Airtable base ID and a personal access token. The rest happens automatically."
 
-      - icon: terminal
-        headline: Cloud or on-premises
-        text: "While Airtable is a cloud-only solution, with SeaTable you can choose between a cloud solution and a self-hosted system."
+      - icon: eye
+        headline: More for less
+        text: "Plus costs €7 and Enterprise €14 per user and month, compared to $20 for Airtable Team. The free plan includes 10,000 rows and 25 users, Airtable Free 1,000 records per base."
 
       - icon: expand
+        headline: Room to grow
+        text: "Up to 100,000 rows per base and no row limit per team in SeaTable Enterprise. For millions of rows, such as logs or archives, use the Big Data backend."
+
+      - icon: terminal
+        headline: Python and JavaScript built in
+        text: "Write scripts in Python or JavaScript directly in your base, in every plan and without add-ons. Airtable only supports JavaScript."
+
+      - icon: robot
         headline: More features from the start
         text: "API usage, automations, native integrations, timeline views or scripts: with SeaTable, these features are available even in the free account."
 
-      - icon: eye
-        headline: Fairness and transparency
-        text: "SeaTable stands for transparent pricing and an active community. Our support team helps you with any questions, no matter which plan you are on."
-
-      - icon: robot
-        headline: AI with data sovereignty
-        text: "Use the built-in AI automations for text generation, classification or summaries. The language model runs on our own AI server in Germany."
-
       - icon: shield
-        headline: Hosting in Germany
-        text: "SeaTable Cloud and SeaTable AI are operated in data centers in Germany. A data processing agreement is available for all customers."
+        headline: Cloud, dedicated or self-hosted
+        text: "Airtable is cloud-only. SeaTable runs in the cloud, hosted in Germany, as a dedicated system or on your own server. Self-hosted, the Enterprise Edition is free for up to 3 users."
 
     - name: "content-2"
       weight: 3
@@ -78,13 +78,13 @@ sections:
           - curved
       title: The most compelling Airtable alternative for your business
       subtitle: Good, better, SeaTable
-      description: 'There are many alternatives to Airtable. The [AI-powered no-code solution SeaTable]({{< relref "/" >}}) stands out with a **clear focus on flexibility and data protection**. If you have already [gained experience with Airtable]({{< relref "posts/airtable" >}}), you will quickly notice the difference. For companies and public authorities in the EU, one thing matters most: Airtable is a US company and does not offer a self-hosted version.'
+      description: 'There are many alternatives to Airtable. The [AI-powered no-code solution SeaTable]({{< relref "/" >}}) stands out with a **clear focus on flexibility and value for money**. If you have already [gained experience with Airtable]({{< relref "posts/airtable" >}}), you will quickly notice the difference: the same way of working, more rows and features, and a lower price.'
       items:
           - text: '**True team collaboration** thanks to real-time updates, built-in notifications and a chat feature'
           - text: '**Flexible, customizable data structures** and processes tailored to your needs'
           - text: '**Available in multiple languages**: German, English, Spanish, French, Portuguese, Russian and Chinese'
-          - text: 'Cloud data is stored **in data centers in Germany**'
-          - text: '**Dedicated AI server** for data protection and compliance'
+          - text: '**Generous limits**: 100,000 rows per base, millions with Big Data'
+          - text: '**Python and JavaScript** in every plan'
       image: /images/landing_page_airtable_01.png
       image_alt: 'SeaTable interface for structured data collection'
 
@@ -124,7 +124,7 @@ sections:
     - name: 'price-comparision'
       weight: 8
       title: SeaTable vs. Airtable pricing
-      description: 'Here you can see the cloud versions of Airtable Team and SeaTable Enterprise compared as an example (as of October 2026). We compare SeaTable Enterprise with Airtable Team because both are the plans teams choose for productive use. **SeaTable offers cloud servers in Germany** and also a self-hosted version, which makes it the logical Airtable alternative for higher security requirements.'
+      description: 'Here you can see the cloud versions of Airtable Team and SeaTable Enterprise compared as an example (as of October 2026). We compare SeaTable Enterprise with Airtable Team because both are the plans teams choose for productive use. **For €14 instead of $20 per user, a base in SeaTable holds twice as many rows, and there is no limit per team.**'
       competitor:
           - logo: /tmp/Airtable2.png
             title: Airtable Team
@@ -191,7 +191,7 @@ sections:
       items:
       - icon: robot
         headline: AI for building bases
-        text: 'Airtable offers much more AI support. With Omni, you build apps and agents from a description in natural language, and so-called Field Agents fill in fields automatically, for example through document analysis or web research. So far, SeaTable mainly uses AI in automations and scripts, but with its own language model in Germany.'
+        text: 'Airtable offers much more AI support. With Omni, you build apps and agents from a description in natural language, and so-called Field Agents fill in fields automatically, for example through document analysis or web research. In SeaTable, the AI chat edits and analyzes records in existing bases (cloud and dedicated), and the App Builder creates pages from a description. Creating tables and fields with AI is not possible yet.'
       - icon: expand
         headline: More column types
         text: 'Airtable offers 28 column types, SeaTable 26.'
@@ -284,7 +284,7 @@ sections:
 
     - name: banner-2
       weight: 20
-      title: Your custom-built system – with servers in Germany
+      title: Your custom-built system – in the cloud or on your own server
       buttons:
         - label: Migrate your data from Airtable to SeaTable now
           link: pages/registration
