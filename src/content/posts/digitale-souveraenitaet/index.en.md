@@ -6,6 +6,7 @@ seo:
     description: 'Find out how you can strengthen your digital sovereignty, retain data sovereignty and reduce dangerous dependencies.'
 url: '/digital-sovereignty'
 date: 2025-10-30
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

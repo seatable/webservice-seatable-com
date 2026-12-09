@@ -6,6 +6,7 @@ seo:
     description: 'Découvrez comment renforcer votre souveraineté numérique, conserver la maîtrise de vos données et réduire les dépendances dangereuses.'
 url: '/fr/souverainete-numerique'
 date: 2025-10-30
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:
