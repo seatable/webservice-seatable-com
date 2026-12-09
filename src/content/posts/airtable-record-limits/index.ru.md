@@ -5,7 +5,7 @@ date: 2026-12-08
 lastmod: 2026-12-08
 author: 'cdb'
 url: '/ru/limity-zapisej-airtable'
-color: '#b8e0c8'
+color: '#c7bfff'
 categories:
     - 'best-practice'
 tags:
