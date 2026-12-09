@@ -65,23 +65,35 @@ sections:
         headline: 'Só leitura, sem conta'
         text: 'Se o cliente só precisar de consultar o estado, basta um link externo para uma vista filtrada ou uma app pública com palavra-passe. O cliente não precisa de conta, mas não pode editar nem comentar. Qualquer pessoa que conheça o link vê os mesmos dados.'
 
-    - name: content-21
+    - name: content-25
       weight: 4
       title: 'Como configurar um portal de clientes'
       text: 'Com o exemplo «uma app por cliente» – em seis passos.'
       items:
       - headline: '1. Projetos numa base'
         text: 'Crie os seus projetos numa tabela, com uma coluna para o cliente, por exemplo como ligação a uma tabela de clientes. Ou comece com o modelo Plano de projeto.'
+        image: /images/landing-page-kundenportal-01.png
+        image_alt: 'Ligações a uma tabela de clientes numa base SeaTable' 
       - headline: '2. Criar a app'
         text: 'Adicione uma app à base e escolha as páginas que o cliente deve ver: por exemplo, Kanban para o estado, linha do tempo para os prazos e um formulário para pedidos.'
+        image: /images/landing-page-kundenportal-02.png
+        image_alt: 'Criar facilmente uma aplicação SeaTable'
       - headline: '3. Filtrar pelo cliente'
         text: 'Defina em cada página um filtro predefinido para o cliente e oculte as colunas internas. Nas definições da app, desative a lista de colaboradores e os comentários a partir da base, se os clientes não os devem ver.'
+        image: /images/landing-page-kundenportal-03.png
+        image_alt: 'Personalizar os filtros de uma aplicação para clientes de forma flexível'
       - headline: '4. Verificar a pré-visualização'
         text: 'Abra a pré-visualização da app e verifique o que o cliente vê: apenas os seus projetos, sem colunas internas.'
+        image: /images/landing-page-kundenportal-04.png
+        image_alt: 'Pré-visualização de uma aplicação de projetos para clientes no SeaTable'
       - headline: '5. Convidar clientes'
         text: 'Na gestão de utilizadores e funções, crie uma ligação de convite com função, palavra-passe e prazo de expiração e envie-a ao cliente.'
+        image: /images/landing-page-kundenportal-05.png
+        image_alt: 'Definições detalhadas para a gestão de utilizadores e funções'
       - headline: '6. Copiar para outros clientes'
         text: 'Copie a app para o cliente seguinte e altere apenas o filtro.'
+        image: /images/landing-page-kundenportal-06.png
+        image_alt: 'Várias aplicações baseadas numa única base SeaTable'
 
     - name: banner-2
       weight: 5
