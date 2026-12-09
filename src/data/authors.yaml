@@ -29,3 +29,58 @@ rdb:
     bio:
         de: 'Ralf hat die SeaTable GmbH 2020 zusammen mit seinem Bruder Christoph gegründet und verantwortet Vertrieb, Finanzen und die Betreuung der Kunden.'
         en: 'Ralf co-founded SeaTable GmbH with his brother Christoph in 2020 and is responsible for sales, finance and customer relations.'
+
+fhe:
+    name: 'Florian Heydorn'
+    image: '/img/authors/fhe.webp'
+    sameAs: []
+    role:
+        de: 'Content Creator und Marketing Manager bei SeaTable'
+        en: 'Content Creator and Marketing Manager at SeaTable'
+    bio:
+        de: 'Florian ist seit 2024 bei SeaTable für Content Creation, Social Media und E-Mail-Marketing zuständig. Als erfahrener Content-Experte weiß er, wie man komplexe Themen verständlich vermittelt.'
+        en: 'Florian has been responsible for content creation, social media and email marketing at SeaTable since 2024. As an experienced content expert, he knows how to explain complex topics in an accessible way.'
+
+pst:
+    name: 'Patricia Steinberger'
+    image: '/img/authors/pst.webp'
+    sameAs: []
+    role:
+        de: 'Chief Marketing Officer der SeaTable GmbH'
+        en: 'Chief Marketing Officer of SeaTable GmbH'
+    bio:
+        de: 'Patricia verantwortet seit 2024 das Marketing bei SeaTable. Mit langjähriger B2B-Erfahrung entwickelt sie Marketingstrategien und übersetzt sie in messbare Sichtbarkeit. Sie begeistert sich für No-Code-Lösungen, die mit Teams und Prozessen mitwachsen, und teilt Tipps und Use Cases für smartere Datenorganisation.'
+        en: 'Patricia has been in charge of marketing at SeaTable since 2024. Drawing on many years of B2B experience, she develops marketing strategies and turns them into measurable visibility. She is passionate about no-code solutions that grow with teams and processes, and shares tips and use cases for smarter data organization.'
+
+nsc:
+    name: 'Nicole Schmidt'
+    image: '/img/authors/nsc.webp'
+    sameAs: []
+    role:
+        de: 'Werkstudentin bei SeaTable'
+        en: 'Working Student at SeaTable'
+    bio:
+        de: 'Nicole beschäftigt sich bei SeaTable mit digitalen Inhalten, kreativen Ideen und der Frage, wie man komplexe Themen verständlich und ansprechend vermittelt. Dabei verbindet sie Content und Design mit ihrem Interesse an digitalen Medien und wirkungsvoller Kommunikation.'
+        en: 'At SeaTable, Nicole works on digital content, creative ideas and the question of how to communicate complex topics in a clear and engaging way. She combines content and design with her interest in digital media and effective communication.'
+
+kgr:
+    name: 'Kevin Graf'
+    image: '/img/authors/kgr.webp'
+    sameAs: []
+    role:
+        de: 'Content Creator und Communications Manager bei SeaTable'
+        en: 'Content Creator and Communications Manager at SeaTable'
+    bio:
+        de: 'Kevin ist seit 2022 bei SeaTable für Content Creation und Unternehmenskommunikation zuständig. Mit viel Fingerspitzengefühl für Themen und Zielgruppen erstellt er Pressetexte, Blogartikel, Tutorials und Templates. Dabei weckt er Begeisterung für No Code, KI und effiziente Prozesse.'
+        en: 'Kevin has been responsible for content creation and corporate communications at SeaTable since 2022. With a keen sense for topics and audiences, he creates press releases, blog articles, tutorials and templates, sparking enthusiasm for no-code, AI and efficient processes.'
+
+dmo:
+    name: 'Daniel Möllinger'
+    image: '/img/authors/dmo.webp'
+    sameAs: []
+    role:
+        de: 'Senior SEO & GEO Manager bei SeaTable'
+        en: 'Senior SEO & GEO Manager at SeaTable'
+    bio:
+        de: 'Daniel beschäftigt sich seit 2024 bei SeaTable mit Suchmaschinenoptimierung, KI-gestützter Suche (GEO) und der Frage, wie wertvolle Inhalte maximale Sichtbarkeit erreichen. Mit langjähriger Erfahrung und jeder Menge Spaß an der Arbeit verbindet er technische Analyse mit strukturiertem Content-Aufbau.'
+        en: 'Since 2024, Daniel has been working at SeaTable on search engine optimization, AI-powered search (GEO) and the question of how valuable content can achieve maximum visibility. With many years of experience and a great deal of enjoyment in his work, he combines technical analysis with structured content development.'
