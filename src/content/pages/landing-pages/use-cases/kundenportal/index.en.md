@@ -65,23 +65,35 @@ sections:
         headline: "Read-only, without an account"
         text: "If the client only needs to view the status, an external link to a filtered view or a public app with a password is enough. The client doesn't need an account but can't edit or comment. Anyone who knows the link sees the same data."
 
-    - name: content-21
+    - name: content-25
       weight: 4
       title: "How to set up a client portal"
       text: 'Using the "one app per client" example – in six steps.'
       items:
       - headline: "1. Projects in a base"
         text: "Create your projects in a table with a column for the client, for example as a link to a client table. Or start with the Project Plan template."
+        image: /images/landing-page-kundenportal-01.png
+        image_alt: 'Links to a customer table in a SeaTable Base'
       - headline: "2. Create an app"
         text: "Add an app to the base and choose the pages the client should see: for example Kanban for the status, timeline for deadlines and a form for requests."
+        image: /images/landing-page-kundenportal-02.png
+        image_alt: 'Easily create a SeaTable app' 
       - headline: "3. Filter on the client"
         text: "Set a preset filter on the client on every page and hide internal columns. In the app settings, turn off the collaborator list and loading comments from the base if clients shouldn't see them."
+        image: /images/landing-page-kundenportal-03.png
+        image_alt: 'Flexibly customize filters in a customer app' 
       - headline: "4. Check the preview"
         text: "Open the App preview and check what the client sees: only their projects, no internal columns."
+        image: /images/landing-page-kundenportal-04.png
+        image_alt: 'Preview of a customer project app in SeaTable' 
       - headline: "5. Invite clients"
         text: "In the user and role management, create an invitation link with a role, password and expiration date and send it to the client."
+        image: /images/landing-page-kundenportal-05.png
+        image_alt: 'Granular settings for user and role management' 
       - headline: "6. Copy for more clients"
         text: "Copy the app for the next client and only change the filter."
+        image: /images/landing-page-kundenportal-06.png
+        image_alt: 'Multiple apps based on a single SeaTable Base' 
 
     - name: banner-2
       weight: 5

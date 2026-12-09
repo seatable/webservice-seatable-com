@@ -63,25 +63,37 @@ sections:
         text: 'Eine gemeinsame App, in der jeder Kunde eine eigene Rolle hat. Mit Seitenberechtigungen legen Sie fest, wer welche Seite sieht und bearbeiten darf. Seitenberechtigungen gibt es ab dem Enterprise-Tarif.'
       - icon: link
         headline: 'Nur lesen, ohne Konto'
-        text: 'Soll der Kunde den Stand nur ansehen, genügt ein externer Link auf eine gefilterte Ansicht oder eine öffentliche App mit Passwort. Der Kunde braucht kein Konto, kann aber nichts bearbeiten oder kommentieren. Jeder, der den Link kennt, sieht dieselben Daten.'
+        text: 'Soll der Kunde den Stand nur ansehen, genügt ein externer Link auf eine gefilterte Ansicht oder eine öffentliche App mit Passwort. Der Kunde braucht kein Konto, kann aber nichts bearbeiten oder kommentieren. Jeder, der den Link kennt, sieht dieselben Daten.'  
 
-    - name: content-21
+    - name: content-25
       weight: 4
       title: 'So richten Sie ein Kundenportal ein'
       text: 'Am Beispiel „eine App pro Kunde“ – in sechs Schritten.'
       items:
       - headline: '1. Projekte in einer Base'
         text: 'Legen Sie Ihre Projekte in einer Tabelle an, mit einer Spalte für den Kunden, zum Beispiel als Verknüpfung zu einer Kundentabelle. Oder starten Sie mit der Vorlage Projektplan.'
+        image: /images/landing-page-kundenportal-01.png
+        image_alt: 'Verknüpfungen zu einer Kundentabelle in einer SeaTable Base' 
       - headline: '2. App anlegen'
         text: 'Fügen Sie der Base eine App hinzu und wählen Sie die Seiten, die der Kunde sehen soll: etwa Kanban für den Status, Zeitstrahl für Termine und ein Formular für Anfragen.'
+        image: /images/landing-page-kundenportal-02.png
+        image_alt: 'SeaTable App einfach anlegen' 
       - headline: '3. Auf den Kunden filtern'
         text: 'Setzen Sie auf jeder Seite einen voreingestellten Filter auf den Kunden und blenden Sie interne Spalten aus. Schalten Sie in den App-Einstellungen die Mitarbeiter-Liste und die Kommentare aus der Base ab, wenn Kunden sie nicht sehen sollen.'
+        image: /images/landing-page-kundenportal-03.png
+        image_alt: 'Filter in einer Kundenapp flexibel anpassen' 
       - headline: '4. Vorschau prüfen'
         text: 'Öffnen Sie die App-Vorschau und prüfen Sie, was der Kunde sieht: nur seine Projekte, keine internen Spalten.'
+        image: /images/landing-page-kundenportal-04.png
+        image_alt: 'Vorschau einer Projekte-App für Kunden in SeaTable' 
       - headline: '5. Kunden einladen'
         text: 'Erstellen Sie in der Benutzer- und Rollenverwaltung einen Einladungslink mit Rolle, Passwort und Ablaufdatum und schicken Sie ihn dem Kunden.'
+        image: /images/landing-page-kundenportal-05.png
+        image_alt: 'Granulare Einstellungen für Benutzer- und Rollenmanagement' 
       - headline: '6. Für weitere Kunden kopieren'
         text: 'Kopieren Sie die App für den nächsten Kunden und ändern Sie nur den Filter.'
+        image: /images/landing-page-kundenportal-06.png
+        image_alt: 'Mehrere Apps in SeaTable aus Basis von einer Base' 
 
     - name: banner-2
       weight: 5
