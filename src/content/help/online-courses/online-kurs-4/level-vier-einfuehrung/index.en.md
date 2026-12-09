@@ -67,7 +67,7 @@ There is no need to create a base of your own beforehand: in Step 1, you downloa
 
 Many steps end with a "Going further" section: nothing later depends on it, so you can skip it if you are short on time. The quiz, screenshots and sample data are in English, and we recommend Google Chrome.
 
-At the end, a [quiz](https://cloud.seatable.io/dtable/forms/custom/seatable-quiz-online-course-4/) tests your knowledge. Pass it to receive a [badge for your forum profile](https://forum.seatable.com/badges/114/completed-seatable-course-4-automation-integration) — for that, you need an [account in our community forum](https://forum.seatable.com/).
+At the end, a [quiz](https://cloud.seatable.io/dtable/forms/custom/seatable-online-course-4-quiz/) tests your knowledge. Pass it to receive a [badge for your forum profile](https://forum.seatable.com/badges/114/completed-seatable-course-4-automation-integration) — for that, you need an [account in our community forum](https://forum.seatable.com/).
 
 ## Before you start
 
