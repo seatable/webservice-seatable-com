@@ -78,7 +78,8 @@ sections:
         text: 'Añada una app a la base y elija las páginas que debe ver el cliente: por ejemplo, Kanban para el estado, línea de tiempo para las fechas y un formulario para las solicitudes.'
         image: /images/landing-page-kundenportal-02.png
         image_alt: 'Crear una aplicación de SeaTable fácilmente'
-        text: 'En cada página, establezca un filtro preestablecido sobre el cliente y oculte las columnas internas. En la configuración de la app, desactive la lista de colaboradores y los comentarios de la base si los clientes no deben verlos.'
+      - headline: '3. Filtrar por cliente'
+        text: 'En cada página, establezca un filtro preestablecido sobre el cliente y oculte las columnas    internas. En la configuración de la app, desactive la lista de colaboradores y los comentarios de la base si los clientes no deben verlos.'
         image: /images/landing-page-kundenportal-03.png
         image_alt: 'Personalizar los filtros de una aplicación para clientes de forma flexible' 
       - headline: '4. Comprobar la vista previa'
