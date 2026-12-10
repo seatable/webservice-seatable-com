@@ -191,7 +191,7 @@ sections:
             text: 'Grist, Démarche numérique, Suite territoriale : à qui ils s''adressent et quand un outil complémentaire est utile.'
             link: posts/staatliche-tools-kommunen-frankreich
           - icon: check
-            headline: 'Alternative à Grist'
+            headline: 'Grist vs. SeaTable'
             text: 'Grist et SeaTable comparés : licence, hébergement, automatisations, App Builder, droits et migration.'
             link: pages/landing-pages/compare/grist-seatable
 

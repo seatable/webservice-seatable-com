@@ -1,20 +1,19 @@
 ---
-title: "Alternative à Grist : Grist et SeaTable comparés"
+title: "Grist vs. SeaTable : l'alternative à Grist comparée"
 description: "Grist ou SeaTable ? Licence, hébergement, offre publique en France, prix, formulaires, automatisations, App Builder et droits comparés, avec sources."
 date: 2026-12-10
 lastmod: 2026-12-10
 author: 'cdb'
 type: 'compare'
-url: '/fr/alternative-a-grist'
+url: '/fr/grist-vs-seatable'
 seo:
-    title: "Alternative à Grist : Grist vs SeaTable – Comparatif 2026"
+    title: "Grist vs. SeaTable – Comparatif 2026"
     description: "Grist et SeaTable comparés : open source, La Suite numérique, hébergement, prix, automatisations, App Builder, droits et migration. Quand choisir l'un ou l'autre."
 products:
     - name: SeaTable
       logo: /images/seatable-logo.svg
     - name: Grist
-      logo: /images/logos/compare/grist.svg
-      show_name: true
+      logo: /images/logos/compare/grist.png
 register:
     show: false
 cta:
