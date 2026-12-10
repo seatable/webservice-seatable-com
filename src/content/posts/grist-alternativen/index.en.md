@@ -246,7 +246,6 @@ Grist exports a whole document as an Excel file (.xlsx), with each table as a sh
 Checked on December 10, 2026.
 
 - Grist: [Pricing](https://www.getgrist.com/pricing/), [Limits](https://support.getgrist.com/limits/), [Automations](https://support.getgrist.com/automations/), [AI Assistant](https://support.getgrist.com/assistant/), [EU region](https://www.getgrist.com/product/eu-region/), [Exports](https://support.getgrist.com/exports/)
-- La Suite numérique: [Home and FAQ](https://lasuite.numerique.gouv.fr/)
 - Baserow: [Pricing](https://baserow.io/pricing), [Data residency](https://baserow.io/blog/baserow-data-residency)
 - NocoDB: [Pricing](https://nocodb.com/pricing)
 - Teable: [Pricing](https://teable.ai/pricing), [GitHub](https://github.com/teableio/teable)

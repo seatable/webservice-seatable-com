@@ -102,7 +102,7 @@ SeaTable réunit ces trois couches : la base de données, l'[App Builder]({{< re
 - **App Builder dès la version gratuite**, pour des masques de saisie, des tableaux de bord et des portails avec des droits par page.
 - **Automatisations dans toutes les formules**, y compris des scripts Python, des actions IA et la création de PDF. Chez Grist, les automatisations commencent avec la formule Business à 24 $.
 - **IA hébergée par SeaTable en Europe :** dans SeaTable Cloud, le chat IA et les actions IA utilisent un modèle de langage que SeaTable exploite lui-même dans des centres de données d'Exoscale en Allemagne. Les données ne sont pas transmises à un fournisseur d'IA externe. Dans le cloud de Grist, les questions posées à l'assistant IA sont transmises à OpenAI avec les données concernées.
-- **Version gratuite plus généreuse :** 10 000 lignes et 25 utilisateurs, contre 5 000 enregistrements par document et 10 membres chez Grist ([tarifs]({{< relref "pages/prices" >}})).
+- **Version gratuite plus généreuse :** 10 000 lignes et 25 utilisateurs, contre 5 000 enregistrements par document et 10 membres chez Grist.
 - **Cloud dans l'UE disponible dès aujourd'hui**, chez Exoscale à Francfort et Munich ; la région UE de Grist est encore en accès anticipé.
 - **Partenaire contractuel dans l'UE** avec un accord de traitement des données accessible publiquement ([sécurité]({{< relref "pages/legal/security" >}})).
 - **Auto-hébergement avec toutes les fonctions Enterprise**, y compris LDAP, SAML et OAuth, avec le support Enterprise compris dans la licence ([SeaTable Server]({{< relref "pages/product/seatable-server" >}})).

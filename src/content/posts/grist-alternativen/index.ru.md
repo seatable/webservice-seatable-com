@@ -32,7 +32,7 @@ register:
 
 ## Почему ищут альтернативу Grist?
 
-Grist – отличный инструмент: электронная таблица и реляционная база данных в одном, формулы на Python, права доступа вплоть до отдельных ячеек и Community Edition с открытым исходным кодом под лицензией Apache 2.0. Во Франции правительство бесплатно предоставляет его государственным служащим в рамках La Suite numérique. И все же команды ищут альтернативу по четырем причинам:
+Grist – отличный инструмент: электронная таблица и реляционная база данных в одном, формулы на Python, права доступа вплоть до отдельных ячеек и Community Edition с открытым исходным кодом под лицензией Apache 2.0. Во Франции правительство бесплатно предоставляет его государственным служащим. И все же команды ищут альтернативу по четырем причинам:
 
 **Им нужны приложения и автоматизации.** Отдельного App Builder в Grist нет. Автоматизации ограничены отправкой писем и вебхуками и доступны только начиная с тарифа Business за 24 $ за пользователя в месяц или в полной версии при самостоятельном хостинге ([автоматизации Grist](https://support.getgrist.com/automations/)). Поэтому многие команды комбинируют Grist с n8n и инструментом вроде Budibase или Appsmith.
 
@@ -246,7 +246,6 @@ Grist экспортирует весь документ в формат Excel (
 Дата обращения: 10 декабря 2026 г.
 
 - **Grist:** [цены](https://www.getgrist.com/pricing/), [ограничения](https://support.getgrist.com/limits/), [автоматизации](https://support.getgrist.com/automations/), [ИИ-ассистент](https://support.getgrist.com/assistant/), [регион ЕС](https://www.getgrist.com/product/eu-region/), [экспорт](https://support.getgrist.com/exports/)
-- **La Suite numérique:** [главная страница и FAQ](https://lasuite.numerique.gouv.fr/)
 - **Baserow:** [цены](https://baserow.io/pricing), [хранение данных](https://baserow.io/blog/baserow-data-residency)
 - **NocoDB:** [цены](https://nocodb.com/pricing)
 - **Teable:** [цены](https://teable.ai/pricing), [GitHub](https://github.com/teableio/teable)

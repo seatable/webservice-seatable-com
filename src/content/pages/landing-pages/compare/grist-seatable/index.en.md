@@ -87,7 +87,7 @@ Both tools offer AI, but they handle your data differently. In the Grist cloud, 
 - **App builder in the free plan**, for data entry apps, dashboards and portals with page permissions.
 - **Automations on all plans**, including Python scripts, AI actions and PDF creation. At Grist, automations start with the Business plan at $24.
 - **AI run by SeaTable itself:** in SeaTable Cloud, the AI chat and AI actions use a language model that SeaTable runs in Exoscale data centers in Germany. In the Grist cloud, questions to the AI assistant are sent to OpenAI together with the relevant data.
-- **More generous free plan:** 10,000 rows and 25 users, compared to 5,000 records per document and 10 members at Grist ([pricing]({{< relref "pages/prices" >}})).
+- **More generous free plan:** 10,000 rows and 25 users, compared to 5,000 records per document and 10 members at Grist.
 - **EU cloud available today**, at Exoscale in Frankfurt and Munich; Grist's EU region is still in early access.
 - **Self-hosting with all Enterprise features**, including LDAP, SAML and OAuth, with Enterprise support included in the license ([SeaTable Server]({{< relref "pages/product/seatable-server" >}})).
 
@@ -110,7 +110,7 @@ Both tools offer AI, but they handle your data differently. In the Grist cloud, 
 
 ## Further reading
 
-SeaTable users include the German Armed Forces (Bundeswehr), Humboldt University of Berlin and the Max Planck Society. If you are comparing other self-hosted tools, see our [comparison of Baserow, NocoDB and SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}). For public authorities, our page [SeaTable for digital government]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}) shows templates, security features and deployment options. If you mainly want to replace spreadsheets, our [Excel alternative]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}) page will help.
+SeaTable users include the German Armed Forces (Bundeswehr), Humboldt University of Berlin and the Max Planck Society. If you are comparing other self-hosted tools, see our [comparison of Baserow, NocoDB and SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}). For public authorities, our page [SeaTable for digital government]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}) shows templates, security features and deployment options. If you mainly want to replace spreadsheets, our [Excel alternative]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}) page will help. For an overview of all options, read our article on the [best Grist alternatives]({{< relref "posts/grist-alternativen" >}}).
 
 ## FAQ
 

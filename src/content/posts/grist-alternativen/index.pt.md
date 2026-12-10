@@ -32,7 +32,7 @@ register:
 
 ## Porquê procurar uma alternativa ao Grist?
 
-O Grist é uma excelente ferramenta: folha de cálculo e base de dados relacional numa só, fórmulas em Python, permissões até ao nível da célula e uma Community Edition open source sob licença Apache 2.0. Em França, o Estado disponibiliza-o gratuitamente aos agentes públicos na La Suite numérique. Ainda assim, as equipas procuram uma alternativa por quatro razões:
+O Grist é uma excelente ferramenta: folha de cálculo e base de dados relacional numa só, fórmulas em Python, permissões até ao nível da célula e uma Community Edition open source sob licença Apache 2.0. Em França, o Estado disponibiliza-o gratuitamente aos agentes públicos. Ainda assim, as equipas procuram uma alternativa por quatro razões:
 
 **Precisam de apps e automatizações.** O Grist não oferece um App Builder próprio. As automatizações, limitadas ao envio de e-mails e a webhooks, só estão disponíveis a partir do plano Business, a 24 $ por utilizador e por mês, ou na versão completa em self-hosting ([automatizações do Grist](https://support.getgrist.com/automations/)). Por isso, muitas equipas combinam o Grist com o n8n e uma ferramenta como o Budibase ou o Appsmith.
 
@@ -246,7 +246,6 @@ O Grist exporta um documento inteiro em formato Excel (.xlsx), com cada tabela n
 Consultadas a 10 de dezembro de 2026.
 
 - Grist: [Preços](https://www.getgrist.com/pricing/), [Limites](https://support.getgrist.com/limits/), [Automatizações](https://support.getgrist.com/automations/), [Assistente de IA](https://support.getgrist.com/assistant/), [Região na UE](https://www.getgrist.com/product/eu-region/), [Exportação](https://support.getgrist.com/exports/)
-- La Suite numérique: [Página inicial e FAQ](https://lasuite.numerique.gouv.fr/)
 - Baserow: [Preços](https://baserow.io/pricing), [Alojamento dos dados](https://baserow.io/blog/baserow-data-residency)
 - NocoDB: [Preços](https://nocodb.com/pricing)
 - Teable: [Preços](https://teable.ai/pricing), [GitHub](https://github.com/teableio/teable)

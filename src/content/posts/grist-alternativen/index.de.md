@@ -37,7 +37,7 @@ Grist ist ein sehr gutes Tool: Tabellenkalkulation und relationale Datenbank in 
 
 **Die Cloud läuft in den USA.** Grist Labs sitzt in New York, die Cloud läuft in den USA. Eine EU-Region bei Scaleway ist im Early Access, die allgemeine Verfügbarkeit ist für das 1. Quartal 2027 geplant ([EU-Region](https://www.getgrist.com/product/eu-region/)).
 
-**Die KI schickt Daten an OpenAI.** In der Cloud von Grist nutzt der KI-Assistent das Modell gpt-5.6-luna von OpenAI. Übermittelt werden die Frage, das Schema und die betroffenen Daten ([KI-Assistent](https://support.getgrist.com/assistant/)). Für personenbezogene Daten ist das unter der DSGVO ein Punkt, den Sie mit Ihrem Datenschutzbeauftragten klären sollten.
+**Die KI schickt Daten an OpenAI.** In der Cloud von Grist nutzt der KI-Assistent das Modell gpt-5.6-luna von OpenAI. Übermittelt werden die Frage, das Schema und die betroffenen Daten ([KI-Assistent](https://support.getgrist.com/assistant/)). Für personenbezogene Daten ist das unter der DSGVO ein wichtiger Punkt.
 
 **Die Datenmengen wachsen.** Die kostenlose Version ist auf 5.000 Datensätze pro Dokument und 10 Mitglieder begrenzt, Pro auf 100.000 und Business auf 150.000 Datensätze pro Dokument ([Limits](https://support.getgrist.com/limits/)).
 
@@ -234,7 +234,7 @@ SeaTable (Frankfurt und München) und Baserow (Deutschland) bieten schon heute e
 {{< /faq >}}
 
 {{< faq "Lässt sich Grist DSGVO-konform nutzen?" >}}
-Selbst gehostet bleiben die Daten auf Ihren Servern. Die Cloud von Grist läuft in den USA; eine EU-Region bei Scaleway ist im Early Access. Fragen an den KI-Assistenten gehen in der Grist-Cloud samt Schema und betroffenen Daten an OpenAI. Die Bewertung für Ihren Fall sollten Sie mit Ihrem Datenschutzbeauftragten abstimmen.
+Selbst gehostet bleiben die Daten auf Ihren Servern. Die Cloud von Grist läuft in den USA; eine EU-Region bei Scaleway ist im Early Access. Fragen an den KI-Assistenten gehen in der Grist-Cloud samt Schema und betroffenen Daten an OpenAI.
 {{< /faq >}}
 
 {{< faq "Wie wechsle ich von Grist zu einem anderen Tool?" >}}

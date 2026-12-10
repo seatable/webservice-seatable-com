@@ -94,7 +94,7 @@ SeaTable vereint diese drei Ebenen: die Datenbank, den [App Builder]({{< relref 
 - **App Builder schon in der kostenlosen Version**, für Eingabemasken, Dashboards und Portale mit Rechten pro Seite.
 - **Automationen in allen Tarifen**, auch mit Python-Skripten, KI-Aktionen und PDF-Erstellung. Bei Grist beginnen Automationen mit dem Tarif Business für 24 $.
 - **KI, die SeaTable selbst in Europa betreibt:** In SeaTable Cloud nutzen KI-Chat und KI-Aktionen ein Sprachmodell, das SeaTable in Rechenzentren von Exoscale in Deutschland betreibt. Die Daten gehen nicht an einen externen KI-Anbieter.
-- **Großzügigere kostenlose Version:** 10.000 Zeilen und 25 Nutzer, gegenüber 5.000 Datensätzen pro Dokument und 10 Mitgliedern bei Grist ([Preise]({{< relref "pages/prices" >}})).
+- **Großzügigere kostenlose Version:** 10.000 Zeilen und 25 Nutzer, gegenüber 5.000 Datensätzen pro Dokument und 10 Mitgliedern bei Grist.
 - **Cloud in der EU schon heute verfügbar**, bei Exoscale in Frankfurt und München; die EU-Region von Grist ist noch im Early Access.
 - **Selbst gehostet mit allen Enterprise-Funktionen**, einschließlich LDAP, SAML und OAuth, und mit Enterprise-Support in der Lizenz.
 
@@ -117,7 +117,7 @@ SeaTable vereint diese drei Ebenen: die Datenbank, den [App Builder]({{< relref 
 
 ## Weiterlesen
 
-Zu den Nutzern von SeaTable gehören die Bundeswehr, die Humboldt-Universität zu Berlin und die Max-Planck-Gesellschaft. Für Behörden zeigt unsere Seite [SeaTable für die digitale Verwaltung]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}) Vorlagen, Sicherheitsfunktionen und Betriebsarten. Wenn Sie weitere selbst hostbare Tools vergleichen, lesen Sie unseren [Vergleich von Baserow, NocoDB und SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}). Wenn Sie vor allem Excel-Dateien ablösen wollen, hilft unsere Seite [Excel-Alternative]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}).
+Zu den Nutzern von SeaTable gehören die Bundeswehr, die Humboldt-Universität zu Berlin und die Max-Planck-Gesellschaft. Für Behörden zeigt unsere Seite [SeaTable für die digitale Verwaltung]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}) Vorlagen, Sicherheitsfunktionen und Betriebsarten. Wenn Sie weitere selbst hostbare Tools vergleichen, lesen Sie unseren [Vergleich von Baserow, NocoDB und SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}). Wenn Sie vor allem Excel-Dateien ablösen wollen, hilft unsere Seite [Excel-Alternative]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}). Einen Überblick über alle Optionen gibt unser Beitrag über die [besten Grist-Alternativen]({{< relref "posts/grist-alternativen" >}}).
 
 ## FAQ
 
@@ -126,7 +126,7 @@ Die Community Edition lässt sich kostenlos selbst hosten, ohne Nutzerlimit. In 
 {{< /faq >}}
 
 {{< faq "Lässt sich Grist DSGVO-konform nutzen?" >}}
-Selbst gehostet bleiben die Daten auf Ihren Servern. Die Cloud von Grist läuft in den USA; eine EU-Region bei Scaleway ist im Early Access und nur in den Tarifen Pro und Business verfügbar. Fragen an den KI-Assistenten gehen in der Grist-Cloud samt den betroffenen Daten an OpenAI. Die Bewertung für Ihren Fall sollten Sie mit Ihrer Datenschutzbeauftragten oder Ihrem Datenschutzbeauftragten abstimmen.
+Selbst gehostet bleiben die Daten auf Ihren Servern. Die Cloud von Grist läuft in den USA; eine EU-Region bei Scaleway ist im Early Access und nur in den Tarifen Pro und Business verfügbar. Fragen an den KI-Assistenten gehen in der Grist-Cloud samt den betroffenen Daten an OpenAI.
 {{< /faq >}}
 
 {{< faq "Ist SeaTable Open Source?" >}}

@@ -87,7 +87,7 @@ Ambas herramientas ofrecen IA, pero tratan sus datos de forma distinta. En la nu
 - **App Builder incluso en el plan gratuito**, para apps de entrada de datos, dashboards y portales con permisos por página.
 - **Automatizaciones en todos los planes**, incluidos scripts en Python, acciones de IA y creación de PDF. En Grist, las automatizaciones empiezan con el plan Business a 24 $.
 - **IA operada por la propia SeaTable:** en SeaTable Cloud, el chat de IA y las acciones de IA usan un modelo de lenguaje que SeaTable opera en centros de datos de Exoscale en Alemania. En la nube de Grist, las preguntas al asistente de IA se envían a OpenAI junto con los datos relevantes.
-- **Plan gratuito más generoso:** 10.000 filas y 25 usuarios, frente a 5.000 registros por documento y 10 miembros en Grist ([precios]({{< relref "pages/prices" >}})).
+- **Plan gratuito más generoso:** 10.000 filas y 25 usuarios, frente a 5.000 registros por documento y 10 miembros en Grist.
 - **Nube en la UE disponible hoy**, en Exoscale en Fráncfort y Múnich; la región de la UE de Grist sigue en Early Access.
 - **Autoalojamiento con todas las funciones Enterprise**, incluidos LDAP, SAML y OAuth, con soporte Enterprise incluido en la licencia ([SeaTable Server]({{< relref "pages/product/seatable-server" >}})).
 
@@ -110,7 +110,7 @@ Ambas herramientas ofrecen IA, pero tratan sus datos de forma distinta. En la nu
 
 ## Más información
 
-Entre los usuarios de SeaTable se encuentran las Fuerzas Armadas alemanas (Bundeswehr), la Universidad Humboldt de Berlín y la Sociedad Max Planck. Si está comparando otras herramientas autoalojables, consulte nuestra [comparativa de Baserow, NocoDB y SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}). Para administraciones públicas, nuestra página [SeaTable para la administración digital]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}) muestra plantillas, funciones de seguridad y opciones de implantación. Si sobre todo quiere sustituir hojas de cálculo, le será útil nuestra página [alternativa a Excel]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}).
+Entre los usuarios de SeaTable se encuentran las Fuerzas Armadas alemanas (Bundeswehr), la Universidad Humboldt de Berlín y la Sociedad Max Planck. Si está comparando otras herramientas autoalojables, consulte nuestra [comparativa de Baserow, NocoDB y SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}). Para administraciones públicas, nuestra página [SeaTable para la administración digital]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}) muestra plantillas, funciones de seguridad y opciones de implantación. Si sobre todo quiere sustituir hojas de cálculo, le será útil nuestra página [alternativa a Excel]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}). Para una visión general de todas las opciones, lea nuestro artículo sobre las [mejores alternativas a Grist]({{< relref "posts/grist-alternativen" >}}).
 
 ## Preguntas frecuentes
 
