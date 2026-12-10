@@ -1,10 +1,11 @@
 ---
-title: 'Modernisierung öffentlicher Prozesse – Die Ziele des Conseil Départemental de la Manche'
+title: 'Conseil départemental de la Manche: von Excel-Tabellen zu SeaTable auf eigenem Server'
 description: 'Der Conseil Départemental de la Manche hat es sich zum Ziel gesetzt, die Verwaltung und Modernisierung der Datenprozesse seiner Behörde zu optimieren. Um den wachsenden Anforderungen gerecht zu werden, arbeitete die Direktion für Informationssysteme und Modernisierung (DSIM) daran, effizientere Lösungen für die Datenverwaltung zu finden. Excel-Tabellen waren bisher ein zentrales Werkzeug, doch die zunehmenden Einschränkungen in der Zentralisierung und der Verwaltung von Zugriffsrechten machten eine neue Lösung notwendig.'
 seo:
-    title: 'Customer Story Modernisierung öffentlicher Prozesse | SeaTable'
+    title: 'Département de la Manche: Datenverwaltung mit SeaTable'
     description: 'Erfahren Sie, wie SeaTable in Frankreich die öffentlichen Prozesse der Conseil Départemental de la Manche moderniesierte und automatisierte.'
 date: 2024-10-21
+lastmod: 2026-12-10
 categories:
     - 'customer-story'
 tags:
@@ -16,6 +17,14 @@ url: '/de/la-manche-modernisierung-oeffentliche-verwaltung/'
 aliases:    
     - '/de/customer-story-fr-la-manche/'
 ---
+
+{{< info-box headline="Kurz gesagt" >}}
+- **Organisation:** Conseil départemental de la Manche (Frankreich), Direktion für Informationssysteme und Modernisierung (DSIM)
+- **Vorher:** Excel-Tabellen, schwer zu zentralisieren und mit Zugriffsrechten zu schützen
+- **Einsatz:** Inventar von Servern und Infrastruktur, Projektsteuerung, Berichte
+- **Betrieb:** zuerst eine Testumgebung, dann ein eigener Produktionsserver des Départements mit SeaTable Enterprise
+- **Ergebnis:** zentralisierte Daten, fein abgestufte Rechte und klarere Berichte
+{{< /info-box >}}
 
 ## Herausforderungen in der Verwaltung sensibler Daten
 
@@ -52,6 +61,12 @@ Zudem ermöglichte der Austausch bewährter Praktiken mit anderen Gemeinden, die
 Durch die Einführung von SeaTable konnte der Conseil Départemental de la Manche seine Prozesse in der Datenverwaltung entscheidend modernisieren. Dank der zentralisierten Verwaltung, der verbesserten Zusammenarbeit und der erhöhten Datensicherheit ist SeaTable zu einem unverzichtbaren Werkzeug für die Behörde geworden. Die sorgfältige Vorbereitung, die schrittweise Einführung und die aktive Einbindung der Nutzer sorgten dafür, dass die Transformation reibungslos verlief.
 
 ![Verbesserte Zusammenarbeit öffentlicher Behörden](jason-goodman-Oalh2MojUuk-unsplash.jpg)
+
+## Weiterlesen
+
+- [SeaTable für die digitale Verwaltung]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}): Vorlagen, Sicherheit und Betriebsarten
+- [SeaTable Server]({{< relref "pages/product/seatable-server" >}}): SeaTable im eigenen Rechenzentrum betreiben
+- [openDesk und La Suite numérique: der Leitfaden]({{< relref "posts/staatliche-tools-kommunen-frankreich" >}})
 
 ## Revolutionieren Sie Ihre Datenverwaltung mit SeaTable
 
