@@ -59,7 +59,7 @@ Nous avons vérifié les informations sur Grist le 10 décembre 2026 sur les pag
 | App Builder | dans toutes les formules : masques de saisie, tableaux de bord, portails avec droits par page | pas d'App Builder distinct ; mises en page par glisser-déposer et widgets personnalisés |
 | Formulaires web | dans toutes les formules | dans toutes les formules |
 | Automatisations | dans toutes les formules : notifications, e-mails, modification d'enregistrements, scripts Python, IA, PDF | à partir de Business (cloud) ou dans la version complète : envoi d'e-mails et webhooks |
-| IA | chat IA pour les enregistrements (Cloud et Dedicated) ; actions IA dans les automatisations avec un modèle propre hébergé en Allemagne | assistant IA pour les formules ; crédits selon la formule ; pas encore dans la région UE |
+| IA | chat IA pour les enregistrements (Cloud et Dedicated) et actions IA dans les automatisations ; dans SeaTable Cloud, un modèle de langage à poids ouverts exploité par SeaTable dans des centres de données d'Exoscale en Allemagne, sans clé API externe | assistant IA pour les formules ; crédits selon la formule ; pas encore dans la région UE |
 | Droits | droits sur les tables, les vues et les colonnes à partir de Plus | règles d'accès jusqu'au niveau des lignes, des colonnes et des cellules, dès la Community Edition |
 | SSO | SAML à partir d'Enterprise ; en auto-hébergement aussi OAuth et LDAP | OIDC ou SAML : Enterprise dans le cloud, version complète en auto-hébergement |
 | Interface en français | oui | oui |
@@ -101,6 +101,7 @@ SeaTable réunit ces trois couches : la base de données, l'[App Builder]({{< re
 
 - **App Builder dès la version gratuite**, pour des masques de saisie, des tableaux de bord et des portails avec des droits par page.
 - **Automatisations dans toutes les formules**, y compris des scripts Python, des actions IA et la création de PDF. Chez Grist, les automatisations commencent avec la formule Business à 24 $.
+- **IA hébergée par SeaTable en Europe :** dans SeaTable Cloud, le chat IA et les actions IA utilisent un modèle de langage que SeaTable exploite lui-même dans des centres de données d'Exoscale en Allemagne. Les données ne sont pas transmises à un fournisseur d'IA externe.
 - **Version gratuite plus généreuse :** 10 000 lignes et 25 utilisateurs, contre 5 000 enregistrements par document et 10 membres chez Grist ([tarifs]({{< relref "pages/prices" >}})).
 - **Cloud dans l'UE disponible dès aujourd'hui**, chez Exoscale à Francfort et Munich ; la région UE de Grist est encore en accès anticipé.
 - **Partenaire contractuel dans l'UE** avec un accord de traitement des données accessible publiquement ([sécurité]({{< relref "pages/legal/security" >}})).
