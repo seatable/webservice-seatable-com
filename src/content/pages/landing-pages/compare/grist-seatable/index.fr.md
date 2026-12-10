@@ -28,7 +28,7 @@ cta:
           style: secondary
 ---
 
-Grist associe un tableur et une base de données relationnelle. En France, il est bien plus qu'un outil parmi d'autres : la direction interministérielle du numérique (DINUM) le propose gratuitement aux agents publics dans La Suite numérique, et l'Agence nationale de la cohésion des territoires (ANCT) accompagne les collectivités qui l'adoptent. SeaTable est une base de données no-code avec App Builder, automatisations et scripts Python et JavaScript. Ce comparatif montre quand Grist suffit et quand SeaTable est la meilleure alternative.
+Grist associe un tableur et une base de données relationnelle. En France, il est bien plus qu'un outil parmi d'autres : la direction interministérielle du numérique (DINUM) le propose gratuitement aux agents publics dans La Suite numérique, et l'Agence nationale de la cohésion des territoires (ANCT) accompagne les collectivités qui l'adoptent. SeaTable est une base de données no-code avec IA intégrée, App Builder, automatisations et scripts Python et JavaScript : un chat IA travaille directement sur les enregistrements, et des actions IA résument, classent ou extraient des informations dans les automatisations. Ce comparatif montre quand Grist suffit et quand SeaTable est la meilleure alternative.
 
 Nous avons vérifié les informations sur Grist le 10 décembre 2026 sur les pages de tarifs et de documentation de Grist Labs, ainsi que sur les sites de La Suite numérique et de l'ANCT. Les sources figurent à la fin de la page.
 
@@ -37,7 +37,7 @@ Nous avons vérifié les informations sur Grist le 10 décembre 2026 sur les pag
 ## En résumé
 
 - **Grist** est le bon choix si vous êtes agent public et pouvez utiliser l'instance gratuite de l'État, si une licence open source est indispensable ou si vous voulez calculer avec des formules Python et des droits jusqu'au niveau de la cellule.
-- **SeaTable** est le bon choix si les services métier doivent construire eux-mêmes des applications de saisie, des portails et des automatisations dans un seul outil, sans développeurs et sans assembler plusieurs logiciels.
+- **SeaTable** est le bon choix si les services métier doivent construire eux-mêmes des applications de saisie, des portails et des automatisations avec IA dans un seul outil, sans développeurs et sans assembler plusieurs logiciels.
 - **Pour les entreprises**, La Suite numérique n'est pas prévue : elles utilisent Grist dans le cloud de Grist Labs, en auto-hébergement, ou choisissent une alternative comme SeaTable.
 - **Les deux** peuvent être auto-hébergés.
 
