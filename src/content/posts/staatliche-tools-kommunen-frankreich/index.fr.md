@@ -5,6 +5,7 @@ seo:
     title: "Outils numériques de l'État pour les collectivités : le guide"
     description: "Grist, Démarche numérique, Suite territoriale, La Suite numérique : ce que couvrent les outils de l'État, pour qui, et quand SeaTable est la meilleure alternative pour les applications métier."
 date: 2026-12-10
+author: 'cdb'
 url: '/fr/outils-numeriques-etat-collectivites'
 categories:
     - 'best-practice'
