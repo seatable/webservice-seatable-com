@@ -32,7 +32,7 @@ Grist associe un tableur et une base de données relationnelle. En France, il es
 
 Nous avons vérifié les informations sur Grist le 10 décembre 2026 sur les pages de tarifs et de documentation de Grist Labs, ainsi que sur les sites de La Suite numérique et de l'ANCT. Les sources figurent à la fin de la page.
 
-> **À propos de ce comparatif :** Nous sommes l'éditeur de SeaTable. Nous comparons les deux outils selon les mêmes critères et indiquons ouvertement là où Grist fait mieux.
+> **À propos de ce comparatif :** Nous sommes l'éditeur de SeaTable. Grist et SeaTable reviennent régulièrement lorsque l'on cherche un outil qui associe tableur et base de données, en France notamment depuis que l'État propose Grist à ses agents. Nous comparons les deux outils selon les mêmes critères – licence, hébergement, prix, fonctions et droits – et indiquons ouvertement là où Grist fait mieux. Baserow, NocoDB et Teable, qui figurent eux aussi parmi les alternatives à Grist, sont comparés dans notre comparatif des bases de données no-code auto-hébergeables.
 
 ## En résumé
 
