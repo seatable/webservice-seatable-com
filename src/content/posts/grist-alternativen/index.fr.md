@@ -88,7 +88,7 @@ SeaTable est une base de données IA no-code de la société SeaTable GmbH, bas�
 
 **Migration depuis Grist :** exportez le document Grist au format Excel (.xlsx) ; SeaTable importe chaque feuille comme une table. Les liens entre tables, les formules Python et les règles d'accès sont à recréer.
 
-**Prix :** Free gratuit (10 000 lignes, 25 utilisateurs), Plus 7 €, Enterprise 14 € par utilisateur et par mois en paiement annuel. En auto-hébergement, gratuit jusqu'à 3 utilisateurs ([tarifs]({{< relref "pages/prices" >}})).
+**Prix :** Free gratuit (10 000 lignes, 25 utilisateurs), Plus 7 €, Enterprise 14 € par utilisateur et par mois en paiement annuel. En auto-hébergement, gratuit jusqu'à 3 utilisateurs.
 
 **Conclusion :** Le meilleur choix si vous avez besoin de plus que de tableaux partagés. Tous les détails dans notre [comparatif Grist vs SeaTable]({{< relref "pages/landing-pages/compare/grist-seatable" >}}).
 
@@ -108,7 +108,7 @@ Baserow est une base de données no-code de la société Baserow B.V., basée à
 - La version gratuite est limitée à 3 000 lignes par espace de travail.
 - Pas de formules Python dans les cellules.
 
-**Prix :** Free, Premium 10 $, Advanced 18 $ par utilisateur et par mois en paiement annuel ([tarifs](https://baserow.io/pricing)).
+**Prix :** Free, Premium 10 $, Advanced 18 $ par utilisateur et par mois en paiement annuel.
 
 **Conclusion :** Le meilleur choix si une licence open source et un cloud européen sont tous deux indispensables.
 
@@ -128,7 +128,7 @@ NocoDB place une interface de type tableur au-dessus d'une base de données SQL 
 - La version gratuite est limitée à 1 000 enregistrements et 3 éditeurs.
 - Les droits au niveau des lignes ne sont disponibles qu'à partir de la formule Scale.
 
-**Prix :** Free, Plus 12 $, Business 24 $, Scale 45 $ par utilisateur et par mois en paiement annuel ([tarifs](https://nocodb.com/pricing)).
+**Prix :** Free, Plus 12 $, Business 24 $, Scale 45 $ par utilisateur et par mois en paiement annuel.
 
 **Conclusion :** Un bon choix pour les équipes techniques qui ont déjà une base SQL.
 
@@ -147,7 +147,7 @@ Teable est développé par Teable AI, Inc., basée aux États-Unis. Il place une
 - L'IA et les fonctions Enterprise de Teable nécessitent une clé de licence.
 - La version gratuite est limitée à 1 000 lignes par espace.
 
-**Prix :** Free, Pro 13 $, Business 20 $ par utilisateur et par mois en paiement annuel ([tarifs](https://teable.ai/pricing)).
+**Prix :** Free, Pro 13 $, Business 20 $ par utilisateur et par mois en paiement annuel.
 
 **Conclusion :** Intéressant pour les équipes techniques qui veulent auto-héberger une interface type Airtable.
 
@@ -167,7 +167,7 @@ Mathesar est développé par la Mathesar Foundation, une organisation à but non
 - Pas d'automatisations ni d'App Builder documentés.
 - Il faut une base PostgreSQL et des compétences techniques.
 
-**Prix :** gratuit ; Mathesar Cloud propose une formule gratuite en bêta ([Mathesar](https://mathesar.org/)).
+**Prix :** gratuit ; Mathesar Cloud propose une formule gratuite en bêta.
 
 **Conclusion :** Une option prometteuse pour les équipes PostgreSQL, mais pas encore pour une utilisation critique.
 
@@ -186,7 +186,7 @@ Airtable est la base de données no-code la plus connue. L'entreprise a son siè
 - La version gratuite est limitée à 1 000 enregistrements par base ; Team à 50 000, Business à 125 000.
 - Le stockage des données en Europe n'est proposé que dans la formule Enterprise Scale.
 
-**Prix :** Team 20 $, Business 45 $ par utilisateur et par mois en paiement annuel ([formules Airtable](https://support.airtable.com/docs/airtable-plans)).
+**Prix :** Team 20 $, Business 45 $ par utilisateur et par mois en paiement annuel.
 
 **Conclusion :** Puissant, mais rarement la bonne réponse si vous quittez Grist pour des raisons d'hébergement ou de licence. Voir aussi notre [comparatif des alternatives à Airtable]({{< relref "posts/airtable-alternativen" >}}).
 
@@ -204,7 +204,7 @@ Collabora Online est une suite bureautique en ligne basée sur LibreOffice, avec
 - Collabora Online n'est pas une base de données : pas de tables reliées, de vues filtrées par utilisateur ni de formulaires.
 - Pas d'automatisations.
 
-**Prix :** Collabora Online for Business à 3 € par utilisateur et par mois jusqu'à 99 utilisateurs ; une Development Edition gratuite pour les tests ([abonnements](https://www.collaboraoffice.com/subscriptions/)).
+**Prix :** Collabora Online for Business à 3 € par utilisateur et par mois jusqu'à 99 utilisateurs ; une Development Edition gratuite pour les tests.
 
 **Conclusion :** Le bon choix si « tableur souverain » signifie pour vous un tableur, pas une base de données.
 
