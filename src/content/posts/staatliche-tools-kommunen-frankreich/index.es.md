@@ -5,6 +5,7 @@ seo:
     title: "openDesk, La Suite numérique y MijnBureau: guía 2026"
     description: "Qué cubren openDesk, La Suite numérique (con Grist) y MijnBureau, quién puede usarlos, qué dejan fuera y cuándo SeaTable es la alternativa para las aplicaciones de gestión."
 date: 2026-12-10
+author: 'cdb'
 url: '/es/opendesk-la-suite-mijnbureau'
 categories:
     - 'best-practice'
