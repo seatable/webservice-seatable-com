@@ -56,7 +56,7 @@ Both workplaces focus on communication, documents and files. Business applicatio
 
 - **openDesk contains no table, database or no-code tool.** Spreadsheets in Collabora Online are documents, not databases with linked tables and permissions per record. According to the openDesk FAQ, specialized procedures (Fachverfahren) are not yet connected.
 - **Grist in La Suite numérique** handles shared tables well, but offers no separate app builder, and its automations require the full edition.
-- **Many administrations still run business processes in Excel or Access.** The German state of Schleswig-Holstein, for example, is replacing more than 100 Microsoft Access applications with a low-code platform.
+- **Many administrations still run business processes in Excel or Access.** The German state of Schleswig-Holstein, for example, is replacing more than 100 Microsoft Access applications with a low-code platform ([State Government of Schleswig-Holstein, July 7, 2026](https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2026/III/260707_abloesung_microsoft_access)).
 
 Typical cases for an additional tool: managing municipal property, allocating childcare places, handling parking permits, IT inventories, approvals in several steps, or any organization that has no access to the government offering.
 

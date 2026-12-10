@@ -52,7 +52,7 @@ Beide Arbeitsplätze konzentrieren sich auf Kommunikation, Dokumente und Dateien
 
 - **openDesk enthält kein Tabellen-, Datenbank- oder No-Code-Tool.** Tabellen in Collabora Online sind Dokumente, keine Datenbanken mit verknüpften Tabellen und Rechten pro Datensatz. Fachverfahren sind laut openDesk-FAQ noch nicht angebunden.
 - **Grist in La Suite numérique** eignet sich gut für gemeinsame Tabellen, hat aber keinen eigenen App Builder, und Automationen setzen die Vollversion voraus.
-- **Viele Verwaltungen bilden Abläufe noch in Excel oder Access ab.** Schleswig-Holstein zum Beispiel löst mehr als 100 Fachanwendungen auf Basis von Microsoft Access durch eine Low-Code-Plattform ab.
+- **Viele Verwaltungen bilden Abläufe noch in Excel oder Access ab.** Schleswig-Holstein zum Beispiel löst mehr als 100 Fachanwendungen auf Basis von Microsoft Access durch eine Low-Code-Plattform ab ([Landesregierung Schleswig-Holstein, 7. Juli 2026](https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2026/III/260707_abloesung_microsoft_access)).
 
 Typische Fälle für ein zusätzliches Tool: Liegenschaftsverwaltung, Kita-Platzvergabe, Bewohnerparkausweise, IT-Inventar, mehrstufige Genehmigungen oder Organisationen, die keinen Zugang zum staatlichen Angebot haben.
 
