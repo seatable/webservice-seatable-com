@@ -1,10 +1,11 @@
 ---
-title: 'Gestion efficace des données au Hcéres avec SeaTable'
+title: 'Le Hcéres remplace ses tableaux Excel par SeaTable pour préparer ses évaluations'
 description: "En savoir plus sur l'utilisation de SeaTable par une autorité publique indépendante."
 seo:
-    title: 'Customer Story Hcéres : Gestion efficace des données | SeaTable'
+    title: 'Hcéres : gestion des données d''évaluation avec SeaTable'
     description: "Découvrez comment SeaTable a considérablement amélioré la collaboration avec les services d'évaluation, en la rendant intuitive, personnalisable et sécurisée"
 date: 2024-10-21
+lastmod: 2026-12-10
 categories:
     - 'customer-story'
 tags:
@@ -16,6 +17,14 @@ aliases:
     - '/fr/effektive-datenverwaltung-beim-hceres-mit-seatable'
     - '/fr/success-story/hceres-gestion-efficace-des-donnees'
 ---
+
+{{< info-box headline="En bref" >}}
+- **Organisation :** Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (Hcéres), autorité publique indépendante
+- **Avant :** des processus gérés dans des tableaux Excel, avec des données fragmentées
+- **Démarrage :** une preuve de concept dans un département, pour la gestion des conventions et des listes d'experts
+- **Aujourd'hui :** plusieurs départements et services d'évaluation, pour constituer les comités d'évaluation et préparer les évaluations
+- **Résultat :** une base de données centralisée, des droits différenciés et des rapports rapides grâce aux vues filtrées
+{{< /info-box >}}
 
 Le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (Hcéres) est une autorité publique indépendante en France, régie par les articles L. 114-3-1 à L. 114-3-6 et R. 114-1 à R. 114-23 du code de la recherche. Les principales missions du Hcéres sont les suivantes
 
@@ -61,6 +70,12 @@ Clément Bréhin, chef de projet technique, ajoute : "SeaTable a énormément am
 ## Conclusion : Hcéres améliore sa gestion des données - et vous pouvez aussi le faire
 
 SeaTable s'est avéré être une plateforme précieuse pour améliorer la gestion des données et la collaboration au Hcéres. La centralisation des données et la facilité d'utilisation ont permis d'accroître l'efficacité et de simplifier les processus. D'autres organisations peuvent également profiter des avantages de cette solution flexible.
+
+### Pour aller plus loin
+
+- [SeaTable pour l'administration numérique]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}) : modèles, sécurité et options d'exploitation
+- [SeaTable pour l'enseignement supérieur et la recherche]({{< relref "pages/landing-pages/industry-solutions/higher-education" >}})
+- [Outils numériques de l'État pour les collectivités]({{< relref "posts/staatliche-tools-kommunen-frankreich" >}}) : ce que couvrent Grist, Démarche numérique et la Suite territoriale
 
 ### Optimisez la gestion de vos données avec SeaTable
 

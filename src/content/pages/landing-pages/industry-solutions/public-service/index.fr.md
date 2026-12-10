@@ -5,7 +5,7 @@ seo:
     title: "Administration numérique pour autorités et communes"
     description: "Une gestion efficace grâce à l'IA et au no-code : SeaTable offre aux autorités publiques des solutions flexibles et conformes au RGPD dans le cloud ou sur site."
 date: '2025-04-03'
-lastmod: '2026-12-08'
+lastmod: '2026-12-10'
 url: '/fr/gouvernement-numerique'
 aliases:
     - '/fr/digitale-verwaltung/'
@@ -181,6 +181,21 @@ sections:
             link: posts/20241021-customer-story-hceres
 
     - name: content-4
+      weight: 10.2
+      title: 'SeaTable et les outils numériques de l''État'
+      subtitle: 'Complémentaires, pas concurrents'
+      text: 'Grist, Démarche numérique et la Suite territoriale couvrent les tableaux partagés, les démarches en ligne des usagers et le socle de travail des petites collectivités. SeaTable intervient lorsque les services ont besoin d''applications métier avec des rôles, des automatisations et des portails, ou lorsqu''une organisation n''a pas accès à l''offre de l''État.'
+      items:
+          - icon: table
+            headline: 'Ce que couvrent les outils de l''État'
+            text: 'Grist, Démarche numérique, Suite territoriale : à qui ils s''adressent et quand un outil complémentaire est utile.'
+            link: posts/staatliche-tools-kommunen-frankreich
+          - icon: check
+            headline: 'Alternative à Grist'
+            text: 'Grist et SeaTable comparés : licence, hébergement, automatisations, App Builder, droits et migration.'
+            link: pages/landing-pages/compare/grist-seatable
+
+    - name: content-4
       weight: 10.5
       title: 'Modèles pour les communes et les administrations'
       subtitle: 'Importer et adapter immédiatement'
@@ -220,6 +235,15 @@ sections:
           - q: 'Pouvons-nous remplacer les listes Excel de notre administration par SeaTable ?'
             a: 'Oui, c''est l''usage le plus fréquent de SeaTable dans l''administration. Les fichiers Excel et CSV existants peuvent être importés et les listes deviennent des tables reliées. Chacun ne voit et ne modifie que ce qu''il est autorisé à voir, et les nouvelles entrées arrivent via des formulaires plutôt que par des fichiers envoyés par e-mail. L''autorité française [Hcéres]({{< relref "posts/20241021-customer-story-hceres" >}}) a suivi cette voie. Plus d''informations sur notre page [SeaTable comme alternative à Excel]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}).'
 
+          - q: 'Nous utilisons déjà Grist ou Démarche numérique. SeaTable est-il complémentaire ?'
+            a: 'Oui. Démarche numérique reste l''outil adapté pour les dossiers que les usagers déposent en ligne, Grist pour les tableaux partagés. SeaTable complète ces outils lorsque vous avez besoin d''applications de saisie par rôle, d''automatisations ou de portails dans un seul outil. Notre guide [outils numériques de l''État pour les collectivités]({{< relref "posts/staatliche-tools-kommunen-frankreich" >}}) et notre [comparatif Grist et SeaTable]({{< relref "pages/landing-pages/compare/grist-seatable" >}}) détaillent les différences.'
+
+          - q: 'Quel logiciel utiliser pour gérer des demandes avec formulaires et base de données ?'
+            a: 'Avec SeaTable, les demandes arrivent par un formulaire web public, sans compte pour la personne qui le remplit, et sont enregistrées directement dans une table. Les agents suivent le statut dans une application de saisie, les automatisations envoient des notifications et l''IA peut classer les demandes entrantes. Le modèle [carte résident]({{< relref "templates/public-sector/resident-parking-permit" >}}) montre ce fonctionnement. Pour les démarches administratives des usagers avec instruction formelle des dossiers, Démarche numérique de la DINUM est également une option.'
+
+          - q: 'SeaTable peut-il être hébergé en France ou sur un cloud qualifié SecNumCloud ?'
+            a: 'SeaTable Cloud fonctionne dans des centres de données d''Exoscale à Francfort et Munich. SeaTable ne dispose pas de qualification SecNumCloud. Si vos données l''exigent, vous pouvez exploiter [SeaTable Server]({{< relref "pages/product/seatable-server" >}}) dans votre propre centre de données ou chez l''hébergeur de votre choix, en France notamment ; la qualification concerne alors l''infrastructure de cet hébergeur.'
+
           - q: 'Pouvons-nous exploiter SeaTable dans notre propre centre de données ?'
             a: 'Oui. SeaTable Server fonctionne sur votre propre infrastructure ou chez votre prestataire informatique communal et prend en charge Active Directory/LDAP, SAML, OAuth, Shibboleth, l''authentification unique et l''authentification à deux facteurs. Pour SeaTable Cloud, vous pouvez conclure un accord de sous-traitance des données. La sécurité a été vérifiée par un [test d''intrusion]({{< relref "posts/20250129-pentest" >}}) externe.'
 
@@ -230,7 +254,7 @@ sections:
             a: Oui, SeaTable offre les normes de sécurité les plus élevées. Les fonctions d'IA peuvent être configurées de manière à répondre aux exigences strictes du RGPD et de la protection des données dans le service public. Vous pouvez ainsi utiliser des processus numériques avec des fonctions d'IA intelligentes pour la numérisation dans le secteur public sans risques de non-conformité.
 
           - q: "Comment SeaTable peut-il contribuer à la numérisation des communes et des administrations ?"
-            a: "La loi sur la numérisation exige des changements et des adaptations importants dans l'administration numérique. SeaTable vous aide à répondre à ces exigences en vous offrant une solution flexible et complète pour la numérisation dans le secteur public. Qu'il s'agisse d'administration en ligne, d'administration publique, de numérisation, par exemple de la planification budgétaire dans une commune, ou d'optimisation des processus dans le service public, SeaTable offre les fonctionnalités dont vous avez besoin pour l'administration numérique et la numérisation dans les communes."   
+            a: "La transformation numérique demande aux administrations de dématérialiser leurs processus et de mieux partager leurs données. SeaTable vous aide en vous offrant une solution flexible et complète pour la numérisation dans le secteur public. Qu'il s'agisse d'administration en ligne, d'administration publique, de numérisation, par exemple de la planification budgétaire dans une commune, ou d'optimisation des processus dans le service public, SeaTable offre les fonctionnalités dont vous avez besoin pour l'administration numérique et la numérisation dans les communes."   
 
           - q: "SeaTable est-il également compatible avec les différentes administrations ?"
             a: Oui. SeaTable favorise la collaboration entre différentes administrations grâce à des bases de données communes, des droits d'accès spécifiques à chaque rôle et des moyens de communication sécurisés. La plateforme peut servir de base à des processus administratifs modernes, avec des interfaces flexibles vers d'autres systèmes et registres.
