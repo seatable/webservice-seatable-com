@@ -5,6 +5,7 @@ seo:
     title: 'Rhume des foins et allergie au pollen : symptômes, remèdes maison et aide'
     description: "Souffrez-vous du rhume des foins ? Découvrez tout ce qu'il faut savoir sur les symptômes de l'allergie au pollen, les meilleurs remèdes maison et les options de traitement modernes."
 date: 2026-06-09
+author: 'nsc'
 url: '/fr/rhume-des-foins'
 tags:
     - 'Vie Quotidienne'

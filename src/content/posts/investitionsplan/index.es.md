@@ -2,6 +2,7 @@
 title: 'Plan de inversión para empresas: Cómo invertir con inteligencia'
 description: 'Invertir en la oscuridad sin un plan no suele ser una buena idea. Corre el riesgo de dejarse guiar por las emociones y tomar malas decisiones tan evitables como deficitarias. Con un plan de inversión, en cambio, usted sigue un camino bien meditado que aumenta sus posibilidades de sacar el máximo partido a su inversión. Descubra en este artículo cómo su planificación de la inversión puede dar realmente sus frutos.'
 date: 2025-08-26
+author: 'kgr'
 url: '/es/plan-de-inversion'
 seo:
     title: 'Plan de inversión para empresas'

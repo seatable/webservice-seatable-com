@@ -5,6 +5,7 @@ seo:
     title: 'Comparatif des 10 meilleurs outils sans code'
     description: 'Découvrez les meilleurs outils sans code disponibles sur le marché et apprenez à réaliser vos projets sans connaissances en programmation !'
 date: 2026-01-14
+author: 'nsc'
 url: '/fr/no-code-tools'
 tags:
     - 'Outils & plugins'

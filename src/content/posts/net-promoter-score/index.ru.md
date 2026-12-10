@@ -5,6 +5,7 @@ seo:
     title: 'Понимание Net Promoter Score (NPS) и его правильное использование'
     description: 'Узнайте из нашей статьи, как Net Promoter Score (NPS) измеряет лояльность клиентов и как правильно его использовать.'
 date: 2025-08-13
+author: 'fhe'
 url: '/ru/net-promoter-score'
 aliases:
     - '/ru/udovletvorennost-klientov'

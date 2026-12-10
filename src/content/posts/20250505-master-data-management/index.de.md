@@ -5,6 +5,7 @@ seo:
     title: 'Master Data Management | mit Stammdaten zu mehr Durchblick'
     description: 'Entdecken Sie das Master Data Management und erfahren Sie, warum Ihr Unternehmen von einem effizienten Stammdatenmangement profitiert'
 date: 2025-05-05
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

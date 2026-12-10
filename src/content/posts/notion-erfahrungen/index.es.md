@@ -5,6 +5,7 @@ seo:
     title: 'Experiencia con Notion en 2026: ¿qué tal es realmente esta herramienta?'
     description: '¿Para quién es recomendable Notion? Analizamos los precios de Notion, la versión gratuita para estudiantes y si merece la pena el coste de Notion AI.'
 date: 2026-05-08
+author: 'fhe'
 url: '/es/experiencias-con-notion'
 tags:
     - 'Herramientas y plugins'

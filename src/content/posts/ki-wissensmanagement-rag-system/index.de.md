@@ -5,6 +5,7 @@ seo:
     title: 'KI-Wissensmanagement & RAG: Strukturierte Datenbanken'
     description: 'Erfahren Sie, warum RAG-Systeme & KI-Agenten strukturierte No-Code-Datenbanken brauchen. Für exakte Daten & hohe Token-Effizienz'
 date: 2026-09-30
+author: 'fhe'
 url: '/de/ki-wissensmanagement-rag-system/'
 categories:
     - 'best-practice'

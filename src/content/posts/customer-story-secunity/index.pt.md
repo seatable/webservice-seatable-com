@@ -5,6 +5,7 @@ seo:
     title: 'A SecUnity aumenta a produtividade com o SeaTable'
     description: 'Stephan Lehniger, CEO do fornecedor de serviços de segurança de TI SecUnity, fala numa entrevista sobre as suas experiências com o SeaTable e os motivos da mudança.'
 date: 2025-09-29
+author: 'fhe'
 categories:
     - 'customer-story'
 tags:

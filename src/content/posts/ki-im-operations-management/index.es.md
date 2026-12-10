@@ -5,6 +5,7 @@ seo:
     title: 'La IA en la gestión de operaciones: integración de procesos «Lean»'
     description: 'Una única fuente de información en lugar de silos de datos: cómo integrar a la perfección la inteligencia artificial en la gestión de operaciones para lograr la máxima optimización de los procesos.'
 date: 2026-06-29
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

@@ -5,6 +5,7 @@ seo:
     title: 'Kanban method - an introduction'
     description: 'The Kanban method is one of the most popular agile methods. Here you will learn how the method works and how it can be implemented.'
 date: 2025-09-26
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

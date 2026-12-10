@@ -5,6 +5,7 @@ seo:
     title: 'Portal de creches e gestão de creches: desafios e soluções'
     description: 'Da atribuição de vagas ao rácio adulto/criança: saiba como municípios e entidades gestoras superam os obstáculos administrativos na gestão de creches'
 date: 2026-10-27
+author: 'kgr'
 lastmod: '2026-11-27'
 url: '/pt/portal-creches-gestao/'
 categories:

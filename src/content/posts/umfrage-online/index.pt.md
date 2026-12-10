@@ -2,6 +2,7 @@
 title: 'Inicie o seu próximo inquérito online - 7 ferramentas populares comparadas'
 description: 'Gostaria de saber quais são as necessidades do seu grupo-alvo ou como pode otimizar ainda mais o seu produto? Os inquéritos online revelam-se uma ferramenta extremamente eficiente para a recolha de dados. Nesta comparação de ferramentas, apresentamos sete ferramentas promissoras que pode utilizar para iniciar o seu próximo inquérito online.'
 date: '2024-02-21'
+author: 'fhe'
 lastmod: '2025-08-06'
 url: '/pt/comparacao-ferramentas-inquerito-em-linha'
 aliases:

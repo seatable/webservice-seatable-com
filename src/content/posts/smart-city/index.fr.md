@@ -5,6 +5,7 @@ seo:
     title: 'Ville intelligente : gérer les données de la ville de demain'
     description: 'Ville intelligente et données : éliminez les silos dans les services municipaux. Connectez capteurs IoT, parkings et processus en conformité avec le RGPD.'
 date: 2026-11-05
+author: 'kgr'
 url: '/fr/ville-intelligente-base-de-donnees/'
 categories:
     - 'best-practice'

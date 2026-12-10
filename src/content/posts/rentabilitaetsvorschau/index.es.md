@@ -2,6 +2,7 @@
 title: 'Previsión de rentabilidad: Indicador del éxito futuro de su empresa'
 description: 'La previsión de rentabilidad desempeña un papel decisivo para los fundadores de empresas, los directores generales, los inversores o los analistas. Le permite averiguar hasta qué punto su empresa será rentable en el futuro. En el siguiente artículo, le explicamos cómo crear una previsión de rentabilidad y calcular las cifras clave –desde la rentabilidad de las ventas hasta la rentabilidad de los activos–, cada una con una fórmula, un ejemplo y una explicación.'
 date: 2025-07-24
+author: 'kgr'
 lastmod: '2025-07-24'
 url: '/es/prevision-de-rentabilidad'
 category:

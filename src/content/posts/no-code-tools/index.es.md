@@ -5,6 +5,7 @@ seo:
     title: 'Comparativa de las 10 mejores herramientas sin código'
     description: '¡Descubra las mejores herramientas sin código del mercado y aprenda a llevar a cabo sus proyectos sin necesidad de tener conocimientos de programación!'
 date: 2026-01-14
+author: 'nsc'
 url: '/es/no-code-tools'
 tags:
     - 'Herramientas y plugins'

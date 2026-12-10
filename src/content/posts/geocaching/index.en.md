@@ -2,6 +2,7 @@
 title: 'Geocaching: The Modern Treasure Hunt – From Your First Hunt to the Perfect Event'
 description: Whether you’re setting out on your own, heading out with friends, or planning a kids’ birthday party—geocaching gets you out into nature and into a real adventure. Using GPS coordinates, you’ll discover new places and solve exciting puzzles. In this article, you’ll learn how to get started, find your first cache, and plan the perfect experience.
 date: 2026-04-07
+author: 'nsc'
 url: '/geocaching'
 seo:
     title: 'Geocaching Guide: How to Plan the Perfect Treasure Hunt'

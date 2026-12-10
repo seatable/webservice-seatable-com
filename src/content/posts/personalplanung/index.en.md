@@ -6,6 +6,7 @@ seo:
     title: 'Personnel planning: identify and meet staffing needs'
     description: 'Personnel planning made easy: Find out how to put your team together optimally and avoid bottlenecks.'
 date: 2025-06-30
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

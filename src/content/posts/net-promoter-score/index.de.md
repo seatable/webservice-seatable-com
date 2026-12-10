@@ -5,6 +5,7 @@ seo:
     title: 'Net Promoter Score (NPS) verstehen und richtig nutzen'
     description: 'Erfahren Sie in unserem Artikel, wie der Net Promoter Score (NPS) Kundenloyalität misst und richtig eingesetzt wird.'
 date: 2025-08-13
+author: 'fhe'
 url: '/de/net-promoter-score'
 aliases:
     - '/de/kundenzufriedenheit'

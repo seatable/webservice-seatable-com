@@ -5,6 +5,7 @@ seo:
     title: 'Método Kanban - una introducción'
     descripcion: 'El método Kanban es uno de los métodos ágiles más populares. Aquí aprenderá cómo funciona el método y cómo se puede poner en práctica.'
 date: 2025-09-26
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

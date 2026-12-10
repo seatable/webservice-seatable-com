@@ -5,6 +5,7 @@ seo:
     title: 'Johannes Fontanus College: Effizienter IT-Support mit SeaTable'
     description: 'Das Johannes Fontanus College hat mit SeaTable seinen IT-Support erfolgreich digitalisiert. Matthias van Laar berichtete über ihre Erfahrungen.'
 date: 2025-09-08
+author: 'fhe'
 categories:
     - 'customer-story'
 tags:

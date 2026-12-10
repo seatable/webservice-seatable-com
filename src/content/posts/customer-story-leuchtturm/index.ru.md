@@ -5,6 +5,7 @@ seo:
     title: 'Leuchtturm1917: Эффективное управление предложениями с помощью SeaTable'
     description: 'С помощью SeaTable команда по корпоративным подаркам Leuchtturm1917 создала современный, гибкий и эффективный процесс управления предложениями.'
 date: 2025-09-08
+author: 'fhe'
 categories:
     - 'customer-story'
 tags:

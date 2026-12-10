@@ -5,6 +5,7 @@ seo:
     title: 'AI Knowledge Management & RAG: Structured Databases'
     description: 'Find out why RAG systems and AI agents need structured no-code databases. For accurate data and high token efficiency'
 date: 2026-09-30
+author: 'fhe'
 url: '/ai-knowledge-management-rag-system/'
 categories:
     - 'best-practice'

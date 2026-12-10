@@ -5,6 +5,7 @@ seo:
     title: 'Gestión de pedidos: tramitación digital de pedidos para pymes'
     description: 'Cómo optimizar el proceso de gestión de pedidos en las medianas empresas: centralizar, digitalizar y automatizar la tramitación de pedidos.'
 date: 2026-05-29
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

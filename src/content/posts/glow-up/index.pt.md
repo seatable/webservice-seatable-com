@@ -5,6 +5,7 @@ seo:
     title: 'Dicas para ficar mais bonita: o guia para cuidados com a pele e desenvolvimento pessoal'
     description: 'Descubra dicas práticas para melhorar a sua rotina de cuidados com a pele e o seu desenvolvimento pessoal. Comece já o seu caminho para um maior brilho!'
 date: 2026-08-13
+author: 'nsc'
 url: '/pt/dicas-para-melhorar-a-aparência'
 tags:
     - 'Vida cotidiana e lazer'

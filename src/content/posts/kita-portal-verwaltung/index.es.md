@@ -5,6 +5,7 @@ seo:
     title: 'Portal de guarderías y gestión infantil: retos y soluciones'
     description: 'De la asignación de plazas a la ratio de personal: descubra cómo municipios y entidades gestoras superan los obstáculos administrativos de las guarderías'
 date: 2026-10-27
+author: 'kgr'
 lastmod: '2026-11-27'
 url: '/es/portal-guarderias-gestion/'
 categories:

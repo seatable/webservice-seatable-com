@@ -5,6 +5,7 @@ seo:
     title: 'Crie um sistema ERP no-code – uma alternativa acessível para as PME'
     description: 'O custo da implementação de um sistema ERP é frequentemente demasiado elevado para as pequenas e médias empresas. Os criadores de ERP no-code oferecem uma alternativa escalável'
 date: 2026-05-12
+author: 'fhe'
 url: '/pt/criador-de-erp-no-code'
 tags:
     - 'No Code & Low Code'

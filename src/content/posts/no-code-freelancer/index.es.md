@@ -5,6 +5,7 @@ seo:
     title: 'Gestión ajustada con software no-code para autónomos'
     description: 'Software no-code para autónomos: marketing, contabilidad, CRM - con no-code se mantiene organizado y no necesita otras herramientas.'
 date: 2025-12-11
+author: 'fhe'
 url: '/es/no-code-para-autonomos'
 tags:
     - 'No Code & Low Code'

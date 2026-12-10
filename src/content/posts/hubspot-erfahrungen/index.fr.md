@@ -5,6 +5,7 @@ seo:
     title: "Avis sur HubSpot 2026 : coûts, tarifs et avis d'utilisateurs"
     description: 'HubSpot en vaut-il la peine ?  Nous partageons des témoignages concrets sur les tarifs, les coûts et les fonctionnalités de HubSpot. Faites-vous votre propre opinion sur HubSpot.'
 date: 2026-04-29
+author: 'fhe'
 url: '/fr/avis-sur-hubspot'
 categories:
     - 'best-practice'

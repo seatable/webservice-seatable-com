@@ -5,6 +5,7 @@ seo:
     title: 'Опыт Personio: Стоимость, обслуживание и функции'
     description: 'Как клиенты оценивают Personio? Отзывы, стоимость, сильные стороны и критика в обзоре – и когда SeaTable становится альтернативой.'
 date: 2026-02-18
+author: 'kgr'
 lastmod: '2026-11-26'
 url: '/ru/personio-opyt'
 categories:

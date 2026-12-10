@@ -5,6 +5,7 @@ seo:
     title: 'Política de distribución | Definición, canales, objetivos'
     description: 'Lea este artículo para saber cómo utilizar la política de distribución como palanca para su organización de ventas'
 date: 2025-05-06
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

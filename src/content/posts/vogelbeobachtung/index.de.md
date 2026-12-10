@@ -2,6 +2,7 @@
 title: 'Vogelbeobachtung & Birding: Der Guide für Einsteiger'
 description: 'Vogelbeobachtung boomt gerade wie nie zuvor - und das über alle Generationen hinweg. Unter #BirdTok tauschen sich immer mehr Menschen über ihre Sichtungen aus, wodurch das Hobby ein völlig neues Image bekommt. Wir zeigen Ihnen, wie der Einstieg gelingt und warum sich das Dokumentieren Ihrer Sichtungen richtig lohnt.'
 date: 2026-07-20
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

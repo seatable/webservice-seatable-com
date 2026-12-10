@@ -5,6 +5,7 @@ seo:
     title: 'Medikamentenplan erstellen – Medikamente im Blick'
     description: 'Erstellen Sie Ihren persönlichen Medikamentenplan und behalten Sie Einnahmen, Dosierung und Wechselwirkungen sicher im Alltag im Blick'
 date: 2025-08-13
+author: 'nsc'
 url: '/de/medikamentenplan'
 tags:
     - 'Alltag & Freizeit'

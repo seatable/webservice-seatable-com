@@ -5,6 +5,7 @@ seo:
     title: 'Gestão de estacionamento: problemas e soluções para cidades'
     description: 'Porque é que o estacionamento para residentes atinge os seus limites? Descubra as causas da falta de lugares e abordagens modernas para uma gestão eficiente do estacionamento.'
 date: 2026-09-21
+author: 'kgr'
 url: '/pt/gestao-de-estacionamento-solucoes'
 categories:
     - 'best-practice'

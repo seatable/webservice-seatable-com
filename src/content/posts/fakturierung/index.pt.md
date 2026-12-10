@@ -2,6 +2,7 @@
 title: 'Faturação: Como gerir corretamente a sua faturação'
 description: 'O que significa faturação e qual a sua importância? Encontrará as respostas neste artigo. Mas mesmo que já tenha abordado o tema da faturação de forma mais detalhada, vai receber o seu dinheiro: leia como pode otimizar a faturação na sua empresa e quais os erros que pode evitar.'
 date: 2025-08-07
+author: 'kgr'
 lastmod: '2025-08-07'
 url: '/pt/faturacao'
 category:

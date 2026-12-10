@@ -6,6 +6,7 @@ seo:
     description: "Témoignages concrets sur Asana : nous passons en revue les tarifs d'Asana, les coûts cachés et les limites de la version gratuite. Lire maintenant."
 url: '/fr/temoignages-sur-asana'
 date: 2026-06-08
+author: 'fhe'
 lastmod: '2026-12-04'
 categories:
     - 'best-practice'

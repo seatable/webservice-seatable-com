@@ -5,6 +5,7 @@ seo:
     title: 'No-Code CRM | Cloud CRM | sistema CRM gratuito'
     description: 'O que é um CRM sem código? Saiba tudo sobre as vantagens e quais sistemas de CRM gratuitos são convincentes na prática e em comparação.'
 date: 2026-02-05
+author: 'kgr'
 url: '/pt/no-code-crm'
 tags:
     - 'No Code & Low Code'

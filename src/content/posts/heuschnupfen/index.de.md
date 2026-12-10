@@ -5,6 +5,7 @@ seo:
     title: 'Heuschnupfen & Pollenallergie: Symptome, Hausmittel & Hilfe'
     description: 'Leiden Sie unter Heuschnupfen? Erfahren Sie alles über Pollenallergie Symptome, die besten Hausmittel und moderne Behandlungsmöglichkeiten.'
 date: 2026-06-09
+author: 'nsc'
 url: '/de/heuschnupfen'
 tags:
     - 'Alltag & Freizeit'

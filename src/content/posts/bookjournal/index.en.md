@@ -5,6 +5,7 @@ seo:
     title: 'Create a Book Journal: How to Keep Track of BookTok Trends'
     description: 'Discover how a book journal can help you improve your reading habits and refine your choice of books.'
 date: 2026-09-08
+author: 'nsc'
 url: '/book-journal-booktok-trend'
 tags:
     - 'Everyday Life & Leisure'

@@ -5,6 +5,7 @@ seo:
     title: 'Smart City Datenmanagement: Stadt der Zukunft gestalten'
     description: 'Smart City datenbasiert gestalten: Lösen Sie Datensilos im Stadtbetrieb auf. IoT-Sensoren, Parkhaus-Steuerung & Prozesse DSGVO-konform vernetzen.'
 date: 2026-11-05
+author: 'kgr'
 url: '/de/smart-city-datenbanksystem/'
 categories:
     - 'best-practice'

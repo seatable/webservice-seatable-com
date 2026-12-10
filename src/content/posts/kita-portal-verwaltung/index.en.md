@@ -5,6 +5,7 @@ seo:
     title: 'Daycare Portal & Daycare Management: Challenges and Solutions'
     description: 'From daycare place allocation to staff-to-child ratios: Learn how municipalities and providers overcome administrative hurdles in daycare management'
 date: 2026-10-27
+author: 'kgr'
 lastmod: '2026-11-27'
 url: '/daycare-portal-management/'
 categories:

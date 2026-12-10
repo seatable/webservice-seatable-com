@@ -2,6 +2,7 @@
 title: '10 dicas para organizar o seu guarda-roupa'
 description: O seu guarda-roupa está a rebentar pelas costuras, mas mesmo assim não tem nada para vestir de manhã? Então está na hora de declarar guerra ao caos com estilo e transformar o seu guarda-roupa num verdadeiro espaço de bem-estar.
 date: 2026-02-24
+author: 'nsc'
 url: '/pt/organizar-o-guarda-roupa'
 seo:
     title: 10 dicas para organizar o seu guarda-roupa

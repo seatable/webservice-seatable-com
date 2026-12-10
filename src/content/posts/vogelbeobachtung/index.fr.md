@@ -2,6 +2,7 @@
 title: 'Observation des oiseaux et « birding » : le guide pour les débutants'
 description: "L'observation des oiseaux connaît actuellement un essor sans précédent, et ce, toutes générations confondues. Sous le hashtag #BirdTok, de plus en plus de personnes partagent leurs observations, ce qui donne à ce loisir une toute nouvelle image. Nous vous expliquons comment vous lancer et pourquoi il est vraiment intéressant de consigner vos observations."
 date: 2026-07-20
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

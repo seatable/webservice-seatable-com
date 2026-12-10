@@ -2,6 +2,7 @@
 title: 'Crear un plan de entrenamiento de running y seguir sus progresos'
 description: Desde la primera carrera suave hasta la línea de meta hace falta algo más que motivación. Con un plan de entrenamiento de running estructurado reúne objetivos, sesiones de carrera, fases de recuperación y valores vitales de sus pulseras de actividad. En este artículo descubrirá qué es lo importante en un buen plan de entrenamiento de running.
 date: 2026-09-18
+author: 'fhe'
 url: '/es/plan-entrenamiento-running/'
 seo:
     title: "Plan de entrenamiento de running: de cero a maratón"

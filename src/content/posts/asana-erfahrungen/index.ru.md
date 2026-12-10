@@ -6,6 +6,7 @@ seo:
     description: 'Реальные отзывы об Asana из практики: мы рассмотрим тарифы Asana, скрытые расходы и ограничения бесплатной версии. Читайте прямо сейчас.'
 url: '/ru/otzyvy-ob-asana'
 date: 2026-06-08
+author: 'fhe'
 lastmod: '2026-12-04'
 categories:
     - 'best-practice'

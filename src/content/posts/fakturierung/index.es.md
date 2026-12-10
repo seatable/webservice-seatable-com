@@ -2,6 +2,7 @@
 title: 'Facturación: Cómo gestionar correctamente su facturación'
 description: '¿Qué significa facturación y para qué es importante? Encontrará las respuestas en este artículo. Pero incluso si ya se ha ocupado de la facturación con más detalle, sacará provecho de su dinero: lea cómo puede optimizar la facturación en su empresa y qué errores puede evitar.'
 date: 2025-08-07
+author: 'kgr'
 lastmod: '2025-08-07'
 url: '/es/facturacion'
 category:

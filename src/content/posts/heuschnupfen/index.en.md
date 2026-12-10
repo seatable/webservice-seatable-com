@@ -5,6 +5,7 @@ seo:
     title: 'Hay Fever & Pollen Allergies: Symptoms, Home Remedies & Help'
     description: 'Do you suffer from hay fever? Learn all about pollen allergy symptoms, the best home remedies, and modern treatment options.'
 date: 2026-06-09
+author: 'nsc'
 url: '/hay-fever'
 tags:
     - 'Everyday Life & Leisure'

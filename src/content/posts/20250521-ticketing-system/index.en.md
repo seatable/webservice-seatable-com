@@ -5,6 +5,7 @@ seo:
     title: 'Ticketing systems for your complaint management'
     description: 'Find out why a reliable ticketing system is essential and which free tool offers you the best solution.'
 date: 2025-05-21
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

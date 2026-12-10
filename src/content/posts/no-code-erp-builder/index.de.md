@@ -5,6 +5,7 @@ seo:
     title: 'ERP-System mit No-Code aufbauen – günstige Alternative für KMU'
     description: 'Die Anschaffungskosten für ein ERP-System im Mittelstand sind oft zu hoch. No-Code-ERP-Builder bieten eine skalierbare Alternative'
 date: 2026-05-12
+author: 'fhe'
 url: '/de/no-code-erp-builder'
 tags:
     - 'No Code & Low Code'

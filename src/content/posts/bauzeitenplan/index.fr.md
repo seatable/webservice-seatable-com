@@ -5,6 +5,7 @@ seo:
     title: 'Établir un calendrier de construction : Pas à pas vers la maison de vos rêves'
     description: 'Découvrez comment un calendrier de construction peut vous aider à planifier efficacement vos projets de construction et à les achever dans les délais.'
 date: 2025-11-04
+author: 'nsc'
 url: '/fr/calendrier-des-travaux'
 tags:
     - 'Vie Quotidienne'

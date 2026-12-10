@@ -5,6 +5,7 @@ seo:
     title: 'Book journal: как следить за трендами BookTok'
     description: 'Узнайте, как читательский дневник помогает улучшить привычки чтения и точнее выбирать книги.'
 date: 2026-09-08
+author: 'nsc'
 url: '/ru/chitatelskiy-dnevnik-booktok'
 tags:
     - 'Повседневная жизнь и досуг'

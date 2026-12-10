@@ -5,6 +5,7 @@ seo:
     title: 'Опыт работы с Airtable | Airtable Pricing | Airtable бесплатно'
     description: 'Что такое Airtable? В этой статье рассматривается опыт других пользователей Airtable, цены на Airtable и соответствие Airtable требованиям GDPR.'
 date: 2025-08-21
+author: 'kgr'
 lastmod: '2026-12-08'
 categories:
     - 'best-practice'

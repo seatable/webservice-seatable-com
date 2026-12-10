@@ -5,6 +5,7 @@ seo:
     title: "Comparação de software de RH: custos, funções, proteção de dados"
     description: "Descubra a comparação entre os principais fornecedores de software de RH e tome a decisão certa para a sua empresa."
 date: 2026-03-18
+author: 'kgr'
 url: '/pt/software-de-rh'
 categories:
     - 'best-practice'

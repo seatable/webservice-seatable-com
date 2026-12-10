@@ -2,6 +2,7 @@
 title: 'Geocaching: Die moderne Schatzsuche – von der ersten Suche bis zum perfekten Event'
 description: Ob Sie alleine starten, mit Freunden losziehen oder einen Kindergeburtstag planen – Geocaching bringt Sie raus in die Natur und hinein in ein echtes Abenteuer. Mithilfe von GPS-Koordinaten entdecken Sie neue Orte und lösen spannende Rätsel. In diesem Artikel erfahren Sie, wie Sie beginnen, Ihren ersten Cache finden und das Erlebnis perfekt organisieren.
 date: 2026-04-07
+author: 'nsc'
 url: '/de/geocaching'
 seo:
     title: 'Geocaching Guide: So planen Sie die perfekte Schatzsuche'

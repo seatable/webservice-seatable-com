@@ -5,6 +5,7 @@ seo:
     title: 'Opiniones sobre HubSpot en 2026: costes, precios y reseña'
     description: '¿Merece la pena HubSpot?  Compartimos experiencias reales sobre los precios, los costes y las funciones de HubSpot. Hágase su propia idea sobre HubSpot.'
 date: 2026-04-29
+author: 'fhe'
 url: '/es/opiniones-sobre-hubspot'
 categories:
     - 'best-practice'

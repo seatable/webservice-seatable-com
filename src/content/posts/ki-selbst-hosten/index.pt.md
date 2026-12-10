@@ -5,6 +5,7 @@ seo:
     title: 'Alojar a IA por conta própria: controlo máximo com SeaTable'
     description: 'Saiba como alojar uma IA por conta própria, proteger dados sensíveis e tornar-se independente da IA na cloud com um servidor de IA próprio.'
 date: 2026-09-14
+author: 'kgr'
 url: '/pt/alojar-ia-propria'
 categories:
     - 'best-practice'

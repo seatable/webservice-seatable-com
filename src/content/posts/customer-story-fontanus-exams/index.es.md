@@ -5,6 +5,7 @@ seo:
     title: 'El Colegio Johannes Fontanus digitaliza el proceso de examen'
     description: 'El colegio Johannes Fontanus ha digitalizado con éxito la administración de sus exámenes con SeaTable. Ko Smidt, jefa de exámenes, informó sobre sus experiencias.'
 date: 2025-09-08
+author: 'fhe'
 categories:
     - 'customer-story'
 tags:

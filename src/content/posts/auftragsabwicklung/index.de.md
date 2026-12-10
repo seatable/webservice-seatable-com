@@ -5,6 +5,7 @@ seo:
     title: 'Auftragsabwicklung: Digitales Order Management für KMU'
     description: 'So gelingt die Prozessoptimierung der Auftragsabwicklung im Mittelstand – Auftragsverwaltung zentralisieren, digitalisieren, automatisieren.'
 date: 2026-05-29
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

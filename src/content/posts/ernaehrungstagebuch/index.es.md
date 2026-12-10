@@ -2,6 +2,7 @@
 title: 'Diario de alimentos: reconocer intolerancias, cambiar hábitos'
 description: 'Un diario de alimentos es la forma más rápida y sencilla de llevar un registro de lo que come y cuándo. Y la base para cambiar con éxito su dieta o sus hábitos. Le explicamos lo que debe tener en cuenta y las ventajas de un diario digital de alimentos.'
 date: 2025-07-18
+author: 'fhe'
 lastmod: 
 url: '/es/diario-de-alimentos'
 seo:

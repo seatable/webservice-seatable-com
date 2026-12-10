@@ -2,6 +2,7 @@
 title: 'Criar um plano de treino de corrida e acompanhar os progressos'
 description: Da primeira corrida tranquila até à linha de meta é preciso mais do que motivação. Com um plano de treino de corrida estruturado, reúne objetivos de treino, sessões de corrida, fases de recuperação e valores vitais das suas pulseiras de atividade. Neste artigo fica a saber o que é importante num bom plano de treino de corrida.
 date: 2026-09-18
+author: 'fhe'
 url: '/pt/plano-de-treino-corrida/'
 seo:
     title: "Plano de treino de corrida: de iniciante a maratona"

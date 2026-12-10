@@ -5,6 +5,7 @@ seo:
     title: 'Personio experiences: Costs, services and functions'
     description: 'How do customers rate Personio? Reviews, costs, strengths and points of criticism at a glance – and when SeaTable is an alternative.'
 date: 2026-02-18
+author: 'kgr'
 lastmod: '2026-11-26'
 url: '/personio-experiences'
 categories:

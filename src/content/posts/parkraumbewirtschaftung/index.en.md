@@ -5,6 +5,7 @@ seo:
     title: 'Parking Management: Problems & Solutions for Cities'
     description: 'Why is resident parking reaching its limits? Discover the causes of parking shortages and modern approaches to efficient parking management.'
 date: 2026-09-21
+author: 'kgr'
 url: '/parking-management-solutions'
 categories:
     - 'best-practice'

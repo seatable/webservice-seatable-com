@@ -2,6 +2,7 @@
 title: 'El éxito de la gestión del cambio en las empresas'
 description: "Hoy en día, la gestión del cambio es una cuestión clave para las empresas de todos los tamaños. Pero, ¿cómo conseguir que su proyecto de cambio sea un éxito? ¿Cuáles son los requisitos previos y cómo puede conseguir que todos los participantes y partes interesadas se pongan de acuerdo? En este artículo, descubrirá qué significa realmente el término, cómo se puede implantar un proceso de gestión del cambio con éxito y qué papel desempeñan en ello las tecnologías modernas."
 date: 2025-10-16
+author: 'fhe'
 url: '/es/gestion-del-cambio'
 seo:
     title: 'Aplicar con éxito la gestión del cambio en la empresa'

@@ -2,6 +2,7 @@
 title: 'Create a running training plan and track your progress'
 description: From your first easy run to the finish line, it takes more than motivation. A structured running training plan brings together your training goals, running sessions, recovery phases and vital signs from fitness trackers. In this article, you will learn what makes a good running training plan.
 date: 2026-09-18
+author: 'fhe'
 url: '/running-training-plan/'
 seo:
     title: "Running Training Plan: From Beginner to Marathon"

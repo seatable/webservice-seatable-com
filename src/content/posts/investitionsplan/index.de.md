@@ -2,6 +2,7 @@
 title: 'Investitionsplan für Unternehmen: Wie Sie klug investieren'
 description: 'Ohne Plan ins Blaue hinein zu investieren ist selten eine gute Idee. Dabei laufen Sie Gefahr, sich von Emotionen leiten zu lassen und ebenso vermeidbare wie verlustreiche Fehlentscheidungen zu treffen. Mit einem Investitionsplan folgen Sie hingegen einem wohlüberlegten Pfad, der Ihre Chancen erhöht, ein Vielfaches aus Ihrer Investition herauszuholen. Erfahren Sie in diesem Artikel, wie Ihre Investitionsplanung wirklich Früchte trägt.'
 date: 2025-08-26
+author: 'kgr'
 url: '/de/investitionsplan'
 seo:
     title: 'Investitionsplan für Unternehmen'

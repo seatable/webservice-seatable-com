@@ -5,6 +5,7 @@ seo:
     title: 'Politique de distribution | Définition, canaux, objectifs'
     description: 'Découvrez dans cet article comment utiliser la politique de distribution comme un levier pour vos ventes'
 date: 2025-05-06
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

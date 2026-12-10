@@ -5,6 +5,7 @@ seo:
     title: 'Desenvolva uma Estratégia de Vendas de Sucesso – Dicas'
     description: 'Otimize sua estratégia de vendas: planeje, gerencie e analise recursos e progresso em tempo real – com eficiência e base em dados'
 date: 2025-07-03
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

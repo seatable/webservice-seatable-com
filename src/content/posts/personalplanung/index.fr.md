@@ -6,6 +6,7 @@ seo:
     title: 'Planification du personnel : identifier et couvrir les besoins'
     description: "La planification du personnel en toute simplicité : découvrez comment composer votre équipe de manière optimale et éviter les goulots d'étranglement."
 date: 2025-06-30
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

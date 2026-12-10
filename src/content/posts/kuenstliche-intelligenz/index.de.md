@@ -5,6 +5,7 @@ seo:
     title: 'Künstliche Intelligenz nutzen: Definition, Chancen und Risiken'
     description: 'Was bedeutet künstliche Intelligenz heute eigentlich und wie können Sie KI nutzen? Erfahren Sie hier mehr.'
 date: 2026-01-12
+author: 'kgr'
 lastmod: 2026-11-24
 url: '/de/ki-kuenstliche-intelligenz'
 categories:

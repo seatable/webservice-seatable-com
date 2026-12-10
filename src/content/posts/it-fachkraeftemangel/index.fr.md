@@ -2,6 +2,7 @@
 title: 'Comment remédier à la pénurie de personnel informatique qualifié avec No Code'
 description: "Vos postes informatiques mettent souvent jusqu'à un an à être pourvus ? Vous recevez peu de candidatures d'informaticiens et les professionnels de l'informatique qui vous conviennent demandent des salaires que votre entreprise ne peut pas se permettre ? Alors vous êtes dans la même situation que la grande majorité des entreprises. Découvrez dans cet article quelles sont les solutions à la pénurie d'informaticiens et comment vous pouvez reprendre le dessus avec No Code."
 date: 2025-10-16
+author: 'kgr'
 url: '/fr/penurie-de-personnel-informatique-no-code'
 seo:
     title: 'Atténuer la pénurie de personnel informatique qualifié avec No Code'

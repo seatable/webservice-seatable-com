@@ -5,6 +5,7 @@ seo:
     title: "Une architecture système évolutive no-code dans l'entreprise"
     description: "Mise en œuvre réussie d'applications évolutives no-code en entreprise : guide pratique pour des systèmes agiles et pérennes."
 date: 2026-06-09
+author: 'fhe'
 url: '/fr/architecture-de-systeme-no-code-evolutive'
 tags:
     - 'No Code & Low Code'

@@ -5,6 +5,7 @@ seo:
     title: 'Sistemas de bilhética para a gestão das suas reclamações'
     description: 'Descubra porque é que um sistema de emissão de bilhetes fiável é essencial e qual a ferramenta gratuita que lhe oferece a melhor solução.'
 date: 2025-05-21
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

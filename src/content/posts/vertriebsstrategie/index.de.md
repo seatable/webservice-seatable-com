@@ -5,6 +5,7 @@ seo:
     title: 'Erfolgreiche Vertriebsstrategie entwickeln – Tipps & Tools'
     description: 'Die ideale Lösung für Ihre Vertriebsplanung. Planen Sie strategisch, verwalten Sie Ressourcen und überwachen Sie den Fortschritt in Echtzeit'
 date: 2025-07-03
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

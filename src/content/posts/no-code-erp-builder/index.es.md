@@ -5,6 +5,7 @@ seo:
     title: 'Cree un sistema ERP no-code: una alternativa asequible para las pymes'
     description: 'El coste de implementar un sistema ERP suele ser demasiado elevado para las pequeñas y medianas empresas. Los creadores de ERP no-code ofrecen una alternativa escalable'
 date: 2026-05-12
+author: 'fhe'
 url: '/es/creador-de-erp-no-code'
 tags:
     - 'No Code & Low Code'

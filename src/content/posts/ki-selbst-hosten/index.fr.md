@@ -5,6 +5,7 @@ seo:
     title: 'Héberger son IA soi-même : contrôle maximal avec SeaTable'
     description: 'Découvrez comment héberger une IA vous-même, protéger vos données sensibles et vous affranchir du cloud IA grâce à un serveur IA à vous.'
 date: 2026-09-14
+author: 'kgr'
 url: '/fr/heberger-ia-soi-meme'
 categories:
     - 'best-practice'

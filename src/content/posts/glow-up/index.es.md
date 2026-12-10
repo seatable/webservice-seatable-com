@@ -5,6 +5,7 @@ seo:
     title: 'Consejos para mejorar tu aspecto: la guía para el cuidado de la piel y el desarrollo personal'
     description: 'Descubre consejos prácticos para mejorar tu rutina de cuidado de la piel y tu desarrollo personal. ¡Empieza ya tu camino hacia un aspecto más radiante!'
 date: 2026-08-13
+author: 'nsc'
 url: '/es/consejos-para-mejorar-tu-imagen'
 tags:
     - 'Vida cotidiana y ocio'

@@ -5,6 +5,7 @@ seo:
     title: 'Erfolgreich durchstarten: Businessplan erstellen'
     description: 'Ihr Schlüssel zum erfolgreichen Start: Erfahren Sie, wie Sie einen professionellen Businessplan erstellen und Ihr Unternehmen zum Erfolg führen!'
 date: 2026-06-17
+author: 'kgr'
 url: '/de/businessplan-erstellen'
 tags:
     - 'Build your Business'

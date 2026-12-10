@@ -5,6 +5,7 @@ seo:
     title: 'Kanban Methode – eine Einführung'
     description: 'Die Kanban Methode gehört zu den beliebtesten agilen Methoden. Hier erfahren sie, wie die Methode funktioniert und wie sie umgesetzt werden kann.'
 date: 2025-09-26
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

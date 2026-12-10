@@ -2,6 +2,7 @@
 title: 'How to optimize your Supply Chain Management'
 description: 'Efficient supply chain management is crucial for the success of a company. With our 5 simple tips and the possibilities of modern technologies, you can create efficient processes and achieve optimum results.'
 date: 2021-10-07
+author: 'fhe'
 lastmod: '2025-06-20'
 url: '/supply-chain-management'
 category:

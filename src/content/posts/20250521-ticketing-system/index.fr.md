@@ -5,6 +5,7 @@ seo:
     title: 'Systèmes de ticketing pour votre gestion des réclamations'
     description: 'Découvrez pourquoi un système de billetterie fiable est indispensable et quel outil gratuit vous offre la meilleure solution.'
 date: 2025-05-21
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

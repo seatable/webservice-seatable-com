@@ -5,6 +5,7 @@ seo:
     title: 'TI paralela sob controlo: como identificá-la e evitá-la'
     description: 'Neste artigo, encontrará tudo, desde a definição de Shadow IT a exemplos, causas e riscos e como lidar com as TI sombra.'
 date: 2026-01-27
+author: 'kgr'
 url: '/pt/shadow-it/'
 categories:
     - 'best-practice'

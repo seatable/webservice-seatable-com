@@ -6,6 +6,7 @@ seo:
     title: 'Personalplanung: Personalbedarf ermitteln und decken'
     description: 'Personalplanung leicht gemacht: Erfahren Sie, wie Sie Ihr Team optimal zusammenstellen und Engpässe vermeiden.'
 date: 2025-06-30
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

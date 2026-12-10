@@ -2,6 +2,7 @@
 title: 'Birdwatching & Birding: A Guide for Beginners'
 description: 'Birdwatching is booming like never before - across all generations. Under the hashtag #BirdTok, more and more people are sharing their sightings, giving the hobby a whole new image. We’ll show you how to get started and why documenting your sightings is really worth it.'
 date: 2026-07-20
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

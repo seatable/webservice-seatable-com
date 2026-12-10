@@ -5,6 +5,7 @@ seo:
     title: 'Relationale Datenbank: Grundlagen, Vorteile, Typen'
     description: 'Erfahren Sie, was eine relationale Datenbank ist, wie sie im Vergleich zu anderen Datenbanktypen funktioniert und welche Vorteile sie hat.'
 date: 2026-03-03
+author: 'kgr'
 url: '/de/relationale-datenbank/'
 categories:
     - 'best-practice'

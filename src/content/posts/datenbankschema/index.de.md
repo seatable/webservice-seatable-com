@@ -2,6 +2,7 @@
 title: 'Datenbankaufbau: Wie Sie Fehler vermeiden & Ihr Datenbankschema planen'
 description: 'Kurzfristig geplante Datenbanken bremsen das Wachstum. Lernen Sie die 5 häufigsten Fehler beim Aufbau eines Datenbankschemas kennen – und wie Sie diese vermeiden.'
 date: 2026-11-27
+author: 'nsc'
 url: '/de/fehler-datenbankaufbau-vermeiden'
 seo:
     title: 'Datenbankaufbau: Wie Sie Fehler vermeiden & Ihr Datenbankschema planen'

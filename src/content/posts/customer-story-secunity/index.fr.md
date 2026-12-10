@@ -5,6 +5,7 @@ seo:
     title: 'SecUnity allume le turbo de la productivité avec SeaTable'
     description: "Stephan Lehniger, CEO du prestataire de services de sécurité informatique SecUnity, nous parle dans une interview de son expérience avec SeaTable et des raisons qui l'ont poussé à passer à cette solution."
 date: 2025-09-29
+author: 'fhe'
 categories:
     - 'customer-story'
 tags:

@@ -2,6 +2,7 @@
 title: "Plan d'investissement pour les entreprises : Comment investir intelligemment"
 description: "Investir dans l'inconnu sans plan est rarement une bonne idée. Vous risquez de vous laisser emporter par vos émotions et de prendre de mauvaises décisions, aussi évitables que coûteuses. En revanche, avec un plan d'investissement, vous suivez une voie réfléchie qui augmente vos chances de rentabiliser votre investissement. Découvrez dans cet article comment votre plan d'investissement peut réellement porter ses fruits."
 date: 2025-08-26
+author: 'kgr'
 url: '/fr/plan-d-investissement'
 seo:
     title: "Plan d'investissement pour les entreprises"

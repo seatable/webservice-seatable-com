@@ -5,6 +5,7 @@ seo:
     title: 'Créer un book journal : suivre les tendances BookTok'
     description: 'Découvrez comment un book journal peut vous aider à améliorer vos habitudes de lecture et à affiner le choix de vos livres.'
 date: 2026-09-08
+author: 'nsc'
 url: '/fr/journal-de-lecture-booktok'
 tags:
     - 'Vie Quotidienne'

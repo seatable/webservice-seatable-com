@@ -5,6 +5,7 @@ seo:
     title: 'HubSpot Review 2026: Costs, Pricing & Review'
     description: 'Is HubSpot worth it?  We share real-world experiences with HubSpot pricing, costs, and features. See for yourself what HubSpot has to offer.'
 date: 2026-04-29
+author: 'fhe'
 url: '/hubspot-reviews'
 categories:
     - 'best-practice'

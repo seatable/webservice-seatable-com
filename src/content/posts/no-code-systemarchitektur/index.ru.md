@@ -5,6 +5,7 @@ seo:
     title: 'Масштабируемая архитектура систем no-code в корпоративной среде'
     description: 'Успешное внедрение масштабируемых приложений no-code в крупных компаниях: практическое руководство по созданию гибких и перспективных систем.'
 date: 2026-06-09
+author: 'fhe'
 url: '/ru/masshtabiruemaya-arkhitektura-sistemy-no-code'
 tags:
     - 'No Code & Low Code'

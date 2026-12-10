@@ -5,6 +5,7 @@ seo:
     title: 'IT-Infrastruktur im Unternehmen aufbauen | SeaTable'
     description: 'Sichere IT-Infrastruktur im Unternehmen: Wie Ihr Remote IT Team ortsunabhängiges Arbeiten DSGVO-konform & ohne Schatten-IT ermöglicht.'
 date: 2026-06-25
+author: 'kgr'
 url: '/de/it-infrastruktur'
 categories:
     - 'best-practice'

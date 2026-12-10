@@ -5,6 +5,7 @@ seo:
     title: "Master data management : améliorer la vue d'ensemble"
     description: "Découvrez le master data management et apprenez pourquoi votre entreprise bénéficie d'une gestion des données de référence."
 date: 2025-05-05
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

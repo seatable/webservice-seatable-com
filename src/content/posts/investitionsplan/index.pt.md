@@ -2,6 +2,7 @@
 title: 'Plano de investimento para empresas: Como investir com sabedoria'
 description: 'Investir no escuro, sem um plano, raramente é uma boa ideia. Corre o risco de se deixar guiar pelas emoções e de tomar más decisões que são tão evitáveis como prejudiciais. Com um plano de investimento, por outro lado, segue um caminho bem ponderado que aumenta as suas hipóteses de tirar o máximo partido do seu investimento. Descubra neste artigo como o seu planeamento de investimentos pode realmente dar frutos.'
 date: 2025-08-26
+author: 'kgr'
 url: '/pt/plano-de-investimento'
 seo:
     title: 'Plano de investimento para empresas'

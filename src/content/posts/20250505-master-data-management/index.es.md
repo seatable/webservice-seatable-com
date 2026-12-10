@@ -5,6 +5,7 @@ seo:
     title: 'Master Data Management | Gestión de datos maestros'
     description: 'Descubra el Master Data Management y averigüe por qué su empresa se beneficia de una gestión eficaz de los datos maestros'
 date: 2025-05-05
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

@@ -5,6 +5,7 @@ seo:
     title: 'Élaborez une Stratégie Commerciale Réussie – Conseils'
     description: 'Optimisez stratégie commerciale : planifiez, gérez et analysez les ressources et les progrès en temps réel, efficacement et avec des données'
 date: 2025-07-03
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

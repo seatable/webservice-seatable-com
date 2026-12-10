@@ -5,6 +5,7 @@ seo:
     title: 'Book Journal erstellen: So behalten Sie BookTok-Trends im Blick'
     description: 'Entdecken Sie, wie ein Book Journal Ihnen helfen kann, Ihre Lesegewohnheiten zu verbessern und Ihre Buchauswahl zu verfeinern.'
 date: 2026-09-08
+author: 'nsc'
 url: '/de/book-journal-booktok-trend'
 tags:
     - 'Alltag & Freizeit'

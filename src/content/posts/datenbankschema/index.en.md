@@ -2,6 +2,7 @@
 title: 'Database design: How to avoid mistakes & plan your database schema'
 description: 'Databases planned on short notice slow down growth. Learn about the 5 most common mistakes when building a database schema – and how to avoid them.'
 date: 2026-11-27
+author: 'nsc'
 url: '/database-design-mistakes'
 seo:
     title: 'Database design: How to avoid mistakes & plan your database schema'

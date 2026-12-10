@@ -5,6 +5,7 @@ seo:
     title: 'Comparativa de software de RRHH: costes, funciones, protección de datos'
     description: 'Descubra cómo se comparan los principales proveedores de software de RRHH y tome la decisión correcta para su empresa'
 date: 2026-03-18
+author: 'kgr'
 url: '/es/software-de-rrhh'
 categories:
     - 'best-practice'

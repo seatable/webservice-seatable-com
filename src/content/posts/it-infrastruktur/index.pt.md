@@ -5,6 +5,7 @@ seo:
     title: 'Criar uma infraestrutura de TI na empresa | SeaTable'
     description: 'Infraestrutura de TI segura na empresa: como a sua equipa de TI remota permite o trabalho independente da localização em conformidade com o RGPD e sem TI sombra.'
 date: 2026-06-25
+author: 'kgr'
 url: '/pt/infraestrutura-ti'
 categories:
     - 'best-practice'

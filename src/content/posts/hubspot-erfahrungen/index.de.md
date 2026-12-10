@@ -5,6 +5,7 @@ seo:
     title: 'HubSpot-Erfahrungen 2026: Kosten, Pricing & Testbericht'
     description: 'Lohnt sich HubSpot?  Wir teilen echte Erfahrungen zu HubSpot-Pricing, Kosten & Features. Machen Sie sich Ihr eigenes Bild über HubSpot.'
 date: 2026-04-29
+author: 'fhe'
 url: '/de/hubspot-erfahrungen'
 categories:
     - 'best-practice'

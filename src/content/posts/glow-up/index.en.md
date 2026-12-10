@@ -5,6 +5,7 @@ seo:
     title: 'Glow-Up Tips: The Guide to Skincare & Self-Improvement'
     description: 'Discover practical glow-up tips for your skincare routine and self-improvement. Start your journey to a more radiant you today!'
 date: 2026-08-13
+author: 'nsc'
 url: '/glow-up-tips'
 tags:
     - 'Everyday Life & Leisure'

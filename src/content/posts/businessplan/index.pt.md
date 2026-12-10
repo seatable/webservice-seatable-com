@@ -5,6 +5,7 @@ seo:
     title: 'Comece com sucesso: criar um plano de negócios'
     description: 'A sua chave para um início bem-sucedido: saiba como criar um plano de negócios profissional e conduzir a sua empresa ao sucesso!'
 date: 2026-06-17
+author: 'kgr'
 tags:
     - 'Criar a sua empresa'
 categories:

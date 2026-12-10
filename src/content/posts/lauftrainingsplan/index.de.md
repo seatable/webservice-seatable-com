@@ -2,6 +2,7 @@
 title: 'Lauftrainingsplan erstellen und Fortschritte gezielt verfolgen'
 description: Vom ersten lockeren Lauf bis zur Ziellinie braucht es mehr als Motivation. Mit einem strukturierten Lauftrainingsplan bringen Sie Trainingsziele, Laufeinheiten, Erholungsphasen und Vitalwerte aus Fitness-Trackern zusammen. In diesem Artikel erfahren Sie, worauf es bei einem guten Lauftrainingsplan ankommt.
 date: 2026-09-18
+author: 'fhe'
 url: '/de/lauftrainingsplan-erstellen/'
 seo:
     title: "Lauftrainingsplan erstellen: Für Anfänger bis Marathon"

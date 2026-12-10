@@ -5,6 +5,7 @@ seo:
     title: 'Build an ERP system with no-code – an affordable alternative for SMEs'
     description: 'The cost of implementing an ERP system is often too high for small and medium-sized businesses. No-code ERP builders offer a scalable alternative'
 date: 2026-05-12
+author: 'fhe'
 url: '/no-code-erp-builder'
 tags:
     - 'No Code & Low Code'

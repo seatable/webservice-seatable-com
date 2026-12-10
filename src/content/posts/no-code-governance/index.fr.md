@@ -5,6 +5,7 @@ seo:
     title: 'Gouvernance No-Code : comment concilier sécurité informatique et agilité en entreprise'
     description: 'La gouvernance No-Code crée des structures claires pour des applications sécurisées dans votre entreprise. Découvrez comment éviter le Shadow IT et renforcer la sécurité informatique.'
 date: 2026-10-19
+author: 'nsc'
 url: '/fr/gouvernance-no-code/'
 tags:
     - 'No Code & Low Code'

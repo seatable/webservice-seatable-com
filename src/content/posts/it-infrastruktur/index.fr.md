@@ -5,6 +5,7 @@ seo:
     title: "Mettre en place une infrastructure informatique en entreprise | SeaTable"
     description: "Une infrastructure informatique sécurisée en entreprise : comment votre équipe informatique à distance permet le travail indépendant du lieu, conforme au RGPD et sans shadow IT."
 date: 2026-06-25
+author: 'kgr'
 url: '/fr/infrastructure-informatique'
 categories:
     - 'best-practice'

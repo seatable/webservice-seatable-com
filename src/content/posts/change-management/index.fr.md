@@ -2,6 +2,7 @@
 title: 'Réussir la gestion du changement dans les entreprises'
 description: "La gestion du changement est aujourd'hui un thème central pour les entreprises de toutes tailles. Mais comment réussir votre projet de changement ? Quelles sont les conditions préalables et comment faire participer toutes les parties prenantes ? Dans cet article, vous découvrirez la signification de ce terme, la manière dont un processus de gestion du changement peut être mené à bien et le rôle que jouent les technologies modernes dans ce processus."
 date: 2025-10-16
+author: 'fhe'
 url: '/fr/gestion-du-changement'
 seo:
     title: "Réussir la gestion du changement dans l'entreprise"

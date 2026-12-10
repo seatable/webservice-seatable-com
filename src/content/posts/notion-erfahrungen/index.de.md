@@ -5,6 +5,7 @@ seo:
     title: 'Notion-Erfahrung 2026: Wie gut ist das Tool wirklich?'
     description: 'Für wen lohnt sich Notion? Wir analysieren Notion-Preise, die Gratis-Version für Studenten und ob sich die Notion AI-Kosten lohnen.'
 date: 2026-05-08
+author: 'fhe'
 url: '/de/notion-erfahrungen'
 tags:
     - 'Toolings & Plugins'

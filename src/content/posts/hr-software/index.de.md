@@ -5,6 +5,7 @@ seo:
     title: 'HR Software Vergleich: Kosten, Funktionen, Datenschutz'
     description: 'Entdecken Sie, wie die Top HR Software Anbieter im Vergleich abschneiden, und treffen Sie die richtige Entscheidung für Ihr Unternehmen.'
 date: 2026-03-18
+author: 'kgr'
 url: '/de/hr-software'
 categories:
     - 'best-practice'

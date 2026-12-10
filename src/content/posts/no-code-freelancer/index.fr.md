@@ -5,6 +5,7 @@ seo:
     title: 'Gestion allégée avec le logiciel No-Code pour les freelances'
     description: "Logiciel No-Code pour les freelances : Marketing, comptabilité, CRM - avec No-Code, vous restez organisé et n'avez pas besoin d'autres outils."
 date: 2025-12-11
+author: 'fhe'
 url: '/fr/no-code-freelancer'
 tags:
     - 'No Code & Low Code'

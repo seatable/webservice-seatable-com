@@ -5,6 +5,7 @@ seo:
     title: 'Gestion du stationnement : problèmes et solutions pour les villes'
     description: 'Pourquoi le stationnement résidentiel atteint-il ses limites ? Découvrez les causes de la pénurie de places et des approches modernes pour une gestion efficace du stationnement.'
 date: 2026-09-21
+author: 'kgr'
 url: '/fr/gestion-du-stationnement-solutions'
 categories:
     - 'best-practice'

@@ -5,6 +5,7 @@ seo:
     title: 'Comparaison des logiciels RH : coûts, fonctionnalités, protection des données'
     description: 'Découvrez le classement des meilleurs fournisseurs de logiciels RH et prenez la bonne décision pour votre entreprise.'
 date: 2026-03-18
+author: 'kgr'
 url: '/fr/logiciels-rh'
 categories:
     - 'best-practice'

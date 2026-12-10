@@ -2,6 +2,7 @@
 title: 'Gestão da mudança com sucesso nas empresas'
 description: 'Atualmente, a gestão da mudança é uma questão fundamental para empresas de todas as dimensões. Mas como fazer do seu projeto de mudança um sucesso? Quais são os pré-requisitos e como é que consegue envolver todos os participantes e partes interessadas? Neste artigo, ficará a saber o que o termo realmente significa, como pode ser implementado um processo de gestão da mudança bem sucedido e qual o papel das tecnologias modernas neste processo.'
 date: 2025-10-16
+author: 'fhe'
 url: '/pt/gestao-da-mudanca'
 seo:
     title: 'Implementar com êxito a gestão da mudança na empresa'

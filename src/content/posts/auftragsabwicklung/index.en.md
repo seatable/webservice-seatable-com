@@ -5,6 +5,7 @@ seo:
     title: 'Order Management: Digital Order Processing for SMEs'
     description: 'How to optimize the order management process in mid-sized companies – centralize, digitalize, and automate order processing.'
 date: 2026-05-29
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

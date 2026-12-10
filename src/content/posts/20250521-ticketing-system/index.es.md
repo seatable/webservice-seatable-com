@@ -5,6 +5,7 @@ seo:
     title: 'Sistemas de tickets para la gestión de reclamaciones'
     description: 'Descubra por qué es esencial contar con un sistema de tickets fiable y qué herramienta gratuita le ofrece la mejor solución.'
 date: 2025-05-21
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

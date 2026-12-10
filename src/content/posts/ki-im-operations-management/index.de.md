@@ -5,6 +5,7 @@ seo:
     title: 'KI im Operations Management: Schlanke Prozesse integrieren'
     description: 'Single Source of Truth statt Daten-Silos. So gelingt die nahtlose Integration von KI in das Operations Management für maximale Prozessoptimierung.'
 date: 2026-06-29
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

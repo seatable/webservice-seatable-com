@@ -5,6 +5,7 @@ seo:
     title: 'Gestão de encomendas: processamento digital de encomendas para PME'
     description: 'Como otimizar o processo de gestão de encomendas nas médias empresas – centralizar, digitalizar e automatizar o processamento de encomendas.'
 date: 2026-05-29
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

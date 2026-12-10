@@ -2,6 +2,7 @@
 title: "Géocaching : la chasse au trésor moderne – de la première recherche à l'événement parfait"
 description: Que vous partiez seul, entre amis ou que vous organisiez un anniversaire pour vos enfants, le géocaching vous emmène au cœur de la nature pour vivre une véritable aventure. À l'aide de coordonnées GPS, vous découvrirez de nouveaux endroits et résoudrez des énigmes passionnantes. Dans cet article, vous apprendrez comment vous lancer, trouver votre première cache et organiser cette expérience à la perfection.
 date: 2026-04-07
+author: 'nsc'
 url: '/fr/géocaching'
 seo:
     title: 'Guide du géocaching : comment organiser la chasse au trésor parfaite'

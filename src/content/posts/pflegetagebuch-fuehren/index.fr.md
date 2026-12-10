@@ -5,6 +5,7 @@ seo:
     title: 'Tenir un journal de soins : bien consigner les besoins en soins'
     description: "Comment tenir correctement un journal de soins : comment documenter de manière exhaustive les besoins en soins, éviter les erreurs lors de l'évaluation AGGIR et garantir une classification GIR adaptée"
 date: 2026-08-31
+author: 'fhe'
 url: '/fr/tenir-un-journal-de-soins/'
 categories:
     - 'best-practice'

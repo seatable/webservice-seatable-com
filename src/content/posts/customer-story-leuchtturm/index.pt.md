@@ -5,6 +5,7 @@ seo:
     title: 'Leuchtturm1917: Gestão eficiente da oferta com o SeaTable'
     description: 'Com o SeaTable, a equipa de Corporate Gifts da Leuchtturm1917 criou um processo de gestão de ofertas moderno, flexível e eficiente.'
 date: 2025-09-08
+author: 'fhe'
 categories:
     - 'customer-story'
 tags:

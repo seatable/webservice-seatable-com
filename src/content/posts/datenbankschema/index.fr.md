@@ -2,6 +2,7 @@
 title: "Conception de base de données : comment éviter les erreurs et planifier votre schéma de base de données"
 description: "Les bases de données planifiées à la hâte freinent la croissance. Découvrez les 5 erreurs les plus fréquentes lors de la création d'un schéma de base de données – et comment les éviter."
 date: 2026-11-27
+author: 'nsc'
 url: '/fr/erreurs-conception-base-de-donnees'
 seo:
     title: "Conception de base de données : comment éviter les erreurs et planifier votre schéma de base de données"

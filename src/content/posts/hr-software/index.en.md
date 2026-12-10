@@ -5,6 +5,7 @@ seo:
     title: 'HR software comparison: costs, functions, data protection'
     description: 'Discover how the top HR software providers compare and make the right decision for your company'
 date: 2026-03-18
+author: 'kgr'
 url: '/hr-software'
 categories:
     - 'best-practice'

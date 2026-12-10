@@ -5,6 +5,7 @@ seo:
     title: 'Inteligencia artificial: Definición, utilización, oportunidades y riesgos'
     description: '¿Qué es la inteligencia artificial y cómo puede utilizarla? Obtenga más información aquí.'
 date: 2026-01-12
+author: 'kgr'
 lastmod: 2026-11-24
 url: '/es/ia-inteligencia-artificial'
 categories:

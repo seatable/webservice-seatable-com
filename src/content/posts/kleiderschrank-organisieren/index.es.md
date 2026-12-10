@@ -2,6 +2,7 @@
 title: '10 trucos para organizar tu armario'
 description: ¿Tu armario está a rebosar y, aun así, por las mañanas no tienes nada que ponerte? Entonces es hora de declarar la guerra al caos con estilo y convertir tu armario en una auténtica zona de bienestar.
 date: 2026-02-24
+author: 'nsc'
 url: '/es/organizar-el-armario'
 seo:
     title: 10 trucos para organizar tu armario

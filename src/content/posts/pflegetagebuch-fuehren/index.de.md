@@ -5,6 +5,7 @@ seo:
     title: 'Pflegetagebuch führen: Pflegebedarf richtig dokumentieren'
     description: 'Pflegetagebuch richtig führen: So dokumentieren Sie den Pflegebedarf lückenlos, vermeiden Fehler bei der MDK-Prüfung & sichern den passenden Pflegegrad'
 date: 2026-08-31
+author: 'fhe'
 url: '/de/pflegetagebuch-fuehren/'
 categories:
     - 'best-practice'

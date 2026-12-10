@@ -5,6 +5,7 @@ seo:
     title: 'Seibert Group: Effizientes Daten- und Prozessmanagement dank SeaTable'
     description: 'Datenchaos war gestern: Strukturierte Daten, automatisierte Prozesse '
 date: 2025-10-24
+author: 'fhe'
 categories:
     - 'customer-story'
 tags:

@@ -5,6 +5,7 @@ seo:
     title: '7 mitos del no-code - hechos reales sobre el desarrollo no-code'
     description: "Responda con confianza a los mitos del no-code e impulse la transformación digital de su empresa de forma rápida y segura."
 date: 2025-10-28
+author: 'fhe'
 url: '/es/mitos-no-code'
 tags:
     - 'No Code & Low Code'

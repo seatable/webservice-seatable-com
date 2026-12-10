@@ -5,6 +5,7 @@ seo:
     title: 'Notion Review 2026: How Good Is the Tool, Really?'
     description: "Who should use Notion? We break down Notion's pricing, the free version for students, and whether Notion AI is worth the cost."
 date: 2026-05-08
+author: 'fhe'
 url: '/notion-experiences'
 tags:
     - 'Tools & Plugins'

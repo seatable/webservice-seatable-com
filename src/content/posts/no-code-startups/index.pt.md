@@ -5,6 +5,7 @@ seo:
     title: 'Fundar uma start-up com estrutura: como o No Code ajuda as start-ups'
     description: 'Fundar uma start-up com sucesso: Descubra como digitalizar processos, reduzir custos e escalar de forma flexível com o no-code.'
 date: 2026-02-16
+author: 'kgr'
 url: '/pt/no-code-startups'
 tags:
     - 'No Code & Low Code'

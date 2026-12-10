@@ -5,6 +5,7 @@ seo:
     title: "Bien démarrer : créer un business plan"
     description: "Votre clé pour un démarrage réussi : découvrez comment créer un business plan professionnel et mener votre entreprise vers le succès !"
 date: 2026-06-17
+author: 'kgr'
 tags:
     - 'Créer son entreprise'
 categories:
