@@ -4,7 +4,7 @@ description: "Grist est le tableur-base de données de l'administration françai
 date: 2026-12-10
 author: 'cdb'
 url: '/fr/meilleures-alternatives-grist'
-color: '#7cc3da'
+color: '#a8e0c4'
 categories:
     - 'best-practice'
 tags:
