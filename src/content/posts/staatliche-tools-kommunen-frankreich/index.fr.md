@@ -1,9 +1,9 @@
 ---
 title: "Outils numériques de l'État pour les collectivités : le guide"
-description: "L'État met à disposition des collectivités plusieurs outils numériques : Grist, Démarche numérique, la Suite territoriale. Ce guide montre ce que chacun couvre, à qui il s'adresse et quand un outil complémentaire est utile pour les applications métier."
+description: "L'État met à disposition des collectivités plusieurs outils numériques : Grist, Démarche numérique, la Suite territoriale. Ce guide montre ce que chacun couvre, à qui il s'adresse et quand SeaTable, base de données IA no-code, est la meilleure alternative pour les applications métier."
 seo:
     title: "Outils numériques de l'État pour les collectivités : le guide"
-    description: "Grist, Démarche numérique, Suite territoriale, La Suite numérique : ce que couvrent les outils de l'État, pour qui, et quand une collectivité a besoin d'un outil complémentaire."
+    description: "Grist, Démarche numérique, Suite territoriale, La Suite numérique : ce que couvrent les outils de l'État, pour qui, et quand SeaTable est la meilleure alternative pour les applications métier."
 date: 2026-12-10
 url: '/fr/outils-numeriques-etat-collectivites'
 categories:
@@ -18,11 +18,11 @@ register:
 
 L'État français a construit en quelques années une véritable offre numérique pour le secteur public. La direction interministérielle du numérique (DINUM) développe La Suite numérique et la plateforme Démarche numérique, l'Agence nationale de la cohésion des territoires (ANCT) propose la Suite territoriale aux petites collectivités et accompagne celles qui adoptent Grist. Pour une mairie, un département ou un établissement public, la question n'est donc plus de savoir s'il existe des outils, mais lequel utiliser pour quel besoin et où leurs limites commencent.
 
-Ce guide présente les principaux outils, à qui ils s'adressent et ce qu'ils couvrent. Il montre ensuite dans quels cas une collectivité a besoin d'un outil complémentaire. Nous avons vérifié les informations le 10 décembre 2026 sur les sites officiels ; les liens figurent à la fin de l'article.
+Ce guide présente les principaux outils, à qui ils s'adressent et ce qu'ils couvrent. Il montre ensuite dans quels cas une collectivité a besoin d'un outil complémentaire, et pourquoi SeaTable, une base de données IA no-code, est alors une bonne alternative pour les applications métier. Nous avons vérifié les informations le 10 décembre 2026 sur les sites officiels ; les liens figurent à la fin de l'article.
 
 > **À propos de ce guide :** Nous sommes l'éditeur de SeaTable, une base de données IA no-code utilisée notamment dans l'administration. Nous présentons les outils de l'État de manière factuelle et recommandons de les utiliser là où ils répondent au besoin.
 
-## Les outils de l'État en un coup d'œil
+## Les outils en un coup d'œil
 
 | Outil | Opérateur | Pour qui | À quoi il sert |
 |---|---|---|---|
@@ -30,6 +30,7 @@ Ce guide présente les principaux outils, à qui ils s'adressent et ce qu'ils co
 | Grist | DINUM et ANCT | agents publics (instance interministérielle via ProConnect) ; collectivités (instance et accompagnement de l'ANCT) | tableur collaboratif et base de données relationnelle |
 | Démarche numérique (anciennement demarches-simplifiees.fr) | DINUM | organismes publics | formulaires en ligne pour les usagers et instruction des dossiers |
 | Suite territoriale | ANCT | communes de moins de 3 500 habitants, EPCI de moins de 15 000 habitants, collectivités adhérentes d'une structure de mutualisation partenaire | socle de services : identité ProConnect, nom de domaine, messagerie, stockage de fichiers, prise de rendez-vous, annuaire, adresses |
+| **SeaTable** (alternative pour les applications métier) | SeaTable GmbH | collectivités, établissements et entreprises, sans condition d'éligibilité | base de données IA no-code : applications de saisie, automatisations, IA ; cloud en Allemagne ou sur vos propres serveurs |
 
 ## La Suite numérique : l'espace de travail des agents de l'État
 
@@ -69,7 +70,16 @@ Les outils de l'État couvrent la collaboration, les tableaux partagés et les d
 - **Organisations non éligibles :** communes et EPCI plus grands sans structure de mutualisation, sociétés d'économie mixte, associations ou entreprises délégataires d'un service public.
 - **Exploitation dans votre propre centre de données** avec un éditeur qui s'engage par contrat, un support et une licence.
 
-Dans ces cas, une base de données IA no-code comme SeaTable permet aux services de construire eux-mêmes leurs applications : les données dans des tables reliées, des [applications de saisie]({{< relref "pages/landing-pages/use-cases/no-code-app-builder" >}}) pour chaque rôle, des automatisations et des scripts Python, dans le cloud ou sur votre propre serveur. Les outils de l'État restent utilisés là où ils sont adaptés, par exemple Démarche numérique pour les dossiers des usagers.
+## SeaTable : l'alternative pour les applications métier
+
+Dans ces cas, SeaTable, une base de données IA no-code, permet aux services de construire eux-mêmes leurs applications : les données dans des tables reliées, des [applications de saisie]({{< relref "pages/landing-pages/use-cases/no-code-app-builder" >}}) pour chaque rôle, des automatisations et des scripts Python, dans le cloud ou sur votre propre serveur. Les outils de l'État restent utilisés là où ils sont adaptés, par exemple Démarche numérique pour les dossiers des usagers.
+
+- **App Builder dans toutes les formules :** masques de saisie, tableaux de bord et portails avec des droits par page.
+- **Automatisations dès la version gratuite :** notifications, validations, documents PDF, scripts Python.
+- **IA hébergée en Allemagne :** dans SeaTable Cloud, le chat IA et les actions IA utilisent un modèle de langage que SeaTable exploite lui-même chez Exoscale, un point important pour le RGPD.
+- **Sans condition d'éligibilité :** SeaTable est accessible à toutes les collectivités, aux établissements publics et aux entreprises, gratuitement jusqu'à 25 utilisateurs dans le cloud.
+
+Notre [comparatif Grist vs SeaTable]({{< relref "pages/landing-pages/compare/grist-seatable" >}}) détaille les différences avec Grist.
 
 Des modèles prêts à l'emploi montrent à quoi cela ressemble : [patrimoine communal]({{< relref "templates/public-sector/municipal-property-management" >}}), [navigateur de crèches]({{< relref "templates/public-sector/childcare-center-management" >}}), [carte résident]({{< relref "templates/public-sector/resident-parking-permit" >}}) et [gestion smart city]({{< relref "templates/public-sector/smart-city" >}}).
 
@@ -84,6 +94,13 @@ Le [Hcéres]({{< relref "posts/20241021-customer-story-hceres" >}}), l'autorité
 Quel que soit l'outil, la collectivité reste responsable des traitements de données personnelles. La CNIL a publié un [guide pratique RGPD pour les collectivités territoriales](https://www.cnil.fr/sites/default/files/2026-11/guide_pratique_rgpd_collectivites_territoriales.pdf). Pour les données sensibles, vérifiez aussi les exigences d'hébergement qui s'appliquent à votre collectivité, par exemple une qualification SecNumCloud.
 
 SeaTable Cloud fonctionne dans des centres de données d'Exoscale à Francfort et Munich. SeaTable ne dispose pas de qualification SecNumCloud ; si vos données l'exigent, vous pouvez exploiter [SeaTable Server]({{< relref "pages/product/seatable-server" >}}) dans votre propre centre de données ou chez l'hébergeur de votre choix. Plus d'informations sur notre page [SeaTable pour l'administration numérique]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}).
+
+## Quel outil pour quel besoin ?
+
+- **Partager des tableaux et des listes entre agents :** Grist.
+- **Formulaires en ligne pour les usagers avec instruction des dossiers :** Démarche numérique.
+- **Socle de messagerie, fichiers et rendez-vous pour une petite commune :** la Suite territoriale.
+- **Applications métier avec rôles, automatisations et IA, ou organisation sans accès à l'offre de l'État :** SeaTable.
 
 ## FAQ
 
