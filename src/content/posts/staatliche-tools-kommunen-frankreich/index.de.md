@@ -5,7 +5,9 @@ seo:
     title: "openDesk und La Suite numérique: Leitfaden für die Verwaltung"
     description: "Was openDesk und La Suite numérique (mit Grist) abdecken, wer sie nutzen kann, was fehlt – und wann eine No-Code-Plattform wie SeaTable für Fachanwendungen hilft."
 date: 2026-12-10
-url: '/de/opendesk-la-suite-numerique'
+url: '/de/opendesk-verwaltung'
+aliases:
+    - '/de/opendesk-la-suite-numerique'
 categories:
     - 'best-practice'
 tags:
