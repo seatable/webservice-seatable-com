@@ -5,7 +5,6 @@ seo:
     title: "Outils numériques de l'État pour les collectivités : le guide"
     description: "Grist, Démarche numérique, Suite territoriale, La Suite numérique : ce que couvrent les outils de l'État, pour qui, et quand une collectivité a besoin d'un outil complémentaire."
 date: 2026-12-10
-lastmod: 2026-12-10
 url: '/fr/outils-numeriques-etat-collectivites'
 categories:
     - 'best-practice'

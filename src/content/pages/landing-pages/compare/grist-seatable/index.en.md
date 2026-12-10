@@ -2,7 +2,6 @@
 title: 'Grist vs. SeaTable: The Grist Alternative Compared'
 description: 'Grist or SeaTable? License, hosting, pricing, forms, automations, app builder, AI and permissions compared side by side, with sources.'
 date: 2026-12-10
-lastmod: 2026-12-10
 author: 'cdb'
 type: 'compare'
 url: '/grist-vs-seatable'
