@@ -21,7 +21,7 @@ L'État français a construit en quelques années une véritable offre numériqu
 
 Ce guide présente les principaux outils, à qui ils s'adressent et ce qu'ils couvrent. Il montre ensuite dans quels cas une collectivité a besoin d'un outil complémentaire. Nous avons vérifié les informations le 10 décembre 2026 sur les sites officiels ; les liens figurent à la fin de l'article.
 
-> **À propos de ce guide :** Nous sommes l'éditeur de SeaTable, une base de données no-code utilisée notamment dans l'administration. Nous présentons les outils de l'État de manière factuelle et recommandons de les utiliser là où ils répondent au besoin.
+> **À propos de ce guide :** Nous sommes l'éditeur de SeaTable, une base de données IA no-code utilisée notamment dans l'administration. Nous présentons les outils de l'État de manière factuelle et recommandons de les utiliser là où ils répondent au besoin.
 
 ## Les outils de l'État en un coup d'œil
 
@@ -70,7 +70,7 @@ Les outils de l'État couvrent la collaboration, les tableaux partagés et les d
 - **Organisations non éligibles :** communes et EPCI plus grands sans structure de mutualisation, sociétés d'économie mixte, associations ou entreprises délégataires d'un service public.
 - **Exploitation dans votre propre centre de données** avec un éditeur qui s'engage par contrat, un support et une licence.
 
-Dans ces cas, une base de données no-code comme SeaTable permet aux services de construire eux-mêmes leurs applications : les données dans des tables reliées, des [applications de saisie]({{< relref "pages/landing-pages/use-cases/no-code-app-builder" >}}) pour chaque rôle, des automatisations et des scripts Python, dans le cloud ou sur votre propre serveur. Les outils de l'État restent utilisés là où ils sont adaptés, par exemple Démarche numérique pour les dossiers des usagers.
+Dans ces cas, une base de données IA no-code comme SeaTable permet aux services de construire eux-mêmes leurs applications : les données dans des tables reliées, des [applications de saisie]({{< relref "pages/landing-pages/use-cases/no-code-app-builder" >}}) pour chaque rôle, des automatisations et des scripts Python, dans le cloud ou sur votre propre serveur. Les outils de l'État restent utilisés là où ils sont adaptés, par exemple Démarche numérique pour les dossiers des usagers.
 
 Des modèles prêts à l'emploi montrent à quoi cela ressemble : [patrimoine communal]({{< relref "templates/public-sector/municipal-property-management" >}}), [navigateur de crèches]({{< relref "templates/public-sector/childcare-center-management" >}}), [carte résident]({{< relref "templates/public-sector/resident-parking-permit" >}}) et [gestion smart city]({{< relref "templates/public-sector/smart-city" >}}).
 
