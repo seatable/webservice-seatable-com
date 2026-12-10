@@ -16,9 +16,9 @@ register:
    show: true
 ---
 
-Europe's governments are building their own digital workplaces from open-source software. In France, the interministerial digital directorate DINUM operates La Suite numérique for civil servants. In Germany, the federally owned ZenDiS provides openDesk for the public sector. Both cover email, chat, video calls, files and office documents, and both teams develop some components together.
+Europe's governments are building their own digital workplaces from open-source software. In France, the interministerial digital directorate DINUM operates La Suite numérique for civil servants. In Germany, the federally owned ZenDiS provides openDesk for the public sector, and in the Netherlands the Ministry of the Interior is building MijnBureau. Both cover email, chat, video calls, files and office documents, and both teams develop some components together.
 
-This guide compares the two offerings, shows who can use them and where they stop. It then explains when public bodies need an additional tool for their business applications, and why SeaTable, an AI no-code database, is a good alternative there. We checked the information on December 10, 2026, on the official websites; the sources are listed at the end.
+This guide compares the offerings, shows who can use them and where they stop. It then explains when public bodies need an additional tool for their business applications, and why SeaTable, an AI no-code database, is a good alternative there. We checked the information on December 10, 2026, on the official websites; the sources are listed at the end.
 
 > **About this guide:** We are the maker of SeaTable, an AI no-code database used in public administrations, among others. We describe the government offerings factually and recommend using them where they fit.
 
@@ -46,9 +46,13 @@ openDesk is provided by ZenDiS (Zentrum für Digitale Souveränität der Öffent
 
 The current rollout focuses on federal institutions, but openDesk is designed for the wider public sector, including state and municipal administrations. A free Community Edition can be downloaded from openCoDE and run on your own infrastructure; the Enterprise Edition with support is offered on premises or as SaaS, with prices on request. According to a reply from the German government to the Bundestag in April 2026, the federal administration held 8,756 openDesk licenses at that time ([Bundestag, hib 350/2026](https://www.bundestag.de/presse/hib/kurzmeldungen-1170242)).
 
-## France and Germany develop together
+## MijnBureau: the Dutch workplace suite
 
-ZenDiS and DINUM have been working together since early 2024 ([openDesk blog](https://www.opendesk.eu/en/blog/collaborative-software-solutions-public-sector)). Instead of building parallel products, they develop some software jointly: the collaborative editor Docs from La Suite numérique is integrated into openDesk as "Notes". In December 2025, France, Germany, the Netherlands and Italy launched the Digital Commons EDIC, a European consortium for digital commons ([European Commission](https://digital-strategy.ec.europa.eu/en/news/digital-commons-edic-launches-advance-europes-technological-sovereignty)).
+The Dutch Ministry of the Interior and Kingdom Relations (BZK) publishes MijnBureau, "the autonomous digital workplace suite", as open-source software for self-hosting ([MijnBureau](https://minbzk.github.io/mijn-bureau-infra/)). It combines modules from La Suite numérique, such as Docs, Drive and Visio, with Nextcloud for file sharing, Collabora Online for office documents, Element for chat and Keycloak for identity management, plus language models for an AI assistant. Like openDesk, it contains no table or database tool.
+
+## Europe develops together
+
+ZenDiS and DINUM have been working together since early 2024 ([openDesk blog](https://www.opendesk.eu/en/blog/collaborative-software-solutions-public-sector)). Instead of building parallel products, they develop some software jointly: the collaborative editor Docs from La Suite numérique is integrated into openDesk as "Notes". In December 2025, France, Germany, the Netherlands and Italy launched the Digital Commons EDIC, a European consortium for digital commons ([European Commission](https://digital-strategy.ec.europa.eu/en/news/digital-commons-edic-launches-advance-europes-technological-sovereignty)). Luxembourg has since joined, Poland will follow on January 1, 2027, and eight states and regions, including Austria, Denmark and Finland, take part as observers ([Digital Commons EDIC: members](https://digital-commons-edic.eu/members/)). Its first projects aim to make La Suite, openDesk and MijnBureau work together through "shared formats, shared components and deployment methods" ([Digital Commons EDIC: projects](https://digital-commons-edic.eu/projects/)).
 
 ## What the government workplaces do not cover
 
@@ -83,6 +87,7 @@ The [Conseil départemental de la Manche]({{< relref "posts/20241021-customer-st
 - **Email, chat, video calls and documents for French civil servants:** La Suite numérique.
 - **Shared tables for French civil servants:** Grist in La Suite numérique.
 - **A complete open-source workplace for German public administrations:** openDesk.
+- **A self-hosted workplace suite built on La Suite modules, as in the Netherlands:** MijnBureau.
 - **Business applications with roles, automations and AI, or an organization without access to the government offering:** SeaTable.
 
 More on our page [SeaTable for digital government]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}) and in our [Grist vs. SeaTable comparison]({{< relref "pages/landing-pages/compare/grist-seatable" >}}).
@@ -91,6 +96,10 @@ More on our page [SeaTable for digital government]({{< relref "pages/landing-pag
 
 {{< faq "What is the difference between La Suite numérique and openDesk?" >}}
 Both are open-source workplaces for the public sector. La Suite numérique is operated by the French state (DINUM) for French civil servants and includes Grist for tables. openDesk is provided by ZenDiS, owned by the German federal government, for the German public sector and combines products such as Nextcloud, OX App Suite, Element, Jitsi and Collabora Online. The two teams develop some components together, such as Docs.
+{{< /faq >}}
+
+{{< faq "Which European countries have a government open-source workplace?" >}}
+France (La Suite numérique), Germany (openDesk) and the Netherlands (MijnBureau) each have their own open-source workplace suite. Through the Digital Commons EDIC, these countries and further members work on making the suites compatible. Spain announced in February 2026 that it wants to promote open source and openDesk in its public administrations ([Government of Spain, February 24, 2026](https://planderecuperacion.gob.es/noticias/gobierno-presenta-hoja-ruta-acelerar-soberania-digital-espana-prtr)).
 {{< /faq >}}
 
 {{< faq "Does openDesk include a database?" >}}
@@ -113,6 +122,9 @@ Checked on December 10, 2026.
 - openDesk: [Product](https://www.opendesk.eu/en/product), [FAQ](https://www.opendesk.eu/en/faq), [Operating models](https://www.opendesk.eu/en/operating-models), [Architecture](https://docs.opendesk.eu/operations/architecture/), [Cooperation with La Suite](https://www.opendesk.eu/en/blog/collaborative-software-solutions-public-sector)
 - Deutsche Rentenversicherung: [ZenDiS and openDesk](https://www.deutsche-rentenversicherung.de/Bund/DE/Presse/Pressemitteilungen/pressemitteilungen_aktuell/2026/2026-07-21-ckki-zendis-opendesk.html), July 21, 2026
 - German Bundestag: [hib 350/2026](https://www.bundestag.de/presse/hib/kurzmeldungen-1170242), April 27, 2026
+- Government of Spain: [Roadmap for digital sovereignty](https://planderecuperacion.gob.es/noticias/gobierno-presenta-hoja-ruta-acelerar-soberania-digital-espana-prtr), February 24, 2026
+- MijnBureau: [Documentation](https://minbzk.github.io/mijn-bureau-infra/)
+- Digital Commons EDIC: [Members](https://digital-commons-edic.eu/members/), [Projects](https://digital-commons-edic.eu/projects/)
 - European Commission: [Digital Commons EDIC launches](https://digital-strategy.ec.europa.eu/en/news/digital-commons-edic-launches-advance-europes-technological-sovereignty)
 - European Commission Open Source Observatory (OSOR): [Grist joins the Suite Numérique](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/grist-joins-suite-numerique-public-administration), January 26, 2026
 - State of Schleswig-Holstein: [Replacing Microsoft Access](https://www.schleswig-holstein.de/DE/landesregierung/ministerien-behoerden/I/_startseite/Artikel2026/III/260707_abloesung_microsoft_access), July 7, 2026
