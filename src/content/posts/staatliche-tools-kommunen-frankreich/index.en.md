@@ -6,6 +6,8 @@ seo:
     description: "What France's La Suite numérique (with Grist) and Germany's openDesk cover, who can use them, what they leave out – and when a no-code platform like SeaTable helps."
 date: 2026-12-10
 url: '/opendesk-la-suite-mijnbureau'
+aliases:
+    - '/government-open-source-workplaces-europe'
 categories:
     - 'best-practice'
 tags:
