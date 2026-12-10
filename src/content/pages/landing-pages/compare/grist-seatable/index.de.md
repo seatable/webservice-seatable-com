@@ -1,13 +1,13 @@
 ---
 title: 'Grist vs. SeaTable: die Grist-Alternative im Vergleich'
-description: 'Grist oder SeaTable? Lizenz, Hosting, Preise, Formulare, Automationen, App Builder, KI und Rechte im direkten Vergleich, mit Quellen.'
+description: 'Grist oder SeaTable? Lizenz, Hosting und DSGVO, Preise, Formulare, Automationen, App Builder, KI und Rechte im direkten Vergleich, mit Quellen.'
 date: 2026-12-10
 author: 'cdb'
 type: 'compare'
 url: '/de/grist-vs-seatable'
 seo:
     title: 'Grist vs. SeaTable – Vergleich 2026'
-    description: 'Grist und SeaTable im Vergleich: Open Source, Hosting, Preise, Automationen, App Builder, KI, Rechte und Umstieg. Wann sich welches Tool eignet.'
+    description: 'Grist und SeaTable im Vergleich: Open Source, Hosting und DSGVO, Preise, Automationen, App Builder, KI, Rechte und Umstieg. Wann sich welches Tool eignet.'
 products:
     - name: SeaTable
       logo: /images/seatable-logo.svg
@@ -27,9 +27,9 @@ cta:
           style: secondary
 ---
 
-Grist verbindet Tabellenkalkulation und relationale Datenbank. Bekannt geworden ist es vor allem durch den französischen Staat: Die interministerielle Digitaldirektion DINUM stellt Grist allen Beschäftigten im öffentlichen Dienst kostenlos bereit. SeaTable ist eine KI No-Code-Datenbank mit App Builder, Automationen und Skripten in Python und JavaScript: Ein KI-Chat arbeitet direkt mit den Datensätzen, und KI-Aktionen fassen in Automationen zusammen, klassifizieren oder lesen Informationen aus. Dieser Vergleich zeigt, wann Grist reicht und wann SeaTable die bessere Alternative ist.
+Grist verbindet Tabellenkalkulation und relationale Datenbank, rechnet mit Formeln in Python und ist als Community Edition Open Source. Wer eine Alternative sucht, will meist mehr als Tabellen: Eingabemasken für Kolleginnen und Kollegen, Abläufe, die von selbst laufen, und KI, die mit den eigenen Daten arbeitet. SeaTable ist eine KI No-Code-Datenbank mit App Builder, Automationen und Skripten in Python und JavaScript: Ein KI-Chat arbeitet direkt mit den Datensätzen, und KI-Aktionen fassen in Automationen zusammen, klassifizieren oder lesen Informationen aus. Dieser Vergleich zeigt, wann Grist reicht und wann SeaTable die bessere Alternative ist.
 
-Die Angaben zu Grist haben wir am 10. Dezember 2026 auf den Preis- und Dokumentationsseiten von Grist Labs sowie auf den Seiten von La Suite numérique geprüft. Die Quellen stehen am Ende der Seite.
+Die Angaben zu Grist haben wir am 10. Dezember 2026 auf den Preis- und Dokumentationsseiten von Grist Labs geprüft. Die Quellen stehen am Ende der Seite.
 
 > **Über diesen Vergleich:** Wir sind der Hersteller von SeaTable. Grist und SeaTable werden immer wieder genannt, wenn ein Tool gesucht wird, das Tabellenkalkulation und Datenbank verbindet. Wir vergleichen beide nach denselben Kriterien – Lizenz, Hosting, Preise, Funktionen und Rechte – und sagen offen, wo Grist stärker ist. Baserow, NocoDB und Teable, die ebenfalls zu den Grist-Alternativen zählen, vergleichen wir in unserem Vergleich selbst hostbarer No-Code-Datenbanken.
 
@@ -37,6 +37,7 @@ Die Angaben zu Grist haben wir am 10. Dezember 2026 auf den Preis- und Dokumenta
 
 - **Grist** ist die richtige Wahl, wenn eine Open-Source-Lizenz Pflicht ist, wenn Sie mit Python-Formeln in Zellen rechnen wollen oder Zugriffsrechte bis auf einzelne Zellen kostenlos brauchen.
 - **SeaTable** ist die richtige Wahl, wenn Fachabteilungen Eingabemasken, Portale und Automationen mit KI selbst bauen sollen – in einem Tool, ohne Entwickler und ohne mehrere Programme zu verbinden.
+- **In der Cloud** unterscheiden sich beide deutlich: Die Cloud von Grist läuft in den USA, eine EU-Region ist im Early Access; SeaTable Cloud läuft in Frankfurt und München.
 - **Beide** lassen sich selbst hosten.
 
 ## Vergleichstabelle
@@ -63,13 +64,13 @@ Die Angaben zu Grist haben wir am 10. Dezember 2026 auf den Preis- und Dokumenta
 | Support auf Deutsch | ja | nicht angegeben |
 {.sticky-2}
 
-## Grist und der französische Staat
+## Hosting, DSGVO und KI: worauf Sie achten sollten
 
-In Frankreich ist Grist das Daten-Tool der Verwaltung. Laut der Open-Source-Beobachtungsstelle der EU-Kommission (OSOR) nutzen es 15 Ministerien, alle 100 Präfekturen und große Städte wie Lyon und Straßburg; der Staat entwickelt die Software selbst mit. La Suite numérique, der Arbeitsplatz der französischen Staatsverwaltung, beschreibt Grist als kostenlose Team-Plattform des Staates mit Hosting in Frankreich.
+Ob Grist oder SeaTable besser passt, hängt oft weniger von einzelnen Funktionen ab als davon, wo die Daten liegen und wer Vertragspartner ist.
 
-Für Beschäftigte des französischen Staates ist Grist über La Suite numérique deshalb oft die naheliegende Wahl. Unternehmen sind dort ausdrücklich nicht vorgesehen: La Suite numérique ist „nicht für die interne Nutzung durch private Unternehmen gedacht“. Sie nutzen Grist in der Cloud von Grist Labs, hosten es selbst oder wählen eine Alternative.
-
-SeaTable ist ebenfalls in der französischen Verwaltung im Einsatz, etwa beim [Conseil départemental de la Manche]({{< relref "posts/20241021-customer-story-fr-la-manche" >}}) auf eigenem Server und beim [Hcéres]({{< relref "posts/20241021-customer-story-hceres" >}}), der französischen Behörde für die Evaluation von Hochschulen und Forschung.
+- **Cloud:** Grist Labs sitzt in New York, die Cloud läuft in den USA. Eine EU-Region bei Scaleway gibt es bisher im Early Access und nur in den Tarifen Pro und Business. SeaTable Cloud läuft bei Exoscale in Frankfurt und München; der Auftragsverarbeitungsvertrag ist öffentlich abrufbar ([Sicherheit]({{< relref "pages/legal/security" >}})).
+- **KI:** In der Cloud von Grist gehen Fragen an den KI-Assistenten samt den betroffenen Daten an OpenAI. In SeaTable Cloud nutzen KI-Chat und KI-Aktionen ein Sprachmodell, das SeaTable selbst in Rechenzentren von Exoscale in Deutschland betreibt.
+- **Eigene Server:** Beide lassen sich im eigenen Rechenzentrum oder bei einem IT-Dienstleister betreiben. Die Community Edition von Grist ist dann ohne Nutzerlimit kostenlos; für SSO, Automationen und den KI-Assistenten braucht es die Vollversion. [SeaTable Server]({{< relref "pages/product/seatable-server" >}}) enthält immer alle Enterprise-Funktionen samt Support und ist bis 3 Nutzer kostenlos.
 
 ## Grist plus n8n plus Frontend oder alles in einem Tool?
 
@@ -79,32 +80,30 @@ SeaTable vereint diese drei Ebenen: die Datenbank, den [App Builder]({{< relref 
 
 ## Wann passt welches Tool?
 
-- **Sie arbeiten für den französischen Staat und wollen Tabellen mit Kolleginnen und Kollegen teilen:** **Grist** über La Suite numérique.
 - **Die Software muss Open Source sein:** **Grist**.
 - **Sie rechnen viel und wollen Python-Formeln in den Zellen:** **Grist**.
 - **Jede Person soll nur bestimmte Zeilen oder Zellen sehen, kostenlos selbst gehostet:** **Grist**.
 - **Fachabteilungen sollen Eingabemasken und Portale ohne Entwickler bauen:** **SeaTable**.
 - **Automationen sollen schon in der kostenlosen Version enthalten sein:** **SeaTable**.
-- **Die KI soll beim Anbieter selbst in Europa laufen, ohne externen KI-Dienst:** **SeaTable**.
-- **Vertragspartner und Cloud sollen in der EU sitzen:** **SeaTable**.
+- **Sie wollen eine EU-Cloud, die heute verfügbar ist, und KI ohne externen KI-Dienst:** **SeaTable**.
+- **Sie brauchen Vertrag, Rechnung in Euro und Support auf Deutsch:** **SeaTable**.
 
 ## Was SeaTable konkret besser kann
 
 - **App Builder schon in der kostenlosen Version**, für Eingabemasken, Dashboards und Portale mit Rechten pro Seite.
 - **Automationen in allen Tarifen**, auch mit Python-Skripten, KI-Aktionen und PDF-Erstellung. Bei Grist beginnen Automationen mit dem Tarif Business für 24 $.
-- **KI, die SeaTable selbst in Europa betreibt:** In SeaTable Cloud nutzen KI-Chat und KI-Aktionen ein Sprachmodell, das SeaTable in Rechenzentren von Exoscale in Deutschland betreibt. Die Daten gehen nicht an einen externen KI-Anbieter. In der Cloud von Grist gehen Fragen an den KI-Assistenten samt den betroffenen Daten an OpenAI.
+- **KI, die SeaTable selbst in Europa betreibt:** In SeaTable Cloud nutzen KI-Chat und KI-Aktionen ein Sprachmodell, das SeaTable in Rechenzentren von Exoscale in Deutschland betreibt. Die Daten gehen nicht an einen externen KI-Anbieter.
 - **Großzügigere kostenlose Version:** 10.000 Zeilen und 25 Nutzer, gegenüber 5.000 Datensätzen pro Dokument und 10 Mitgliedern bei Grist ([Preise]({{< relref "pages/prices" >}})).
 - **Cloud in der EU schon heute verfügbar**, bei Exoscale in Frankfurt und München; die EU-Region von Grist ist noch im Early Access.
-- **Vertragspartner in Deutschland** mit öffentlich abrufbarem Auftragsverarbeitungsvertrag ([Sicherheit]({{< relref "pages/legal/security" >}})).
-- **Selbst gehostet mit allen Enterprise-Funktionen**, einschließlich LDAP, SAML und OAuth, und mit Enterprise-Support in der Lizenz ([SeaTable Server]({{< relref "pages/product/seatable-server" >}})).
+- **Selbst gehostet mit allen Enterprise-Funktionen**, einschließlich LDAP, SAML und OAuth, und mit Enterprise-Support in der Lizenz.
 
 ## Wo Grist stärker ist
 
 - **Lizenz:** Die Community Edition von Grist ist Open Source (Apache 2.0). SeaTable ist es nicht.
-- **Angebot des französischen Staates:** Für Beschäftigte des französischen Staates ist Grist kostenlos, von der DINUM freigegeben und von einer aktiven Community in der Verwaltung getragen.
 - **Feine Rechte kostenlos:** Grist bietet Zugriffsregeln bis auf Zeilen und Zellen schon in der Community Edition.
 - **Python-Formeln in Zellen:** Bei SeaTable läuft Python in Skripten, nicht in Formeln.
 - **Selbst hosten ohne Nutzerlimit:** Die Community Edition von Grist ist unabhängig von der Nutzerzahl kostenlos; SeaTable bis 3 Nutzer.
+- **Breiter Rückhalt im öffentlichen Sektor:** Die französische Staatsverwaltung setzt Grist in großem Umfang ein und entwickelt es mit; laut der Open-Source-Beobachtungsstelle der EU-Kommission nutzen es 15 Ministerien und alle 100 Präfekturen.
 - **Self-Hosting-Plattformen:** Grist gibt es als Ein-Klick-Installation auf Plattformen wie Cloudron oder YunoHost, SeaTable nicht.
 
 {{< cta >}}
@@ -115,16 +114,18 @@ SeaTable vereint diese drei Ebenen: die Datenbank, den [App Builder]({{< relref 
 2. **In SeaTable importieren:** SeaTable [importiert Excel-Dateien]({{< relref "help/startseite/import-von-daten/welche-import-formate-unterstuetzt-seatable" >}}) und macht aus jedem Tabellenblatt eine Tabelle.
 3. **Nacharbeiten:** Verknüpfungen zwischen Tabellen, Python-Formeln und Zugriffsregeln werden nicht automatisch übernommen. Bauen Sie Verknüpfungen mit Link-Spalten nach, Berechnungen mit Formeln oder Skripten und Rechte mit den Berechtigungen von SeaTable.
 
-## Hosting, DSGVO und eigene Infrastruktur
+## Weiterlesen
 
-SeaTable Cloud läuft in Rechenzentren von Exoscale in Frankfurt und München. Wenn Ihre Daten Ihr Haus nicht verlassen sollen, betreiben Sie [SeaTable Server]({{< relref "pages/product/seatable-server" >}}) im eigenen Rechenzentrum oder bei einem Hoster Ihrer Wahl. Die Sicherheit von SeaTable wurde durch einen externen [Penetrationstest]({{< relref "posts/20250129-pentest" >}}) geprüft.
-
-Für Behörden zeigt unsere Seite [SeaTable für die digitale Verwaltung]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}) Vorlagen, Sicherheitsfunktionen und Betriebsarten. Wenn Sie weitere selbst hostbare Tools vergleichen, lesen Sie unseren [Vergleich von Baserow, NocoDB und SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}). Wenn Sie vor allem Excel-Dateien ablösen wollen, hilft unsere Seite [Excel-Alternative]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}).
+Zu den Nutzern von SeaTable gehören die Bundeswehr, die Humboldt-Universität zu Berlin und die Max-Planck-Gesellschaft. Für Behörden zeigt unsere Seite [SeaTable für die digitale Verwaltung]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}) Vorlagen, Sicherheitsfunktionen und Betriebsarten. Wenn Sie weitere selbst hostbare Tools vergleichen, lesen Sie unseren [Vergleich von Baserow, NocoDB und SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}). Wenn Sie vor allem Excel-Dateien ablösen wollen, hilft unsere Seite [Excel-Alternative]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}).
 
 ## FAQ
 
 {{< faq "Ist Grist kostenlos?" >}}
-Für Beschäftigte des französischen Staates ist die Instanz in La Suite numérique kostenlos. Die Community Edition lässt sich kostenlos selbst hosten. In der Cloud von Grist Labs ist die kostenlose Version auf 5.000 Datensätze pro Dokument und 10 Mitglieder begrenzt; Pro kostet 8 $ und Business 24 $ pro Nutzer und Monat bei jährlicher Zahlung.
+Die Community Edition lässt sich kostenlos selbst hosten, ohne Nutzerlimit. In der Cloud von Grist Labs ist die kostenlose Version auf 5.000 Datensätze pro Dokument und 10 Mitglieder begrenzt; Pro kostet 8 $ und Business 24 $ pro Nutzer und Monat bei jährlicher Zahlung. Automationen, SSO und der KI-Assistent gehören zur Vollversion bzw. zu den höheren Tarifen.
+{{< /faq >}}
+
+{{< faq "Lässt sich Grist DSGVO-konform nutzen?" >}}
+Selbst gehostet bleiben die Daten auf Ihren Servern. Die Cloud von Grist läuft in den USA; eine EU-Region bei Scaleway ist im Early Access und nur in den Tarifen Pro und Business verfügbar. Fragen an den KI-Assistenten gehen in der Grist-Cloud samt den betroffenen Daten an OpenAI. Die Bewertung für Ihren Fall sollten Sie mit Ihrer Datenschutzbeauftragten oder Ihrem Datenschutzbeauftragten abstimmen.
 {{< /faq >}}
 
 {{< faq "Ist SeaTable Open Source?" >}}
@@ -133,10 +134,6 @@ Nein. SeaTable lässt sich bis 3 Nutzer kostenlos selbst hosten, die Software st
 
 {{< faq "Wo läuft die KI von SeaTable?" >}}
 In SeaTable Cloud nutzen KI-Chat und KI-Aktionen ein Sprachmodell mit offenen Gewichten, das SeaTable selbst in Rechenzentren von Exoscale in Deutschland betreibt. Sie brauchen keinen eigenen API-Schlüssel, und die Daten gehen nicht an einen externen KI-Anbieter.
-{{< /faq >}}
-
-{{< faq "Wird SeaTable in Behörden eingesetzt?" >}}
-Ja. In Frankreich nutzt der [Conseil départemental de la Manche]({{< relref "posts/20241021-customer-story-fr-la-manche" >}}) SeaTable auf eigenem Server für IT-Inventar, Projektsteuerung und Berichte. Der [Hcéres]({{< relref "posts/20241021-customer-story-hceres" >}}) hat seine Excel-Tabellen durch SeaTable ersetzt, um Evaluationen vorzubereiten.
 {{< /faq >}}
 
 {{< faq "Kann ich Grist und SeaTable zusammen nutzen?" >}}
@@ -148,6 +145,5 @@ Ja. Beide Tools haben eine REST-API. Sie können zum Beispiel Auswertungstabelle
 Geprüft am 10. Dezember 2026.
 
 - Grist: [Preise](https://www.getgrist.com/pricing/), [Limits](https://support.getgrist.com/limits/), [Automationen](https://support.getgrist.com/automations/), [Formulare](https://support.getgrist.com/widget-form/), [Export](https://support.getgrist.com/exports/), [KI-Assistent](https://support.getgrist.com/assistant/), [KI-Assistent selbst gehostet](https://support.getgrist.com/install/assistant/), [Selbst hosten](https://support.getgrist.com/self-managed/), [EU-Region](https://www.getgrist.com/product/eu-region/)
-- La Suite numérique: [Grist](https://lasuite.numerique.gouv.fr/produits/grist), [Startseite und FAQ](https://lasuite.numerique.gouv.fr/)
 - Open-Source-Beobachtungsstelle der EU-Kommission (OSOR): [Grist joins the Suite Numérique](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/grist-joins-suite-numerique-public-administration), 26. Januar 2026
-- SeaTable: [Preise]({{< relref "pages/prices" >}}), [SeaTable Server]({{< relref "pages/product/seatable-server" >}})
+- SeaTable: [Preise]({{< relref "pages/prices" >}}), [SeaTable Server]({{< relref "pages/product/seatable-server" >}}), [Sicherheit]({{< relref "pages/legal/security" >}})
