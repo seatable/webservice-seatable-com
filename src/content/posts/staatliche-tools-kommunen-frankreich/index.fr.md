@@ -1,5 +1,5 @@
 ---
-title: "Outils numériques de l'État pour les collectivités : ce que couvrent Grist, Démarche numérique et la Suite territoriale"
+title: "Outils numériques de l'État pour les collectivités : le guide"
 description: "L'État met à disposition des collectivités plusieurs outils numériques : Grist, Démarche numérique, la Suite territoriale. Ce guide montre ce que chacun couvre, à qui il s'adresse et quand un outil complémentaire est utile pour les applications métier."
 seo:
     title: "Outils numériques de l'État pour les collectivités : le guide"
