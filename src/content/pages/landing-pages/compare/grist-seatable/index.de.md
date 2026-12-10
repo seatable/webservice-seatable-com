@@ -37,6 +37,7 @@ Die Angaben zu Grist haben wir am 10. Dezember 2026 auf den Preis- und Dokumenta
 
 - **Grist** ist die richtige Wahl, wenn eine Open-Source-Lizenz Pflicht ist, wenn Sie mit Python-Formeln in Zellen rechnen wollen oder Zugriffsrechte bis auf einzelne Zellen kostenlos brauchen.
 - **SeaTable** ist die richtige Wahl, wenn Fachabteilungen Eingabemasken, Portale und Automationen mit KI selbst bauen sollen – in einem Tool, ohne Entwickler und ohne mehrere Programme zu verbinden.
+- **Die KI von SeaTable läuft in Deutschland:** In SeaTable Cloud nutzen KI-Chat und KI-Aktionen ein Sprachmodell, das SeaTable selbst bei Exoscale in Deutschland betreibt – wichtig für die DSGVO. In der Cloud von Grist schickt der KI-Assistent Fragen und betroffene Daten an OpenAI.
 - **In der Cloud** unterscheiden sich beide deutlich: Die Cloud von Grist läuft in den USA, eine EU-Region ist im Early Access; SeaTable Cloud läuft in Frankfurt und München.
 - **Beide** lassen sich selbst hosten.
 

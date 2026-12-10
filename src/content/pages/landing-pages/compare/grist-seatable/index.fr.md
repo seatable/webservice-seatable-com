@@ -37,6 +37,7 @@ Nous avons vérifié les informations sur Grist le 10 décembre 2026 sur les pag
 
 - **Grist** est le bon choix si vous êtes agent public et pouvez utiliser l'instance gratuite de l'État, si une licence open source est indispensable ou si vous voulez calculer avec des formules Python et des droits jusqu'au niveau de la cellule.
 - **SeaTable** est le bon choix si les services métier doivent construire eux-mêmes des applications de saisie, des portails et des automatisations avec IA dans un seul outil, sans développeurs et sans assembler plusieurs logiciels.
+- **L'IA de SeaTable est hébergée en Allemagne :** dans SeaTable Cloud, le chat IA et les actions IA utilisent un modèle de langage que SeaTable exploite lui-même chez Exoscale en Allemagne, un point important pour le RGPD. Dans le cloud de Grist, l'assistant IA transmet les questions et les données concernées à OpenAI.
 - **Pour les entreprises**, La Suite numérique n'est pas prévue : elles utilisent Grist dans le cloud de Grist Labs, en auto-hébergement, ou choisissent une alternative comme SeaTable.
 - **Les deux** peuvent être auto-hébergés.
 
