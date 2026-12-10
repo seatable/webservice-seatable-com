@@ -56,7 +56,7 @@ Die Angaben zu Grist haben wir am 10. Dezember 2026 auf den Preis- und Dokumenta
 | App Builder | in allen Tarifen: Eingabemasken, Dashboards, Portale mit Rechten pro Seite | kein eigener App Builder; Layouts per Drag-and-drop und eigene Widgets |
 | Webformulare | in allen Tarifen | in allen Tarifen |
 | Automationen | in allen Tarifen: Benachrichtigungen, E-Mails, Datensätze ändern, Python-Skripte, KI, PDF | ab Business (Cloud) oder in der Vollversion: E-Mails und Webhooks |
-| KI | KI-Chat für Datensätze (Cloud und Dedicated) und KI-Aktionen in Automationen; in SeaTable Cloud ein Sprachmodell mit offenen Gewichten, das SeaTable selbst in Rechenzentren von Exoscale in Deutschland betreibt, ohne externen API-Schlüssel | KI-Assistent für Formeln; Credits je nach Tarif; in der EU-Region noch nicht verfügbar |
+| KI | KI-Chat für Datensätze (Cloud und Dedicated) und KI-Aktionen in Automationen; in SeaTable Cloud ein Sprachmodell mit offenen Gewichten, das SeaTable selbst in Rechenzentren von Exoscale in Deutschland betreibt, ohne externen API-Schlüssel | KI-Assistent: in der Cloud von Grist das Modell gpt-5.6-luna von OpenAI, an das Frage, Schema und betroffene Daten übermittelt werden; selbst gehostet jeder Anbieter mit OpenAI-kompatibler Schnittstelle; in der EU-Region noch nicht verfügbar |
 | Rechte | Rechte auf Tabellen, Ansichten und Spalten ab Plus | Zugriffsregeln bis auf Zeilen, Spalten und Zellen, schon in der Community Edition |
 | SSO | SAML ab Enterprise; selbst gehostet auch OAuth und LDAP | OIDC oder SAML: Enterprise in der Cloud, Vollversion selbst gehostet |
 | Oberfläche auf Deutsch | ja | ja |
@@ -92,7 +92,7 @@ SeaTable vereint diese drei Ebenen: die Datenbank, den [App Builder]({{< relref 
 
 - **App Builder schon in der kostenlosen Version**, für Eingabemasken, Dashboards und Portale mit Rechten pro Seite.
 - **Automationen in allen Tarifen**, auch mit Python-Skripten, KI-Aktionen und PDF-Erstellung. Bei Grist beginnen Automationen mit dem Tarif Business für 24 $.
-- **KI, die SeaTable selbst in Europa betreibt:** In SeaTable Cloud nutzen KI-Chat und KI-Aktionen ein Sprachmodell, das SeaTable in Rechenzentren von Exoscale in Deutschland betreibt. Die Daten gehen nicht an einen externen KI-Anbieter.
+- **KI, die SeaTable selbst in Europa betreibt:** In SeaTable Cloud nutzen KI-Chat und KI-Aktionen ein Sprachmodell, das SeaTable in Rechenzentren von Exoscale in Deutschland betreibt. Die Daten gehen nicht an einen externen KI-Anbieter. In der Cloud von Grist gehen Fragen an den KI-Assistenten samt den betroffenen Daten an OpenAI.
 - **Großzügigere kostenlose Version:** 10.000 Zeilen und 25 Nutzer, gegenüber 5.000 Datensätzen pro Dokument und 10 Mitgliedern bei Grist ([Preise]({{< relref "pages/prices" >}})).
 - **Cloud in der EU schon heute verfügbar**, bei Exoscale in Frankfurt und München; die EU-Region von Grist ist noch im Early Access.
 - **Vertragspartner in Deutschland** mit öffentlich abrufbarem Auftragsverarbeitungsvertrag ([Sicherheit]({{< relref "pages/legal/security" >}})).
@@ -147,7 +147,7 @@ Ja. Beide Tools haben eine REST-API. Sie können zum Beispiel Auswertungstabelle
 
 Geprüft am 10. Dezember 2026.
 
-- Grist: [Preise](https://www.getgrist.com/pricing/), [Limits](https://support.getgrist.com/limits/), [Automationen](https://support.getgrist.com/automations/), [Formulare](https://support.getgrist.com/widget-form/), [Export](https://support.getgrist.com/exports/), [Selbst hosten](https://support.getgrist.com/self-managed/), [EU-Region](https://www.getgrist.com/product/eu-region/)
+- Grist: [Preise](https://www.getgrist.com/pricing/), [Limits](https://support.getgrist.com/limits/), [Automationen](https://support.getgrist.com/automations/), [Formulare](https://support.getgrist.com/widget-form/), [Export](https://support.getgrist.com/exports/), [KI-Assistent](https://support.getgrist.com/assistant/), [KI-Assistent selbst gehostet](https://support.getgrist.com/install/assistant/), [Selbst hosten](https://support.getgrist.com/self-managed/), [EU-Region](https://www.getgrist.com/product/eu-region/)
 - La Suite numérique: [Grist](https://lasuite.numerique.gouv.fr/produits/grist), [Startseite und FAQ](https://lasuite.numerique.gouv.fr/)
 - Open-Source-Beobachtungsstelle der EU-Kommission (OSOR): [Grist joins the Suite Numérique](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/grist-joins-suite-numerique-public-administration), 26. Januar 2026
 - SeaTable: [Preise]({{< relref "pages/prices" >}}), [SeaTable Server]({{< relref "pages/product/seatable-server" >}})

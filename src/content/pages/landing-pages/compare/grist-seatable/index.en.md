@@ -56,7 +56,7 @@ We checked the information on Grist on December 10, 2026, on the pricing and doc
 | App builder | on all plans: data entry apps, dashboards, portals with page permissions | no separate app builder; drag-and-drop layouts and custom widgets |
 | Web forms | on all plans | on all plans |
 | Automations | on all plans: notifications, emails, record changes, Python scripts, AI, PDF | from Business (cloud) or in the full edition: emails and webhooks |
-| AI | AI chat for records (Cloud and Dedicated) and AI actions in automations; in SeaTable Cloud an open-weight language model that SeaTable runs itself in Exoscale data centers in Germany, no external API key | AI assistant for formulas; credits depending on plan; not yet available in the EU region |
+| AI | AI chat for records (Cloud and Dedicated) and AI actions in automations; in SeaTable Cloud an open-weight language model that SeaTable runs itself in Exoscale data centers in Germany, no external API key | AI assistant: in the Grist cloud, OpenAI's gpt-5.6-luna model, which receives the question, the schema and the relevant data; when self-hosted, any provider with an OpenAI-compatible API; not yet available in the EU region |
 | Permissions | permissions on tables, views and columns from Plus | access rules down to rows, columns and cells, already in the Community Edition |
 | SSO | SAML from Enterprise; self-hosted also OAuth and LDAP | OIDC or SAML: Enterprise in the cloud, full edition when self-hosted |
 {.sticky-2}
@@ -90,7 +90,7 @@ SeaTable brings these three layers together: the database, the [app builder]({{<
 
 - **App builder in the free plan**, for data entry apps, dashboards and portals with page permissions.
 - **Automations on all plans**, including Python scripts, AI actions and PDF creation. At Grist, automations start with the Business plan at $24.
-- **AI run by SeaTable in Europe:** in SeaTable Cloud, the AI chat and AI actions use a language model that SeaTable runs itself in Exoscale data centers in Germany. Data is not sent to an external AI provider.
+- **AI run by SeaTable in Europe:** in SeaTable Cloud, the AI chat and AI actions use a language model that SeaTable runs itself in Exoscale data centers in Germany. Data is not sent to an external AI provider. In the Grist cloud, questions to the AI assistant are sent to OpenAI together with the relevant data.
 - **More generous free plan:** 10,000 rows and 25 users, compared to 5,000 records per document and 10 members at Grist ([pricing]({{< relref "pages/prices" >}})).
 - **EU cloud available today**, at Exoscale in Frankfurt and Munich; Grist's EU region is still in early access.
 - **Contractual partner in the EU** with a publicly available data processing agreement ([security]({{< relref "pages/legal/security" >}})).
@@ -145,7 +145,7 @@ Yes. Both tools have a REST API. For example, you can keep reporting tables in G
 
 Checked on December 10, 2026.
 
-- Grist: [Pricing](https://www.getgrist.com/pricing/), [Limits](https://support.getgrist.com/limits/), [Automations](https://support.getgrist.com/automations/), [Forms](https://support.getgrist.com/widget-form/), [Exports](https://support.getgrist.com/exports/), [Self-managed Grist](https://support.getgrist.com/self-managed/), [EU region](https://www.getgrist.com/product/eu-region/)
+- Grist: [Pricing](https://www.getgrist.com/pricing/), [Limits](https://support.getgrist.com/limits/), [Automations](https://support.getgrist.com/automations/), [Forms](https://support.getgrist.com/widget-form/), [Exports](https://support.getgrist.com/exports/), [AI Assistant](https://support.getgrist.com/assistant/), [Self-hosted AI Assistant](https://support.getgrist.com/install/assistant/), [Self-managed Grist](https://support.getgrist.com/self-managed/), [EU region](https://www.getgrist.com/product/eu-region/)
 - La Suite numérique: [Grist](https://lasuite.numerique.gouv.fr/produits/grist), [Home and FAQ](https://lasuite.numerique.gouv.fr/)
 - European Commission Open Source Observatory (OSOR): [Grist joins the Suite Numérique](https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/grist-joins-suite-numerique-public-administration), January 26, 2026
 - SeaTable: [Pricing]({{< relref "pages/prices" >}}), [SeaTable Server]({{< relref "pages/product/seatable-server" >}})
