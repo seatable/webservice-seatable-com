@@ -334,7 +334,7 @@ There is no blanket answer. Airtable is a US company and subject to the CLOUD Ac
 {{< /faq >}}
 
 {{< faq "What changes with the acquisition by Bending Spoons?" >}}
-The acquisition was completed on September 4, 2026. No specific changes to prices and plans have been announced so far.
+The acquisition was completed on September 4, 2026. No specific changes to prices and plans have been announced so far. What this means for customers and how to export your data: [Airtable and Bending Spoons]({{< relref "posts/airtable-bending-spoons" >}}).
 {{< /faq >}}
 
 {{< faq "Is there a free Airtable alternative?" >}}
