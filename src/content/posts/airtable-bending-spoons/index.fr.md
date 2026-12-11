@@ -87,7 +87,7 @@ L'export CSV ne comprend ni les commentaires sur les enregistrements, ni les des
 
 ## Reprendre vos données dans SeaTable
 
-SeaTable importe directement les bases Airtable, sans passer par le CSV. Notre article d'aide [Migrer des bases Airtable vers SeaTable]({{< relref "help/startseite/import-von-daten/migration-von-airtable-bases-zu-seatable" >}}) montre comment faire, en détail. La vidéo how-to montre l'import étape par étape :
+SeaTable importe directement les bases Airtable, sans passer par le CSV. Notre article d'aide [Migrer des bases Airtable vers SeaTable]({{< relref "help/startseite/import-von-daten/migration-von-airtable-bases-zu-seatable" >}}) montre comment faire en détail. La vidéo how-to montre l'import étape par étape :
 
 {{< youtube id="32Vq2R0fzQs" title="How-to : importer des bases Airtable dans SeaTable" >}}
 

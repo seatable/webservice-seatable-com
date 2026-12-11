@@ -87,7 +87,7 @@ Tenha em atenção que os administradores Enterprise podem restringir as transfe
 
 ## Levar os seus dados para o SeaTable
 
-O SeaTable importa diretamente as bases do Airtable, sem passar por CSV. O nosso artigo de ajuda [Migrar bases do Airtable para o SeaTable]({{< relref "help/startseite/import-von-daten/migration-von-airtable-bases-zu-seatable" >}}) mostra como fazer, em detalhe. O vídeo how-to mostra a importação passo a passo:
+O SeaTable importa diretamente as bases do Airtable, sem passar por CSV. O nosso artigo de ajuda [Migrar bases do Airtable para o SeaTable]({{< relref "help/startseite/import-von-daten/migration-von-airtable-bases-zu-seatable" >}}) mostra como fazer em detalhe. O vídeo how-to mostra a importação passo a passo:
 
 {{< youtube id="32Vq2R0fzQs" title="How-to: importar bases do Airtable para o SeaTable" >}}
 
