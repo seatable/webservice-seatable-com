@@ -1,9 +1,9 @@
 ---
-title: 'HubSpot-Erfahrungen: Wie Kunden Kosten und Funktionen bewerten'
+title: 'Hubspot-Erfahrungen: Wie Kunden Kosten und Funktionen bewerten'
 description: 'Denken Sie darüber nach, Hubspot als CRM- und Marketing-Automation-Tool einzuführen? Oder haben Sie bereits erste Hubspot-Erfahrungen und sind noch unsicher? Dann sehen Sie sich an, welche Eindrücke echte Nutzer in Reviews schildern. In diesem Artikel erhalten Sie nützliche Informationen für Ihre Entscheidung.'
 seo:
-    title: 'HubSpot-Erfahrungen 2026: Kosten, Pricing & Testbericht'
-    description: 'Lohnt sich HubSpot?  Wir teilen echte Erfahrungen zu HubSpot-Pricing, Kosten & Features. Machen Sie sich Ihr eigenes Bild über HubSpot.'
+    title: 'Hubspot-Erfahrungen 2026: Kosten, Pricing & Testbericht'
+    description: 'Lohnt sich Hubspot?  Wir teilen echte Erfahrungen zu Hubspot-Pricing, Kosten & Features. Machen Sie sich Ihr eigenes Bild über Hubspot.'
 date: 2026-04-29
 url: '/de/hubspot-erfahrungen'
 categories:
@@ -19,7 +19,7 @@ register:
 
 ## Das Wichtigste zu Hubspot
 
-Hubspot ist eine cloudbasierte CRM- & Marketing-Automation-Plattform mit Hauptsitz in den USA. Das 2006 gegründete Unternehmen zielt vor allem auf KMU mit 10 bis 500 Mitarbeitern, die Inbound-Marketing, Lead-Management und CRM in einem zentralen System bündeln möchten. HubSpot bietet eine kostenlose Basisversion sowie bezahlte Tarife in den Stufen Starter, Professional und Enterprise – jeweils separat für Marketing Hub, Sales Hub, Service Hub, Content Hub und Operations Hub.
+Hubspot ist eine cloudbasierte CRM- & Marketing-Automation-Plattform mit Hauptsitz in den USA. Das 2006 gegründete Unternehmen zielt vor allem auf KMU mit 10 bis 500 Mitarbeitern, die Inbound-Marketing, Lead-Management und CRM in einem zentralen System bündeln möchten. Hubspot bietet eine kostenlose Basisversion sowie bezahlte Tarife in den Stufen Starter, Professional und Enterprise – jeweils separat für Marketing Hub, Sales Hub, Service Hub, Content Hub und Operations Hub.
 
 *   Hubspot bietet eine zentrale Lösung für [Kundenmanagement]({{< relref "pages/landing-pages/industry-solutions/kundenmanagement" >}}) und [Marketingplanung]({{< relref "posts/20250318-marketingplan" >}}), die Kontaktdaten, Deal-Pipelines, Aktivitäten und Kampagnen abbildet.
     
@@ -33,7 +33,7 @@ Hubspot ist eine cloudbasierte CRM- & Marketing-Automation-Plattform mit Hauptsi
 
 ## Welche Hubspot-Erfahrungen machen Kunden?
 
-Um Ihnen einen belastbaren Eindruck zu vermitteln, welche Erfahrungen mit Hubspot gemacht werden, haben wir **echte Hubspot-Reviews** von Capterra und G2 ausgewertet. Während die meisten Kunden die Benutzerfeundlichkeit positiv herausstellen, werden die Hubspot-Kosten, die Verkaufspraktiken und die Skalierbarkeit kritisch bewertet. Betrachten wir im Folgenden einmal genauer, wie Hubspot-Nutzer die Kosten, Vorteile und Nachteile der Software beurteilen.
+Um Ihnen einen belastbaren Eindruck zu vermitteln, welche Erfahrungen mit Hubspot gemacht werden, haben wir **echte Hubspot-Reviews** von [Capterra](https://www.capterra.com/p/152373/Hubspot-CRM/reviews/) und [G2](https://www.g2.com/products/hubspot-marketing-hub/reviews) ausgewertet. Während die meisten Kunden die Benutzerfreundlichkeit positiv herausstellen, werden die Hubspot-Kosten, die Verkaufspraktiken und die Skalierbarkeit kritisch bewertet. Betrachten wir im Folgenden einmal genauer, wie Hubspot-Nutzer die Kosten, Vorteile und Nachteile der Software beurteilen. Alle Preis- und Leistungsangaben stammen von der [Hubspot-Website](https://www.hubspot.de/pricing/) (Stand: 29.04.2026).
 
 ### Was schätzen Kunden besonders an Hubspot?
 
@@ -43,23 +43,23 @@ Um Ihnen einen belastbaren Eindruck zu vermitteln, welche Erfahrungen mit Hubspo
     
 *   **Automatisierung**: Ein ebenfalls häufig positiv hervorgehobener Punkt sind die integrierten Automatisierungen, mit denen Workflows beschleunigt werden.
     
-*   **Schlanke Kampagnenerstellung**: Ebenfalls positiv heben Nutzer die E-Mail- und Ladingpage-Builder und die einfache Integration verschiedener Marketingkanäle hervor.
+*   **Schlanke Kampagnenerstellung**: Ebenfalls positiv heben Nutzer die E-Mail- und Landingpage-Builder und die einfache Integration verschiedener Marketingkanäle hervor.
     
 
 ### Was bewerten Nutzer kritisch an Hubspot?
 
-*   **Unbefriedigender Support**: Zahlreiche Nutzer berichten in ihrer Hubspot-Review von langen Support-Wartezeiten und unzureichenden oder generischen Antworten. Zudem wird Hubspot vorgeworfen, bei kleinen Accounts bewusst langsam zu reagieren.
+*   **Gemischte Supporterfahrungen**: Zahlreiche Nutzer berichten in ihrer Hubspot-Review von langen Support-Wartezeiten und unzureichenden oder generischen Antworten. 
     
 *   **Mangelnde Flexibilität**: In vielen Hubspot-Erfahrungen kritisieren die Nutzer, dass Standard-Prozesse zwar gut funktionieren, aber individuelle Pipelines oder komplexe Prozesse kaum umsetzbar sind oder einen teuren Enterprise-Tarif erfordern.
     
-*   **Hohe Kosten und Intransparenz**: Viele Kunden empfinden die Preisgestaltung als überteuert und undurchsichtig. Sie kritisieren, dass trotz teurer Abos noch Zusatzpakete gebucht werden müssen, um zentrale Funktionen zu nutzen.
+*   **Hohe Kosten und Intransparenz**: Viele Kunden empfinden die Preise zu hoch und intransparent. Sie kritisieren, dass trotz teurer Abos noch Zusatzpakete gebucht werden müssen, um zentrale Funktionen zu nutzen.
     
-*   **Aggresiver Vertrieb**: In den meisten negativen Hubspot-Erfahrungen wird der aggresive Vertrieb kritisiert. So äußern viele Kunden, dass sie mit nur kurz gültigen Rabatten zum Vertragsabschluss gedrängt worden seien. Andere kritisieren, dass ihnen im Sales-Gespräch Leistungen zugesagt worden seien, für die sie dann doch extra bezahlen mussten, oder dass Vertrags- und Kündigungsbedingungen im Vorfeld nicht ausreichend kommuniziert wurden.
+*   **Aggressiver Vertrieb**: In den negativen Hubspot-Erfahrungen wird häufig der aggressive Vertrieb kritisiert. So äußern viele Kunden, dass sie mit nur kurz gültigen Rabatten zum Vertragsabschluss gedrängt worden seien. Andere kritisieren, dass ihnen im Sales-Gespräch Leistungen zugesagt worden seien, für die sie dann doch extra bezahlen mussten, oder dass Vertrags- und Kündigungsbedingungen im Vorfeld nicht ausreichend kommuniziert wurden.
     
 *   **Steile Lernkurve**: Hubspot bietet zwar eine intuitive Oberfläche, doch viele Nutzer berichten in ihren Hubspot-Erfahrungen, dass es Wochen oder Monate dauert, bis alle Einstellungen richtig gesetzt und verschiedene Hubs miteinander kombiniert sind, oder teure Schulungen und Integrationen eingekauft werden müssen.
     
 
-## HubSpot-Pricing im Detail: Warum sind die Hubspot-Preise so hoch?
+## Hubspot-Pricing im Detail: Warum sind die Hubspot-Preise so hoch?
 
 Einer der am häufigsten auftauchenden Kritikpunkte in den Erfahrungsberichten sind die **hohen Hubspot-Kosten und Hubspots Preisstruktur**. Wenn man einen Blick auf die Preistabelle auf Hubspots Website wirft, fällt auf, dass die Preise durch vier Faktoren bestimmt werden: den gewählten Hub, den Tarif, der Nutzung und der Anzahl der Nutzerplätze.
 
@@ -67,7 +67,7 @@ Einer der am häufigsten auftauchenden Kritikpunkte in den Erfahrungsberichten s
 
 ### Hubspot-Pricing pro Hub
 
-Hubspot platziert sich als Lösung, die die gesamte benötigte Marketing-, Vertriebs-, Support- und CRM-Software beinhaltet. Daran ist auch grundsätzlich nichts falsch, jedoch müssen Nutzer sich aus verschiedenen Hubs das Paket zusammenstellen, welches sie benötigen. Für jeden Hub fallen extra Kosten an. Zwar macht Hubspot diese Preise pro einzelnem Hub transparent, jedoch sind **individuelle Rabatte sowie Bundle-Preise** üblich. Daher sagt die Preistabelle nichts darüber aussagen, wie viel am Ende wirklich gezahlt wird und Preisvergleiche sind nur schwer möglich. Zusätzliche Komplexität ensteht dadurch, dass beim Marketing-Hub eine monatliche Gebühr gezahlt wird, die anderen Hubs jedoch pro Nutzer abgerechnet werden.
+Hubspot platziert sich als Lösung, die die gesamte benötigte Marketing-, Vertriebs-, Support- und CRM-Software beinhaltet. Daran ist auch grundsätzlich nichts falsch, jedoch müssen Nutzer sich aus verschiedenen Hubs das Paket zusammenstellen, welches sie benötigen. Für jeden Hub fallen extra Kosten an. Zwar macht Hubspot diese Preise pro einzelnem Hub transparent, jedoch sind **individuelle Rabatte sowie Bundle-Preise** üblich. Daher sagt die Preistabelle nichts darüber aus, wie viel am Ende wirklich gezahlt wird und Preisvergleiche sind nur schwer möglich. Zusätzliche Komplexität entsteht dadurch, dass beim Marketing-Hub eine monatliche Gebühr gezahlt wird, die anderen Hubs jedoch pro Nutzer abgerechnet werden.
 
 ### Hubspots Tarifstruktur
 
@@ -75,7 +75,7 @@ Hubspot bietet jeden Hub in vier Stufen an: Free, Starter, Professional und Ente
 
 ### Nutzungsverhalten als Kostenfaktor in Hubspot
 
-Ein weiterer Faktor, der zur Intransparenz beiträgt und viele Kunden negativ überrascht, ist, dass Hubspot **für manche Funktionen Limits in den Standardtarifen setzt**, z. B. für Marketingkontakte im Marketing-Hub, das Calling-Feature im Sales-Hub, skalierbare Content-Produktion im Content Hub oder allgemein die KI- und API-Nutzung. Wenn das Limit ausgeschöpft ist, müssen zusätzliche Pakete erworben werden.
+Ein weiterer Faktor, der zur Intransparenz beiträgt und viele Kunden negativ überrascht, ist, dass Hubspot **für manche Funktionen Limits in den Standardtarifen setzt**, zum Beispiel für Marketingkontakte im Marketing-Hub, das Calling-Feature im Sales-Hub, skalierbare Content-Produktion im Content Hub oder allgemein die KI- und API-Nutzung. Wenn das Limit ausgeschöpft ist, müssen zusätzliche Pakete erworben werden.
 
 ### Seats als Faktor bei den Hubspot-Preisen
 
@@ -91,7 +91,7 @@ Das intransparente Hubspot-Pricing und **mangelnde Skalierbarkeit** sind also ei
 
 Nehmen wir folgendes Szenario: Ein mittelständisches Unternehmen bucht den Marketing Hub Professional und den Sales Hub Professional mit 5 Lizenzen. Im Marketing Hub sind 2000 Marketingkontakte und 3 Nutzerlizenzen enthalten, der Kunde braucht jedoch 3000 Kontakte und ebenfalls 5 Lizenzen. Zusätzliche Marketingkontakt-Kontingente bietet Hubspot lediglich in 5000er-Paketen an. Außerdem stellt Hubspot das Pflicht-Onboarding in Rechnung.  
 
-Im ersten Jahr sieht die Rechnung wie folgt aus (alle Preise stammen von der Hubspot-Website):
+Im ersten Jahr sieht die Rechnung wie folgt aus (alle Preise stammen von der Hubspot-Website, Stand 29.04.2026):
 
 
 |                     | **Kosten / Monat**              | **Gesamtkosten / Jahr**              | 
@@ -103,7 +103,7 @@ Im ersten Jahr sieht die Rechnung wie folgt aus (alle Preise stammen von der Hub
 | **Einmaliges Pflicht-Onboarding** |   |  4.470,– €    |  
 | **Total**  |   | **24.054,– €**    |
 
-Da Hubspots Professional- und Enterprise-Tarife nur im Jahres-Abo verfügbar sind, entstehen dem Unternehmen in diesem fiktiven Beispiel im ersten Jahr bereits knapp 24.000 Euro Kosten. Bei gleichbleibendem Setup entstehen in den Folgejahren Kosten von etwa 20.000 Euro jährlich. Und selbst mit dem Starter-Tarif entsteht in diesem Beispiel eine Jahresrechnung von 6.000 Euro. Ein immenses Investment, dass nur zu rechtfertigen ist, wenn ihm eine rundum positive Hubspot-Erfahrung zugrundeliegt oder es keine gleichwertige Alternative gibt.
+Da Hubspots Professional- und Enterprise-Tarife nur im Jahres-Abo verfügbar sind, entstehen dem Unternehmen in diesem fiktiven Beispiel im ersten Jahr bereits knapp 24.000 Euro Kosten. Bei gleichbleibendem Setup entstehen in den Folgejahren Kosten von etwa 20.000 Euro jährlich. Und selbst mit dem Starter-Tarif entsteht in diesem Beispiel eine Jahresrechnung von 6.000 Euro. Ein immenses Investment, das nur zu rechtfertigen ist, wenn ihm eine rundum positive Hubspot-Erfahrung zugrundeliegt oder es keine gleichwertige Alternative gibt.
 
 ## Hubspot kostenlos nutzen: Wo liegen die Grenzen der Free-Version?
 
@@ -140,21 +140,21 @@ Auch die Erfahrungen mit Hubspot Breeze fallen gemischt aus, wobei erwähnt werd
 
 Hubspot bietet ein spezielles Programm "Hubspot for Startups" und wirbt mit sehr hohen Rabatten gezielt um die KMU von morgen. Die Rabatte sind jedoch an Voraussetzungen gebunden und gelten je nach Programm nur für das erste Jahr, oder gestaffelt für die ersten drei Jahre. Doch ist ein so komplexes und teures Tool überhaupt für Startups geeignet? Die Antwort ist aus unserer Sicht eindeutig: Hubspot ist **allenfalls in der sehr frühen Phase eine attraktive Lösung** – und selbst dann eine zweischneidige.
 
-Selbst für gerade neugegründete Unternehmen bietet der Free-Tarif im Grunde zu wenige Funktionen, um produktiv zu arbeiten ohne noch zusätzliche Tools zu nutzen. Damit profitieren diese Startups jedoch auch nicht von den klaren Vorteilen einer zentralen CRM- und Marketing-Lösung. Und während der Starter-Tarif für kleine Teams mit wenigen Marketingkontakten noch günstig ist, **beginnen die Probleme, sobald das Startup skaliert**. Dann kommen schnell vierstellige Monatsgebühren zusammen (selbst mit Hubspots konditionalen Startup-Rabatten noch mehrere hundert Euro). Die umständliche Migration zu einem günstigeren Tool verschlingt dann wertvolle Ressourcen. Für [Unternehmensgründer und Startups]({{< relref "posts/no-code-startups" >}}) gibt es deutlich bessere und günstigere Lösungen, z. B. skalierbare und anpassbare [No-Code-Tools]({{< relref "posts/no-code-tools" >}}).
+Selbst für gerade neugegründete Unternehmen bietet der Free-Tarif im Grunde zu wenige Funktionen, um produktiv zu arbeiten ohne noch zusätzliche Tools zu nutzen. Damit profitieren diese Startups jedoch auch nicht von den klaren Vorteilen einer zentralen CRM- und Marketing-Lösung. Und während der Starter-Tarif für kleine Teams mit wenigen Marketingkontakten noch günstig ist, **beginnen die Probleme, sobald das Startup skaliert**. Dann kommen schnell vierstellige Monatsgebühren zusammen (selbst mit Hubspots konditionalen Startup-Rabatten noch mehrere hundert Euro). Die umständliche Migration zu einem günstigeren Tool verschlingt dann wertvolle Ressourcen. Für [Unternehmensgründer und Startups]({{< relref "posts/no-code-startups" >}}) gibt es aus unserer Sicht leistungsstärkere und preiswertere Lösungen, zum Beispiel skalierbare und anpassbare [No-Code-Tools]({{< relref "posts/no-code-tools" >}}).
 
 ## Exkurs: Ist Hubspot DSGVO-konform?
 
-Hubspot betreibt Server in AWS-Rechenzentren in den USA, Kanada, Australien und Deutschland und speichert die Daten seiner Kunden automatisch im jeweiligen regionalen Rechenzentrum mit den entsprechenden **gesetzlich vorgeschriebenen Datenschutzeinstellungen**. Lediglich die Daten von Free-Usern werden ausschließlich in den USA gespeichert. Die Daten europäischer Kunden werden automatisch in Deutschland gespeichert. Als US-Unternehmen unterliegt Hubspot jedoch dem amerikanischen Cloud Act. Zudem behält sich das Unternehmen vor, **in bestimmten Fällen Daten auf andere Rechenzentren zu übertragen**. Für Unternehmen mit hohen Datenschutzanforderungen empfiehlt sich daher eine sehr sorgfältige Prüfung – oder der **Wechsel zu einem Anbieter mit ausschließlich europäischem Hosting oder on-premises Lösung** wie z. B. [SeaTable]({{< relref "/" >}}).
+Hubspot betreibt Server in AWS-Rechenzentren in den USA, Kanada, Australien und Deutschland und speichert die Daten seiner Kunden automatisch im jeweiligen regionalen Rechenzentrum mit den entsprechenden **gesetzlich vorgeschriebenen Datenschutzeinstellungen**. Lediglich die Daten von Free-Usern werden ausschließlich in den USA gespeichert. Die Daten europäischer Kunden werden automatisch in Deutschland gespeichert. Als US-Unternehmen unterliegt Hubspot jedoch dem amerikanischen Cloud Act. Zudem behält sich das Unternehmen vor, **in bestimmten Fällen Daten auf andere Rechenzentren zu übertragen**. Für Unternehmen mit hohen Datenschutzanforderungen empfiehlt sich daher eine sehr sorgfältige Prüfung – oder der **Wechsel zu einem Anbieter mit ausschließlich europäischem Hosting oder on-premises Lösung** wie zum Beispiel [SeaTable]({{< relref "/" >}}).
 
 ![Hubspot-Cloud und Datenschutz](hubspot_erfahrungen_04.png)
 
-## Fazit: HubSpot-Erfahrungen – stark im Einstieg, teuer beim Wachstum
+## Fazit: Hubspot-Erfahrungen – stark im Einstieg, teuer beim Wachstum
 
-Die zahlreichen Erfahrungsberichte von Hubspot-Nutzern auf Capterra und G2 ergeben eine recht deutliche Hubspot-Bewertung: Das Tool überzeugt mit einer intuitiven Oberfläche, einer Free-Version und starker Automatisierung für Standard-Inbound-Prozesse. Der Einstieg gelingt schnell und ohne großen technischen Aufwand. Bis alle Prozesse aufgesetzt sind und Mitarbeiter das Tool durchdrungen haben, kann es jedoch Wochen oder Monate dauern. Sobald Sie skalieren und mehr Kontakte, Nutzer oder womöglich individuelle Prozesse brauchen, wird es indes problematisch. **Kosten und Komplexität steigen schnell unverhältnismäßig** stark an,  Reporting, Flexibilität und Support stoßen gerade bei KMU regelmäßig an Grenzen.
+Die zahlreichen Erfahrungsberichte von Hubspot-Nutzern auf Capterra und G2 ergeben eine recht deutliche Hubspot-Bewertung: Das Tool überzeugt mit einer intuitiven Oberfläche, einer Free-Version und starker Automatisierung für Standard-Inbound-Prozesse. Der Einstieg gelingt schnell und ohne großen technischen Aufwand. Bis alle Prozesse aufgesetzt sind und Mitarbeiter das Tool durchdrungen haben, kann es jedoch Wochen oder Monate dauern. Sobald Sie skalieren und mehr Kontakte, Nutzer oder womöglich individuelle Prozesse brauchen, wird es indes problematisch. **Kosten und Komplexität steigen schnell unverhältnismäßig** stark an, Reporting, Flexibilität und Support stoßen gerade bei KMU regelmäßig an Grenzen.
 
 ## Suchen Sie eine leistungsfähige Alternative?
 
-Wer eine [Alternative zu Hubspot]({{< relref "pages/landing-pages/alternatives/hubspot-alternative" >}}) sucht, die mehr Flexibilität bei niedrigeren und transparenten Kosten bietet, sollte **SeaTable** in Betracht ziehen. Die **KI-No-Code-Plattform** ermöglicht es, CRM, Kampagnensteuerung und Reporting individuell zu modellieren und bietet zahlreiche Vorlagen für den schnellen Einstieg – auch für [CRM]({{< relref "templates/sales/crm-tool" >}}) und Marketing. Und das Ganze **ohne Kontaktstaffeln, ohne komplexe Hub-Kombinationen und mit DSGVO-konformen Hosting**. Statt sich an vordefinierte Strukturen anzupassen, bauen Sie mit SeaTable **ein System, das wirklich zu Ihren Prozessen passt**.
+Wer eine [Alternative zu Hubspot]({{< relref "pages/landing-pages/alternatives/hubspot-alternative" >}}) sucht, die mehr Flexibilität bei niedrigeren und transparenten Kosten bietet, sollte **SeaTable** in Betracht ziehen. Die **KI-No-Code-Plattform** ermöglicht es, CRM, Kampagnensteuerung und Reporting individuell zu modellieren und bietet zahlreiche Vorlagen für den schnellen Einstieg – auch für [CRM]({{< relref "templates/sales/crm-tool" >}}) und Marketing. Ein Preisvergleich macht den Unterschied deutlich: Analog zum obigen Hubspot-Szenario mit 10 Nutzerlizenzen, kostet eine SeaTable Enterprise-Subscription für 10 User im Jahr 1.680 € Lizenzkosten, ohne Aufwand für den Betrieb bei voller Flexibilität im Aufbau eigener Strukturen (bei jährlicher Abrechnung, Stand: 29.04.2026). Und das Ganze **ohne komplexe Hub-Kombinationen und mit Hosting ausschließlich in Deutschland**, AVV verfügbar. Statt sich an vordefinierte Strukturen anzupassen, bauen Sie mit SeaTable **ein System, das wirklich zu Ihren Prozessen passt**.
 
 {{< template-box id="80356f5aa87e4a879b52" submit="Vorlage kostenlos ausprobieren" text="" >}}
 
@@ -164,12 +164,12 @@ Wer eine [Alternative zu Hubspot]({{< relref "pages/landing-pages/alternatives/h
 Wie Nutzer die Implementierung bewerten, hängt stark von der Komplexität des Setups ab. In der Regel wird der Einstieg als reibungslos beschrieben und die Hubspot-Dokumentation gelobt. Jedoch wird in vielen Reviews empfohlen, einen Integrator zu beauftragen, sobald mehrere Hubs eingerichtet oder Daten migriert werden müssen.
 {{< /faq >}}
 
-{{< faq "Wann sollte man über einen Wechsel von Hubspot zu einem anderen Systen nachdenken?" >}}
+{{< faq "Wann sollte man über einen Wechsel von Hubspot zu einem anderen System nachdenken?" >}}
 Spätestens dann, wenn die Lizenzgebühren für Hubspot nicht mehr im Verhältnis zum Ertrag stehen, Sie regelmäßig Workarounds für individuelle Prozesse erstellen müssen oder Ihre Hub-Struktur eine Komplexität erreicht, die effektives Arbeiten behindert.
 {{< /faq >}}
     
 {{< faq "Warum äußern sich viele Reviews kritisch zum Hubspot Pricing?" >}}
-Hubspots Preisberechnung aus kontaktbasierten Kosten, kostenpflichtigen Zusatzfunktionen, Hub-Kombinationen und Seats ist intransparent und lässt die Kosten schnell steigen. Zudem sind die Sprünge zwischen den Abos enorm.
+Hubspots Preisberechnung aus kontaktbasierten Kosten, kostenpflichtigen Zusatzfunktionen, Hub-Kombinationen und Seats wird von vielen Nutzern als intransparent angesehen und lässt die Kosten schnell steigen. Zudem sind die Sprünge zwischen den Abos enorm.
 {{< /faq >}}
     
 {{< faq "Ist Hubspot für kleine Teams geeignet?" >}}
@@ -177,7 +177,7 @@ Ja, Hubspot rechnet sich für kleine Teams, wenn Sie mit eingeschränkten Funkti
 {{< /faq >}}
 
 {{< faq "Welche Alternativen gibt es zu Hubspot?" >}}
-Es gibt auf dem Markt zahlreiche leistungsfähige Alternativen zu Hubspot wie z. B. Salesforce oder Pipedrive. Wenn Sie eine Lösung mit ähnlichem Leistungsumfang und mehr Flexibilität zu geringeren Kosten suchen, bieten sich No-Code-Lösungen wie SeaTable an.
+Es gibt auf dem Markt zahlreiche leistungsfähige Alternativen zu Hubspot wie zum Beispiel Salesforce oder Pipedrive. Wenn Sie eine Lösung mit ähnlichem Leistungsumfang und mehr Flexibilität zu geringeren Kosten suchen, bieten sich No-Code-Lösungen wie SeaTable an.
 {{< /faq >}}
 
 {{< faq "Kann Hubspot monatlich gekündigt werden?" >}}
