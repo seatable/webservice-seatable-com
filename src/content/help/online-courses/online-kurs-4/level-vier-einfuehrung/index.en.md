@@ -1,7 +1,7 @@
 ---
 title: 'Introduction'
 date: 2026-07-02
-lastmod: '2026-11-12'
+lastmod: '2026-12-08'
 categories:
     - 'online-kurs-4'
 author: 'bha'
@@ -63,9 +63,11 @@ You follow the course here, on the site. The online courses plugin is your compa
 
 If you have never used the plugin before, start with its Welcome course: a short tour of how a course works, with two small exercises.
 
+There is no need to create a base of your own beforehand: in Step 1, you download a ready-made base and import it.
+
 Many steps end with a "Going further" section: nothing later depends on it, so you can skip it if you are short on time. The quiz, screenshots and sample data are in English, and we recommend Google Chrome.
 
-At the end, a [quiz](https://cloud.seatable.io/dtable/forms/custom/seatable-quiz-online-course-4/) tests your knowledge. Pass it to receive a [badge for your forum profile](https://forum.seatable.com/badges/114/completed-seatable-course-4-automation-integration) — for that, you need an [account in our community forum](https://forum.seatable.com/).
+At the end, a [quiz](https://cloud.seatable.io/dtable/forms/custom/seatable-online-course-4-quiz/) tests your knowledge. Pass it to receive a [badge for your forum profile](https://forum.seatable.com/badges/114/completed-seatable-course-4-automation-integration) — for that, you need an [account in our community forum](https://forum.seatable.com/).
 
 ## Before you start
 

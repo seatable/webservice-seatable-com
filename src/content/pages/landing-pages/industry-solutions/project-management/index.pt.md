@@ -5,6 +5,7 @@ seo:
     title: 'Ferramenta de gestão de projectos flexível e escalável | SeaTable'
     description: 'SeaTable – a ferramenta flexível de gestão de projetos: planeie projetos como tabela, quadro Kanban, calendário ou linha do tempo, comente em equipa e automatize. Gratuito até 25 utilizadores, alojado na Alemanha (UE).'
 date: '2025-04-03'
+lastmod: '2026-12-04'
 url: '/pt/ferramentas-gestao-de-projetos'
 aliases:
     - '/pt/projektmanagement/'
@@ -151,7 +152,7 @@ sections:
         image: /images/landing-page-projectmanagement-05.png
         image_alt: 'Visualização do portfólio de projetos SeaTable para vários projetos paralelos'
       - headline: Aplicação de gestão de projetos
-        text: "Com o criador de aplicações sem código do SeaTable, é possível criar aplicações baseadas na web sem qualquer conhecimento de programação. Numa aplicação de gestão de projetos deste tipo, define quais as páginas e vistas existentes. Com um filtro pelo utilizador com sessão iniciada, cada membro da equipa ou cliente só vê os seus próprios projetos."
+        text: "Com o criador de aplicações sem código do SeaTable, é possível criar aplicações baseadas na web sem qualquer conhecimento de programação. Numa aplicação de gestão de projetos deste tipo, define quais as páginas e vistas existentes. Com um filtro pelo utilizador com sessão iniciada, cada membro da equipa só vê os seus próprios projetos. Aos clientes, dá acesso aos seus projetos através de um [portal de clientes]({{< relref \"pages/landing-pages/use-cases/kundenportal\" >}})."
         image: /images/landing-page-projectmanagement-06.png
         image_alt: 'Aplicação SeaTable para gestão de projetos como interface de planeamento de projetos baseada na web'
         # TODO: doppelte Bilder mit (1) entfernen.   
@@ -202,7 +203,7 @@ sections:
           - q: Existem notificações e lembretes?
             a: "Sim. Nos comentários de uma tarefa, menciona membros da equipa com @ e eles são notificados. Com as [regras de notificação]({{< relref \"help/startseite/benachrichtigungen/benachrichtigungsregel-erstellen\" >}}), o SeaTable informa automaticamente sobre registos novos ou alterados e envia um lembrete quando um prazo se aproxima. Com um filtro pelo utilizador atual, cada membro da equipa vê as suas próprias tarefas."
           - q: Posso partilhar o meu plano de projeto com pessoas externas?
-            a: "Sim. Para acesso apenas de leitura, partilhe uma vista através de um link externo – para isso, ninguém precisa de conta. Se clientes ou parceiros só devem ver os seus próprios projetos ou editar dados, convide-os para uma aplicação: com um filtro predefinido pelo utilizador com sessão iniciada, cada um só vê os registos que lhe estão atribuídos. Para isso, as pessoas externas precisam de uma conta SeaTable."
+            a: "Sim. Para acesso apenas de leitura, partilhe uma vista através de um link externo – para isso, ninguém precisa de conta. Se clientes ou parceiros só devem ver os seus próprios projetos ou editar dados, convide-os para uma aplicação própria, cujas páginas estão filtradas pelos seus projetos; o filtro não pode ser alterado por eles. Para isso, as pessoas externas criam uma conta SeaTable gratuita, que não conta como utilizador da sua equipa. A nossa página sobre o [portal de clientes]({{< relref \"pages/landing-pages/use-cases/kundenportal\" >}}) mostra como fazê-lo."
           - q: Que subscrição necessito para uma gestão de projetos eficiente?
             a: "Isso depende das suas necessidades. O plano Free inclui, para até 25 utilizadores, todas as vistas, comentários, notificações, o construtor de aplicações e 100 automações por mês e utilizador. O plano Plus acrescenta vistas privadas, partilha de vistas, permissões para tabelas, vistas e colunas, bloqueio de linhas e mais automações. O plano Enterprise oferece ainda permissões de página nas aplicações, armazenamento de big data e limites ainda mais elevados. Encontra os detalhes na [página de preços]({{< relref \"pages/prices\" >}})."
           - q: Como posso migrar os meus dados para o SeaTable?

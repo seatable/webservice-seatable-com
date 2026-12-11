@@ -5,6 +5,7 @@ seo:
     title: 'Herramienta de gestión de proyectos flexible y escalable | SeaTable'
     description: 'SeaTable: la herramienta flexible de gestión de proyectos. Planifique proyectos como tabla, tablero Kanban, calendario o línea de tiempo, comente en equipo y automatice. Gratis hasta 25 usuarios, alojado en Alemania (UE).'
 date: '2025-04-03'
+lastmod: '2026-12-04'
 url: '/es/herramientas-gestion-proyectos'
 aliases:
   - '/es/projectmanagement-tools/'
@@ -150,7 +151,7 @@ sections:
         image: /images/landing-page-projectmanagement-05.png
         image_alt: 'Vista de la cartera de proyectos de SeaTable para varios proyectos paralelos'
       - headline: Aplicación de gestión de proyectos
-        text: Con el creador de aplicaciones sin código de SeaTable, puede crear aplicaciones basadas en la web sin necesidad de tener conocimientos de programación. En una aplicación de gestión de proyectos de este tipo, usted decide qué páginas y vistas existen. Con un filtro por el usuario conectado, cada miembro del equipo o cliente solo ve sus propios proyectos.
+        text: Con el creador de aplicaciones sin código de SeaTable, puede crear aplicaciones basadas en la web sin necesidad de tener conocimientos de programación. En una aplicación de gestión de proyectos de este tipo, usted decide qué páginas y vistas existen. Con un filtro por el usuario conectado, cada miembro del equipo solo ve sus propios proyectos. A los clientes les da acceso a sus proyectos a través de un [portal de clientes]({{< relref "pages/landing-pages/use-cases/kundenportal" >}}).
         image: /images/landing-page-projectmanagement-06.png
         image_alt: 'Aplicación SeaTable para la gestión de proyectos como interfaz web para la planificación de proyectos'
         # TODO: doppelte Bilder mit (1) entfernen.   
@@ -201,7 +202,7 @@ sections:
           - q: ¿Hay notificaciones y recordatorios?
             a: 'Sí. En los comentarios de una tarea, mencione a los miembros del equipo con @ y recibirán una notificación. Con las [reglas de notificación]({{< relref "help/startseite/benachrichtigungen/benachrichtigungsregel-erstellen" >}}), SeaTable informa automáticamente sobre registros nuevos o modificados y envía un recordatorio cuando se acerca un plazo. Con un filtro por el usuario actual, cada miembro del equipo ve sus propias tareas.'
           - q: ¿Puedo compartir mi plan de proyecto con personas externas?
-            a: 'Sí. Para el acceso de solo lectura, comparta una vista mediante un enlace externo; para ello nadie necesita una cuenta. Si los clientes o socios solo deben ver sus propios proyectos o editar datos, invítelos a una aplicación: con un filtro predefinido por el usuario conectado, cada uno solo ve los registros que tiene asignados. Para ello, los usuarios externos necesitan una cuenta de SeaTable.'
+            a: 'Sí. Para el acceso de solo lectura, comparta una vista mediante un enlace externo; para ello nadie necesita una cuenta. Si los clientes o socios solo deben ver sus propios proyectos o editar datos, invítelos a una aplicación propia cuyas páginas estén filtradas por sus proyectos; no pueden modificar el filtro. Para ello, las personas externas crean una cuenta gratuita de SeaTable, que no cuenta como usuario de su equipo. Cómo hacerlo se explica en nuestra página sobre el [portal de clientes]({{< relref "pages/landing-pages/use-cases/kundenportal" >}}).'
           - q: ¿Qué suscripción necesita para una gestión de proyectos eficiente?
             a: 'Depende de sus necesidades. El plan Free incluye, para hasta 25 usuarios, todas las vistas, comentarios, notificaciones, el creador de aplicaciones y 100 automatizaciones al mes por usuario. El plan Plus añade vistas privadas, uso compartido de vistas, permisos para tablas, vistas y columnas, filas bloqueadas y más automatizaciones. El plan Enterprise ofrece además permisos de página en las aplicaciones, almacenamiento de big data y límites aún más altos. Encontrará los detalles en la [página de precios]({{< relref "pages/prices" >}}).'
           - q: ¿Cómo puedo migrar sus datos a SeaTable?

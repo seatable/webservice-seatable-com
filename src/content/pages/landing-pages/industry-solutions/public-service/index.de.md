@@ -5,6 +5,7 @@ seo:
     title: 'Digitale Verwaltung & KI für Behörden | SeaTable'
     description: 'Effiziente Verwaltung durch KI & No-Code: SeaTable bietet Behörden flexible, DSGVO-konforme Lösungen in der Cloud oder On-Premises.'
 date: '2025-04-03'
+lastmod: '2026-12-08'
 url: '/de/digitale-verwaltung'
 
 sections:
@@ -15,7 +16,7 @@ sections:
       text: Lösungen für eine digitale Verwaltung scheitern oft an technischen Integrationen, rechtlichen Hürden und komplexen Strukturen. SeaTable kombiniert flexible No-Code-Strukturen mit leistungsstarker KI, **um Verwaltungsprozesse DSGVO-konform zu digitalisieren** und zu automatisieren – wahlweise **in der Cloud oder auf dem eigenen Server**.
       classes:
           - bg-orange-100
-      template: 1acd19d97c8f4ed3ad38
+      template: b119bb39340842419781
       buttons:
           - label: Jetzt loslegen
             link: 'pages/registration'
@@ -71,21 +72,21 @@ sections:
       subtitle: Vorlagen für Ihre digitale Verwaltung
       description: 'Ob Antragsmanagement, E-Akte, Haushaltsplanung oder behördenübergreifende Zusammenarbeit im Rahmen der Registermodernisierung: SeaTable macht die **Digitalisierung im öffentlichen Bereich einfach und rechtssicher**. Importieren Sie vorgefertige Vorlagen mit nur einem Klick in Ihren SeaTable Account. Nutzen Sie integrierte Logiken und [KI-Funktionen]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}), um sofort loszulegen.'
       items:
-          - headline: 'Projektportfolio'
-            text: Projekte
-            image: /images/Landing-Page-Public-Services_Projektportfolio.png
-            image_alt: 'SeaTable Projektportfolio-Vorlage für Vorhaben im öffentlichen Dienst'
-          - headline: Immobilienverwaltung
-            text: Immobilien
-            image: /images/Landing-Page-Public-Sector_Property-Management_Template.png
-            image_alt: 'SeaTable Template für kommunale Immobilien- und Liegenschaftsverwaltung'
-          - headline: Arbeitszeiterfassung
-            text: Personalwesen
-            image: /images/Landing-Page-Public-Sector_Time-Tracker.png
-            image_alt: 'SeaTable Vorlage für Arbeitszeiterfassung im öffentlichen Sektor'
+          - headline: Kita-Navigator
+            text: Kita-Verwaltung
+            image: /images/Landing-Page-Public-Sector_Kita-Navigator.png
+            image_alt: 'SeaTable Vorlage Kita-Navigator für die kommunale Kita-Verwaltung'
+          - headline: Bewohnerparkausweis
+            text: Bürgerservice
+            image: /images/Landing-Page-Public-Sector_Bewohnerparkausweis.png
+            image_alt: 'SeaTable Vorlage für die Verwaltung von Bewohnerparkausweisen'
+          - headline: Innenstadt-Management
+            text: Smart City
+            image: /images/Landing-Page-Public-Sector_Innenstadt-Management.png
+            image_alt: 'SeaTable Vorlage für ein digitales Innenstadt-Managementsystem'
       buttons:
-          - label: 'Weitere Vorlagen'
-            link: 'templates'
+          - label: 'Vorlagen für den öffentlichen Dienst'
+            link: 'templates/public-sector'
             style: secondary
 
     - name: content-25
@@ -95,14 +96,14 @@ sections:
       text: SeaTable ermöglicht die Digitalisierung in Behörden und Kommunen mit einer benutzerfreundlichen No-Code-Plattform. Ohne Programmierkenntnisse lassen sich **komplexe Verwaltungsprozesse einfach abbilden**. Mit der Drag-and-Drop-Oberfläche digitalisieren Sie Verwaltungsprozesse schnell und unkompliziert.
       items:
           - headline: 'Individuelle KI-Workflows'
-            text: Erstellen Sie Workflows, die Daten nicht nur speichern, sondern verstehen. Ob [Liegenschaftsverwaltung]({{< relref "posts/20250318-liegenschaftsverwaltung" >}}), **Haushaltsplanung** oder Bürgeranfragen – die Möglichkeiten sind vielfältig. SeaTable fügt sich nahtlos in bestehende Strukturen ein und vereinfacht die Digitalisierung ohne großen IT-Aufwand.
+            text: Erstellen Sie Workflows, die Daten nicht nur speichern, sondern verstehen. Ob [Liegenschaftsverwaltung]({{< relref "posts/20250318-liegenschaftsverwaltung" >}}), [Kita-Verwaltung]({{< relref "posts/kita-portal-verwaltung" >}}), [Parkraumbewirtschaftung]({{< relref "posts/parkraumbewirtschaftung" >}}), [Smart City]({{< relref "posts/smart-city" >}}), **Haushaltsplanung** oder Bürgeranfragen – die Möglichkeiten sind vielfältig. SeaTable fügt sich nahtlos in bestehende Strukturen ein und vereinfacht die Digitalisierung ohne großen IT-Aufwand.
             image: /images/landing-page-oeffentlicher-dienst-02.png
             image_alt: 'SeaTable Optionen für Automatisierungen und KI'
 
           - headline: 'Benutzerfreundliche Apps'
             text: Mit dem SeaTable [App Builder]({{< relref "pages/landing-pages/use-cases/no-code-app-builder" >}}) erstellen Sie mühelos benutzerfreundliche Apps. Mitarbeiter finden sich schnell zurecht, was die Akzeptanz steigert und die Digitalisierung effizienter macht. Optimieren Sie Ihre Verwaltungsprozesse und **erfüllen Sie moderne Anforderungen an eine digitale Verwaltung**.
             image: /images/landing-page-oeffentlicher-dienst-03.png
-            image_alt: 'SeaTable Universal App für benutzerfreundliche Verwaltungsanwendungen'
+            image_alt: 'SeaTable No-Code App Builder für benutzerfreundliche Verwaltungsanwendungen'
 
     - name: banner-2
       weight: 6
@@ -161,6 +162,48 @@ sections:
             image: /images/asana-dedicated.jpg
             image_alt: 'SeaTable Dedicated Umgebung für unternehmensweite Finanz- und Planungsprozesse'
 
+    - name: content-4
+      weight: 10
+      title: Im Einsatz in der Verwaltung
+      subtitle: SeaTable in Behörden und Gebietskörperschaften
+      text:
+      items:
+          - icon: building
+            headline: Conseil Départemental de la Manche (Frankreich)
+            text: 'Die IT-Direktion des Departements hat SeaTable zuerst in einer Testumgebung erprobt und dann auf einem eigenen Produktionsserver eingeführt – für IT-Inventar, Projektsteuerung und Berichte, mit fein abgestuften Rechten.'
+            link: posts/20241021-customer-story-fr-la-manche
+          - icon: graduation-cap
+            headline: Hcéres (Frankreich)
+            text: 'Die unabhängige Behörde für die Evaluierung von Hochschulen und Forschung hat ihre Excel-Tabellen durch SeaTable abgelöst – zuerst als Pilot in einer Abteilung, heute in mehreren Evaluationsabteilungen.'
+            link: posts/20241021-customer-story-hceres
+
+    - name: content-4
+      weight: 10.5
+      title: Vorlagen für Kommunen und Behörden
+      subtitle: Direkt importieren und anpassen
+      text:
+      items:
+          - icon: people-group
+            headline: Kita-Navigator
+            text: 'Anmeldungen erfassen, freie Plätze koordinieren und Träger vernetzen.'
+            link: templates/public-sector/childcare-center-management
+          - icon: building
+            headline: Kommunale Liegenschaftsverwaltung
+            text: 'Objekte, Verträge, Zahlungen und Projekte verknüpft an einem Ort.'
+            link: templates/public-sector/municipal-property-management
+          - icon: signature
+            headline: Bewohnerparkausweis
+            text: 'Anträge online annehmen, prüfen und den Status verfolgen.'
+            link: templates/public-sector/resident-parking-permit
+          - icon: location-dot
+            headline: Innenstadt-Management
+            text: 'Städtische Anlagen, Baustellen und Bürgerbeteiligung in einer Datenbank.'
+            link: templates/public-sector/smart-city
+          - icon: table
+            headline: Excel-Listen ablösen
+            text: 'Gemeinsame Listen in eine Datenbank mit Rechten und Formularen überführen.'
+            link: pages/landing-pages/alternatives/excel-alternative
+
     - name: faq
       weight: 12
       title: FAQs – Digitale Verwaltung mit SeaTable
@@ -170,6 +213,12 @@ sections:
 
           - q: 'Welche Sicherheitsmaßnahmen bietet SeaTable bei der Digitalisierung in der Verwaltung?'
             a: 'SeaTable bietet höchste Sicherheitsstandards und eine DSGVO-konforme Umgebung sowohl für Cloud- als auch für On-Premises-Lösungen. Alle Daten werden in zertifizierten deutschen Rechenzentren eines Schweizer Anbieters gespeichert und es gibt umfassende Möglichkeiten für die digitale Verwaltung von Zugriffsrechten und zur Protokollierung von Datenzugriffen. Damit ermöglicht SeaTable die Ende-zu-Ende-Digitalisierung Ihrer Verwaltungsprozesse – ohne große IT-Projekte, ohne Programmierkenntnisse, mit voller Kontrolle über Ihre Daten.'
+
+          - q: 'Können wir die Excel-Listen unserer Behörde durch SeaTable ersetzen?'
+            a: 'Ja – dafür wird SeaTable in Verwaltungen am häufigsten eingesetzt. Bestehende Excel- und CSV-Dateien lassen sich importieren, aus den Listen werden verknüpfte Tabellen. Jede Person sieht und bearbeitet nur, was sie darf, und neue Einträge kommen über Formulare hinzu statt über Dateien per E-Mail. Die französische Behörde [Hcéres]({{< relref "posts/20241021-customer-story-hceres" >}}) ist diesen Weg gegangen. Mehr dazu auf unserer Seite [SeaTable als Excel-Alternative]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}).'
+
+          - q: 'Können wir SeaTable im eigenen Rechenzentrum betreiben?'
+            a: 'Ja. SeaTable Server läuft auf Ihrer eigenen Infrastruktur oder bei Ihrem kommunalen IT-Dienstleister und unterstützt Active Directory/LDAP, SAML, OAuth, Shibboleth, Single Sign-on und Zwei-Faktor-Authentifizierung. Für öffentliche Auftraggeber gibt es einen vorausgefüllten [EVB-IT-Überlassungsvertrag Typ B]({{< relref "pages/legal/evb-it" >}}). Für SeaTable Cloud schließen Sie online einen [Auftragsverarbeitungsvertrag]({{< relref "pages/legal/avv/create" >}}) ab. Die Sicherheit wurde durch einen externen [Penetrationstest]({{< relref "posts/20250129-pentest" >}}) geprüft.'
 
           - q: 'Welche Rolle spielt KI bei der Digitalisierung von Kommunen und Behörden mit SeaTable?'
             a: 'SeaTable nutzt KI, um Texte zu analysieren, Anträge automatisch zu kategorisieren und Routineaufgaben zu automatisieren. Dies ergänzt die klassischen No-Code-Tools perfekt, um die Digitalisierung der Verwaltungsprozesse DSGVO-konform zu beschleunigen.'

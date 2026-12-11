@@ -6,6 +6,7 @@ seo:
     description: 'Erfahren Sie, wie Sie Ihre digitale Souveränität stärken, die Datenhoheit behalten und gefährliche Abhängigkeiten reduzieren.'
 url: '/de/digitale-souveraenitaet'
 date: 2025-10-30
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

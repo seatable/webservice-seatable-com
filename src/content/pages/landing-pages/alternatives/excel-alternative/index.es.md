@@ -5,7 +5,7 @@ seo:
     title: 'Alternativa a Excel para equipos: base de datos con interfaz de hoja de cálculo | SeaTable'
     description: '¿Excel se le ha quedado pequeño? SeaTable es una base de datos que se siente como una hoja de cálculo: tablas enlazadas en lugar de BUSCARV, trabajo en equipo, permisos y alojamiento en Alemania o en su propio servidor.'
 date: '2025-03-30'
-lastmod: '2026-10-14'
+lastmod: '2026-12-07'
 sitemap:
     priority: 0.9
 url: '/es/alternativa-excel'
@@ -202,6 +202,8 @@ sections:
             a: 'No dentro de la base, donde los permisos se aplican a tablas, vistas y columnas. Para eso están las apps: con el creador de apps construye una interfaz con filtros predefinidos que los usuarios de la app no pueden cambiar, y comparte solo esa app.'
           - q: '¿Puede SeaTable analizar mis datos con IA?'
             a: 'Sí, de dos maneras. En el chat de IA hace preguntas sobre una tabla completa en lenguaje natural, por ejemplo sobre distribuciones o plazos. Las automatizaciones de IA procesan cada registro por separado: resumen, clasifican o, con un prompt propio, comentan las cifras clave de un registro. Los gráficos y las tablas dinámicas los crea usted mismo en el módulo de estadísticas.'
+          - q: 'Queremos dejar Microsoft 365. ¿Qué usamos en lugar de las listas de Excel compartidas en el equipo?'
+            a: 'Depende de para qué sirvan sus archivos de Excel. Para modelos de cálculo y hojas de cálculo clásicas basta con una aplicación como LibreOffice Calc, OnlyOffice o Collabora Online; las dos últimas también se pueden alojar en sus propios servidores junto con Nextcloud. Si sus archivos son en realidad listas compartidas – clientes, proyectos, equipos, plazos, a menudo también en Microsoft Lists –, encaja mejor una base de datos como SeaTable: importa el archivo de Excel, todos trabajan en él al mismo tiempo y los formularios, recordatorios y automatizaciones vienen incluidos. SeaTable Cloud funciona en centros de datos de Fráncfort y Múnich y la opera SeaTable GmbH, con sede en Maguncia (Alemania); también puede ejecutar SeaTable en sus propios servidores. SeaTable no sustituye el correo electrónico, los documentos ni el chat: para eso seguirá necesitando otras herramientas.'
           - q: '¿Cumple SeaTable el RGPD?'
             a: 'Los datos de SeaTable Cloud se procesan exclusivamente en centros de datos en Alemania, se supervisan de forma continua y se respaldan con regularidad. Quien prefiera no sacar sus datos de la empresa puede operar SeaTable Server por su cuenta. Encontrará más detalles en la política de privacidad.'
           - q: '¿Qué alternativas a Excel hay además de SeaTable?'

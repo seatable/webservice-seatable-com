@@ -4,8 +4,8 @@ description: 'Verbinden Sie Cursor über den MCP Server mit Ihrer SeaTable-Base 
 weight: 4
 url: '/de/hilfe/ki-agent-mit-cursor-verbinden'
 seo:
-    title: 'SeaTable mit Cursor verbinden — Einrichtung in 5 Minuten'
-    description: 'So verbinden Sie Cursor per MCP Server mit Ihrer SeaTable-Base: API-Token erstellen, MCP Server hinzufügen und die erste Frage stellen.'
+    title: 'Cursor per MCP-Server mit SeaTable verbinden'
+    description: 'Cursor mit dem offiziellen MCP-Server von SeaTable (mcp.seatable.com) mit Ihrer Base verbinden – Schritt für Schritt, ohne Programmierung.'
 ---
 
 In dieser Anleitung verbinden Sie Cursor mit Ihrer SeaTable-Base. Cursor ist ein KI-gestützter Code-Editor, dessen Chat-Funktion sich hervorragend für die Interaktion mit Ihren Daten eignet. Nach der Einrichtung können Sie im Cursor-Chat Fragen zu Ihren SeaTable-Daten stellen und Einträge direkt bearbeiten lassen. Die Einrichtung dauert etwa fünf Minuten.

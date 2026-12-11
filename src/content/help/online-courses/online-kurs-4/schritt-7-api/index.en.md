@@ -1,7 +1,7 @@
 ---
 title: 'Step 7: Connect the existing with the API'
 date: 2026-07-02
-lastmod: '2026-08-27'
+lastmod: '2026-12-08'
 categories:
     - 'online-kurs-4'
 author: 'bha'
@@ -30,7 +30,7 @@ That way is the API: a door SeaTable leaves open for other programs. When the tr
 
 You do not have a supplier's shipping system at hand, but you can play its part. Head to the API reference, [api.seatable.com](https://api.seatable.com): it lists every operation possible on a base and lets you try them out directly. The one we are interested in adds several rows in a single call: [`Append row(s)`](https://api.seatable.com/reference/appendrows).
 
-That call needs three things from you, and two of them sit in the same place: open the `API Tokens` dialog of your base, where you will find your base UUID and where you create an API token, with read/write permission. The third is the Base-Token that the endpoint actually asks for.
+That call needs three things from you, and two of them sit in the same place: open the [`API Tokens`]({{< relref "help/integrationen/seatable-api/erzeugen-eines-api-tokens/" >}}) dialog of your base, where you will find your base UUID and where you create an API token, with read/write permission. The third is the Base-Token that the endpoint actually asks for.
 
 {{< warning headline="What is a Base-Token?" text="The Append row(s) endpoint asks for a Base-Token. As they serve different purposes, SeaTable handles [three different types of token](https://api.seatable.com/reference/authentication#seatables-three-tokens). The Base-Token authenticates a base API request (=base operations) like add a new row, append a row or delete a row. The most common way to get one is to [generate it from an API-Token](https://api.seatable.com/reference/getbasetokenwithapitoken) — the value you are interested in is the content of the `access_token` of the API call response." />}}
 

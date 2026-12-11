@@ -83,7 +83,7 @@ sections:
       - text: '**Grows with you:** Start with just a few open positions and expand the template as needed with additional positions, locations, or selection steps.'
       - text: '**Connected to onboarding:** After the job offer, you transfer the person to the [onboarding plan]({{< relref "templates/human-resources/employee-onboarding" >}}) and the [employee directory]({{< relref "templates/human-resources/employee-directory" >}}).'
       image_position: [left]
-      image: '/images/Landing-Page_HR_Bewerbermanagement.png'
+      image: '/images/template_page_hr_recruiting_01.png'
       image_alt: 'Kanban board "Job pipeline" of the HR Recruiting template with applications by interview stage'
 
     - name: "content-25"
@@ -93,19 +93,19 @@ sections:
       items:
       - headline: 'Open applications by stage'
         text: 'In the "Applicants" table, each application has its own row – with photo, attachments, the position, and the application date. Every application starts with the status "Applied", followed by two interview stages and a rating stage. You assign a responsible person to each application; the "Open Applicants" view groups all ongoing applications by stage. You collect information for the team in comments or in the "Tasks" column.'
-        image: '/images/1 bewerbermanagement-zentrale-datenbank.jpg'
+        image: '/images/template_page_hr_recruiting_02.png'
         image_alt: '"Open Applicants" view with applications by stage, rating, photo, and attachments'
       - headline: 'Job pipeline: applications on a Kanban board'
         text: 'In the "Job pipeline" Kanban, each stage is a column. A responsible person from the recruiting team moves the cards forward as soon as an interview has taken place or a decision has been made. The stars on the card show the rating so far.'
-        image: '/images/Landing-Page-HR_Template_Recruiting.png'
+        image: '/images/template_page_hr_recruiting_03.png'
         image_alt: 'Kanban with columns for incoming applications, first interview, and second interview'
       - headline: 'The best talent for each position'
         text: 'The "Best talents" view groups applications by position and rating. This lets you compare the strongest candidates for each position while also seeing their stage, tasks, and interview dates.'
-        image: '/images/bewerbermanagement-talenmanagement.jpg'
+        image: '/images/template_page_hr_recruiting_04.png'
         image_alt: '"Best talents" view with applications grouped by position and star rating'
       - headline: 'Schedule and document interviews'
         text: 'You document all interviews in the "Interviews" table. After each interview, you give a rating so you can quickly identify the most suitable candidates. In the Universal App, departments see upcoming appointments and enter their notes directly. For the interviews themselves, you can also use the [Recruitment Interviews](https://cloud.seatable.io/copy-template/?template_link_token=66531bee1fad490b940d) template; you can try out both templates further down this page.'
-        image: '/images/landing-page-bewerbermanagement-1.png'
+        image: '/images/template_page_hr_recruiting_05.png'
         image_alt: 'Kanban of applications and calendar with scheduled interviews'
 
     - name: "content-29"
@@ -135,7 +135,7 @@ sections:
       subtitle:
       items:
       - text: 'The template already includes a Universal App in which employees see upcoming interviews and enter their notes. With the built-in App Builder, you can expand it into your own recruiting app: a form for applications, a Kanban board for the recruiting team, an interview calendar for departments, and an overview of open positions. Each role sees only the pages it needs – so HR and departments work in one shared process without opening the entire base.'
-      image: '/images/landing-page-bewerbermanagement-1.png'
+      image: '/images/template_page_hr-recruiting_06.png'
       image_alt: 'Recruiting app with Kanban of applications and interview calendar'
 
     - name: "banner-3"

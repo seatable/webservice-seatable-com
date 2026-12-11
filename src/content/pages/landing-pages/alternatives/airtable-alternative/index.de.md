@@ -5,7 +5,7 @@ seo:
     title: 'Airtable Alternative: DSGVO-konform, Cloud & On-Premises | SeaTable'
     description: 'SeaTable ist die Airtable Alternative aus Deutschland: Server in Frankfurt und München, Import Ihrer Airtable-Bases, auch selbst hostbar. Kostenlos starten.'
 date: '2025-05-02'
-lastmod: '2026-10-05'
+lastmod: '2026-12-08'
 url: '/de/airtable-alternative'
 sitemap:
     priority: 0.9
@@ -124,7 +124,7 @@ sections:
     - name: 'price-comparision'
       weight: 8
       title: Was kostet SeaTable im Vergleich zu Airtable?
-      description: 'Hier sehen Sie exemplarisch die Cloud-Versionen von Airtable Team und SeaTable Enterprise im Vergleich (Stand: Oktober 2026). SeaTable Enterprise vergleichen wir mit Airtable Team, weil beide die Tarife sind, die Teams für den produktiven Einsatz wählen. **SeaTable bietet Cloud-Server in Deutschland** und zudem eine selbstgehostete Version, was es zur logischen Airtable Alternative für höhere Sicherheitsanforderungen macht.'
+      description: 'Hier sehen Sie exemplarisch die Cloud-Versionen von Airtable Team und SeaTable Enterprise im Vergleich (Stand: Oktober 2026). SeaTable Enterprise vergleichen wir mit Airtable Team, weil beide die Tarife sind, die Teams für den produktiven Einsatz wählen. **SeaTable bietet Cloud-Server in Deutschland** und zudem eine selbstgehostete Version, was es zur logischen Airtable Alternative für höhere Sicherheitsanforderungen macht. Was Sie tun können, wenn eine Base voll ist: [Airtable-Zeilenlimit]({{< relref "posts/airtable-record-limits" >}}).'
       competitor:
           - logo: /tmp/Airtable2.png
             title: Airtable Team
@@ -191,7 +191,7 @@ sections:
       items:
       - icon: robot
         headline: KI beim Aufbau von Bases
-        text: 'Airtable bietet deutlich mehr KI-Unterstützung. Mit Omni bauen Sie Apps und Agenten aus einer Beschreibung in natürlicher Sprache, und sogenannte Field Agents füllen Felder automatisch, etwa durch Dokumentanalyse oder Webrecherche. SeaTable setzt KI bisher vor allem in Automationen und Skripten ein, dafür mit einem eigenen Sprachmodell in Deutschland.'
+        text: 'Airtable bietet deutlich mehr KI-Unterstützung. Mit Omni bauen Sie Apps und Agenten aus einer Beschreibung in natürlicher Sprache, und sogenannte Field Agents füllen Felder automatisch, etwa durch Dokumentanalyse oder Webrecherche. In SeaTable bearbeitet und analysiert der KI-Chat Datensätze in bestehenden Bases (Cloud und Dedicated), und der App Builder erstellt Seiten aus einer Beschreibung, mit einem eigenen Sprachmodell in Deutschland. Tabellen und Felder per KI anlegen geht noch nicht.'
       - icon: expand
         headline: Mehr Spaltentypen
         text: 'Airtable bietet 28 Spaltentypen, SeaTable 26.'

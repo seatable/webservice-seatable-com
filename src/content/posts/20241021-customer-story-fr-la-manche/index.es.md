@@ -1,10 +1,11 @@
 ---
-title: 'Modernizar los procesos públicos - Los objetivos del Conseil Départemental de la Manche'
+title: 'Conseil départemental de la Manche: de las hojas de Excel a SeaTable en su propio servidor'
 description: 'El Conseil Départemental de la Manche se ha fijado como objetivo optimizar la gestión y modernizar los procesos de datos de su autoridad. Para responder a las crecientes exigencias, la Dirección de Sistemas de Información y Modernización (DSIM) ha trabajado en la búsqueda de soluciones más eficaces para la gestión de datos. Las hojas de cálculo Excel eran hasta entonces una herramienta central, pero las crecientes restricciones a la centralización y la gestión de los derechos de acceso hicieron necesaria una nueva solución.'
 seo:
-    title: 'Customer Story Modernización de procesos públicos | SeaTable'
+    title: 'Departamento de la Manche: gestión de datos con SeaTable'
     description: 'Descubra cómo SeaTable modernizó y automatizó los procesos públicos del Conseil Départemental de la Manche en Francia..'
 date: 2024-10-21
+lastmod: 2026-12-10
 categories:
     - 'customer-story'
 tags:
@@ -16,6 +17,14 @@ url: '/es/la-manche-modernizo-procesos-publicos/'
 aliases:
     - '/es/customer-story-fr-la-manche/'
 ---
+
+{{< info-box headline="En resumen" >}}
+- **Organización:** Conseil départemental de la Manche (Francia), dirección de sistemas de información y modernización (DSIM)
+- **Antes:** hojas de Excel difíciles de centralizar y de proteger con permisos de acceso
+- **Usos:** inventario de servidores e infraestructuras, gestión de proyectos, informes
+- **Implantación:** primero un entorno de pruebas y después un servidor de producción propio del departamento con SeaTable Enterprise
+- **Resultado:** datos centralizados, permisos detallados e informes más claros
+{{< /info-box >}}
 
 ## Desafíos en la gestión de datos sensibles
 
@@ -52,6 +61,12 @@ Además, el intercambio de buenas prácticas con otros municipios que también u
 La introducción de SeaTable ha permitido al Conseil Départemental de la Manche modernizar considerablemente sus procesos de gestión de datos. Gracias a la gestión centralizada, la mejora de la colaboración y el aumento de la seguridad de los datos, SeaTable se ha convertido en una herramienta indispensable para la autoridad. La cuidadosa preparación, la introducción gradual y la participación activa de los usuarios garantizaron que la transformación se desarrollara sin contratiempos.
 
 ![Mejora de la cooperación entre las autoridades públicas](jason-goodman-Oalh2MojUuk-unsplash.jpg)
+
+## Más información
+
+- [SeaTable para la administración digital]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}): plantillas, seguridad y opciones de implantación
+- [SeaTable Server]({{< relref "pages/product/seatable-server" >}}): SeaTable en su propio centro de datos
+- [openDesk, La Suite y MijnBureau: guía para la administración]({{< relref "posts/staatliche-tools-kommunen-frankreich" >}})
 
 ## Revolucione su gestión de datos con SeaTable
 

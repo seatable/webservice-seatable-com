@@ -4,8 +4,8 @@ description: 'Wie Sie den Datenzugriff von KI-Agenten kontrollieren und was mit 
 weight: 10
 url: '/de/hilfe/berechtigungen-datenschutz-ki-agenten'
 seo:
-    title: 'KI-Agenten: Berechtigungen und Datenschutz bei SeaTable'
-    description: 'Erfahren Sie, wie Sie den Datenzugriff von KI-Agenten steuern, welche Daten an den KI-Anbieter übertragen werden und wie Sie die maximale Kontrolle über Ihre Daten behalten.'
+    title: 'KI-Agenten und MCP-Server: Berechtigungen und Datenschutz'
+    description: 'Wie der MCP-Server von SeaTable den Zugriff von KI-Agenten steuert: API-Token je Base, nur Lesen möglich, Bestätigung vor Änderungen und Selbstbetrieb.'
 ---
 
 Wenn Sie einen KI-Agenten mit Ihrer SeaTable-Base verbinden, geben Sie ihm Zugriff auf Geschäftsdaten. Dieser Artikel erklärt, wie Sie diesen Zugriff kontrollieren, was mit Ihren Daten passiert und welche Optionen Sie haben, um das Sicherheitsniveau an Ihre Anforderungen anzupassen.

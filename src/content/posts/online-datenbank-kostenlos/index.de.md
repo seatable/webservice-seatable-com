@@ -120,7 +120,7 @@ Zuletzt haben Sie die Möglichkeit, die Online-Datenbank [SeaTable]({{< relref "
 
 ## Fazit: Online-Datenbanken gibt es viele – teils kostenlos, teils mit Testversion
 
-Entweder legen Sie Hand an und programmieren selbst oder Sie wählen eine Lösung, die auch ohne Programmierkenntnisse verwendbar ist. Durch Programme wie SeaTable können auch Unternehmen und Privatpersonen ohne IT-Abteilung ihre Daten in einer relationalen Datenbank speichern, verwalten und analysieren.
+Entweder legen Sie Hand an und programmieren selbst oder Sie wählen eine Lösung, die auch ohne Programmierkenntnisse verwendbar ist. Durch Programme wie SeaTable können auch Unternehmen und Privatpersonen ohne IT-Abteilung ihre Daten in einer relationalen Datenbank speichern, verwalten und analysieren. Unser [Vergleich der No-Code-Datenbank-Software]({{< relref "posts/beste-no-code-datenbanken" >}}) zeigt sieben solcher Werkzeuge mit Free-Tarifen, Kosten und Hosting.
 
 Testen Sie zwei bis drei Lösungen, um die passende für Ihr [Projekt]({{< relref "templates/projects/project-plan" >}}) zu finden. [Starten Sie mit dem kostenlosen Free-Abo von SeaTable hier]({{< relref "pages/registration" >}}).
 

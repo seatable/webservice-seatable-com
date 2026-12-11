@@ -85,7 +85,7 @@ sections:
       - text: '**Cresce consigo:** Acrescente colunas para horas semanais, qualificações ou equipamentos e ligue outras tabelas à medida que a sua empresa cresce.'
       - text: '**Ligado ao onboarding e ao recrutamento:** Transfira novos colaboradores do [recrutamento de RH]({{< relref "templates/human-resources/hr-recruiting" >}}) e planeie o seu início com o [plano de integração]({{< relref "templates/human-resources/employee-onboarding" >}}).'
       image_position: [left]
-      image: '/images/template_page_mitarbeiterverzeichnis_galerie.jpg'
+      image: '/images/template_page_employee_directory_01.png'
       image_alt: 'Galeria «Employee Profiles» com fotos, local e cargo de todos os colaboradores'
 
     - name: "content-25"
@@ -95,19 +95,19 @@ sections:
       items:
       - headline: 'Tabela «Employee directory»: todos os dados pessoais'
         text: 'Cada pessoa da empresa ocupa uma linha com os seus dados pessoais: nome, foto, local, data de entrada, cargo e estado. O estado de carreira e de trabalho mantém a lista atualizada. Na coluna do departamento, seleciona o departamento correspondente e a coluna seguinte é preenchida automaticamente com dados da tabela «Departments».'
-        image: '/images/Landing-Page_HR_Personalakte.png'
+        image: '/images/template_page_employee_directory_02.png'
         image_alt: 'Registo de uma colaboradora com nome, local, foto, data de entrada, cargo, estado e departamento'
       - headline: 'Tabela «Departments»: departamentos e superiores'
         text: 'Na segunda tabela constam os seus departamentos com os superiores e as chefias de departamento. Graças à ligação, cada pessoa aparece no departamento certo e uma fórmula de ligação conta os colaboradores por departamento. Assim, vê a estrutura da sua empresa sem manter um organograma à mão.'
-        image: '/images/Landing-Page_HR_Personalakte.png'
+        image: '/images/template_page_employee_directory_03.png'
         image_alt: 'Registo com departamento ligado no modelo de diretório de funcionários'
       - headline: 'Galeria e cartões de visita por plugin'
         text: 'O plugin de galeria mostra todos os colaboradores com foto em cartões – prático para quem acabou de chegar. Com o plugin de design de páginas, arraste os dados para um layout e crie, por exemplo, um cartão de visita ou uma ficha pessoal para cada pessoa.'
-        image: '/images/template_page_mitarbeiterverzeichnis_galerie.jpg'
+        image: '/images/template_page_employee_directory_04.png'
         image_alt: 'Vista de galeria com fotos, locais e cargos dos colaboradores'
       - headline: 'Gerir baixas por doença com um modelo próprio'
         text: 'Para as baixas por doença, utilize o modelo [Gestão de licenças por doença](https://cloud.seatable.io/copy-template/?template_link_token=66efdfd13de84a9a96a9): os colaboradores indicam no formulário web o primeiro e o previsível último dia de ausência e carregam o atestado. Apenas quem gere a base vê e edita as comunicações. Um botão de e-mail informa os superiores, o plugin de calendário mostra todas as ausências e regras de notificação comunicam cada nova baixa, bem como mais de 30 dias de ausência por pessoa. Na tabela «Employees», os dias de ausência são somados por pessoa e marcados a vermelho a partir de 30 dias.'
-        image: '/images/template_page_krankenstaende.jpg'
+        image: '/images/template_page_employee_directory_05.png'
         image_alt: 'Pessoa com a perna engessada numa cadeira de rodas como símbolo das baixas por doença'
 
     - name: "content-29"
@@ -137,7 +137,7 @@ sections:
       subtitle:
       items:
       - text: 'Com o App Builder integrado, transforma o modelo de diretório de funcionários numa aplicação de colaboradores própria: uma lista telefónica com fotos para todos, uma visão geral dos departamentos para as chefias de equipa e uma vista completa dos dados pessoais para os RH. Com um filtro predefinido pelo utilizador atual, cada pessoa vê na aplicação apenas o seu próprio perfil; as permissões de página por pessoa estão disponíveis na subscrição Enterprise.'
-      image: '/images/Landing-Page_HR_Personalakte.png'
+      image: '/images/template_page_employee_directory_06.png'
       image_alt: 'Perfil de uma colaboradora com dados pessoais e departamento'
 
     - name: "banner-3"

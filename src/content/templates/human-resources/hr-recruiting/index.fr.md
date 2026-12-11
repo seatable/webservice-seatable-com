@@ -85,7 +85,7 @@ sections:
       - text: '**Évolutif :** vous commencez avec quelques postes ouverts et complétez le modèle au besoin avec d''autres postes, sites ou étapes de sélection.'
       - text: '**Relié à l''intégration :** après l''embauche, vous reprenez la personne dans le [plan d''intégration]({{< relref "templates/human-resources/employee-onboarding" >}}) et le [répertoire des employés]({{< relref "templates/human-resources/employee-directory" >}}).'
       image_position: [left]
-      image: '/images/Landing-Page_HR_Bewerbermanagement.png'
+      image: '/images/template_page_hr_recruiting_01.png'
       image_alt: 'Tableau Kanban « Job pipeline » du modèle de recrutement RH avec les candidatures par phase d''entretien'
 
     - name: "content-25"
@@ -95,19 +95,19 @@ sections:
       items:
       - headline: 'Candidatures ouvertes par étape'
         text: 'Dans la table « Applicants », chaque candidature occupe sa propre ligne – avec photo, pièces jointes, poste et date de candidature. Chaque candidature commence avec le statut « Applied », puis viennent deux phases d''entretien et une phase d''évaluation. Vous attribuez une personne responsable à chaque candidature ; la vue « Open Applicants » regroupe toutes les candidatures en cours par étape. Vous rassemblez les informations pour l''équipe dans les commentaires ou dans la colonne « Tasks ».'
-        image: '/images/1 bewerbermanagement-zentrale-datenbank.jpg'
+        image: '/images/template_page_hr_recruiting_02.png'
         image_alt: 'Vue « Open Applicants » avec les candidatures par étape, évaluation, photo et pièces jointes'
       - headline: 'Job pipeline : les candidatures en Kanban'
         text: 'Dans le Kanban « Job pipeline », chaque étape est une colonne. Une personne responsable de l''équipe de recrutement fait avancer les cartes dès qu''un entretien a eu lieu ou qu''une décision a été prise. Les étoiles sur la carte indiquent l''évaluation actuelle.'
-        image: '/images/Landing-Page-HR_Template_Recruiting.png'
+        image: '/images/template_page_hr_recruiting_03.png'
         image_alt: 'Kanban avec des colonnes pour la réception des candidatures, le premier et le deuxième entretien'
       - headline: 'Les meilleurs talents par poste'
         text: 'La vue « Best talents » regroupe les candidatures par poste et par évaluation. Vous comparez ainsi, pour chaque poste, les meilleures candidatures tout en voyant l''étape, les tâches et les dates d''entretien.'
-        image: '/images/bewerbermanagement-talenmanagement.jpg'
+        image: '/images/template_page_hr_recruiting_04.png'
         image_alt: 'Vue « Best talents » avec les candidatures regroupées par poste et par note en étoiles'
       - headline: 'Planifier et documenter les entretiens'
         text: 'Dans la table « Interviews », vous documentez tous les entretiens. Après chaque entretien, vous attribuez une évaluation afin d''identifier rapidement les candidatures les plus adaptées. Dans l''Universal App, les services concernés voient les rendez-vous à venir et saisissent directement leurs notes. Pour les entretiens eux-mêmes, utilisez en complément le modèle [Entretiens d''embauche](https://cloud.seatable.io/copy-template/?template_link_token=66531bee1fad490b940d) ; vous pouvez essayer les deux modèles plus bas.'
-        image: '/images/landing-page-bewerbermanagement-1.png'
+        image: '/images/template_page_hr_recruiting_05.png'
         image_alt: 'Kanban des candidatures et calendrier avec les entretiens planifiés'
 
     - name: "content-29"
@@ -137,7 +137,7 @@ sections:
       subtitle:
       items:
       - text: 'Le modèle contient déjà une Universal App dans laquelle les collaborateurs et collaboratrices voient les entretiens à venir et saisissent leurs notes. Avec l''App Builder intégré, vous en faites votre propre application de recrutement : un formulaire de candidature, un Kanban pour l''équipe de recrutement, un calendrier des entretiens pour les services concernés et une vue d''ensemble des postes ouverts. Chaque rôle ne voit que les pages dont il a besoin – ainsi, les RH et les services concernés travaillent dans un processus commun, sans ouvrir toute la base.'
-      image: '/images/landing-page-bewerbermanagement-1.png'
+      image: '/images/template_page_hr-recruiting_06.png'
       image_alt: 'Application de recrutement avec Kanban des candidatures et calendrier des entretiens'
 
     - name: "banner-3"

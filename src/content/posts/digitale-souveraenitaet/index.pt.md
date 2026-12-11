@@ -6,6 +6,7 @@ seo:
     description: 'Descubra como pode reforçar a sua soberania digital, manter a soberania dos dados e reduzir as dependências perigosas.'
 url: '/pt/soberania-digital'
 date: 2025-10-30
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

@@ -5,6 +5,7 @@ seo:
     title: "Outil de gestion de projet flexible & évolutif | SeaTable"
     description: "SeaTable – l'outil de gestion de projet flexible : planifiez vos projets en tableau, Kanban, calendrier ou chronologie, commentez en équipe, automatisez. Gratuit jusqu'à 25 utilisateurs, hébergé en Allemagne (UE)."
 date: '2025-04-03'
+lastmod: '2026-12-04'
 url: '/fr/outils-gestion-de-projet'
 aliases:
     - '/fr/projektmanagement/'
@@ -151,7 +152,7 @@ sections:
         image: /images/landing-page-projectmanagement-05.png
         image_alt: 'Vue du portefeuille de projets SeaTable pour plusieurs projets parallèles'
       - headline: Application de gestion de projet
-        text: "Avec le générateur d'applications sans code de SeaTable, vous pouvez créer des applications web sans aucune connaissance en programmation. Dans une telle application de gestion de projet, vous définissez les pages et les vues disponibles. Grâce à un filtre sur l'utilisateur connecté, chaque membre de l'équipe ou chaque client ne voit que ses propres projets."
+        text: "Avec le générateur d'applications sans code de SeaTable, vous pouvez créer des applications web sans aucune connaissance en programmation. Dans une telle application de gestion de projet, vous définissez les pages et les vues disponibles. Grâce à un filtre sur l'utilisateur connecté, chaque membre de l'équipe ne voit que ses propres projets. Vos clients suivent leurs projets via un [portail client]({{< relref \"pages/landing-pages/use-cases/kundenportal\" >}})."
         image: /images/landing-page-projectmanagement-06.png
         image_alt: "Application de gestion de projet SeaTable en tant qu'interface de planification de projet basée sur le web"
         # TODO: doppelte Bilder mit (1) entfernen.   
@@ -202,7 +203,7 @@ sections:
           - q: Existe-t-il des notifications et des rappels ?
             a: "Oui. Dans les commentaires d'une tâche, vous mentionnez des membres de l'équipe avec @, et ils sont notifiés. Avec les [règles de notification]({{< relref \"help/startseite/benachrichtigungen/benachrichtigungsregel-erstellen\" >}}), SeaTable informe automatiquement des enregistrements nouveaux ou modifiés et envoie un rappel à l'approche d'une échéance. Grâce à un filtre sur l'utilisateur actuel, chaque membre de l'équipe voit ses propres tâches."
           - q: Puis-je partager mon plan de projet avec des personnes externes ?
-            a: "Oui. Pour un accès en lecture seule, partagez une vue via un lien externe – personne n'a besoin de compte pour cela. Si des clients ou partenaires ne doivent voir que leurs propres projets ou modifier des données, invitez-les dans une application : avec un filtre prédéfini sur l'utilisateur connecté, chacun ne voit que les enregistrements qui lui sont attribués. Pour cela, les personnes externes ont besoin d'un compte SeaTable."
+            a: "Oui. Pour un accès en lecture seule, partagez une vue via un lien externe – personne n'a besoin de compte pour cela. Si des clients ou partenaires ne doivent voir que leurs propres projets ou modifier des données, invitez-les dans leur propre application, dont les pages sont filtrées sur leurs projets ; ils ne peuvent pas modifier ce filtre. Pour cela, les personnes externes créent un compte SeaTable gratuit, qui ne compte pas comme utilisateur de votre équipe. Notre page sur le [portail client]({{< relref \"pages/landing-pages/use-cases/kundenportal\" >}}) vous montre comment faire."
           - q: Quel abonnement est nécessaire pour une gestion de projet efficace ?
             a: "Cela dépend de vos besoins. La formule Free comprend, pour jusqu'à 25 utilisateurs, toutes les vues, les commentaires, les notifications, le générateur d'applications et 100 automatisations par mois et par utilisateur. La formule Plus ajoute les vues privées, le partage de vues, les droits d'accès pour les tables, les vues et les colonnes, le verrouillage de lignes et davantage d'automatisations. La formule Enterprise offre en plus les autorisations de pages dans les applications, l'espace de stockage Big Data et des limites encore plus élevées. Vous trouverez les détails sur la [page des tarifs]({{< relref \"pages/prices\" >}})."
           - q: Comment puis-je transférer mes données vers SeaTable ?

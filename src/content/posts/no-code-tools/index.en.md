@@ -5,6 +5,7 @@ seo:
     title: 'The top 10 no-code tools compared'
     description: 'Discover the best no-code tools on the market and learn how you can implement your projects without any programming knowledge!'
 date: 2026-01-14
+lastmod: 2026-12-11
 url: '/no-code-tools'
 aliases:
     - '/en/no-code-tools'
@@ -77,6 +78,8 @@ One point deserves special attention. You should always be able to export your d
 
 No-code tools differ not only in their range of functions, but also in how well they perform in practical use. In this comparison, we compare ten popular no-code tools based on clearly defined criteria: user-friendliness, integrations, data protection, scalability, and cost. This makes it easy to see which tool suits your needs. 
 
+If you are specifically looking for a database that works without code, our [comparison of no-code database software]({{< relref "posts/beste-no-code-datenbanken" >}}) compares seven tools in detail.
+
 ### Baserow 
 
 Baserow is an open-source, no-code database that allows tables, relations, and various views such as grids, Kanban, galleries, calendars, or forms to be modeled and used in a team without any programming knowledge. The software's servers are located in Amsterdam (Netherlands). Integrations can be implemented via a REST API and webhooks, and several templates are also available. Data can also be imported and exported. 
@@ -89,7 +92,7 @@ Baserow is an open-source, no-code database that allows tables, relations, and v
 | **scalability**            | high (no row limit)                                                | 
 | **expenses**               | Free basic version, advanced features starting at $10              | 
  
-### AirTable
+### Airtable
 
 Airtable combines the flexibility of a spreadsheet with the functions of a [relational database]({{< relref "posts/relationale-datenbank" >}}) and is particularly suitable for teams that want to organize projects, content, and processes visually. It is a cloud-based, no-code tool from the US that is primarily used as a flexible database and as a project and process platform. CSV and Excel exports as well as API access are available for data exchange.
 
@@ -98,8 +101,8 @@ Airtable combines the flexibility of a spreadsheet with the functions of a [rela
 | **user-friendliness**      | high                                                               | 
 | **integration**            | high                                                               | 
 | **data protection**        | medium (US Cloud)                                                 | 
-| **scalability**            | high (no row limit)                                                | 
-| **expenses**               | Free basic version, advanced features starting at $20              | 
+| **scalability**            | medium (50,000 records per base on Team, 125,000 on Business) | 
+| **expenses**               | Free basic version (1,000 records per base), advanced features starting at $20 per user per month | 
  
 ### Google AppSheet 
 
@@ -111,7 +114,7 @@ Google AppSheet is particularly well suited for converting existing tables such 
 | **integration**            | high                                                               | 
 | **data protection**        | medium (US Cloud)                                                  | 
 | **scalability**            | high                                                               | 
-| **expenses**               | Free basic version, advanced features starting at $5               | 
+| **expenses**               | No permanent free version (free testing with up to 10 users), starting at $5 per user per month | 
 
 ### Glide 
 
@@ -123,7 +126,7 @@ When it comes to creating appealing web and mobile apps from spreadsheets in a s
 | **integration**            | medium-high                                                        | 
 | **data protection**        | medium (US Cloud)                                                  | 
 | **scalability**            | medium-high                                                        | 
-| **expenses**               | Free basic version, advanced features starting at $19              | 
+| **expenses**               | Free basic version, advanced features starting at $25 per month | 
 
 ### smapOne 
 
@@ -135,7 +138,7 @@ smapOne is primarily aimed at scenarios in which teams need mobile access to str
 | **integration**            | medium                                                             | 
 | **data protection**        | high (GDPR compliant)                                              | 
 | **scalability**            | high                                                               | 
-| **expenses**               | No free basic version, price on request                            | 
+| **expenses**               | No free version (14-day trial), price on request | 
 
 ### NocoDB
 
@@ -161,7 +164,7 @@ n8n stands out in particular for its open-source approach, enabling users to vis
 | **integration**            | very high                                                          | 
 | **data protection**        | high (self-hosting possible)                                       | 
 | **scalability**            | high                                                               | 
-| **expenses**               | Free version, advanced features starting at 20 euros               | 
+| **expenses**               | Community Edition free to self-host, cloud starting at 20 euros per month (annual billing) | 
 
 ### Softr
 
@@ -173,7 +176,7 @@ Softr really comes into its own when you need to quickly create customer- or emp
 | **integration**            | high                                                               | 
 | **data protection**        | medium-high                                                        | 
 | **scalability**            | high                                                               | 
-| **expenses**               | Free version, advanced features starting at $49                    | 
+| **expenses**               | Free version, advanced features starting at $19 per month (annual billing) | 
 
 ### Zapier
 
@@ -185,13 +188,13 @@ Zapier is particularly impressive when it comes to connecting as many SaaS tools
 | **integration**            | very high                                                          | 
 | **data protection**        | medium (US Cloud)                                                  | 
 | **scalability**            | high                                                               | 
-| **expenses**               | Free version, advanced features starting at $19.99                 | 
+| **expenses**               | Free version, advanced features starting at $19.99 per month (annual billing) | 
 
 ### SeaTable 
 
 As a table-based no-code platform, SeaTable stands out in particular for its **EU hosting, self-hosting options, and GDPR compliance**, which clearly sets it apart from many US alternatives. The platform is suitable for teams that want to use an Airtable-like interface but also need full data control, on-premise options, and a sovereign IT architecture.
 
-In addition to tables with relations, various views, and classic automations, SeaTable offers **AI-supported automations that can be operated via a self-hosted AI server if desired**. This allows AI functions such as text generation, classification, or analysis to be integrated directly into workflows without outsourcing sensitive data to external cloud AI services.
+In addition to tables with relations, various views, and classic automations, SeaTable offers **an AI chat and AI actions in automations, using a language model that SeaTable operates itself at Exoscale in Germany**. AI functions such as summarizing, classifying or extracting information can thus be integrated directly into workflows without sending data to an external AI provider.
 
 Another key component is the integrated App Builder, which can be used to create customized web apps and internal applications from existing tables without any programming—including logic, user guidance, and permissions. This is complemented by a dedicated storage backend and flexible integrations via automations, Skripte und APIs.
 
@@ -203,7 +206,7 @@ Data can be exported at any time via CSV/Excel, API, or backup functions. Regist
 | **integration**            | high                                                               | 
 | **data protection**        | very high                                                          | 
 | **scalability**            | high                                                               | 
-| **expenses**               | Free basic version, advanced features starting at 7 euros          | 
+| **expenses**               | Free basic version (10,000 rows, 25 users), advanced features starting at 7 euros per user per month | 
 
 ## Fazit
 
@@ -231,9 +234,17 @@ Choosing the right no-code provider depends heavily on your goals and circumstan
 Yes, no-code tools can be used to [create invoices]({{< relref "templates/finance/invoice-creation" >}}). Typically, customer data, services, and amounts are managed in tables and automatically merged. Invoices can then be created directly and output as PDF files.
 {{< /faq >}}
 
+## Sources
 
+Prices and limits checked on the vendors' websites on December 11, 2026.
 
-
-
-
-
+- Baserow: [Pricing](https://baserow.io/pricing)
+- Airtable: [Plans and limits](https://support.airtable.com/docs/airtable-plans)
+- Google AppSheet: [Pricing](https://about.appsheet.com/pricing/)
+- Glide: [Pricing](https://www.glideapps.com/pricing)
+- smapOne: [Pricing](https://www.smapone.com/preise)
+- NocoDB: [Pricing](https://nocodb.com/pricing)
+- n8n: [Pricing](https://n8n.io/pricing/)
+- Softr: [Pricing](https://www.softr.io/pricing)
+- Zapier: [Pricing](https://zapier.com/pricing)
+- SeaTable: [Pricing]({{< relref "pages/prices" >}})

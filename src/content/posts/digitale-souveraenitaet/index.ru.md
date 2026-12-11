@@ -6,6 +6,7 @@ seo:
     description: 'Узнайте, как Вы можете укрепить свой цифровой суверенитет, сохранить независимость данных и уменьшить опасную зависимость.'
 url: '/ru/tsifrovoy-suverenitet'
 date: 2025-10-30
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

@@ -4,8 +4,8 @@ description: 'Verbinden Sie Claude Code über den MCP Server mit Ihrer SeaTable-
 weight: 3
 url: '/de/hilfe/ki-agent-mit-claude-code-verbinden'
 seo:
-    title: 'SeaTable mit Claude Code verbinden — Einrichtung in 5 Minuten'
-    description: 'So verbinden Sie Claude Code per MCP Server mit Ihrer SeaTable-Base: API-Token erstellen, MCP Server per CLI hinzufügen und die erste Frage stellen.'
+    title: 'Claude Code per MCP-Server mit SeaTable verbinden'
+    description: 'Claude Code mit dem offiziellen MCP-Server von SeaTable (mcp.seatable.com) mit Ihrer Base verbinden – Schritt für Schritt, ohne Programmierung.'
 ---
 
 In dieser Anleitung verbinden Sie Claude Code mit Ihrer SeaTable-Base. Nach der Einrichtung können Sie Claude Fragen zu Ihren Daten stellen und Einträge direkt aus dem Terminal heraus bearbeiten lassen. Die Einrichtung dauert etwa fünf Minuten.

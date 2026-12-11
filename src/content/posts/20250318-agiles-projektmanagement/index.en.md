@@ -5,7 +5,7 @@ seo:
     title: 'Agile project management: basics and methods'
     description: 'Get to know the basics of agile project management. Practical tips and proven strategies for flexible project management'
 date: 2025-03-18
-lastmod: 2025-04-05T01:14:54+01:00
+lastmod: '2026-12-04'
 categories:
     - 'best-practice'
 tags:
@@ -116,11 +116,11 @@ Redmine is an **open source software** for agile project management that is free
 
 ### SeaTable
 
-SeaTable is an agile project management tool that **flexibly adapts** to the requirements of your company or project. The software boasts an impressive range of features that go far beyond agile project management and also cover other business processes. Thanks to numerous display formats such as Kanban boards, Gantt charts and lists, you can plan and **organize all your tasks comprehensively**. The intuitive user interface and flexible customization options make the tool **understandable and easy to use** even for inexperienced users.
+SeaTable is an agile project management tool that **flexibly adapts** to the requirements of your company or project. The software boasts an impressive range of features that go far beyond agile project management and also cover other business processes. Thanks to numerous display formats such as Kanban boards, timelines and lists, you can plan and **organize all your tasks comprehensively**. The intuitive user interface and flexible customization options make the tool **understandable and easy to use** even for inexperienced users.
 
 If you are looking for agile project management software that supports smooth team collaboration through **real-time synchronization, comments and shared file management**, SeaTable is the right tool for you. This tool keeps all your team members up to date and the project status transparent. The analysis options include **customizable dashboards and statistics** that allow you to review project progress at regular intervals and make informed decisions.
 
-SeaTable offers you **maximum flexibility** in your choice of hosting: you have the option of hosting the software yourself and installing [SeaTable On-Premises]({{< relref "pages/product/seatable-server" >}}) on your own servers, or you can use the **convenient and scalable cloud version**, while maintaining the highest security standards. SeaTable is a German company that stores **all data GDPR-compliant on German servers**. In the **free basic version** you have numerous basic functions at your disposal. For more advanced requirements, [SeaTable]({{< relref "/" >}}) offers attractively priced subscriptions from 7 euros per user/month.
+SeaTable offers you **maximum flexibility** in your choice of hosting: you have the option of hosting the software yourself and installing [SeaTable On-Premises]({{< relref "pages/product/seatable-server" >}}) on your own servers, or you can use the **convenient and scalable cloud version**, while maintaining the highest security standards. SeaTable Cloud stores data **GDPR-compliantly in data centers in Frankfurt and Munich**. In the **free basic version** you have numerous basic functions at your disposal. For more advanced requirements, [SeaTable]({{< relref "/" >}}) offers attractively priced subscriptions from 7 euros per user/month.
 
 In our library you will find [project management templates]({{< relref "templates/projects" >}}), which you can use immediately in the free basic version.
 
@@ -128,9 +128,9 @@ In our library you will find [project management templates]({{< relref "template
 
 Agile project management ensures the greatest possible added value for you and your customers - regardless of whether they are external clients or internal stakeholders. Agile tools ensure that **projects can react flexibly and efficiently to changes**, while at the same time the **quality and speed of project work remains high**. As agile project management is now firmly established in many companies, a wide range of powerful tools are available to support your way of working and can be adapted to individual project requirements.
 
-The tools presented may seem quite similar at first glance, but they differ greatly in terms of which functions are free, whether they offer self-hosting or pure cloud solutions, how and where your data is stored and how much training time users need. Trello and SeaTable, for example, are the cheapest tools, although Trello is only available on US cloud servers and offers a significantly smaller range of functions. With comparable Kanban functions, almost all other tools offer a fully-fledged Trello alternative. On the other hand, SeaTable and Trello with their simple design are much more intuitive than monday, Jira or Redmine, which can initially overwhelm users with their complexity.
+The tools presented may seem quite similar at first glance, but they differ greatly in terms of which functions are free, whether they offer self-hosting or pure cloud solutions, how and where your data is stored and how much training time users need. Trello and SeaTable, for example, are among the cheapest tools, although Trello is only available on US cloud servers and offers a significantly smaller range of functions. With comparable Kanban functions, almost all other tools offer a fully-fledged Trello alternative. On the other hand, SeaTable and Trello with their simple design are much more intuitive than monday, Jira or Redmine, which can initially overwhelm users with their complexity.
 
-Compare thoroughly and choose the right tool for your needs. If you are looking for agile project management software that promises maximum flexibility and cost efficiency, SeaTable is probably the best choice. Try it out and register for free with your e-mail address today.
+Compare thoroughly and choose the right tool for your needs. If your project management is closely tied to other data and you want to stay flexible and affordable, SeaTable is a good fit. Try it out and register for free with your e-mail address today.
 
 {{< button label="Register now for free and get started with agile" link="pages/registration" >}}
 

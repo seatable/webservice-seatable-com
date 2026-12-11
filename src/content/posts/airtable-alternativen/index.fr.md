@@ -2,7 +2,7 @@
 title: 'Les 8 meilleures alternatives à Airtable en 2026 : RGPD, auto-hébergement et no-code comparés'
 description: "Depuis septembre 2026, Airtable appartient à Bending Spoons. C'est un fournisseur américain et il ne peut pas être auto-hébergé. Nous comparons huit alternatives à Airtable selon le prix, l'hébergement, le RGPD, l'auto-hébergement et l'import depuis Airtable."
 date: 2026-09-30
-lastmod: '2026-10-05'
+lastmod: '2026-12-08'
 author: 'cdb'
 url: '/fr/meilleures-alternatives-airtable'
 color: '#7cc3da'
@@ -34,7 +34,7 @@ register:
 
 **Airtable a un nouveau propriétaire.** Le groupe logiciel Bending Spoons a finalisé le rachat d'Airtable le 4 septembre 2026, pour une valeur d'entreprise d'environ 1,3 milliard de dollars américains ([communiqué de presse](https://investors.bendingspoons.com/newsroom/bending-spoons-completes-acquisition-of-airtable)). Bending Spoons annonce vouloir investir massivement dans le produit, le support et la vente. Aucun changement concret des prix ou des formules n'a été annoncé à ce jour. Après des rachats précédents comme celui d'Evernote, Bending Spoons a toutefois réduit les effectifs et augmenté les prix ([Reworked](https://www.reworked.co/digital-workplace/bending-spoons-acquires-airtable-for-1285b/)). De nombreuses équipes en profitent pour examiner leur dépendance vis-à-vis d'un seul fournisseur.
 
-**Airtable devient cher à mesure que l'équipe grandit.** Airtable Team coûte 20 dollars américains par utilisateur et par mois en paiement annuel, Airtable Business 45 dollars américains. Avec la formule Team, une base est limitée à 50 000 enregistrements, avec Business à 125 000. L'API est elle aussi limitée : la formule Team inclut 100 000 appels API par mois, la formule Free seulement 1 000. Si vous connectez Airtable à d'autres systèmes via n8n, Make ou Zapier, vous atteindrez rapidement cette limite ([formules Airtable](https://support.airtable.com/docs/airtable-plans)).
+**Airtable devient cher à mesure que l'équipe grandit.** Airtable Team coûte 20 dollars américains par utilisateur et par mois en paiement annuel, Airtable Business 45 dollars américains. Avec la formule Team, une base est limitée à 50 000 enregistrements, avec Business à 125 000. L'API est elle aussi limitée : la formule Team inclut 100 000 appels API par mois, la formule Free seulement 1 000. Si vous connectez Airtable à d'autres systèmes via n8n, Make ou Zapier, vous atteindrez rapidement cette limite ([formules Airtable](https://support.airtable.com/docs/airtable-plans)). Que faire quand une base est pleine : [limites d’enregistrements d’Airtable]({{< relref "posts/airtable-record-limits" >}}).
 
 **Airtable est un fournisseur américain.** L'entreprise a son siège à San Francisco et est donc soumise au CLOUD Act américain. Le stockage des données en Europe n'est proposé que dans la formule la plus élevée, Enterprise Scale, et même dans ce cas, les métadonnées comme les noms de bases, les scripts et les données utilisateurs restent aux États-Unis ([aide Airtable](https://support.airtable.com/docs/european-data-residency-at-airtable)). Nous n'avons pas trouvé Airtable dans la [liste officielle de l'EU-US Data Privacy Framework](https://www.dataprivacyframework.gov/list) (état : 30 septembre 2026).
 
@@ -80,7 +80,7 @@ SeaTable est une base de données no-code de la société SeaTable GmbH, basée 
 - Un backend Big Data pour les grands volumes de données et un serveur d'IA dédié en Allemagne pour les automatisations basées sur l'IA.
 
 **Là où Airtable fait mieux :**
-- **IA :** Airtable offre nettement plus d'assistance par l'IA. Avec Omni, vous créez des applications et des agents à partir d'une description, et les Field Agents remplissent automatiquement des champs. Jusqu'à présent, SeaTable utilise l'IA surtout dans les automatisations et les scripts. Avec la prochaine version 7.0, l'IA pourra également créer des tables et des champs.
+- **IA :** Airtable offre nettement plus d'assistance par l'IA. Avec Omni, vous créez des applications et des agents à partir d'une description, et les Field Agents remplissent automatiquement des champs. Dans SeaTable, le chat IA modifie et analyse les enregistrements de bases existantes (cloud et Dedicated), et l'App Builder crée des pages à partir d'une description. Créer des tables et des champs avec l'IA n'est pas encore possible.
 - **Types de colonnes :** Airtable en compte 28, SeaTable 26.
 - **Support :** Airtable propose en option un support entreprise avec SLA, SeaTable non.
 - **Écosystème :** Il existe davantage d'intégrations tierces, de modèles et de tutoriels pour Airtable.
@@ -259,7 +259,7 @@ Google Sheets est un tableur, AppSheet permet d'en faire des applications sans c
 | Version gratuite | ✅ | ✅ | ✅ | ✅ | – | ✅ | ✅ | ✅ |
 | Import depuis Airtable | ✅ | ✅ | ✅ | ✅ | ✅ | – | – | – |
 | Scripts ou formules Python dans la base | ✅ | – | – | ✅ | – | – | – | – |
-| L'IA crée des tables et des champs | avec la version 7.0 | ✅ | à partir de Plus | ✅ | ✅ | à partir de Business | avec licence Copilot | via AppSheet |
+| L'IA crée des tables et des champs | – | ✅ | à partir de Plus | ✅ | ✅ | à partir de Business | avec licence Copilot | via AppSheet |
 | Applications et interfaces | ✅ App Builder | ✅ Application Builder | à partir de Plus | pages avec widgets | tableaux de bord | – | via Power Apps | ✅ AppSheet |
 | Automatisations | ✅ | ✅ | ✅ | à partir de Business | ✅ | à partir de Plus | via Power Automate | via AppSheet |
 | Droits au niveau des colonnes ou des lignes | colonnes à partir de Plus, lignes via les applications | rôles à partir d'Advanced | champs à partir de Business, lignes à partir de Scale | ✅ | champs à partir de Professional, enregistrements à partir d'Enterprise | lignes à partir de Business | ✅ | via AppSheet |
@@ -300,7 +300,7 @@ De nombreuses listes d'alternatives à Airtable mentionnent d'autres outils. Nou
 
 - **Teable :** une jeune alternative open source (AGPL-3.0) basée sur PostgreSQL. Intéressante pour les équipes techniques, mais pas encore aussi mature que les outils de notre comparatif. Nous suivons son évolution.
 - **Coda :** associe des documents à des tableaux et à des briques pour de petites applications. Comme Notion, c'est davantage un outil documentaire qu'une base de données.
-- **ClickUp, monday.com, Asana et Smartsheet :** des outils de gestion de projets et de tâches. Ils conviennent si vous utilisiez Airtable principalement pour vos projets, mais pas comme base de données généraliste.
+- **ClickUp, monday.com, Asana et Smartsheet :** des outils de gestion de projets et de tâches. Ils conviennent si vous utilisiez Airtable principalement pour vos projets, mais pas comme base de données généraliste. Pour une comparaison du point de vue des utilisateurs de Smartsheet, consultez nos [alternatives à Smartsheet]({{< relref "posts/beste-smartsheet-alternativen" >}}).
 - **Zoho Creator :** une plateforme low-code pour créer vos propres applications métier. Puissante, mais nettement plus proche du développement logiciel qu'Airtable.
 - **Microsoft Excel :** non pas une base de données, mais un tableur. Nous expliquons la différence dans la FAQ.
 
@@ -332,7 +332,7 @@ Il n'y a pas de réponse générale. Airtable est une entreprise américaine sou
 {{< /faq >}}
 
 {{< faq "Qu'est-ce qui change avec le rachat par Bending Spoons ?" >}}
-Le rachat a été finalisé le 4 septembre 2026. Aucun changement concret des prix et des formules n'a été annoncé à ce jour.
+Le rachat a été finalisé le 4 septembre 2026. Aucun changement concret des prix et des formules n'a été annoncé à ce jour. Ce que cela signifie pour les clients et comment exporter vos données : [Airtable et Bending Spoons]({{< relref "posts/airtable-bending-spoons" >}}).
 {{< /faq >}}
 
 {{< faq "Existe-t-il une alternative gratuite à Airtable ?" >}}
@@ -373,5 +373,6 @@ La meilleure alternative à Airtable dépend de ce que vous voulez remplacer dan
 
 Nous vérifions régulièrement les prix, les limites et les fonctionnalités et consignons ici les modifications.
 
+- **8 décembre 2026 :** Fonctions d'IA de SeaTable mises à jour pour la version 7.0.
 - **5 octobre 2026 :** Vérification de tous les prix et limites sur les sites des éditeurs. Ajout du comparatif des coûts pour 10 utilisateurs, des fonctionnalités relatives aux applications, aux automatisations, aux droits et au single sign-on, ainsi que du prix de Microsoft 365.
 - **30 septembre 2026 :** Première version.

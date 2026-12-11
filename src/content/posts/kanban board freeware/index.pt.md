@@ -1,11 +1,12 @@
 ---
-title: 'Comparação de ferramentas Kanban: As melhores soluções de freeware para quadros Kanban'
-description: 'Existem inúmeras ferramentas freeware para quadros Kanban no mercado. No entanto, nem todas são adequadas para todos os casos de utilização e, por vezes, existem diferenças significativas em termos de funcionalidade. Para facilitar a sua escolha, comparamos 15 ferramentas freeware populares com as quais pode utilizar um quadro Kanban gratuitamente.'
+title: 'Quadro Kanban freeware 2026: 14 ferramentas Kanban gratuitas comparadas'
+description: 'Que freeware de quadro Kanban é o mais adequado à sua equipa? Comparamos 14 ferramentas Kanban gratuitas por plano gratuito, limites WIP, automações, preço e localização dos dados, do Trello e do ClickUp a soluções de alojamento próprio.'
 date: 2025-10-06
+lastmod: '2026-12-04'
 url: '/pt/comparacao-do-quadro-kanban-freeware'
 seo:
-    title: 'Kanban Board Freeware - 15 ferramentas em comparação'
-    description: 'Ferramentas Kanban gratuitas oferecem várias funções e limites. Este comparativo ajuda você a escolher a solução ideal para sua equipe.'
+    title: 'Quadro Kanban freeware – 14 ferramentas comparadas (2026)'
+    description: 'Quadro Kanban freeware comparado: planos gratuitos, limites WIP, automações, preços e localização dos dados do Trello, ClickUp, Jira, SeaTable e mais 10.'
 categories:
     - 'best-practice'
 tags:
@@ -17,192 +18,277 @@ register:
    show: true
 ---
 
-## Kanban - um método ágil de gestão do fluxo de trabalho
+**Atualizado a 4 de dezembro de 2026.** Verificámos todos os preços e limites a 4 de dezembro de 2026 nas páginas oficiais dos fornecedores.
 
-O Kanban é um [método ágil]({{< relref "posts/20250318-agiles-projektmanagement" >}})  muito popular para **visualizar** e otimizar os processos de trabalho. Com um quadro Kanban, pode coordenar o trabalho da sua equipa de forma transparente, identificar facilmente os estrangulamentos e definir prioridades. A **barreira de entrada é muito baixa** e pode integrar este método nos seus processos sem qualquer preparação ou reorganização especial. No entanto, para tirar o máximo partido dele, recomendamos que se familiarize também com os [princípios Kanban]({{< relref "posts/kanban-methoden" >}}).
+> **Sobre esta comparação:** Somos o fabricante do SeaTable. Por isso, explicamos como fizemos a comparação, indicamos as nossas fontes no final e referimos os pontos fortes das outras ferramentas. O SeaTable não é a melhor escolha para todos os quadros Kanban, e dizemos onde outra ferramenta se adequa melhor.
+
+## Em resumo
+
+- **Início mais rápido para equipas pequenas:** Trello, com 10 quadros por espaço de trabalho no plano gratuito.
+- **Limites WIP já no plano gratuito:** KanbanFlow e Jira; Kanboard e WeKan, se fizer o alojamento por conta própria.
+- **Equipas de software com Scrum e Kanban:** Jira, gratuito para até 10 utilizadores.
+- **Muitos utilizadores gratuitamente:** ClickUp e Wrike, com limites de Spaces ou de tarefas ativas, respetivamente.
+- **Kanban como parte de uma base de dados:** SeaTable, gratuito para até 25 utilizadores, com servidores em Frankfurt e Munique; ou Airtable, com o maior ecossistema.
+- **Gratuito no seu próprio servidor:** Kanboard ou WeKan.
+- **Microsoft 365 em uso:** Microsoft Planner.
+
+## Kanban – um método ágil de gestão do fluxo de trabalho
+
+O Kanban é um [método ágil]({{< relref "posts/20250318-agiles-projektmanagement" >}}) muito popular para **visualizar processos de trabalho** e otimizá-los. Com um quadro Kanban, pode coordenar o trabalho da sua equipa de forma transparente, identificar facilmente estrangulamentos e definir prioridades. A **barreira de entrada é muito baixa** e pode integrar este método nos seus processos sem preparação ou reorganização especial. Ainda assim, para tirar o máximo partido dele, recomendamos que se familiarize também com os [princípios Kanban]({{< relref "posts/kanban-methoden" >}}).
 
 ![O Kanban Board Freeware suporta a gestão ágil de projectos](kanban_methoden.png)
 
-## O que deve ter em conta ao escolher a ferramenta Kanban correta?
+## As 14 ferramentas Kanban em resumo
 
-O Kanban é um método fácil de implementar e não requer nenhuma configuração técnica especial. No entanto, não deve tomar uma decisão precipitada a favor ou contra um **quadro Kanban digital**. As funções adicionais disponíveis, o preço, a facilidade de utilização e a flexibilidade são factores importantes que, em última análise, terão um impacto na sua satisfação e na aceitação do novo software na equipa. Isto porque algumas ferramentas de quadro Kanban diferem significativamente umas das outras. Recomendamos que considere estes critérios em particular para garantir que a ferramenta é **otimizada para as necessidades da sua equipa** e do seu projeto.
+| Ferramenta | Ideal para | Plano gratuito | Limites WIP | Automações no plano gratuito | Preço desde (por utilizador/mês) | Localização dos dados |
+|---|---|---|---|---|---|---|
+| **SeaTable** | Kanban como parte de uma base de dados | 25 utilizadores, 10 000 linhas | sem definição | 100 por mês | 7 € (anual) | Frankfurt e Munique; também servidor próprio |
+| **Airtable** | Maior ecossistema | 5 editores, 1000 registos por base | não indicado | 100 execuções por mês | 20 $ (anual) | EUA; UE apenas no Enterprise Scale |
+| **Notion** | Quadros ao lado de documentos e wikis | para particulares | não indicado | não indicado | 9,50 € (mensal) | EUA; UE apenas no Enterprise |
+| **Trello** | Quadros simples | 10 quadros, 10 colaboradores por espaço de trabalho | via Power-Up | 250 execuções por mês | 5 $ (anual) | EUA |
+| **KanbanFlow** | Limites WIP gratuitos | quadros ilimitados | sim | nenhuma | 5 $ | não indicado |
+| **MeisterTask** | Quadros simples, servidores na Alemanha | 3 projetos | a partir do Pro | nenhuma | 13,50 € | Frankfurt |
+| **ClickUp** | Muitas funcionalidades, muitos utilizadores | utilizadores ilimitados, 5 Spaces | a partir do Business | 100 ações por mês | 9 $ (anual) | EUA; região UE apenas no Enterprise |
+| **Asana** | Trabalho de equipa estruturado | 2 utilizadores | não indicado | não indicado | 10,99 $ (anual) | EUA; UE apenas no Enterprise |
+| **monday.com** | Fluxos de trabalho visuais | 2 utilizadores, 3 quadros | não indicado | nenhuma | 9 € (anual, mín. 3 utilizadores) | região UE possível; apenas UE só no Enterprise |
+| **Wrike** | Projetos de maior dimensão | utilizadores ilimitados, máx. 200 tarefas ativas | não indicado | não indicado | 10 $ (anual) | Paris para contas da Europa |
+| **Jira** | Desenvolvimento de software | 10 utilizadores | sim | 150 passos por mês | 8,48 $ | residência de dados na UE a partir do Standard |
+| **Kanboard** | Alojamento próprio, minimalista | gratuito (licença MIT) | sim | – | gratuito | servidor próprio |
+| **WeKan** | Alojamento próprio, semelhante ao Trello | gratuito (licença MIT) | não indicado | – | gratuito | servidor próprio |
+| **Microsoft Planner** | Equipas com Microsoft 365 | nas subscrições Microsoft 365 | não indicado | não indicado | 8,70 € (Planner Plan 1, anual) | Limite de Dados da UE para clientes da UE |
+{.sticky-2}
 
-\- **Funções de gestão de tarefas:** Pode definir subtarefas, criar listas de verificação, definir prazos e alertas e atribuir tarefas (automaticamente) aos colaboradores?
+Preços na moeda apresentada pelo fornecedor, sem IVA. «Não indicado» significa que não encontrámos qualquer informação sobre o assunto nas páginas do fornecedor.
 
-\- **Limites de trabalho em curso:** Os limites de trabalho em curso são um elemento importante para evitar ativamente a sobrecarga dos seus recursos disponíveis. Pode definir e controlar limites na ferramenta?
+## Como fizemos a comparação
 
-\- **Colaboração em tempo real:** Pode realmente ver o estado atual das tarefas, ou apenas com um atraso? A ferramenta oferece-lhe funções de chat e de notificação integradas para uma troca rápida?
+Incluímos ferramentas que oferecem um quadro Kanban gratuito, seja através de um plano gratuito, seja como software de código aberto para alojamento próprio. Para cada ferramenta, verificámos a 4 de dezembro de 2026 as páginas oficiais de preços, planos e ajuda. Comparámos:
 
-\- **Integrações:** As ferramentas existentes, como calendários, correio eletrónico ou serviços de mensagens, podem ser integradas sem problemas?
+- **Plano gratuito:** Quantos utilizadores, quadros ou projetos são gratuitos?
+- **Limites WIP:** É possível limitar o número de cartões por coluna, e em que plano?
+- **Automações:** Estão incluídas no plano gratuito, e quantas?
+- **Preço:** Quanto custa o plano pago mais barato por utilizador e por mês?
+- **Localização dos dados:** Onde ficam os dados, e existe uma região UE?
+- **Utilização e funcionalidades:** Com que rapidez uma equipa chega a um quadro utilizável, e o que existe para além do Kanban?
 
-\- **Relatórios:** Pode analisar os seus processos, registar métricas importantes e criar painéis de relatórios?
-
-\- **Preço e escalabilidade:** Até onde pode ir com o Kanban Board freeware e pode escalar sem precisar de uma nova ferramenta?
-
-\- **Facilidade de utilização:** A sua equipa precisa de ser integrada ou a ferramenta é intuitiva?
-
-\- **Segurança e proteção de dados:** A ferramenta oferece restrições de acesso e autenticação de dois factores? Está em conformidade com a proteção de dados ou poderá deparar-se com problemas de proteção de dados?
+As ferramentas sem plano gratuito que são referidas com frequência encontram-se em «Outras ferramentas».
 
 ![A escolha do software gratuito Kanban Board adequado depende de muitos factores](kanban_kriterien.png)
 
-## 15 soluções Kanban Board Freeware em comparação
+## Kanban como parte de uma base de dados
+
+Nestas ferramentas, o quadro Kanban é uma vista sobre dados. Os mesmos registos podem também ser apresentados como tabela, calendário ou lista e ligados a outros dados. Isto compensa quando as tarefas estão associadas a clientes, orçamentos ou recursos.
 
 ### SeaTable
 
-A **plataforma sem código SeaTable** é uma solução em nuvem baseada em bases de dados para inúmeros casos de utilização. Os utilizadores apreciam a **flexibilidade** na implementação de personalizações individuais e a **interface de fácil utilização**. O SeaTable combina funções de base de dados com a simplicidade de uma folha de cálculo e já oferece numerosas funções no plano gratuito: várias vistas, como cronologia, calendário e Kanban; **integrações de terceiros; notificações e alertas de prazos, funções de chat; painéis de controlo** e um **construtor de aplicações universal**. As equipas colaboram entre si em tempo real. Os quadros Kanban podem ser criados com apenas alguns cliques e as tarefas podem ser movidas simplesmente com **arrastar e largar**. As automatizações estão incluídas a partir do plano Enterprise e os limites de WIP podem ser definidos através dos scripts integrados. As equipas podem utilizar o plano **Free com um máximo de 25 utilizadores**, não há limite para os quadros Kanban. O SeaTable armazena todos os dados **somente em servidores na Alemanha** e também tem uma boa pontuação em termos de proteção e segurança de dados. Uma caraterística especial: o SeaTable também oferece uma solução no local.
+A [plataforma no-code]({{< relref "/" >}}) SeaTable combina uma base de dados com a interface de uma folha de cálculo. O quadro Kanban é uma vista sobre uma tabela: as mesmas tarefas podem também ser apresentadas como tabela, calendário ou cronologia e ligadas a outras tabelas, por exemplo a clientes ou orçamentos. Os cartões são movidos por arrastar e largar. O plano gratuito inclui até 25 utilizadores e 10 000 linhas, um número ilimitado de vistas Kanban, 100 automações por mês, regras de notificação com lembrete antes dos prazos, comentários com menções @, dashboards e o No-Code App Builder. Desde a versão 7.0, estão integradas automações com IA que, por exemplo, resumem ou classificam textos; os créditos de IA estão incluídos em todos os planos. A SeaTable Cloud funciona em centros de dados em Frankfurt e Munique; em alternativa, pode utilizar o SeaTable nos seus próprios servidores.
 
 {{< template-box id="932ed68b8ffc4a689819" >}}
 
-**Vantagens:** Utilização intuitiva, colaboração em tempo real, altamente flexível, escalável, pode ser utilizado como uma solução na nuvem ou no local, limites de WIP flexíveis através de scripts
+**Vantagens:** Kanban como parte de uma base de dados, 25 utilizadores gratuitos, automações e IA no plano gratuito, alojamento na UE (Frankfurt, Munique) ou em servidores próprios
 
-**Desvantagens:** Automatizações apenas a partir do plano Enterprise
+**Desvantagens:** sem limites WIP como definição na vista Kanban; o quadro e os campos são configurados por si ou começa com um modelo
 
-**Preço:** Versão básica extensiva gratuita para um máximo de 25 utilizadores; depois, a partir de 7 euros por utilizador/mês
-
-### ClickUp
-
-ClickUp é uma ferramenta popular de gestão de projectos e de comunicação. Os quadros Kanban no ClickUp são personalizáveis e permitem-lhe criar **fluxos de trabalho individualmente adaptáveis**. Regras de automatização integradas, funções de chat, avisos de prazos e campos definidos pelo utilizador para controlo do estado, bem como a possibilidade de definir limites de WIP, completam este freeware de ferramenta Kanban. A **elevada complexidade**, que dificulta o arranque rápido, em particular para os principiantes, e os problemas de desempenho recorrentes devem ser classificados negativamente. O ClickUp armazena todos os dados em servidores nos EUA, pelo que não é convincente em termos de proteção de dados.
-
-**Vantagens:** Painéis de controlo flexíveis e integrados, função de comentários, integrações de ferramentas
-
-**Desvantagens:** curva de aprendizagem acentuada para principiantes, problemas ocasionais de desempenho, compromissos na proteção de dados
-
-**Preço:** gratuito com funções limitadas para um máximo de 5 projectos; planos alargados a partir de 6,68 euros por utilizador/mês
-
-### Trello
-
-O Trello é uma ferramenta bem conhecida e simples que é utilizada em particular por pequenas equipas e indivíduos. As interfaces intuitivas de cartões e quadros permitem que os utilizadores comecem rapidamente. No entanto, as funções **Kanban são globalmente insatisfatórias**. Em particular, a falta de limites de WIP restringe a funcionalidade. A isto juntam-se as funções de base globalmente limitadas e a **limitação a 10 quadros na tarifa gratuita**. As funções adicionais, como a automatização ou as análises, estão sujeitas a um custo. Além disso, o Trello armazena todos os dados nos EUA.
-
-**Vantagens:** Fácil de utilizar, rápido de aprender
-
-**Desvantagens:** Escalabilidade limitada para fluxos de trabalho complexos, limitado a 10 quadros no plano gratuito, falta de limites de WIP
-
-**Preço:** Gratuito na versão básica; opções premium a partir de 5 euros por utilizador/mês
-
-### Segunda-feira.com
-
-A Monday.com é também uma ferramenta de gestão de projectos particularmente conhecida pela sua vista de lista. As tarefas também podem ser automatizadas aqui. No entanto, se está à procura de uma solução Kanban, esta não é provavelmente a ferramenta certa para si. Segundas-feiras **As funções Kanban são limitadas** e restringem-se ao facto de poder criar um quadro. Não pode criar relatórios nem definir limites de WIP. Como freeware de quadro Kanban, esta solução não é de todo convincente com a sua limitação a dois utilizadores para utilização gratuita.
-
-**Vantagens:** utilização intuitiva, automatização, vistas flexíveis
-
-**Desvantagens:** custos mais elevados, complexo para processos complicados, sem funções Kanban reais
-
-**Preço:** gratuito para 2 utilizadores; caso contrário, a partir de 16 euros por utilizador/mês
-
-### MeisterTask
-
-O MeisterTask é uma ferramenta de gestão de fluxos de trabalho flexível da Áustria que enfatiza a simplificação de fluxos de trabalho complexos através da automatização e da colaboração em tempo real. Graças à sua **interface de fácil utilização e usabilidade intuitiva**, poderá criar rapidamente o seu primeiro quadro. O MeisterTask oferece automatização e pode ser personalizado de forma flexível. No entanto, as integrações e relatórios de terceiros só estão disponíveis de forma limitada no plano Gratuito. O **plano gratuito está limitado a 3 projectos** e, portanto, é adequado apenas para uso ocasional.
-
-**Vantagens:** Flexibilidade e escalabilidade, automatização, colaboração em tempo real
-
-**Desvantagens:** Limites WIP apenas na versão Pro, integrações e funções de relatório limitadas no plano Free
-
-**Preço:** Utilização gratuita para 3 projectos, depois 13,50 euros por utilizador/mês
-
-### Kanban-Tool
-
-O software polaco Kanban-Tool é uma das mais antigas ferramentas Kanban gratuitas e impressiona sobretudo pela sua facilidade de utilização. Um grande **ponto positivo é a função de monitorização do tempo**, com a qual pode registar métricas importantes como o tempo de espera. No entanto, em termos de colaboração em tempo real, a ferramenta é **recomendada apenas de forma limitada**. As equipas maiores, em particular, atingirão rapidamente os seus limites.
-
-**Vantagens:** Fácil de utilizar, monitorização do tempo, actualizações em tempo real, limites WIP
-
-**Desvantagens:** Utilização limitada para equipas maiores, interface de utilizador desactualizada, integrações limitadas, automatização apenas a partir do Enterprise
-
-**Preço:** gratuito para dois utilizadores e dois quadros, plano de equipa a partir de 6 euros por utilizador/mês
-
-### Asana
-
-Asana é uma das ferramentas de gestão do fluxo de trabalho mais conhecidas do mercado e oferece outras funções de visualização para além do Kanban. A capacidade de organizar tarefas em subtarefas geríveis é particularmente prática. A ferramenta oferece regras de automatização integradas e funções de notificação, mas apenas **funções limitadas de análise e relatórios**, pelo que não pode registar quaisquer métricas de desempenho. Também não pode definir limites de WIP.
-
-**Vantagens:** múltiplas integrações, boa ferramenta de colaboração, automatizações, notificações
-
-**Desvantagens:** relatórios e automatizações limitados na versão gratuita, sem limites de WIP
-
-**Preço:** gratuito para um máximo de 10 utilizadores; planos alargados a partir de 10,99 euros por utilizador/mês
-
-### Jira
-
-O Jira é a ferramenta padrão para os programadores de software mapearem tarefas ágeis e [gestão de projectos]({{< relref "posts/20250308-projektmanagement-methoden" >}}). Pode criar **colunas Kanban com limites WIP**. No entanto, as métricas de desempenho só podem ser registadas com **complementos pagos**. Em geral, o Jira oferece-lhe um pacote funcional global convincente. No entanto, devido à sua **complexidade e configuração elaborada**, pode rapidamente tornar-se esmagador, especialmente para utilizadores fora das TI. Um ponto positivo é a residência de dados opcional a partir da versão Plus.
-
-**Vantagens:** métodos ágeis, integrações versáteis, controlo detalhado de erros
-
-**Desvantagens:** Configuração complexa, difícil para utilizadores não técnicos, suplementos pagos para análise de desempenho
-
-**Preço:** gratuito até 10 utilizadores sem residência de dados; versão Plus a partir de cerca de 6,50 euros por utilizador/mês
-
-### Zoho Projects
-
-O software indiano Zoho Projects combina a gestão de tarefas e do tempo com funções de chat e de comentários. A ferramenta é adequada para equipas descentralizadas, mas apresenta limitações como um **quadro Kanban digital**. A ferramenta oferece colaboração em tempo real, uma vista de coluna flexível e a opção de atribuir subtarefas a uma tarefa. No entanto, os limites de WIP estão completamente ausentes, enquanto os alertas e **notificações não podem ser utilizados na versão gratuita**. O **limite de dois projectos** na versão gratuita significa que mesmo as pequenas equipas atingem rapidamente os seus limites.
-
-**Vantagens:** Comunicação em tempo real, subtarefas, personalizável de forma flexível
-
-**Desvantagens:** Integração limitada de ferramentas no plano gratuito, sem limites de WIP, interface de utilizador um pouco mais complexa
-
-**Preço:** Gratuito até 3 utilizadores e 2 projectos; Plus a partir de 4 euros por utilizador/mês
-
-### Microsoft Planner
-
-Se já utiliza o Microsoft Suite ou o Microsoft Teams, então o Microsoft Planner é o freeware Kanban Board de eleição. No entanto, em comparação com outras ferramentas, a solução da Microsoft não é convincente, uma vez que, para além das funções básicas, como a colaboração em tempo real, a atribuição de tarefas e as notificações, carece de **funções avançadas**, por exemplo, limites WIP ou painéis de controlo flexíveis. De um modo geral, o Microsoft Planner só pode ser personalizado de forma limitada.
-
-**Vantagens:** Integração perfeita com a Microsoft, fácil de utilizar
-
-**Desvantagens:** Personalização limitada, funções Kanban limitadas
-
-**Preço:** gratuito para os utilizadores do Microsoft 365, caso contrário, a partir de 8,60 euros por utilizador/mês
-
-### Businessmap
-
-O Businessmap (anteriormente Kanbanize) é uma solução de software búlgara particularmente adequada para a visualização de processos complexos. Para além da colaboração em tempo real, da automatização e dos limites de WIP, o Businessmap oferece-lhe a possibilidade de criar mapas de processos alargados juntamente com quadros Kanban. Uma desvantagem, no entanto, é a **complexidade da ferramenta**, que dificulta a iniciação de novos utilizadores. Como Kanban Board freeware, o Businessmap só é adequado para pequenos projectos ou para experimentar o Kanban uma vez, uma vez que existe **apenas uma versão experimental de catorze dias**.
-
-**Vantagens:** Cartões de processo ao lado do Kanban, função de chat integrada, limites WIP, automatizações
-
-**Desvantagens:** muito caro, curva de aprendizagem acentuada
-
-**Preço:** Versão experimental de 14 dias, depois a partir de 161 euros para um mínimo de 15 utilizadores/mês
+**Preço:** gratuito para até 25 utilizadores e 10 000 linhas; Plus desde 7 € por utilizador e por mês com faturação anual (9 € mensal)
 
 ### Airtable
 
-Tal como o SeaTable, o Airtable combina funções de folha de cálculo e de base de dados. Os utilizadores podem organizar os seus dados numa vista Kanban e deslocar as tarefas através de arrastar e largar. As funcionalidades básicas não diferem significativamente do SeaTable. No entanto, não existe a **opção de combinar Kanban com linhas de tempo**, uma vez que esta vista não está incluída na versão gratuita do AirTable. Sendo uma empresa americana com um servidor localizado nos EUA, esta solução também **não é totalmente convincente em termos de proteção de dados**. O AirTable **não oferece limites WIP integrados**, mas os utilizadores podem controlar os limites através de automatizações ou utilizar scripts. No entanto, ao contrário do SeaTable, **os scripts Python, por exemplo, não estão integrados**.
+Tal como o SeaTable, o Airtable combina folha de cálculo e base de dados e tem o maior ecossistema de modelos, integrações e consultores. A vista Kanban apresenta os registos como cartões, que move por arrastar e largar. Com o Airtable AI, é possível preencher campos automaticamente ou resumir conteúdos; o plano gratuito inclui 500 créditos de IA por editor e por mês. O plano gratuito está limitado a 5 editores e 1000 registos por base, e a vista de cronologia só existe nos planos pagos. Os dados ficam nos EUA; o Airtable só oferece uma região UE no Enterprise Scale.
 
-**Vantagens:** Ligação de registos de dados, automatização, funções Kanban básicas
+**Vantagens:** grande ecossistema, registos ligados, funcionalidades de IA, 100 execuções de automação no plano gratuito
 
-**Desvantagens:** Sem limite de WIP, bastante dispendioso, localização do servidor nos EUA, sem visualização da linha de tempo na subscrição gratuita
+**Desvantagens:** plano gratuito reduzido, cronologia só nos planos pagos, dados nos EUA
 
-**Preço:** Gratuito com funções básicas para 5 utilizadores; caso contrário, a partir de cerca de 17 euros por utilizador/mês.
+**Preço:** gratuito para 5 editores; Team desde 20 $ por utilizador e por mês com faturação anual (24 $ mensal)
+
+### Notion
+
+O Notion é sobretudo uma ferramenta para documentos e wikis. As bases de dados podem ser apresentadas como quadro, pelo que as tarefas ficam diretamente ao lado dos documentos do projeto. O plano gratuito destina-se a particulares; para equipas, o Notion está pensado apenas nos planos pagos. Os dados ficam nos EUA; uma região UE só existe no Enterprise.
+
+**Vantagens:** quadros, documentos e wikis num só lugar, muito difundido
+
+**Desvantagens:** plano gratuito para particulares, funcionalidades Kanban bastante simples
+
+**Preço:** Plus desde 9,50 € por utilizador e por mês com pagamento mensal (até 20 % mais barato com pagamento anual)
+
+## Quadros Kanban simples
+
+### Trello
+
+O Trello é a ferramenta Kanban simples mais conhecida e configura-se rapidamente para equipas pequenas. O plano gratuito inclui 10 quadros e até 10 colaboradores por espaço de trabalho, bem como Power-Ups ilimitados. Com a automação Butler, o plano gratuito executa 250 comandos por mês. Os limites WIP não estão incorporados; para isso, a Atlassian recomenda o Power-Up «List Limits». Os dados ficam nos EUA.
+
+**Vantagens:** muito simples, fácil de aprender, muitos Power-Ups
+
+**Desvantagens:** plano gratuito limitado a 10 quadros, limites WIP só via Power-Up, dados nos EUA
+
+**Preço:** gratuito na versão base; Standard desde 5 $ por utilizador e por mês com faturação anual (6 $ mensal)
 
 ### KanbanFlow
 
-O KanbanFlow é uma ferramenta de fluxo de trabalho simples para quadros Kanban. Um ponto de venda único é a combinação com **registo de tempo de acordo com o método Pomodoro**. Com o seu forte enfoque no Kanban, a ferramenta destina-se principalmente a principiantes que **apenas necessitam de funções básicas**. Embora isto facilite o arranque, esta ferramenta Kanban gratuita atinge os seus limites assim que os requisitos aumentam. Os utilizadores gratuitos têm de prescindir de integrações e de segurança adicional através da autenticação de dois factores.
+O KanbanFlow concentra-se no Kanban e combina-o com um registo de tempo segundo a técnica Pomodoro. Os limites WIP já existem no plano gratuito, tal como quadros ilimitados. Anexos de ficheiros, swimlanes, campos personalizados, relatórios e integrações só existem no Premium. O KanbanFlow não oferece funcionalidades de IA.
 
-**Vantagens:** Boa para principiantes, temporizador Pomodoro integrado, definição de prioridades, fácil de utilizar
+**Vantagens:** limites WIP gratuitos, temporizador Pomodoro, muito simples
 
-**Desvantagens:** sem integrações na tarifa gratuita, sem 2FA, relatórios limitados
+**Desvantagens:** sem integrações, relatórios ou anexos no plano gratuito
 
-**Preço:** Gratuito com funções limitadas; Premium a partir de cerca de 4,25 euros por utilizador/mês
+**Preço:** gratuito; Premium desde 5 $ por utilizador e por mês (10 % mais barato com pagamento anual)
+
+### MeisterTask
+
+O MeisterTask, da Áustria, é uma ferramenta de quadros clara, com servidores em Frankfurt. O plano gratuito está limitado a 3 projetos e não inclui integrações nem automações. Os limites WIP e as automações existem a partir do Pro. O Meister AI está incluído também no plano gratuito, com uma pequena quota de créditos de IA.
+
+**Vantagens:** clara, servidores na Alemanha
+
+**Desvantagens:** apenas 3 projetos gratuitos, limites WIP e automações só a partir do Pro
+
+**Preço:** gratuito para 3 projetos; Pro desde 13,50 € por utilizador e por mês
+
+## Suites de gestão de projetos com Kanban
+
+### ClickUp
+
+O ClickUp oferece muitíssimas funcionalidades numa só ferramenta, incluindo quadros Kanban personalizáveis, documentos e dashboards. O plano gratuito permite membros ilimitados, mas apenas 5 Spaces e 60 MB de armazenamento; as automações estão limitadas a 100 ações por mês. Os limites WIP só existem a partir do Business, e a IA ClickUp Brain só nos planos pagos. As muitas funcionalidades tornam o início exigente. Por predefinição, os dados ficam em servidores nos EUA; só no Enterprise pode escolher uma região UE.
+
+**Vantagens:** muitíssimas funcionalidades, membros ilimitados no plano gratuito
+
+**Desvantagens:** curva de aprendizagem acentuada, limites WIP só a partir do Business, região UE apenas no Enterprise
+
+**Preço:** gratuito com limites; Core desde 9 $ por utilizador e por mês com faturação anual
+
+### Asana
+
+O Asana é uma das ferramentas mais conhecidas para trabalho em equipa e oferece, além do quadro, listas, calendários e cronologias. As tarefas podem ser divididas em subtarefas. O plano gratuito Personal aplica-se agora apenas a até 2 utilizadores. O Asana AI existe a partir do Starter. O Asana só oferece residência de dados na UE no Enterprise. Em detalhe: as nossas [experiências com o Asana]({{< relref "posts/asana-erfahrungen" >}}).
+
+**Vantagens:** madura, boa colaboração, muitas integrações
+
+**Desvantagens:** gratuita apenas para 2 utilizadores, dados na UE apenas no Enterprise
+
+**Preço:** Starter desde 10,99 $ por utilizador e por mês com faturação anual (13,49 $ mensal)
+
+### monday.com
+
+O monday.com é conhecido pelos fluxos de trabalho visuais e pelas muitas vistas, sendo o quadro Kanban uma delas. Como freeware, o monday.com pouco serve: o plano gratuito aplica-se a 2 utilizadores e 3 quadros, e as automações só existem a partir do Standard. As contas novas podem guardar os dados na região UE; um armazenamento de dados estritamente europeu só existe no Enterprise.
+
+**Vantagens:** interface intuitiva, muitas vistas
+
+**Desvantagens:** plano gratuito apenas para 2 utilizadores, sem automações gratuitas, plano pago a partir de 3 utilizadores
+
+**Preço:** Basic desde 9 € por utilizador e por mês com faturação anual, mínimo de 3 utilizadores
 
 ### Wrike
 
-O Wrike oferece uma combinação de quadros Kanban, gráficos de Gantt e relatórios abrangentes. No entanto, os utilizadores gratuitos têm de prescindir de gráficos de Gantt, linhas de tempo, painéis de controlo e relatórios em tempo real. A ferramenta oferece apenas uma função de conversação **limitada**, o que constitui um problema específico para equipas maiores. Embora um número ilimitado de utilizadores possa trabalhar com o plano gratuito, isso não compensa as **funções gerais limitadas**. Se procura um software Kanban simples e gratuito, encontrará um pacote global melhor noutros fornecedores.
+O Wrike combina quadros Kanban com diagramas de Gantt e relatórios e destina-se a projetos de maior dimensão. No plano gratuito trabalham utilizadores ilimitados, mas com um máximo de 200 tarefas ativas e 2 GB de armazenamento. As funcionalidades de IA só existem nos planos pagos. As contas da Europa são alojadas em Paris.
 
-**Vantagens:** Quadros Kanban simples, limites de WIP, integração com várias ferramentas de terceiros
+**Vantagens:** utilizadores ilimitados no plano gratuito, fortes funcionalidades de projeto, alojamento em Paris para contas da Europa
 
-**Desvantagens:** curva de aprendizagem acentuada, sem funções Kanban avançadas ou métricas, função de chat limitada
+**Desvantagens:** apenas 200 tarefas ativas gratuitas, curva de aprendizagem acentuada
 
-**Preço:** gratuito com funções básicas; caso contrário, a partir de cerca de 8,50 euros por utilizador/mês
+**Preço:** Team desde 10 $ por utilizador e por mês com faturação anual
 
-## Qual o melhor freeware para quadros Kanban?
+### Jira
 
-Se está à procura da solução Kanban certa para a sua empresa, a escolha é enorme. Numerosos fornecedores oferecem ferramentas gratuitas que diferem em termos de funções, usabilidade e escalabilidade. Deve considerar este último ponto em particular quando se decidir por uma ferramenta Kanban gratuita. Quando limitadas a alguns utilizadores ou a alguns quadros, as equipas chegam rapidamente a um ponto em que têm de mudar para um plano pago. Se procura a solução **mais fácil de utilizar, flexível e escalável** para criar um quadro Kanban gratuitamente, então **SeaTable é o favorito**.
+O Jira é a ferramenta de referência para equipas de software que trabalham com Scrum ou Kanban. As colunas podem ter limites WIP. O plano gratuito aplica-se a até 10 utilizadores e inclui 150 passos de automação por mês. A partir do Standard, pode escolher a UE ou a Alemanha como localização dos dados. Para equipas fora do desenvolvimento de software, o Jira é muitas vezes demasiado complexo.
 
-## FAQ - Kanban Board Freeware
+**Vantagens:** limites WIP, métodos ágeis, residência de dados na UE a partir do Standard
 
-{{< faq "Que caraterísticas deve ter um bom freeware de quadro Kanban?" >}}
-Para utilizar o seu quadro Kanban digital de forma eficiente, o seu software Kanban gratuito deve permitir estas funções: Limites de WIP para evitar sobrecargas e derrapagens; automatizações para reduzir as tarefas manuais; atribuições de tarefas integradas, priorização e visão geral do progresso, relatórios e integrações com calendários, chats e outras aplicações de gestão de projectos.
+**Desvantagens:** configuração complexa, exigente para equipas não técnicas
+
+**Preço:** gratuito até 10 utilizadores; Standard desde 8,48 $ por utilizador e por mês
+
+## Kanban gratuito em alojamento próprio
+
+Estas duas ferramentas são de código aberto sob a licença MIT. Não paga licença, mas tem de gerir por si os servidores, as atualizações e as cópias de segurança.
+
+### Kanboard
+
+O Kanboard aposta deliberadamente em poucas funcionalidades e numa interface sóbria. Os limites WIP estão incorporados: se uma coluna ultrapassar o limite, fica destacada. As tarefas podem ser filtradas com uma linguagem de consulta simples. Não existe uma versão cloud do fabricante.
+
+**Vantagens:** gratuito, limites WIP, leve, controlo total sobre os dados
+
+**Desvantagens:** requer servidor próprio, interface sóbria, poucas funcionalidades para além do Kanban
+
+**Preço:** gratuito (código aberto, licença MIT)
+
+### WeKan
+
+O WeKan é um quadro de código aberto inspirado no Trello, com permissões de acesso por quadro e por utilizador. Quem quiser deixar o Trello encontra uma interface familiar no seu próprio servidor.
+
+**Vantagens:** gratuito, semelhante ao Trello, controlo total sobre os dados
+
+**Desvantagens:** requer servidor próprio, menos integrações do que as ferramentas cloud
+
+**Preço:** gratuito (código aberto, licença MIT)
+
+## Kanban com Microsoft 365
+
+### Microsoft Planner
+
+Quem já trabalha com o Microsoft 365 e o Teams tem no Planner um quadro Kanban simples sem precisar de outra ferramenta. Para clientes da UE, os dados ficam dentro do Limite de Dados da UE da Microsoft. A Microsoft não refere funcionalidades como limites WIP; o Planner destina-se sobretudo a quadros de tarefas simples.
+
+**Vantagens:** integrado no Microsoft 365, simples, dados na UE
+
+**Desvantagens:** pouco personalizável, funcionalidades Kanban simples
+
+**Preço:** incluído em muitas subscrições Microsoft 365; Planner Plan 1 desde 8,70 € por utilizador e por mês com faturação anual
+
+## Outras ferramentas
+
+- O **Businessmap** (antigo Kanbanize) é adequado para processos Kanban complexos com limites WIP, mas não oferece um plano gratuito, apenas uma versão de avaliação. O Standard existe a partir de 15 utilizadores, cerca de 137 € por mês com faturação anual.
+- O **Zoho Projects** é gratuito para até 5 utilizadores e 3 projetos; o Premium custa desde 4 € por utilizador e por mês com faturação anual.
+- O **Kanban Tool** oferece limites WIP em todos os planos, mas gratuitamente apenas para 2 utilizadores e 2 quadros; Team desde 6 € por utilizador e por mês.
+- O **GitHub Projects** é adequado para equipas de desenvolvimento que já gerem o seu código no GitHub.
+
+## Que freeware de quadro Kanban é o mais adequado para si?
+
+O freeware de quadro Kanban mais adequado depende da utilização. Para um quadro rápido numa equipa pequena, o Trello é o ponto de partida mais simples. O KanbanFlow e o Jira oferecem limites WIP já no plano gratuito e, em servidor próprio, o Kanboard. As equipas de software optam pelo Jira, as equipas com Microsoft 365 pelo Planner. O ClickUp e o Wrike permitem muitos utilizadores gratuitamente, com limites de Spaces ou de tarefas ativas, respetivamente. Quem quiser utilizar o Kanban gratuitamente no seu próprio servidor escolhe o Kanboard ou o WeKan. O SeaTable é adequado quando o quadro deve fazer parte de uma base de dados maior, até 25 pessoas devem poder colaborar gratuitamente e os dados devem ficar na UE ou em servidores próprios.
+
+Não olhe apenas para o plano gratuito: quando a sua equipa crescer, é o preço do plano seguinte que decide se pode ficar ou se tem de mudar.
+
+## FAQ – Quadro Kanban freeware
+
+{{< faq "Que freeware de quadro Kanban tem limites WIP no plano gratuito?" >}}
+O KanbanFlow e o Jira oferecem limites WIP no plano gratuito, tal como o Kanban Tool, mas aí apenas para 2 utilizadores. Quem fizer o alojamento por conta própria obtém limites WIP com o Kanboard. No Trello, podem ser acrescentados através do Power-Up «List Limits»; no ClickUp, só existem a partir do Business e, no MeisterTask, a partir do Pro.
 {{< /faq >}}
 
-{{< faq "Que restrições devo esperar ao utilizar a ferramenta Kanban freeware?" >}}
-Todas as ferramentas de quadros Kanban são adequadas para criar um quadro Kanban simples. No entanto, muitos fornecedores de ferramentas Kanban gratuitas limitam as funções, o número de quadros disponíveis ou o número de utilizadores. Por isso, vale a pena comparar não só as tarifas gratuitas de Kanban Board, mas também as tarifas pagas. Isto permite-lhe escalar a sua utilização sem ter de mudar o seu quadro Kanban digital assim que as suas necessidades aumentam.
+{{< faq "Que ferramenta Kanban posso alojar gratuitamente nos meus próprios servidores?" >}}
+O Kanboard e o WeKan são de código aberto sob a licença MIT e podem ser utilizados gratuitamente em servidores próprios. Com a Developer Edition, o SeaTable também oferece uma versão gratuita para alojamento próprio, com tabelas, Kanban e outras vistas.
 {{< /faq >}}
 
-{{< faq "Os meus dados estão seguros quando utilizo o software Kanban gratuito?" >}}
-Com as ferramentas Kanban gratuitas, também é importante prestar atenção à segurança dos dados. Existem diferenças entre os fornecedores neste domínio. Preste atenção a critérios como a encriptação SSL, a localização do servidor e a conformidade geral com o RGPD. Se a segurança dos dados for particularmente importante para si, deve considerar uma ferramenta Kanban no local, como o SeaTable Server.
+{{< faq "Que ferramentas Kanban gratuitas são adequadas para equipas maiores?" >}}
+O ClickUp e o Wrike permitem utilizadores ilimitados no plano gratuito, mas o ClickUp apenas 5 Spaces e o Wrike no máximo 200 tarefas ativas. O SeaTable é gratuito para até 25 utilizadores, o Jira para até 10. No Asana e no monday.com, o plano gratuito termina nos 2 utilizadores.
 {{< /faq >}}
+
+{{< faq "Em que ferramentas Kanban os dados ficam na UE?" >}}
+O MeisterTask armazena em Frankfurt, o SeaTable em Frankfurt e Munique, e o Wrike aloja as contas da Europa em Paris. No Jira, pode escolher a UE ou a Alemanha como localização dos dados a partir do Standard; no Microsoft Planner aplica-se o Limite de Dados da UE. O ClickUp, o Asana e o Airtable só oferecem uma região UE nos seus planos Enterprise. Com o Kanboard, o WeKan ou o SeaTable Server, os dados ficam nos seus próprios servidores.
+{{< /faq >}}
+
+{{< faq "Com que limitações devo contar num freeware de ferramenta Kanban?" >}}
+Muitos fornecedores limitam no plano gratuito o número de utilizadores, quadros ou projetos, o armazenamento ou as automações. Por isso, vale a pena comparar também os preços dos planos pagos. Assim, pode crescer sem ter de mudar de quadro Kanban.
+{{< /faq >}}
+
+## Fontes
+
+Todas as páginas consultadas a 4 de dezembro de 2026.
+
+- SeaTable: [Preços](https://seatable.com/pt/preco/)
+- Airtable: [Preços](https://airtable.com/pricing), [Planos](https://support.airtable.com/docs/airtable-plans), [Residência de dados](https://support.airtable.com/docs/data-residency-at-airtable)
+- Notion: [Preços](https://www.notion.com/pricing)
+- Trello: [Preços](https://trello.com/pricing), [Limites WIP com Power-Up](https://www.atlassian.com/blog/trello/kanban-data-nave)
+- KanbanFlow: [Preços](https://kanbanflow.com/pricing)
+- MeisterTask: [Preços](https://accounts.meister.co/pricing/meistertask)
+- ClickUp: [Preços](https://clickup.com/pricing), [Alojamento de dados](https://help.clickup.com/hc/en-us/articles/15999383444247-Data-hosting)
+- Asana: [Preços](https://asana.com/pricing), [Plano Personal](https://help.asana.com/s/article/asana-personal-plan-details?language=en_US), [Residência de dados](https://help.asana.com/s/article/data-residency-for-asana?language=en_US)
+- monday.com: [Preços](https://monday.com/pricing), [Residência de dados](https://support.monday.com/hc/en-us/articles/4404392703250-Data-residency)
+- Wrike: [Preços](https://www.wrike.com/price/), [Plano gratuito](https://help.wrike.com/hc/en-us/articles/1500004329142-Free)
+- Jira: [Preços](https://www.atlassian.com/software/jira/pricing), [Colunas e limites](https://support.atlassian.com/jira-software-cloud/docs/configure-columns/), [Residência de dados](https://support.atlassian.com/security-and-access-policies/docs/understand-data-residency/)
+- Kanboard: [Website](https://kanboard.org/)
+- WeKan: [Website](https://wekan.fi/)
+- Microsoft Planner: [Preços](https://www.microsoft.com/de-de/microsoft-365/planner/microsoft-planner-business-plans-and-pricing), [Residência de dados](https://learn.microsoft.com/en-us/microsoft-365/enterprise/m365-dr-service-other)
+- Businessmap: [Preços](https://businessmap.io/plans-pricing/)
+- Zoho Projects: [Preços](https://www.zoho.com/projects/pricing.html)
+- Kanban Tool: [Preços](https://kanbantool.com/de/preise)
+
+## Registo de alterações
+
+- **4 de dezembro de 2026:** Preços e limites de todas as ferramentas verificados e corrigidos. Acrescentados a tabela de resumo, os grupos por finalidade, as fontes e as FAQ. Novas inclusões: Notion, Kanboard e WeKan. Businessmap, Zoho Projects e Kanban Tool passam a estar em «Outras ferramentas».
+- **6 de outubro de 2025:** Primeira versão.

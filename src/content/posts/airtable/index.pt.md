@@ -5,6 +5,7 @@ seo:
     title: 'Airtable – o que é | Airtable Pricing'
     description: 'O que é Airtable? Este artigo analisa a experiência de outros utilizadores, os preços do Airtable e se Airtable cumpre o RGPD.'
 date: 2025-08-21
+lastmod: '2026-12-08'
 categories:
     - 'best-practice'
 tags:
@@ -92,13 +93,13 @@ Tal como a maioria dos fornecedores de serviços na nuvem, Airtable baseia-se nu
 | ------------------------------ | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- |
 | **Preço por utilizador/mês** | - | 24 USD | 54 USD | individual |
 | **Número máximo de utilizadores** | 5 | ilimitado | ilimitado | ilimitado |
-| **Registos por base** | 1.000 | 50.000 | 125.000 | 500.000 |
-| **Armazenamento por base** | 1 GB | 20 GB | 100 GB | 1.000 GB |
-| **Execuções de automação por mês** | 100 | 25.000 | 100.000 | 500.000 |
+| **Registos por base** | 1.000 | 50.000 | 125.000 | não publicado |
+| **Armazenamento por base** | 1 GB | 20 GB | 100 GB | não publicado |
+| **Execuções de automação por mês** | 100 | 25.000 | 100.000 | não publicado |
 | **Histórico de alterações** | 2 semanas | 1 ano | 2 anos | 3 anos |
 | **Créditos de IA** | 500 | 15.000 | 20.000 | 25.000 |
 
-Esta tabela apresenta os limites mais importantes que podem levá-lo a atualizar. Se estiver interessado em saber mais sobre as funções do Airtable que estão incluídas em cada subscrição, pode ler o Airtable Pricing em pormenor no sítio Web da empresa.
+Esta tabela apresenta os limites mais importantes que podem levá-lo a atualizar. Se estiver interessado em saber mais sobre as funções do Airtable que estão incluídas em cada subscrição, pode ler o Airtable Pricing em pormenor no sítio Web da empresa. O que fazer quando uma base está cheia e que alternativas permitem mais registos: [Limites de registos do Airtable]({{< relref "posts/airtable-record-limits" >}}).
 
 ### Como pode utilizar Airtable gratuitamente
 

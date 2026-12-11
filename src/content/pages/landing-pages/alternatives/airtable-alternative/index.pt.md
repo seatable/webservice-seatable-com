@@ -1,11 +1,11 @@
 ---
-title: 'Alternativa ao Airtable com servidores na Alemanha (na nuvem e no local)'
+title: 'A alternativa ao Airtable que lhe dá mais por menos'
 description: ''
 seo:
-    title: 'Alternativa ao Airtable: em conformidade com o RGPD, na nuvem e no local | SeaTable'
-    description: 'O SeaTable é a alternativa ao Airtable da Alemanha: servidores em Frankfurt e Munique, importação das suas bases do Airtable, também disponível para auto-hospedagem. Comece gratuitamente.'
+    title: 'Alternativa ao Airtable: mais linhas, mais funções, preço mais baixo | SeaTable'
+    description: 'O SeaTable funciona como o Airtable, mas custa menos: 10.000 linhas e 25 utilizadores gratuitamente, até 100.000 linhas por base, Python e JavaScript integrados. Importe as suas bases do Airtable em minutos – na nuvem ou auto-hospedado.'
 date: '2025-05-02'
-lastmod: '2026-10-05'
+lastmod: '2026-12-08'
 sitemap:
     priority: 0.9
 url: '/pt/alternativa-airtable'
@@ -15,8 +15,8 @@ aliases:
 sections:
     - name: hero-5
       weight: 1
-      title: A poderosa alternativa ao Airtable – em conformidade com o RGPD
-      text: O Airtable torna-se rapidamente dispendioso para equipas em crescimento e, desde setembro de 2026, a empresa pertence ao grupo de software Bending Spoons. O SeaTable, uma alternativa ao Airtable, oferece-lhe as mesmas funcionalidades de base de dados, **a preços justos e com mais funcionalidades desde o início**. Com servidores na Alemanha e, se preferir, **também como solução auto-hospedada**.
+      title: A alternativa ao Airtable que lhe dá mais por menos
+      text: O SeaTable funciona como já conhece do Airtable, **por 7 € em vez de 20 $ por utilizador e mês**. Comece gratuitamente com 10.000 linhas e 25 utilizadores, cresça até 100.000 linhas por base e até milhões com o backend de Big Data, e automatize com **Python e JavaScript**. Importe as suas bases do Airtable em minutos, na nuvem ou no seu próprio servidor.
       classes:
           - bg-gray-200
       template: 1acd19d97c8f4ed3ad38
@@ -35,25 +35,25 @@ sections:
         headline: Migração simples
         text: "Para migrar bases do Airtable para o SeaTable, basta ter o ID da base do Airtable e um token de acesso pessoal. O resto é feito automaticamente."
 
-      - icon: terminal
-        headline: Na nuvem ou no local
-        text: "Enquanto o Airtable é uma solução exclusivamente na nuvem, com o SeaTable pode optar entre uma solução na nuvem e um sistema auto-hospedado."
+      - icon: eye
+        headline: Mais por menos
+        text: "O Plus custa 7 € e o Enterprise 14 € por utilizador e mês, em comparação com 20 $ do Airtable Team. O plano gratuito inclui 10.000 linhas e 25 utilizadores, o Airtable Free 1.000 registos por base."
 
       - icon: expand
+        headline: Espaço para crescer
+        text: "Até 100.000 linhas por base e sem limite de linhas por equipa no SeaTable Enterprise. Para milhões de linhas, como registos de log ou arquivos, utilize o backend de Big Data."
+
+      - icon: terminal
+        headline: Python e JavaScript integrados
+        text: "Escreva scripts em Python ou JavaScript diretamente na sua base, em todos os planos e sem extensões. O Airtable só suporta JavaScript."
+
+      - icon: robot
         headline: Mais funções desde o início
         text: "Utilização da API, automatizações, integrações nativas, visualizações cronológicas ou scripts: com o SeaTable, estas funções estão disponíveis mesmo na conta gratuita."
 
-      - icon: eye
-        headline: Equidade e transparência
-        text: "O SeaTable é sinónimo de preços transparentes e de uma comunidade ativa. A nossa equipa de apoio ajuda-o com qualquer questão, independentemente do plano que utiliza."
-
-      - icon: robot
-        headline: IA com soberania de dados
-        text: "Utilize as automatizações de IA integradas para gerar textos, classificar ou resumir. O modelo de linguagem é executado no nosso próprio servidor de IA na Alemanha."
-
       - icon: shield
-        headline: Alojamento na Alemanha
-        text: "O SeaTable Cloud e o SeaTable AI são operados em centros de dados na Alemanha. Está disponível um acordo de processamento de dados para todos os clientes."
+        headline: Na nuvem, dedicado ou auto-hospedado
+        text: "O Airtable funciona exclusivamente na nuvem. O SeaTable funciona na nuvem, alojado na Alemanha, como sistema dedicado ou no seu próprio servidor. Auto-hospedada, a Enterprise Edition é gratuita até 3 utilizadores."
 
     - name: "content-2"
       weight: 3
@@ -80,13 +80,13 @@ sections:
           - curved
       title: A alternativa mais interessante ao Airtable para a sua empresa
       subtitle: Bom, melhor, SeaTable
-      description: 'Existem muitas alternativas ao Airtable. A [solução no-code e baseada em IA, SeaTable]({{< relref "/" >}}) destaca-se pelo seu **foco claro na flexibilidade e na proteção de dados**. Se já [adquiriu experiência com o Airtable]({{< relref "posts/airtable" >}}), irá rapidamente notar a diferença. Para empresas e organismos públicos na UE, o mais importante é o seguinte: o Airtable é uma empresa norte-americana e não oferece uma versão auto-hospedada.'
+      description: 'Existem muitas alternativas ao Airtable. A [solução no-code e baseada em IA, SeaTable]({{< relref "/" >}}) destaca-se pelo seu **foco claro na flexibilidade e na relação qualidade-preço**. Se já [adquiriu experiência com o Airtable]({{< relref "posts/airtable" >}}), irá rapidamente notar a diferença: a mesma forma de trabalhar, mais linhas e funções e um preço mais baixo.'
       items:
           - text: '**Verdadeira colaboração em equipa** graças a atualizações em tempo real, notificações integradas e uma funcionalidade de chat'
           - text: '**Estruturas de dados flexíveis e personalizáveis** e processos adaptados às suas necessidades'
           - text: '**Disponível em vários idiomas**: alemão, inglês, espanhol, francês, português, russo e chinês'
-          - text: 'Os dados na nuvem estão alojados **em centros de dados na Alemanha**'
-          - text: '**Servidor dedicado de IA** para proteção de dados e conformidade'
+          - text: '**Limites generosos**: 100.000 linhas por base, milhões com Big Data'
+          - text: '**Python e JavaScript** em todos os planos'
       image: /images/landing_page_airtable_01.png
       image_alt: 'Interface SeaTable para a recolha de dados estruturados'
 
@@ -126,7 +126,7 @@ sections:
     - name: 'price-comparision'
       weight: 8
       title: Preços do SeaTable vs. Airtable
-      description: 'Aqui pode ver, a título de exemplo, uma comparação entre as versões na nuvem do Airtable Team e do SeaTable Enterprise (em outubro de 2026). Comparamos o SeaTable Enterprise com o Airtable Team porque ambos são os planos que as equipas escolhem para utilização produtiva. **O SeaTable disponibiliza servidores na nuvem na Alemanha** e também uma versão auto-hospedada, o que o torna a alternativa lógica ao Airtable para requisitos de segurança mais elevados.'
+      description: 'Aqui pode ver, a título de exemplo, uma comparação entre as versões na nuvem do Airtable Team e do SeaTable Enterprise (em outubro de 2026). Comparamos o SeaTable Enterprise com o Airtable Team porque ambos são os planos que as equipas escolhem para utilização produtiva. **Por 14 € em vez de 20 $ por utilizador, uma base no SeaTable comporta o dobro das linhas, e não há limite por equipa.**'
       competitor:
           - logo: /tmp/Airtable2.png
             title: Airtable Team
@@ -193,7 +193,7 @@ sections:
       items:
       - icon: robot
         headline: IA para criar bases
-        text: 'O Airtable oferece muito mais apoio por IA. Com o Omni, cria aplicações e agentes a partir de uma descrição em linguagem natural, e os chamados Field Agents preenchem campos automaticamente, por exemplo através da análise de documentos ou de pesquisa na web. Até agora, o SeaTable utiliza a IA sobretudo em automatizações e scripts, mas com o seu próprio modelo de linguagem na Alemanha.'
+        text: 'O Airtable oferece muito mais apoio por IA. Com o Omni, cria aplicações e agentes a partir de uma descrição em linguagem natural, e os chamados Field Agents preenchem campos automaticamente, por exemplo através da análise de documentos ou de pesquisa na web. No SeaTable, o chat de IA edita e analisa registos em bases existentes (na nuvem e no Dedicated), e o App Builder cria páginas a partir de uma descrição. Ainda não é possível criar tabelas e campos com IA.'
       - icon: expand
         headline: Mais tipos de colunas
         text: 'O Airtable oferece 28 tipos de colunas, o SeaTable 26.'
@@ -286,7 +286,7 @@ sections:
 
     - name: banner-2
       weight: 20
-      title: O seu sistema personalizado – com servidores na Alemanha
+      title: O seu sistema personalizado – na nuvem ou no seu próprio servidor
       buttons:
         - label: Migre os seus dados do Airtable para o SeaTable agora
           link: pages/registration
@@ -432,7 +432,7 @@ sections:
             a: 'Sim. Entre em contacto connosco e teremos todo o prazer em dar-lhe mais informações sobre os nossos descontos.'
 
           - q: 'Em que medida os preços do SeaTable diferem dos preços do Airtable?'
-            a: 'O plano pago de nível básico SeaTable Plus custa 7 € por utilizador e mês, o SeaTable Enterprise 14 € (ambos com faturação anual). O Airtable Team custa 20 dólares americanos e o Airtable Business 45 dólares americanos por utilizador e mês (em outubro de 2026). Os planos gratuitos também diferem: o SeaTable Free permite até 10.000 linhas e 25 utilizadores, o Airtable Free 1.000 registos por base e, no máximo, 5 editores.'
+            a: 'O plano pago de nível básico SeaTable Plus custa 7 € por utilizador e mês, o SeaTable Enterprise 14 € (ambos com faturação anual). O Airtable Team custa 20 dólares americanos e o Airtable Business 45 dólares americanos por utilizador e mês (em outubro de 2026). Os planos gratuitos também diferem: o SeaTable Free permite até 10.000 linhas e 25 utilizadores, o Airtable Free 1.000 registos por base e, no máximo, 5 editores. O que fazer quando uma base está cheia: [Limites de registos do Airtable]({{< relref "posts/airtable-record-limits" >}}).'
 
           - q: 'O SeaTable oferece assistência técnica?'
             a: 'Sim, a nossa equipa de apoio está disponível para todas as questões sobre o SeaTable, e o nosso fórum da comunidade oferece muitas respostas e tutoriais.'

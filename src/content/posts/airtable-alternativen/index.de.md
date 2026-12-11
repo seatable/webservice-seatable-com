@@ -2,7 +2,7 @@
 title: 'Die 8 besten Airtable-Alternativen 2026: DSGVO, Self-Hosting & No-Code im Vergleich'
 description: 'Airtable gehört seit September 2026 Bending Spoons, ist ein US-Anbieter und lässt sich nicht selbst hosten. Wir vergleichen acht Airtable-Alternativen nach Preis, Hosting, DSGVO, Self-Hosting und Import aus Airtable.'
 date: 2026-09-30
-lastmod: '2026-10-05'
+lastmod: '2026-12-08'
 author: 'cdb'
 url: '/de/beste-airtable-alternativen'
 color: '#dee0e6'
@@ -34,7 +34,7 @@ register:
 
 **Airtable hat einen neuen Eigentümer.** Der Softwarekonzern Bending Spoons hat die Übernahme von Airtable am 4. September 2026 abgeschlossen, für einen Unternehmenswert von rund 1,3 Milliarden US-Dollar ([Pressemitteilung](https://investors.bendingspoons.com/newsroom/bending-spoons-completes-acquisition-of-airtable)). Bending Spoons kündigt an, stark in Produkt, Support und Vertrieb zu investieren. Konkrete Änderungen an Preisen oder Tarifen sind bisher nicht bekannt. Nach früheren Übernahmen wie Evernote hat Bending Spoons allerdings Personal abgebaut und Preise erhöht ([Reworked](https://www.reworked.co/digital-workplace/bending-spoons-acquires-airtable-for-1285b/)). Viele Teams nehmen das zum Anlass, ihre Abhängigkeit von einem einzelnen Anbieter zu prüfen.
 
-**Airtable wird mit dem Team teuer.** Airtable Team kostet 20 US-Dollar pro Nutzer und Monat bei jährlicher Zahlung, Airtable Business 45 US-Dollar. Im Tarif Team ist eine Base auf 50.000 Datensätze begrenzt, in Business auf 125.000. Auch die API ist begrenzt: Im Tarif Team sind 100.000 API-Aufrufe pro Monat enthalten, in Free nur 1.000. Wer Airtable über n8n, Make oder Zapier mit anderen Systemen verbindet, stößt schnell an diese Grenze ([Airtable-Tarife](https://support.airtable.com/docs/airtable-plans)).
+**Airtable wird mit dem Team teuer.** Airtable Team kostet 20 US-Dollar pro Nutzer und Monat bei jährlicher Zahlung, Airtable Business 45 US-Dollar. Im Tarif Team ist eine Base auf 50.000 Datensätze begrenzt, in Business auf 125.000. Auch die API ist begrenzt: Im Tarif Team sind 100.000 API-Aufrufe pro Monat enthalten, in Free nur 1.000. Wer Airtable über n8n, Make oder Zapier mit anderen Systemen verbindet, stößt schnell an diese Grenze ([Airtable-Tarife](https://support.airtable.com/docs/airtable-plans)). Was Sie tun können, wenn eine Base voll ist: [Airtable-Zeilenlimit]({{< relref "posts/airtable-record-limits" >}}).
 
 **Airtable ist ein US-Anbieter.** Das Unternehmen sitzt in San Francisco und unterliegt damit dem US CLOUD Act. Eine Datenhaltung in Europa gibt es nur im höchsten Tarif Enterprise Scale, und auch dort bleiben Metadaten wie Base-Namen, Skripte und Nutzerdaten in den USA ([Airtable-Hilfe](https://support.airtable.com/docs/european-data-residency-at-airtable)). In der offiziellen [Liste des EU-US Data Privacy Framework](https://www.dataprivacyframework.gov/list) haben wir Airtable nicht gefunden (Stand: 30.09.2026).
 
@@ -80,7 +80,7 @@ SeaTable ist eine No-Code-Datenbank der SeaTable GmbH aus Mainz. Bases, Tabellen
 - Ein Big-Data-Backend für große Datenmengen und ein eigener KI-Server in Deutschland für KI-Automationen.
 
 **Wo Airtable besser ist:**
-- **KI:** Airtable bietet deutlich mehr KI-Unterstützung. Mit Omni entstehen Apps und Agenten aus einer Beschreibung, Field Agents füllen Felder automatisch. SeaTable nutzt KI bisher vor allem in Automationen und Skripten. Mit der kommenden Version 7.0 kann die KI auch Tabellen und Felder anlegen.
+- **KI:** Airtable bietet deutlich mehr KI-Unterstützung. Mit Omni entstehen Apps und Agenten aus einer Beschreibung, Field Agents füllen Felder automatisch. In SeaTable bearbeitet und analysiert der KI-Chat Datensätze in bestehenden Bases (Cloud und Dedicated), und der App Builder erstellt Seiten aus einer Beschreibung. Tabellen und Felder per KI anlegen geht noch nicht.
 - **Spaltentypen:** Airtable hat 28, SeaTable 26.
 - **Support:** Airtable bietet optional Corporate Support mit SLAs, SeaTable nicht.
 - **Ökosystem:** Zu Airtable gibt es mehr Integrationen von Drittanbietern, Vorlagen und Anleitungen.
@@ -259,7 +259,7 @@ Google Sheets ist eine Tabellenkalkulation, AppSheet baut daraus Apps ohne Code.
 | Kostenlose Version | ✅ | ✅ | ✅ | ✅ | – | ✅ | ✅ | ✅ |
 | Import aus Airtable | ✅ | ✅ | ✅ | ✅ | ✅ | – | – | – |
 | Python-Skripte oder -Formeln in der Base | ✅ | – | – | ✅ | – | – | – | – |
-| KI baut Tabellen und Felder | mit Version 7.0 | ✅ | ab Plus | ✅ | ✅ | ab Business | mit Copilot-Lizenz | über AppSheet |
+| KI baut Tabellen und Felder | – | ✅ | ab Plus | ✅ | ✅ | ab Business | mit Copilot-Lizenz | über AppSheet |
 | Apps und Interfaces | ✅ App Builder | ✅ Application Builder | ab Plus | Seiten mit Widgets | Dashboards | – | über Power Apps | ✅ AppSheet |
 | Automationen | ✅ | ✅ | ✅ | ab Business | ✅ | ab Plus | über Power Automate | über AppSheet |
 | Rechte auf Spalten- oder Zeilenebene | Spalten ab Plus, Zeilen über Apps | Rollen ab Advanced | Felder ab Business, Zeilen ab Scale | ✅ | Felder ab Professional, Datensätze ab Enterprise | Zeilen ab Business | ✅ | über AppSheet |
@@ -300,7 +300,7 @@ In vielen Listen mit Airtable-Alternativen tauchen weitere Werkzeuge auf. Wir ha
 
 - **Teable:** eine junge Open-Source-Alternative (AGPL-3.0) auf Basis von PostgreSQL. Interessant für technische Teams, aber noch nicht so ausgereift wie die Werkzeuge in unserem Vergleich. Wir beobachten die Entwicklung.
 - **Coda:** verbindet Dokumente mit Tabellen und Bausteinen für kleine Anwendungen. Ähnlich wie Notion eher ein Dokumentenwerkzeug als eine Datenbank.
-- **ClickUp, monday.com, Asana und Smartsheet:** Werkzeuge für Projekt- und Aufgabenmanagement. Sie eignen sich, wenn Sie Airtable vor allem für Projekte genutzt haben, aber nicht als allgemeine Datenbank.
+- **ClickUp, monday.com, Asana und Smartsheet:** Werkzeuge für Projekt- und Aufgabenmanagement. Sie eignen sich, wenn Sie Airtable vor allem für Projekte genutzt haben, aber nicht als allgemeine Datenbank. Einen Vergleich aus Sicht von Smartsheet-Nutzern finden Sie in unseren [Smartsheet-Alternativen]({{< relref "posts/beste-smartsheet-alternativen" >}}).
 - **Zoho Creator:** eine Low-Code-Plattform für eigene Geschäftsanwendungen. Mächtig, aber deutlich näher an der Softwareentwicklung als Airtable.
 - **Microsoft Excel:** keine Datenbank, sondern eine Tabellenkalkulation. Den Unterschied erklären wir in den FAQ.
 
@@ -332,7 +332,7 @@ Das lässt sich nicht pauschal beantworten. Airtable ist ein US-Unternehmen und 
 {{< /faq >}}
 
 {{< faq "Was ändert sich durch die Übernahme durch Bending Spoons?" >}}
-Die Übernahme wurde am 4. September 2026 abgeschlossen. Konkrete Änderungen an Preisen und Tarifen sind bisher nicht angekündigt.
+Die Übernahme wurde am 4. September 2026 abgeschlossen. Konkrete Änderungen an Preisen und Tarifen sind bisher nicht angekündigt. Was das für Kunden bedeutet und wie Sie Ihre Daten exportieren: [Airtable und Bending Spoons]({{< relref "posts/airtable-bending-spoons" >}}).
 {{< /faq >}}
 
 {{< faq "Gibt es eine kostenlose Airtable-Alternative?" >}}
@@ -373,5 +373,6 @@ Die beste Airtable-Alternative hängt davon ab, was Sie an Airtable ersetzen wol
 
 Wir prüfen Preise, Limits und Funktionen regelmäßig und halten Änderungen hier fest.
 
+- **8. Dezember 2026:** KI-Funktionen von SeaTable auf Version 7.0 aktualisiert.
 - **5. Oktober 2026:** Alle Preise und Limits auf den Seiten der Anbieter geprüft. Kostenvergleich für 10 Nutzer, Funktionen zu Apps, Automationen, Rechten und Single Sign-on sowie den Preis von Microsoft 365 ergänzt.
 - **30. September 2026:** Erste Fassung.

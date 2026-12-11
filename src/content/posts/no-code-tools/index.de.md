@@ -5,6 +5,7 @@ seo:
     title: 'Die Top 10 No-Code-Tools im Vergleich'
     description: 'Entdecken Sie die besten No-Code-Tools auf dem Markt und erfahren Sie, wie Sie ohne Programmierkenntnisse Ihre Projekte umsetzen können!'
 date: 2026-01-14
+lastmod: 2026-12-11
 url: '/de/no-code-tools'
 tags:
     - 'Toolings & Plugins'
@@ -76,6 +77,8 @@ Ein Punkt verdient besondere Aufmerksamkeit. Sie sollten jederzeit in der Lage s
 
 No-Code-Tools unterscheiden sich nicht nur im Funktionsumfang, sondern auch darin, wie gut sie sich im praktischen Einsatz bewähren. In diesem Vergleich stellen wir zehn beliebte No-Code-Tools anhand klar definierter Kriterien gegenüber: Benutzerfreundlichkeit, Integrationen, Datenschutz, Skalierbarkeit und Kosten. So wird schnell sichtbar, welches Tool zu Ihren Anforderungen passt.
 
+Wenn Sie gezielt eine Datenbank suchen, die ohne Code funktioniert, finden Sie in unserem [Vergleich der No-Code-Datenbank-Software]({{< relref "posts/beste-no-code-datenbanken" >}}) sieben Werkzeuge im Detail.
+
 ### Baserow 
 
 Baserow ist eine Open-Source-No-Code-Datenbank, mit der sich Tabellen, Relationen und verschiedene Views wie Grid, Kanban, Galerie, Kalender oder Formulare ohne Programmierkenntnisse modellieren und im Team nutzen lassen. Die Server der Software befinden sich in Amsterdam (Niederlande). Über eine REST-API und Webhooks lassen sich Integrationen umsetzen, zudem stehen einige Templates zur Verfügung. Der Import und Export von Daten ist ebenfalls möglich.  
@@ -88,7 +91,7 @@ Baserow ist eine Open-Source-No-Code-Datenbank, mit der sich Tabellen, Relatione
 | **Skalierbarkeit**         | hoch (kein Row-Limit)                                              | 
 | **Kosten**                 | kostenlose Grundversion, erweiterte Funktionen ab 10 US-Dollar     | 
  
-### AirTable
+### Airtable
 
 Airtable kombiniert die Flexibilität einer Tabellenkalkulation mit den Funktionen einer [relationalen Datenbank]({{< relref "posts/relationale-datenbank" >}}) und eignet sich besonders für Teams, die Projekte, Inhalte und Prozesse visuell organisieren möchten. Es handelt sich um ein Cloud-basiertes No-Code-Tool aus den USA, das primär als flexible Datenbank sowie als Projekt- und Prozessplattform genutzt wird. Für den Datenaustausch stehen sowohl CSV- und Excel-Exporte als auch ein API-Zugriff zur Verfügung.
 
@@ -97,8 +100,8 @@ Airtable kombiniert die Flexibilität einer Tabellenkalkulation mit den Funktion
 | **Benutzerfreundlichkeit** | hoch                                                               | 
 | **Integrationen**          | hoch                                                               | 
 | **Datenschutz**            | mittel (US-Cloud)                                                  | 
-| **Skalierbarkeit**         | hoch (kein Row-Limit)                                              | 
-| **Kosten**                 | kostenlose Basisversion, erweiterte Funktionen ab 20 US-Dollar     |
+| **Skalierbarkeit**         | mittel (50.000 Datensätze pro Base im Team-Tarif, 125.000 im Business-Tarif) | 
+| **Kosten**                 | kostenlose Basisversion (1.000 Datensätze pro Base), erweiterte Funktionen ab 20 US-Dollar pro Nutzer und Monat |
 
 ### Google AppSheet 
 
@@ -110,7 +113,7 @@ Google AppSheet eignet sich besonders dafür, bestehende Tabellen wie Google She
 | **Integrationen**          | hoch                                                               | 
 | **Datenschutz**            | mittel (US-Cloud)                                                  | 
 | **Skalierbarkeit**         | hoch                                                               | 
-| **Kosten**                 | kostenlose Basisversion, erweiterte Funktionen ab 5 US-Dollar      |
+| **Kosten**                 | keine dauerhafte Gratisversion (kostenlos testen mit bis zu 10 Nutzern), ab 5 US-Dollar pro Nutzer und Monat |
 
 ### Glide 
 
@@ -122,7 +125,7 @@ Wenn es darum geht, in kurzer Zeit ansprechende Web- und Mobile-Apps aus Tabelle
 | **Integrationen**          | mittel-hoch                                                        | 
 | **Datenschutz**            | mittel (US-Cloud)                                                  | 
 | **Skalierbarkeit**         | mittel-hoch                                                        | 
-| **Kosten**                 | kostenlose Basisversion, erweiterte Funktionen ab 19 US-Dollar     | 
+| **Kosten**                 | kostenlose Basisversion, erweiterte Funktionen ab 25 US-Dollar pro Monat | 
 
 ### smapOne 
 
@@ -134,7 +137,7 @@ smapOne richtet sich vor allem an Einsatzszenarien, in denen Teams mobil auf str
 | **Integrationen**          | mittel                                                             | 
 | **Datenschutz**            | hoch (DSGVO-konform)                                               | 
 | **Skalierbarkeit**         | hoch                                                               | 
-| **Kosten**                 | keine kostenlose Basisversion, Preis auf Anfrage                   |
+| **Kosten**                 | keine kostenlose Version (14 Tage testen), Preis auf Anfrage |
 
 ### NocoDB
 
@@ -160,7 +163,7 @@ n8n zeichnet sich besonders durch seinen Open‑Source-Ansatz aus und ermöglich
 | **Integrationen**          | sehr hoch                                                          | 
 | **Datenschutz**            | hoch (Self-Hosting möglich)                                        | 
 | **Skalierbarkeit**         | hoch                                                               | 
-| **Kosten**                 | kostenlose Version, erweiterte Funktionen ab 20 Euro               | 
+| **Kosten**                 | Community Edition kostenlos zum Selbsthosten, Cloud ab 20 Euro pro Monat (jährliche Zahlung) | 
 
 ### Softr
 
@@ -172,7 +175,7 @@ Softr entfaltet seine Stärken besonders dann, wenn aus Airtable- oder ähnliche
 | **Integrationen**          | hoch                                                               | 
 | **Datenschutz**            | mittel-hoch                                                        | 
 | **Skalierbarkeit**         | hoch                                                               | 
-| **Kosten**                 | kostenlose Version, erweiterte Funktionen ab 49 US-Dollar          | 
+| **Kosten**                 | kostenlose Version, erweiterte Funktionen ab 19 US-Dollar pro Monat (jährliche Zahlung) | 
 
 ### Zapier
 
@@ -184,13 +187,13 @@ Zapier überzeugt besonders, wenn möglichst viele SaaS-Tools ohne Programmierau
 | **Integrationen**          | sehr hoch                                                          | 
 | **Datenschutz**            | mittel (US-Cloud)                                                  | 
 | **Skalierbarkeit**         | hoch                                                               | 
-| **Kosten**                 | kostenlose Version, erweiterte Funktionen ab 19,99 US-Dollar       | 
+| **Kosten**                 | kostenlose Version, erweiterte Funktionen ab 19,99 US-Dollar pro Monat (jährliche Zahlung) | 
 
 ### SeaTable 
 
 SeaTable zeichnet sich als tabellenbasierte No-Code-Plattform besonders durch **EU-Hosting, Self-Hosting-Möglichkeiten und DSGVO-Konformität** aus, wodurch es sich deutlich von vielen US-Alternativen abhebt. Die Plattform eignet sich für Teams, die eine Airtable-ähnliche Oberfläche nutzen möchten, gleichzeitig aber volle Datenkontrolle, On-Premise-Optionen und eine souveräne IT-Architektur benötigen.
 
-Neben Tabellen mit Relationen, verschiedenen Views und klassischen Automationen bietet SeaTable **KI-unterstützte Automationen, die auf Wunsch über einen selbstgehosteten KI-Server betrieben werden können**. Dadurch lassen sich KI-Funktionen wie Textgenerierung, Klassifizierung oder Analyse direkt in Workflows integrieren, ohne sensible Daten an externe Cloud-KI-Dienste auszulagern.
+Neben Tabellen mit Relationen, verschiedenen Views und klassischen Automationen bietet SeaTable **einen KI-Chat und KI-Aktionen in Automationen, mit einem Sprachmodell, das SeaTable selbst bei Exoscale in Deutschland betreibt**. KI-Funktionen wie Zusammenfassen, Klassifizieren oder Extrahieren von Informationen lassen sich so direkt in Workflows integrieren, ohne Daten an einen externen KI-Anbieter zu übermitteln.
 
 Ein weiterer zentraler Baustein ist der integrierte App Builder, mit dem sich aus bestehenden Tabellen ohne Programmierung individuelle Web-Apps und interne Anwendungen erstellen lassen – inklusive Logik, Benutzerführung und Berechtigungen. Ergänzt wird dies durch ein eigenes Speicher-Backend sowie flexible Integrationen über Automationen, Skripte und APIs.
 
@@ -202,7 +205,7 @@ Der Datenexport ist über CSV/Excel, API oder Backup-Funktionen jederzeit mögli
 | **Integrationen**          | hoch                                                               | 
 | **Datenschutz**            | sehr hoch                                                          | 
 | **Skalierbarkeit**         | hoch                                                               | 
-| **Kosten**                 | kostenlose Basisversion, erweiterte Funktionen ab 7 Euro  | 
+| **Kosten**                 | kostenlose Basisversion (10.000 Zeilen, 25 Nutzer), erweiterte Funktionen ab 7 Euro pro Nutzer und Monat | 
 
 ## Fazit
 
@@ -230,9 +233,17 @@ Die Wahl des richtigen No-Code-Anbieters hängt stark von Ihren Zielen und Rahme
 Ja, mit No-Code-Tools lassen sich [Rechnungen erstellen]({{< relref "templates/finance/invoice-creation" >}}). Typischerweise werden dafür Kundendaten, Leistungen und Beträge in Tabellen verwaltet und automatisiert zusammengeführt. Rechnungen können so direkt erstellt und als PDF ausgegeben werden.
 {{< /faq >}}
 
+## Quellen
 
+Preise und Limits am 11. Dezember 2026 auf den Websites der Anbieter geprüft.
 
-
-
-
-
+- Baserow: [Preise](https://baserow.io/pricing)
+- Airtable: [Tarife und Limits](https://support.airtable.com/docs/airtable-plans)
+- Google AppSheet: [Preise](https://about.appsheet.com/pricing/)
+- Glide: [Preise](https://www.glideapps.com/pricing)
+- smapOne: [Preise](https://www.smapone.com/preise)
+- NocoDB: [Preise](https://nocodb.com/pricing)
+- n8n: [Preise](https://n8n.io/pricing/)
+- Softr: [Preise](https://www.softr.io/pricing)
+- Zapier: [Preise](https://zapier.com/pricing)
+- SeaTable: [Preise]({{< relref "pages/prices" >}})

@@ -4,8 +4,8 @@ description: 'Ligue o Claude Desktop à sua base SeaTable através do servidor M
 weight: 2
 url: '/pt/ajuda/ligar-agente-ia-ao-claude-desktop'
 seo:
-    title: 'Ligar o SeaTable ao Claude Desktop — Configuração em 5 minutos'
-    description: 'Como ligar o Claude Desktop à sua base SeaTable através do servidor MCP: criar um token API, adicionar a configuração e fazer a sua primeira pergunta.'
+    title: 'Ligar o Claude Desktop ao SeaTable através do servidor MCP'
+    description: 'Ligue o Claude Desktop à sua base do SeaTable com o servidor MCP oficial do SeaTable (mcp.seatable.com), passo a passo e sem programação.'
 ---
 
 Neste guia, vai ligar o Claude Desktop à sua base SeaTable. Após a configuração, pode fazer perguntas ao Claude sobre os seus dados e pedir-lhe que edite entradas diretamente a partir do chat. A configuração demora cerca de cinco minutos.

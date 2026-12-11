@@ -5,7 +5,7 @@ seo:
     title: 'Excel-Alternative für Teams: Datenbank mit Tabellenoberfläche | SeaTable'
     description: 'Aus Excel herausgewachsen? SeaTable ist eine Datenbank, die sich wie eine Tabelle anfühlt: verknüpfte Tabellen statt SVERWEIS, gemeinsames Arbeiten, Rechte, Hosting in Deutschland.'
 date: '2025-03-30'
-lastmod: '2026-10-13'
+lastmod: '2026-12-07'
 sitemap:
     priority: 0.9
 url: '/de/excel-alternative'
@@ -202,6 +202,8 @@ sections:
             a: 'Nicht innerhalb der Base, dort gelten Rechte für Tabellen, Ansichten und Spalten. Dafür gibt es Apps: Sie bauen mit dem App-Builder eine Oberfläche mit voreingestellten Filtern, die App-Nutzer nicht ändern können, und geben nur diese App frei.'
           - q: 'Kann SeaTable meine Daten mit KI auswerten?'
             a: 'Ja, auf zwei Wegen. Im KI-Chat stellen Sie Fragen über eine ganze Tabelle in normaler Sprache, etwa nach Verteilungen oder Fristen. KI-Automationen bearbeiten jeden Datensatz einzeln: Sie fassen zusammen, ordnen zu oder kommentieren mit einem eigenen Prompt die Kennzahlen eines Datensatzes. Diagramme und Pivot-Tabellen erstellen Sie selbst im Statistik-Modul.'
+          - q: 'Wir wollen weg von Microsoft 365. Was nehmen wir statt Excel-Listen im Team?'
+            a: 'Das hängt davon ab, was die Excel-Dateien leisten. Für Rechenmodelle und klassische Tabellen genügt eine Tabellenkalkulation wie LibreOffice Calc, OnlyOffice oder Collabora Online; die beiden letzten lassen sich zusammen mit Nextcloud auch selbst betreiben. Sind die Dateien eigentlich gemeinsame Listen – Kunden, Projekte, Geräte, Termine, oft auch in Microsoft Lists –, passt eine Datenbank wie SeaTable besser: Sie importieren die Excel-Datei, alle arbeiten gleichzeitig daran, und Formulare, Erinnerungen und Automationen sind eingebaut. SeaTable Cloud läuft in Rechenzentren in Frankfurt und München, Vertragspartner ist die SeaTable GmbH mit Sitz in Mainz; alternativ betreiben Sie SeaTable auf eigenen Servern. E-Mail, Dokumente und Chat ersetzt SeaTable nicht, dafür brauchen Sie weiterhin eigene Werkzeuge.'
           - q: 'Ist SeaTable DSGVO-konform?'
             a: 'Daten in SeaTable Cloud werden ausschließlich in deutschen Rechenzentren verarbeitet, laufend überwacht und regelmäßig gesichert. Wer die Daten nicht aus dem Haus geben möchte, betreibt SeaTable Server selbst. Einzelheiten stehen in der Datenschutzerklärung.'
           - q: 'Welche Excel-Alternativen gibt es außer SeaTable?'

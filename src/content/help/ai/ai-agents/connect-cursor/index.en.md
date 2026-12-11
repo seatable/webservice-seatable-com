@@ -4,8 +4,8 @@ description: 'Connect Cursor to your SeaTable base via the MCP server — explai
 weight: 4
 url: '/en/help/connect-ai-agent-with-cursor'
 seo:
-    title: 'Connect SeaTable with Cursor — Setup in 5 Minutes'
-    description: 'How to connect Cursor to your SeaTable base via MCP server: create an API token, add the MCP server, and ask your first question.'
+    title: 'Connect Cursor to SeaTable via MCP Server'
+    description: 'Connect Cursor to your SeaTable base with the official SeaTable MCP server (mcp.seatable.com) – step by step, no programming required.'
 ---
 
 In this guide, you will connect Cursor to your SeaTable base. Cursor is an AI-powered code editor whose chat function is excellent for interacting with your data. Once set up, you can ask questions about your SeaTable data in the Cursor chat and have entries edited directly. The setup takes about five minutes.

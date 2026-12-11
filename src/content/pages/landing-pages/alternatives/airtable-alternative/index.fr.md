@@ -5,7 +5,7 @@ seo:
     title: 'Alternative à Airtable : conforme au RGPD, cloud et sur site | SeaTable'
     description: 'SeaTable est l''alternative à Airtable venue d''Allemagne : serveurs à Francfort et à Munich, import de vos bases Airtable, également disponible en auto-hébergement. Commencez gratuitement.'
 date: '2025-05-02'
-lastmod: '2026-10-05'
+lastmod: '2026-12-08'
 sitemap:
     priority: 0.9
 url: '/fr/alternative-airtable/'
@@ -193,7 +193,7 @@ sections:
       items:
       - icon: robot
         headline: L'IA pour créer des bases
-        text: 'Airtable offre nettement plus d''assistance par l''IA. Avec Omni, vous créez des applications et des agents à partir d''une description en langage naturel, et les « Field Agents » remplissent automatiquement des champs, par exemple grâce à l''analyse de documents ou à des recherches sur le Web. Jusqu''à présent, SeaTable utilise l''IA surtout dans les automatisations et les scripts, mais avec son propre modèle de langage en Allemagne.'
+        text: 'Airtable offre nettement plus d''assistance par l''IA. Avec Omni, vous créez des applications et des agents à partir d''une description en langage naturel, et les « Field Agents » remplissent automatiquement des champs, par exemple grâce à l''analyse de documents ou à des recherches sur le Web. Dans SeaTable, le chat IA modifie et analyse les enregistrements de bases existantes (cloud et Dedicated), et l''App Builder crée des pages à partir d''une description, avec son propre modèle de langage en Allemagne. Créer des tables et des champs avec l''IA n''est pas encore possible.'
       - icon: expand
         headline: Davantage de types de colonnes
         text: 'Airtable propose 28 types de colonnes, SeaTable 26.'
@@ -432,7 +432,7 @@ sections:
             a: 'Oui. N''hésitez pas à nous contacter, nous serons ravis de vous en dire plus sur nos réductions.'
 
           - q: En quoi les tarifs de SeaTable diffèrent-ils de ceux d'Airtable ?
-            a: 'L''abonnement payant d''entrée de gamme SeaTable Plus coûte 7 € par utilisateur et par mois, SeaTable Enterprise 14 € (avec facturation annuelle dans les deux cas). Airtable Team coûte 20 dollars américains, Airtable Business 45 dollars américains par utilisateur et par mois (état : octobre 2026). Les formules gratuites diffèrent également : SeaTable Free permet jusqu''à 10 000 lignes et 25 utilisateurs, Airtable Free 1 000 enregistrements par base et 5 éditeurs au maximum.'
+            a: 'L''abonnement payant d''entrée de gamme SeaTable Plus coûte 7 € par utilisateur et par mois, SeaTable Enterprise 14 € (avec facturation annuelle dans les deux cas). Airtable Team coûte 20 dollars américains, Airtable Business 45 dollars américains par utilisateur et par mois (état : octobre 2026). Les formules gratuites diffèrent également : SeaTable Free permet jusqu''à 10 000 lignes et 25 utilisateurs, Airtable Free 1 000 enregistrements par base et 5 éditeurs au maximum. Que faire quand une base est pleine : [limites d’enregistrements d’Airtable]({{< relref "posts/airtable-record-limits" >}}).'
 
           - q: SeaTable propose-t-il un service d'assistance ?
             a: 'Oui, notre équipe d''assistance répond à toutes vos questions sur SeaTable, et notre forum communautaire propose de nombreuses réponses et de nombreux tutoriels.'

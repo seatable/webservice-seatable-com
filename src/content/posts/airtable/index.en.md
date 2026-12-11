@@ -5,6 +5,7 @@ seo:
     title: 'Airtable review | Airtable pricing | Airtable free'
     description: 'What is Airtable and what is Airtable used for? This Airtable review looks at the Airtable experience of other users and Airtable pricing.'
 date: 2025-08-21
+lastmod: '2026-12-08'
 categories:
     - 'best-practice'
 tags:
@@ -94,13 +95,13 @@ Like most cloud providers, Airtable relies on a **pay-as-you-go model**. This me
 | ------------------------------ | ----------------------------- | ----------------------------- | ----------------------------- | ----------------------------- |
 | **Price per user/month** | - | 24 USD | 54 USD | individual |
 | **Maximum number of users** | 5 | unlimited | unlimited | unlimited |
-| **Records per base** | 1,000 | 50,000 | 125,000 | 500,000 |
-| **Storage limit per base** | 1 GB | 20 GB | 100 GB | 1,000 GB |
-| **Automation runs per month** | 100 | 25,000 | 100,000 | 500,000 |
+| **Records per base** | 1,000 | 50,000 | 125,000 | not published |
+| **Storage limit per base** | 1 GB | 20 GB | 100 GB | not published |
+| **Automation runs per month** | 100 | 25,000 | 100,000 | not published |
 | **Change history** | 2 weeks | 1 year | 2 years | 3 years |
 | **AI credits** | 500 | 15,000 | 20,000 | 25,000 |
 
-This table lists the most important limits that could prompt you to upgrade. If you are interested in finding out more about which Airtable functions are included in which subscription, you can read the Airtable pricing in detail on the company's website.
+This table lists the most important limits that could prompt you to upgrade. If you are interested in finding out more about which Airtable functions are included in which subscription, you can read the Airtable pricing in detail on the company's website. What you can do when a base is full, and which alternatives hold more rows, is explained in [Airtable record limits]({{< relref "posts/airtable-record-limits" >}}).
 
 ### How you can use Airtable for free
 

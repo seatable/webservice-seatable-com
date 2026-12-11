@@ -52,7 +52,7 @@ sections:
           - key: 'Rows'
             values: ['10,000', '50,000', '∞', '∞']
           - key: 'Max. rows per base'
-            values: ['10.000', '50.000', '100.000', '200.000']
+            values: ['10,000', '50,000', '100,000', '200,000']
           - key: 'Storage space'
             values: ['2 GB', '50 GB', '100 GB', '∞']
           - key: 'Snapshot retention period'
@@ -62,7 +62,7 @@ sections:
           - key: 'Python script runs (per month and user)'
             values: ['100 (fixed)', '250', '1.000', '∞']
           - key: 'API calls (per month and user)'
-            values: ['3,000 (fixed)', '10.000', '50.000', '∞']
+            values: ['3,000 (fixed)', '10,000', '50,000', '∞']
           - type: section
             label: 'Features'
           - key: '26 column types'
