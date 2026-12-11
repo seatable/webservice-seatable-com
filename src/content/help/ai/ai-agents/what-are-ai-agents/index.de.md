@@ -4,8 +4,8 @@ description: 'KI-Agenten greifen per MCP direkt auf Ihre SeaTable-Daten zu. Erfa
 weight: 1
 url: '/de/hilfe/was-sind-ki-agenten'
 seo:
-    title: 'Was sind KI-Agenten und wie funktionieren sie mit SeaTable?'
-    description: 'KI-Agenten verbinden sich per MCP Server direkt mit Ihren SeaTable-Daten. Lesen, schreiben und analysieren Sie Ihre Daten in natürlicher Sprache — ohne Programmierkenntnisse.'
+    title: 'SeaTable MCP-Server: KI-Agenten mit Ihren Daten verbinden'
+    description: 'Der offizielle MCP-Server von SeaTable (mcp.seatable.com, Open Source unter MIT) verbindet KI-Agenten wie Claude, ChatGPT und Cursor mit Ihren Daten: lesen, schreiben und auswerten in natürlicher Sprache.'
 ---
 
 KI-Assistenten wie Claude, ChatGPT oder Copilot sind leistungsfähige Werkzeuge — aber sie haben ein grundlegendes Problem: Sie kennen Ihre Daten nicht. Wenn Sie eine Frage zu Ihren Projekten, Kunden oder Lagerbeständen stellen wollen, müssen Sie die Daten erst exportieren, in den Chat einfügen und der KI erklären, was die Spalten bedeuten. Das ist umständlich und fehleranfällig.

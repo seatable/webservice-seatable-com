@@ -4,8 +4,8 @@ description: 'Verbinden Sie Claude Desktop über den MCP Server mit Ihrer SeaTab
 weight: 2
 url: '/de/hilfe/ki-agent-mit-claude-desktop-verbinden'
 seo:
-    title: 'SeaTable mit Claude Desktop verbinden — Einrichtung in 5 Minuten'
-    description: 'So verbinden Sie Claude Desktop per MCP Server mit Ihrer SeaTable-Base: API-Token erstellen, Konfiguration einfügen und die erste Frage stellen.'
+    title: 'Claude Desktop per MCP-Server mit SeaTable verbinden'
+    description: 'Claude Desktop mit dem offiziellen MCP-Server von SeaTable (mcp.seatable.com) mit Ihrer Base verbinden – Schritt für Schritt, ohne Programmierung.'
 ---
 
 In dieser Anleitung verbinden Sie Claude Desktop mit Ihrer SeaTable-Base. Nach der Einrichtung können Sie Claude Fragen zu Ihren Daten stellen und Einträge direkt aus dem Chat heraus bearbeiten lassen. Die Einrichtung dauert etwa fünf Minuten.

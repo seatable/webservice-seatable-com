@@ -4,8 +4,8 @@ description: 'Connect Claude Code to your SeaTable base via the MCP server — e
 weight: 3
 url: '/en/help/connect-ai-agent-with-claude-code'
 seo:
-    title: 'Connect SeaTable with Claude Code — Setup in 5 Minutes'
-    description: 'How to connect Claude Code to your SeaTable base via MCP server: create an API token, add the MCP server via CLI, and ask your first question.'
+    title: 'Connect Claude Code to SeaTable via MCP Server'
+    description: 'Connect Claude Code to your SeaTable base with the official SeaTable MCP server (mcp.seatable.com) – step by step, no programming required.'
 ---
 
 In this guide, you will connect Claude Code to your SeaTable base. Once set up, you can ask Claude questions about your data and have it edit entries directly from the terminal. The setup takes about five minutes.
