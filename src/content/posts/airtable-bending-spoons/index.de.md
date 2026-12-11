@@ -23,7 +23,7 @@ register:
 ## Kurz gesagt
 
 - **Die Übernahme:** Bending Spoons hat die Übernahme von Airtable am 4. September 2026 abgeschlossen.
-- **Seitdem:** Im Oktober 2026 hat Bending Spoons einen großen Teil des Airtable-Teams entlassen. Airtable hat seinen Kunden mitgeteilt, dass sich an Tarif, Preis und Service vorerst nichts ändert.
+- **Seitdem:** Im Oktober 2026 hat Bending Spoons Stellenabbau bei Airtable angekündigt; eine Gesamtzahl wurde nicht genannt. Airtable hat seinen Kunden mitgeteilt, dass sich an Tarif, Preis und Service vorerst nichts ändert.
 - **Die Vorgeschichte:** Nach früheren Übernahmen wie Evernote, WeTransfer und Vimeo hat Bending Spoons deutlich Personal abgebaut, bei Evernote zusätzlich den kostenlosen Tarif eingeschränkt.
 - **Ihre Daten:** Airtable bietet keinen Export einer ganzen Base per Klick. Sie exportieren jede Tabelle einzeln als CSV, laden Anhänge separat herunter und bauen Automationen und Interfaces anderswo neu auf.
 - **Unsere Empfehlung:** Exportieren Sie Ihre Daten vorsorglich, prüfen Sie Ihre Vertragsbedingungen – und entscheiden Sie in Ruhe.
@@ -36,7 +36,7 @@ Nach eigenen Angaben will Bending Spoons stark in Produkt, Kundensupport und Ver
 
 ## Was sich seitdem geändert hat
 
-**Stellenabbau.** Im Oktober 2026 hat Bending Spoons angekündigt, einen großen Teil der Belegschaft von Airtable zu entlassen. Wie viele Menschen betroffen sind, hat das Unternehmen nicht bekanntgegeben ([InformationWeek](https://www.informationweek.com/it-strategy/airtable-s-post-acquisition-layoffs-put-vendor-risk-in-focus)). Laut einer Meldung an die Behörden in Kalifornien betrifft der Abbau 190 Beschäftigte am Hauptsitz in San Francisco ([San Francisco Inquirer](https://sfinquirer.com/2026/10/27/airtable-warn-layoffs-190-bending-spoons/)).
+**Stellenabbau.** Im Oktober 2026 hat Bending Spoons Stellenabbau bei Airtable angekündigt. Laut Business Insider und InformationWeek ist ein „großer Teil“ der Belegschaft betroffen ([Business Insider](https://www.businessinsider.com/airtable-layoffs-job-cuts-bending-spoons-2026-10), [InformationWeek](https://www.informationweek.com/it-strategy/airtable-s-post-acquisition-layoffs-put-vendor-risk-in-focus)). Eine Zahl nannte das Unternehmen nicht. Laut einer Meldung an die Behörden in Kalifornien betrifft der Abbau 190 Beschäftigte am Hauptsitz in San Francisco ([San Francisco Inquirer](https://sfinquirer.com/2026/10/27/airtable-warn-layoffs-190-bending-spoons/)).
 
 **Offizielle Aussage an die Kunden.** Auf seiner Roadmap-Seite für 2026 schreibt Airtable: „For customers, nothing changes in your plan, price, or service.“ Für Kunden ändert sich also nichts an Tarif, Preis oder Service. Die Teams für Kundenbetreuung und Support bleiben laut Airtable vollständig erhalten ([Airtable-Roadmap](https://www.airtable.com/whatsnew/roadmap-2026)). Wie lange das gilt, steht dort nicht.
 
@@ -125,6 +125,7 @@ Geprüft am 11. Dezember 2026.
 - Airtable: [Airtable joins Bending Spoons](https://www.airtable.com/newsroom/airtable-joins-bending-spoons), 4. September 2026; [Roadmap 2026](https://www.airtable.com/whatsnew/roadmap-2026)
 - TechCrunch: [Bending Spoons to buy Airtable](https://techcrunch.com/2026/08/04/bending-spoons-to-buy-airtable-for-1-28b/), 4. August 2026
 - Reworked: [Bending Spoons acquires Airtable](https://www.reworked.co/digital-workplace/bending-spoons-acquires-airtable-for-1285b/), 4. August 2026
+- Business Insider: [Airtable's new owner is laying off a 'large part' of its team](https://www.businessinsider.com/airtable-layoffs-job-cuts-bending-spoons-2026-10), 12. Oktober 2026
 - InformationWeek: [Airtable's post-acquisition layoffs](https://www.informationweek.com/it-strategy/airtable-s-post-acquisition-layoffs-put-vendor-risk-in-focus), 15. Oktober 2026
 - San Francisco Inquirer: [Airtable WARN layoffs](https://sfinquirer.com/2026/10/27/airtable-warn-layoffs-190-bending-spoons/), 27. Oktober 2026
 - Frühere Übernahmen: [Engadget (Evernote)](https://www.engadget.com/evernote-is-relocating-to-europe-after-laying-off-most-of-its-us-workforce-205012133.html), [TechCrunch (Evernote)](https://techcrunch.com/2023/11/29/its-official-evernote-will-restrict-free-users-to-50-notes), [TechCrunch (WeTransfer)](https://techcrunch.com/2024/09/08/bending-spoons-plans-to-lay-off-75-of-wetransfer-staff-after-acquisition), [TechCrunch (Vimeo)](https://techcrunch.com/2026/01/22/vimeo-starts-layoffs-after-acquisition-by-bending-spoons)

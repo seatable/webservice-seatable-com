@@ -23,7 +23,7 @@ register:
 ## In a nutshell
 
 - **The acquisition:** Bending Spoons completed its acquisition of Airtable on September 4, 2026.
-- **Since then:** in October 2026, Bending Spoons laid off a large part of Airtable's team. Airtable told customers that nothing changes in their plan, price or service for now.
+- **Since then:** in October 2026, Bending Spoons announced job cuts at Airtable; it did not disclose a total number. Airtable told customers that nothing changes in their plan, price or service for now.
 - **The track record:** after earlier acquisitions such as Evernote, WeTransfer and Vimeo, Bending Spoons cut staff significantly; at Evernote, it also restricted the free plan.
 - **Your data:** Airtable has no one-click export of a whole base. You export each table as CSV, download attachments separately and rebuild automations and interfaces elsewhere.
 - **Our recommendation:** export your data as a precaution, check your contract terms – and decide calmly.
@@ -36,7 +36,7 @@ Bending Spoons says it will invest "heavily in Airtable's product, customer supp
 
 ## What has changed since then
 
-**Layoffs.** In October 2026, Bending Spoons announced that it would lay off a large part of Airtable's workforce. The company did not disclose how many people are affected ([InformationWeek](https://www.informationweek.com/it-strategy/airtable-s-post-acquisition-layoffs-put-vendor-risk-in-focus)). According to a notice to the California authorities, 190 employees at the San Francisco headquarters are affected ([San Francisco Inquirer](https://sfinquirer.com/2026/10/27/airtable-warn-layoffs-190-bending-spoons/)).
+**Layoffs.** In October 2026, Bending Spoons announced job cuts at Airtable. According to Business Insider and InformationWeek, a "large part" of the workforce is affected ([Business Insider](https://www.businessinsider.com/airtable-layoffs-job-cuts-bending-spoons-2026-10), [InformationWeek](https://www.informationweek.com/it-strategy/airtable-s-post-acquisition-layoffs-put-vendor-risk-in-focus)). The company did not disclose a number. According to a notice to the California authorities, 190 employees at the San Francisco headquarters are affected ([San Francisco Inquirer](https://sfinquirer.com/2026/10/27/airtable-warn-layoffs-190-bending-spoons/)).
 
 **Official statement to customers.** On its 2026 roadmap page, Airtable writes: "For customers, nothing changes in your plan, price, or service." Customer engagement and support teams "remain in full force" ([Airtable roadmap](https://www.airtable.com/whatsnew/roadmap-2026)). The page does not say how long this applies.
 
@@ -125,6 +125,7 @@ Checked on December 11, 2026.
 - Airtable: [Airtable joins Bending Spoons](https://www.airtable.com/newsroom/airtable-joins-bending-spoons), September 4, 2026; [Roadmap 2026](https://www.airtable.com/whatsnew/roadmap-2026)
 - TechCrunch: [Bending Spoons to buy Airtable](https://techcrunch.com/2026/08/04/bending-spoons-to-buy-airtable-for-1-28b/), August 4, 2026
 - Reworked: [Bending Spoons acquires Airtable](https://www.reworked.co/digital-workplace/bending-spoons-acquires-airtable-for-1285b/), August 4, 2026
+- Business Insider: [Airtable's new owner is laying off a 'large part' of its team](https://www.businessinsider.com/airtable-layoffs-job-cuts-bending-spoons-2026-10), October 12, 2026
 - InformationWeek: [Airtable's post-acquisition layoffs](https://www.informationweek.com/it-strategy/airtable-s-post-acquisition-layoffs-put-vendor-risk-in-focus), October 15, 2026
 - San Francisco Inquirer: [Airtable WARN layoffs](https://sfinquirer.com/2026/10/27/airtable-warn-layoffs-190-bending-spoons/), October 27, 2026
 - Earlier acquisitions: [Engadget (Evernote)](https://www.engadget.com/evernote-is-relocating-to-europe-after-laying-off-most-of-its-us-workforce-205012133.html), [TechCrunch (Evernote)](https://techcrunch.com/2023/11/29/its-official-evernote-will-restrict-free-users-to-50-notes), [TechCrunch (WeTransfer)](https://techcrunch.com/2024/09/08/bending-spoons-plans-to-lay-off-75-of-wetransfer-staff-after-acquisition), [TechCrunch (Vimeo)](https://techcrunch.com/2026/01/22/vimeo-starts-layoffs-after-acquisition-by-bending-spoons)
