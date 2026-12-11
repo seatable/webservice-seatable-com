@@ -5,6 +5,7 @@ seo:
     title: 'As 10 melhores ferramentas sem código em comparação'
     description: 'Descubra as melhores ferramentas sem código do mercado e aprenda como implementar os seus projetos sem conhecimentos de programação!'
 date: 2026-01-14
+lastmod: 2026-12-11
 url: '/pt/no-code-tools'
 tags:
     - 'Ferramentas e plugins'
@@ -90,7 +91,7 @@ Baserow é uma base de dados de código aberto sem código, com a qual é possí
 | **escalabilidade**         | alto (sem limite de linhas)                                              | 
 | **custos**                 | versão básica gratuita, funcionalidades adicionais a partir de 10 dólares americanos     | 
  
-### AirTable
+### Airtable
 
 O Airtable combina a flexibilidade de uma folha de cálculo com as funções de uma [base de dados relacional]({{< relref "posts/relationale-datenbank" >}}) e é especialmente adequado para equipas que pretendem organizar projetos, conteúdos e processos de forma visual. Trata-se de uma ferramenta sem código baseada na nuvem, proveniente dos EUA, que é utilizada principalmente como base de dados flexível e como plataforma de projetos e processos. Para a troca de dados, estão disponíveis exportações CSV e Excel, bem como acesso API.
 
@@ -99,8 +100,8 @@ O Airtable combina a flexibilidade de uma folha de cálculo com as funções de 
 | **facilidade de utilização** | alto                                                               | 
 | **A integração**          | alto                                                              | 
 | **Proteção de dados**            | médio (nuvem dos EUA)                                                  | 
-| **escalabilidade**         | alto (sem limite de linhas)                                              | 
-| **custos**                 | versão básica gratuita, funcionalidades adicionais a partir de 20 dólares americanos     |
+| **escalabilidade**         | médio (50.000 registos por base no Team, 125.000 no Business) | 
+| **custos**                 | Versão básica gratuita (1.000 registos por base), funções avançadas a partir de 20 dólares por utilizador e por mês |
 
 ### Google AppSheet 
 
@@ -112,7 +113,7 @@ O Google AppSheet é especialmente adequado para converter tabelas existentes, c
 | **A integração**          | alto                                                               | 
 | **Proteção de dados**            | médio (nuvem dos EUA)                                                  | 
 | **escalabilidade**         | alto                                                               | 
-| **custos**                 | versão básica gratuita, funcionalidades avançadas a partir de 5 dólares americanos      |
+| **custos**                 | Sem versão gratuita permanente (testes gratuitos com até 10 utilizadores), a partir de 5 dólares por utilizador e por mês |
 
 ### Glide 
 
@@ -124,7 +125,7 @@ Quando se trata de criar aplicações web e móveis atraentes a partir de tabela
 | **A integração**          | médio-alto                                                       | 
 | **Proteção de dados**            | médio (nuvem dos EUA)                                                  | 
 | **escalabilidade**         | médio-alto                                                        | 
-| **custos**                 | versão básica gratuita, funcionalidades avançadas a partir de 19 dólares americanos     | 
+| **custos**                 | Versão básica gratuita, funções avançadas a partir de 25 dólares por mês | 
 
 ### smapOne 
 
@@ -136,7 +137,7 @@ O smapOne destina-se principalmente a cenários de utilização em que as equipa
 | **A integração**          | médio                                                             | 
 | **Proteção de dados**            | elevado (em conformidade com o RGPD)                                               | 
 | **escalabilidade**         | alto                                                               | 
-| **custos**                 | sem versão básica gratuita, preço a consultar                   |
+| **custos**                 | Sem versão gratuita (teste de 14 dias), preço sob consulta |
 
 ### NocoDB
 
@@ -162,7 +163,7 @@ O n8n destaca-se especialmente pela sua abordagem de código aberto e permite cr
 | **A integração**          | muito alto                                                          | 
 | **Proteção de dados**            | elevado (auto-hospedagem possível)                                        | 
 | **escalabilidade**         | alto                                                               | 
-| **custos**                 | Versão gratuita, funcionalidades avançadas a partir de 20 euros               | 
+| **custos**                 | Community Edition gratuita em auto-hospedagem, nuvem a partir de 20 euros por mês (pagamento anual) | 
 
 ### Softr
 
@@ -174,7 +175,7 @@ O Softr revela os seus pontos fortes especialmente quando é necessário criar, 
 | **A integração**          | alto                                                               | 
 | **Proteção de dados**            | médio-alto                                                        | 
 | **escalabilidade**         | alto                                                               | 
-| **custos**                 | Versão gratuita, funcionalidades avançadas a partir de 49 dólares americanos          | 
+| **custos**                 | Versão gratuita, funções avançadas a partir de 19 dólares por mês (pagamento anual) | 
 
 ### Zapier
 
@@ -186,13 +187,13 @@ O Zapier é especialmente eficaz quando se pretende ligar o maior número possí
 | **A integração**          | muito alto                                                          | 
 | **Proteção de dados**            | médio (nuvem dos EUA)                                                  | 
 | **escalabilidade**         | alto                                                               | 
-| **custos**                 | Versão gratuita, funcionalidades avançadas a partir de 19,99 dólares americanos       | 
+| **custos**                 | Versão gratuita, funções avançadas a partir de 19,99 dólares por mês (pagamento anual) | 
 
 ### SeaTable 
 
 A SeaTable destaca-se como uma plataforma sem código baseada em tabelas, especialmente devido à **hospedagem na UE, opções de auto-hospedagem e conformidade com o RGPD**, o que a diferencia significativamente de muitas alternativas americanas. A plataforma é adequada para equipas que desejam utilizar uma interface semelhante à Airtable, mas que, ao mesmo tempo, precisam de controlo total dos dados, opções no local e uma arquitetura de TI soberana.
 
-Além de tabelas com relações, diferentes visualizações e automações clássicas, o SeaTable oferece **automações assistidas por IA que podem ser operadas através de um servidor de IA auto-hospedado, se desejado**. Isso permite que funções de IA, como geração de texto, classificação ou análise, sejam integradas diretamente nos fluxos de trabalho, sem terceirizar dados sensíveis para serviços externos de IA na nuvem.
+Além de tabelas com relações, diferentes visualizações e automações clássicas, o SeaTable oferece **um chat de IA e ações de IA nas automações, com um modelo de linguagem que o próprio SeaTable opera na Exoscale, na Alemanha**. Assim, funções de IA como resumir, classificar ou extrair informações integram-se diretamente nos fluxos de trabalho, sem enviar dados a um fornecedor de IA externo.
 
 Outro elemento central é o App Builder integrado, com o qual é possível criar aplicações web individuais e aplicações internas a partir de tabelas existentes, sem necessidade de programação – incluindo lógica, orientação do utilizador e autorizações. Isto é complementado por um backend de armazenamento próprio, bem como integrações flexíveis através de automatizações, scripts e APIs. 
 
@@ -204,7 +205,7 @@ A exportação de dados é possível a qualquer momento através de CSV/Excel, A
 | **A integração**          | alto                                                              | 
 | **Proteção de dados**            | muito alto                                                          | 
 | **escalabilidade**         | alto                                                               | 
-| **custos**                 | versão básica gratuita, funções adicionais a partir de 7 euros  | 
+| **custos**                 | Versão básica gratuita (10.000 linhas, 25 utilizadores), funções avançadas a partir de 7 euros por utilizador e por mês | 
 
 ## Conclusão
 
@@ -232,9 +233,17 @@ A escolha do fornecedor de no-code certo depende muito dos seus objetivos e cond
 Sim, com ferramentas sem código é possível [Criar fatura]({{< relref "templates/finance/invoice-creation" >}}). Normalmente, os dados dos clientes, os serviços e os montantes são geridos em tabelas e reunidos automaticamente. Desta forma, as faturas podem ser criadas diretamente e emitidas em formato PDF.
 {{< /faq >}}
 
+## Fontes
 
+Preços e limites verificados nos sites dos fornecedores a 11 de dezembro de 2026.
 
-
-
-
-
+- Baserow: [Preços](https://baserow.io/pricing)
+- Airtable: [Planos e limites](https://support.airtable.com/docs/airtable-plans)
+- Google AppSheet: [Preços](https://about.appsheet.com/pricing/)
+- Glide: [Preços](https://www.glideapps.com/pricing)
+- smapOne: [Preços](https://www.smapone.com/preise)
+- NocoDB: [Preços](https://nocodb.com/pricing)
+- n8n: [Preços](https://n8n.io/pricing/)
+- Softr: [Preços](https://www.softr.io/pricing)
+- Zapier: [Preços](https://zapier.com/pricing)
+- SeaTable: [Preços]({{< relref "pages/prices" >}})
