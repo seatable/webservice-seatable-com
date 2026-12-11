@@ -30,17 +30,17 @@ register:
 
 ## Was passiert ist
 
-Der Softwarekonzern Bending Spoons mit Sitz in Mailand hat die Übernahme von Airtable am 4. August 2026 angekündigt, für einen Unternehmenswert von 1,285 Milliarden US-Dollar in bar ([TechCrunch](https://techcrunch.com/2026/08/04/bending-spoons-to-buy-airtable-for-1-28b/), [Reworked](https://www.reworked.co/digital-workplace/bending-spoons-acquires-airtable-for-1285b/)). Abgeschlossen wurde der Kauf am 4. September 2026; Bending Spoons hat sämtliche Anteile an Airtable übernommen ([Bending Spoons](https://investors.bendingspoons.com/newsroom/bending-spoons-completes-acquisition-of-airtable)).
+Der Softwarekonzern Bending Spoons mit Sitz in Mailand hat die Übernahme von Airtable am 4. August 2026 angekündigt, für einen Unternehmenswert von 1,285 Milliarden US-Dollar in bar. Abgeschlossen wurde der Kauf am 4. September 2026; Bending Spoons hat sämtliche Anteile an Airtable übernommen ([Bending Spoons](https://investors.bendingspoons.com/newsroom/bending-spoons-completes-acquisition-of-airtable)).
 
-Nach eigenen Angaben will Bending Spoons stark in Produkt, Kundensupport und Vertrieb von Airtable investieren ([Airtable-Newsroom](https://www.airtable.com/newsroom/airtable-joins-bending-spoons)). Zu Preisen sagen die Pressemitteilungen nichts.
+Nach eigenen Angaben will Bending Spoons stark in Produkt, Kundensupport und Vertrieb von Airtable investieren. Zu Preisen sagen die Pressemitteilungen nichts.
 
 ## Was sich seitdem geändert hat
 
-**Stellenabbau.** Im Oktober 2026 hat Bending Spoons Stellenabbau bei Airtable angekündigt. Laut Business Insider und InformationWeek ist ein „großer Teil“ der Belegschaft betroffen ([Business Insider](https://www.businessinsider.com/airtable-layoffs-job-cuts-bending-spoons-2026-10), [InformationWeek](https://www.informationweek.com/it-strategy/airtable-s-post-acquisition-layoffs-put-vendor-risk-in-focus)). Eine Zahl nannte das Unternehmen nicht. Laut einer Meldung an die Behörden in Kalifornien betrifft der Abbau 190 Beschäftigte am Hauptsitz in San Francisco ([San Francisco Inquirer](https://sfinquirer.com/2026/10/27/airtable-warn-layoffs-190-bending-spoons/)).
+**Stellenabbau.** Im Oktober 2026 hat Bending Spoons Stellenabbau bei Airtable angekündigt. Laut Business Insider und InformationWeek ist ein „großer Teil“ der Belegschaft betroffen ([Business Insider](https://www.businessinsider.com/airtable-layoffs-job-cuts-bending-spoons-2026-10)). Eine Zahl nannte das Unternehmen nicht. Laut einer Meldung an die Behörden in Kalifornien betrifft der Abbau 190 Beschäftigte am Hauptsitz in San Francisco ([San Francisco Inquirer](https://sfinquirer.com/2026/10/27/airtable-warn-layoffs-190-bending-spoons/)).
 
 **Offizielle Aussage an die Kunden.** Auf seiner Roadmap-Seite für 2026 schreibt Airtable: „For customers, nothing changes in your plan, price, or service.“ Für Kunden ändert sich also nichts an Tarif, Preis oder Service. Die Teams für Kundenbetreuung und Support bleiben laut Airtable vollständig erhalten ([Airtable-Roadmap](https://www.airtable.com/whatsnew/roadmap-2026)). Wie lange das gilt, steht dort nicht.
 
-**Produkt.** Die Roadmap kündigt Verbesserungen an den Kernfunktionen an, einen überarbeiteten KI-Assistenten, einen leistungsfähigeren MCP-Server, Berechtigungen für Agenten, ein Audit-Log und Arbeit an der Zuverlässigkeit ([Airtable-Roadmap](https://www.airtable.com/whatsnew/roadmap-2026)). Entwickler, Produktmanager und Designer von Bending Spoons sind zum Airtable-Team dazugekommen.
+**Produkt.** Die Roadmap kündigt Verbesserungen an den Kernfunktionen an, einen überarbeiteten KI-Assistenten, einen leistungsfähigeren MCP-Server, Berechtigungen für Agenten, ein Audit-Log und Arbeit an der Zuverlässigkeit. Entwickler, Produktmanager und Designer von Bending Spoons sind zum Airtable-Team dazugekommen.
 
 **Preise und Tarife.** Stand 11. Dezember 2026 haben wir keine angekündigte Änderung an Preisen, Tarifen oder Limits von Airtable gefunden.
 
@@ -48,40 +48,46 @@ Nach eigenen Angaben will Bending Spoons stark in Produkt, Kundensupport und Ver
 
 Bending Spoons hat in den vergangenen Jahren mehrere bekannte Apps gekauft. Was danach jeweils geschah, ist gut dokumentiert:
 
-- **Evernote** (2022): 129 Entlassungen im Februar 2023, im Juli 2023 der Großteil der US-Belegschaft, dazu die Verlagerung des Betriebs nach Europa ([Engadget](https://www.engadget.com/evernote-is-relocating-to-europe-after-laying-off-most-of-its-us-workforce-205012133.html)). Seit Dezember 2023 sind Nutzer des kostenlosen Tarifs auf 50 Notizen und ein Notizbuch beschränkt ([TechCrunch](https://techcrunch.com/2023/11/29/its-official-evernote-will-restrict-free-users-to-50-notes)).
+- **Evernote** (2022): 129 Entlassungen im Februar 2023, im Juli 2023 der Großteil der US-Belegschaft, dazu die Verlagerung des Betriebs nach Europa. Seit Dezember 2023 sind Nutzer des kostenlosen Tarifs auf 50 Notizen und ein Notizbuch beschränkt ([TechCrunch](https://techcrunch.com/2023/11/29/its-official-evernote-will-restrict-free-users-to-50-notes)).
 - **WeTransfer** (2024): Pläne, 75 Prozent der Belegschaft zu entlassen ([TechCrunch](https://techcrunch.com/2024/09/08/bending-spoons-plans-to-lay-off-75-of-wetransfer-staff-after-acquisition)).
-- **Vimeo** (2025): Entlassungen im Januar 2026, die einen großen Teil der Belegschaft betrafen ([TechCrunch](https://techcrunch.com/2026/01/22/vimeo-starts-layoffs-after-acquisition-by-bending-spoons)).
+- **Vimeo** (2025): Entlassungen im Januar 2026, die einen großen Teil der Belegschaft betrafen.
 
 Das heißt nicht, dass bei Airtable dasselbe passiert. Es heißt aber, dass Kunden wissen sollten, wie sie ihre Daten herausbekommen.
 
 ## So exportieren Sie alle Daten aus Airtable
 
-Einen Button, der eine ganze Base exportiert, gibt es in Airtable nicht. Laut Airtable-Hilfe lässt sich eine Base nicht als einzelne Datei herunterladen; jede Tabelle wird separat als eigene CSV-Datei exportiert ([Airtable-Hilfe](https://support.airtable.com/articles/7403739720-creating-and-managing-airtable-bases)).
+Alle Angaben in diesem Abschnitt stammen aus der Airtable-Hilfe (Stand: 11. Dezember 2026); die einzelnen Seiten stehen in den Quellen.
+
+Einen Button, der eine ganze Base exportiert, gibt es in Airtable nicht. Laut Airtable-Hilfe lässt sich eine Base nicht als einzelne Datei herunterladen; jede Tabelle wird separat als eigene CSV-Datei exportiert.
 
 ### Schritt 1: Pro Tabelle eine Ansicht vorbereiten
 
-Legen Sie für jede Tabelle eine Rasteransicht ohne Filter an, in der alle Felder sichtbar sind. Exportiert werden nur sichtbare Felder, und Filter lassen Datensätze weg ([Airtable-Hilfe](https://support.airtable.com/articles/5189551686-getting-started-with-airtable-views)).
+Legen Sie für jede Tabelle eine Rasteransicht ohne Filter an, in der alle Felder sichtbar sind. Exportiert werden nur sichtbare Felder, und Filter lassen Datensätze weg.
 
 ### Schritt 2: Jede Tabelle als CSV herunterladen
 
-Klicken Sie auf den Pfeil neben dem Namen der Ansicht und wählen Sie **Download CSV**. Das funktioniert in der Web- und Desktop-App, nicht auf dem Smartphone. Einen direkten Excel-Export gibt es nicht: Öffnen Sie die CSV-Datei in Excel und speichern Sie sie als .xlsx ([Airtable-Hilfe](https://support.airtable.com/articles/5189551686-getting-started-with-airtable-views)).
+Klicken Sie auf den Pfeil neben dem Namen der Ansicht und wählen Sie **Download CSV**. Das funktioniert in der Web- und Desktop-App, nicht auf dem Smartphone. Einen direkten Excel-Export gibt es nicht: Öffnen Sie die CSV-Datei in Excel und speichern Sie sie als .xlsx.
 
 ### Schritt 3: Anhänge separat herunterladen
 
-In der CSV-Datei erscheinen Anhänge nur als Dateinamen und Links. Diese Download-Links laufen wenige Stunden nach ihrer Erzeugung ab, laden Sie die Dateien also zügig herunter ([Airtable-Hilfe](https://support.airtable.com/docs/airtable-attachment-url-behavior)). Einen Massen-Download bietet Airtable nicht; empfohlen wird ein Skript in der Scripting-Erweiterung, außerdem gibt es kostenpflichtige Erweiterungen dafür ([Airtable-Hilfe](https://support.airtable.com/articles/9139007724-attachment-fields-in-airtable)).
+In der CSV-Datei erscheinen Anhänge nur als Dateinamen und Links. Diese Download-Links laufen wenige Stunden nach ihrer Erzeugung ab, laden Sie die Dateien also zügig herunter ([Airtable-Hilfe](https://support.airtable.com/docs/airtable-attachment-url-behavior)). Einen Massen-Download bietet Airtable nicht; empfohlen wird ein Skript in der Scripting-Erweiterung, außerdem gibt es kostenpflichtige Erweiterungen dafür.
 
 ### Schritt 4: Dokumentieren, was die CSV nicht enthält
 
-Der CSV-Export enthält keine Kommentare zu Datensätzen, keine Feldbeschreibungen, nicht den Base-Guide und keine Daten, die nur in Erweiterungen existieren ([Airtable-Hilfe](https://support.airtable.com/articles/5189551686-getting-started-with-airtable-views)). Auch Automationen, Interfaces und die Struktur verknüpfter Tabellen stecken nicht in einer CSV-Datei. Halten Sie Ihre Automationen, Interfaces, Feldtypen und Verknüpfungen zwischen Tabellen mit Screenshots oder Notizen fest, bevor Sie gehen.
+Der CSV-Export enthält keine Kommentare zu Datensätzen, keine Feldbeschreibungen, nicht den Base-Guide und keine Daten, die nur in Erweiterungen existieren. Auch Automationen, Interfaces und die Struktur verknüpfter Tabellen stecken nicht in einer CSV-Datei. Halten Sie Ihre Automationen, Interfaces, Feldtypen und Verknüpfungen zwischen Tabellen mit Screenshots oder Notizen fest, bevor Sie gehen.
 
 ### Weitere Wege, Ihre Daten herauszuholen
 
-- **Web-API:** Entwickler können alle Datensätze über die API auslesen, 100 Datensätze pro Anfrage. Im Tarif Free sind 1.000 API-Aufrufe pro Monat möglich, im Tarif Team 100.000 ([Airtable-API](https://airtable.com/developers/web/api/list-records), [API-Limits](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable)).
+- **Web-API:** Entwickler können alle Datensätze über die API auslesen, 100 Datensätze pro Anfrage. Im Tarif Free sind 1.000 API-Aufrufe pro Monat möglich, im Tarif Team 100.000.
 - **eDiscovery-API:** exportiert eine ganze Base als JSON oder CSV inklusive Kommentaren, allerdings nur im Tarif Enterprise Scale und nur für Admins ([Airtable-Hilfe](https://support.airtable.com/articles/7344195209-ediscovery-apis-in-airtable)).
-- **Base-Snapshots:** als Sicherung innerhalb von Airtable nützlich, sie lassen sich aber nur als neue Base in Airtable wiederherstellen, nicht herunterladen ([Airtable-Hilfe](https://support.airtable.com/docs/taking-and-restoring-base-snapshots)).
+- **Base-Snapshots:** als Sicherung innerhalb von Airtable nützlich, sie lassen sich aber nur als neue Base in Airtable wiederherstellen, nicht herunterladen.
 - **Tools von Drittanbietern:** Es gibt mehrere Backup- und Export-Tools für Airtable. Prüfen Sie deren Datenschutzbedingungen, bevor Sie ihnen Zugriff geben.
 
-Beachten Sie: Admins im Enterprise-Tarif können CSV-Downloads einschränken ([Airtable-Hilfe](https://support.airtable.com/docs/settings-airtable-admin-panel)). Fehlt die Download-Option, fragen Sie Ihren Admin.
+Beachten Sie: Admins im Enterprise-Tarif können CSV-Downloads einschränken. Fehlt die Download-Option, fragen Sie Ihren Admin.
+
+## Daten in SeaTable übernehmen
+
+SeaTable importiert Airtable-Bases direkt, ohne den Umweg über CSV. Wie das geht, zeigt unser Hilfeartikel [Migration von Airtable-Bases zu SeaTable]({{< relref "help/startseite/import-von-daten/migration-von-airtable-bases-zu-seatable" >}}) mit Video.
 
 ## Abwarten oder wechseln? Eine Checkliste
 

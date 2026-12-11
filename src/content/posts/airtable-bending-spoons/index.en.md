@@ -30,17 +30,17 @@ register:
 
 ## What happened
 
-Bending Spoons, the Milan-based software group, announced the acquisition of Airtable on August 4, 2026, for an enterprise value of 1.285 billion US dollars in cash ([TechCrunch](https://techcrunch.com/2026/08/04/bending-spoons-to-buy-airtable-for-1-28b/), [Reworked](https://www.reworked.co/digital-workplace/bending-spoons-acquires-airtable-for-1285b/)). The deal closed on September 4, 2026; Bending Spoons acquired all shares of Airtable ([Bending Spoons](https://investors.bendingspoons.com/newsroom/bending-spoons-completes-acquisition-of-airtable)).
+Bending Spoons, the Milan-based software group, announced the acquisition of Airtable on August 4, 2026, for an enterprise value of 1.285 billion US dollars in cash. The deal closed on September 4, 2026; Bending Spoons acquired all shares of Airtable ([Bending Spoons](https://investors.bendingspoons.com/newsroom/bending-spoons-completes-acquisition-of-airtable)).
 
-Bending Spoons says it will invest "heavily in Airtable's product, customer support, and go-to-market capabilities" ([Airtable newsroom](https://www.airtable.com/newsroom/airtable-joins-bending-spoons)). The press releases do not mention pricing.
+Bending Spoons says it will invest "heavily in Airtable's product, customer support, and go-to-market capabilities". The press releases do not mention pricing.
 
 ## What has changed since then
 
-**Layoffs.** In October 2026, Bending Spoons announced job cuts at Airtable. According to Business Insider and InformationWeek, a "large part" of the workforce is affected ([Business Insider](https://www.businessinsider.com/airtable-layoffs-job-cuts-bending-spoons-2026-10), [InformationWeek](https://www.informationweek.com/it-strategy/airtable-s-post-acquisition-layoffs-put-vendor-risk-in-focus)). The company did not disclose a number. According to a notice to the California authorities, 190 employees at the San Francisco headquarters are affected ([San Francisco Inquirer](https://sfinquirer.com/2026/10/27/airtable-warn-layoffs-190-bending-spoons/)).
+**Layoffs.** In October 2026, Bending Spoons announced job cuts at Airtable. According to Business Insider and InformationWeek, a "large part" of the workforce is affected ([Business Insider](https://www.businessinsider.com/airtable-layoffs-job-cuts-bending-spoons-2026-10)). The company did not disclose a number. According to a notice to the California authorities, 190 employees at the San Francisco headquarters are affected ([San Francisco Inquirer](https://sfinquirer.com/2026/10/27/airtable-warn-layoffs-190-bending-spoons/)).
 
 **Official statement to customers.** On its 2026 roadmap page, Airtable writes: "For customers, nothing changes in your plan, price, or service." Customer engagement and support teams "remain in full force" ([Airtable roadmap](https://www.airtable.com/whatsnew/roadmap-2026)). The page does not say how long this applies.
 
-**Product.** The roadmap announces improvements to core features, an upgraded AI assistant, a more capable MCP server, agent permissions, an audit log and work on reliability ([Airtable roadmap](https://www.airtable.com/whatsnew/roadmap-2026)). Engineers, product managers and designers from Bending Spoons have joined the Airtable team.
+**Product.** The roadmap announces improvements to core features, an upgraded AI assistant, a more capable MCP server, agent permissions, an audit log and work on reliability. Engineers, product managers and designers from Bending Spoons have joined the Airtable team.
 
 **Prices and plans.** As of December 11, 2026, we have found no announced change to Airtable's prices, plans or limits.
 
@@ -48,40 +48,46 @@ Bending Spoons says it will invest "heavily in Airtable's product, customer supp
 
 Bending Spoons has bought several well-known apps in recent years. The pattern after these acquisitions is well documented:
 
-- **Evernote** (2022): 129 layoffs in February 2023, most US staff in July 2023, and operations moved to Europe ([Engadget](https://www.engadget.com/evernote-is-relocating-to-europe-after-laying-off-most-of-its-us-workforce-205012133.html)). From December 2023, free users were limited to 50 notes and one notebook ([TechCrunch](https://techcrunch.com/2023/11/29/its-official-evernote-will-restrict-free-users-to-50-notes)).
+- **Evernote** (2022): 129 layoffs in February 2023, most US staff in July 2023, and operations moved to Europe. From December 2023, free users were limited to 50 notes and one notebook ([TechCrunch](https://techcrunch.com/2023/11/29/its-official-evernote-will-restrict-free-users-to-50-notes)).
 - **WeTransfer** (2024): plans to lay off 75 percent of staff ([TechCrunch](https://techcrunch.com/2024/09/08/bending-spoons-plans-to-lay-off-75-of-wetransfer-staff-after-acquisition)).
-- **Vimeo** (2025): layoffs affecting a large part of the workforce in January 2026 ([TechCrunch](https://techcrunch.com/2026/01/22/vimeo-starts-layoffs-after-acquisition-by-bending-spoons)).
+- **Vimeo** (2025): layoffs affecting a large part of the workforce in January 2026.
 
 This does not mean the same will happen at Airtable. It does mean that customers should know how to get their data out.
 
 ## How to export all your data from Airtable
 
-Airtable has no button that exports a whole base: "An Airtable base cannot be downloaded as a single file", and each table is exported separately as one CSV ([Airtable support](https://support.airtable.com/articles/7403739720-creating-and-managing-airtable-bases)).
+All information in this section comes from Airtable's help center (as of December 11, 2026); the individual pages are listed in the sources.
+
+Airtable has no button that exports a whole base: "An Airtable base cannot be downloaded as a single file", and each table is exported separately as one CSV.
 
 ### Step 1: Prepare a view per table
 
-For each table, create a grid view without filters and with all fields visible. Only visible fields are exported, and filters leave out records ([Airtable support](https://support.airtable.com/articles/5189551686-getting-started-with-airtable-views)).
+For each table, create a grid view without filters and with all fields visible. Only visible fields are exported, and filters leave out records.
 
 ### Step 2: Download each table as CSV
 
-Click the arrow next to the view name and choose **Download CSV**. This works in the web and desktop app, not on mobile. For Excel, open the CSV in Excel and save it as .xlsx; there is no direct Excel export ([Airtable support](https://support.airtable.com/articles/5189551686-getting-started-with-airtable-views)).
+Click the arrow next to the view name and choose **Download CSV**. This works in the web and desktop app, not on mobile. For Excel, open the CSV in Excel and save it as .xlsx; there is no direct Excel export.
 
 ### Step 3: Download attachments separately
 
-In the CSV, attachments only appear as file names and links. These download links expire a few hours after they are generated, so download the files promptly ([Airtable support](https://support.airtable.com/docs/airtable-attachment-url-behavior)). Airtable has no bulk download; it recommends a script in the Scripting extension, and there are paid extensions for this ([Airtable support](https://support.airtable.com/articles/9139007724-attachment-fields-in-airtable)).
+In the CSV, attachments only appear as file names and links. These download links expire a few hours after they are generated, so download the files promptly ([Airtable support](https://support.airtable.com/docs/airtable-attachment-url-behavior)). Airtable has no bulk download; it recommends a script in the Scripting extension, and there are paid extensions for this.
 
 ### Step 4: Document what the CSV does not contain
 
-The CSV export does not include record comments, field descriptions, the base guide or data that only exists in extensions ([Airtable support](https://support.airtable.com/articles/5189551686-getting-started-with-airtable-views)). Automations, interfaces and the structure of linked tables are also not part of a CSV file. Take screenshots or notes of your automations, interfaces, field types and links between tables before you leave.
+The CSV export does not include record comments, field descriptions, the base guide or data that only exists in extensions. Automations, interfaces and the structure of linked tables are also not part of a CSV file. Take screenshots or notes of your automations, interfaces, field types and links between tables before you leave.
 
 ### Other ways to get your data out
 
-- **Web API:** developers can read all records through the API, 100 records per request. The Free plan is limited to 1,000 API calls per month, the Team plan to 100,000 ([Airtable API](https://airtable.com/developers/web/api/list-records), [API limits](https://support.airtable.com/articles/7735693959-managing-api-call-limits-in-airtable)).
+- **Web API:** developers can read all records through the API, 100 records per request. The Free plan is limited to 1,000 API calls per month, the Team plan to 100,000.
 - **eDiscovery API:** exports a whole base as JSON or CSV including comments, but only on the Enterprise Scale plan and only for admins ([Airtable support](https://support.airtable.com/articles/7344195209-ediscovery-apis-in-airtable)).
-- **Base snapshots:** useful as a backup inside Airtable, but they can only be restored as a new base in Airtable, not downloaded ([Airtable support](https://support.airtable.com/docs/taking-and-restoring-base-snapshots)).
+- **Base snapshots:** useful as a backup inside Airtable, but they can only be restored as a new base in Airtable, not downloaded.
 - **Third-party tools:** several backup and export tools for Airtable exist; check their data protection terms before granting access.
 
-Note that Enterprise admins can restrict CSV downloads ([Airtable support](https://support.airtable.com/docs/settings-airtable-admin-panel)). If the download option is missing, ask your admin.
+Note that Enterprise admins can restrict CSV downloads. If the download option is missing, ask your admin.
+
+## Moving your data to SeaTable
+
+SeaTable imports Airtable bases directly, without the detour via CSV. Our help article [Migrating Airtable bases to SeaTable]({{< relref "help/startseite/import-von-daten/migration-von-airtable-bases-zu-seatable" >}}) shows how it works, including a video.
 
 ## Wait or switch? A checklist
 
