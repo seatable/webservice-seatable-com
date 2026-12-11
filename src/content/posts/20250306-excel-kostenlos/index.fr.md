@@ -1,10 +1,11 @@
 ---
-title: 'Excel gratuit ? Tableur : comparaison des programmes'
-description: "Vous avez besoin d'un tableur puissant, mais vous n'êtes pas à l'aise avec Excel ? Ou vous avez des doutes sur la protection des données par rapport au géant américain Microsoft ? Pas de problème ! Il existe suffisamment de programmes qui, contrairement à Excel, sont gratuits ou offrent même plus de fonctions. Plongez dans le monde des solutions de tableur!"
+title: 'Les meilleures alternatives gratuites à Excel en 2026 : tableurs comparés'
+description: "Excel gratuit dans le navigateur, LibreOffice Calc, Collabora, ONLYOFFICE, FreeOffice, Google Sheets, Zoho Sheet, Numbers, EtherCalc, Grist et SeaTable : quelles alternatives à Excel sont vraiment gratuites, où elles fonctionnent et quand une base de données qui ressemble à un tableur est le meilleur choix."
 seo:
-    title: 'Excel gratuit | Tableur | Comparaison des outils'
-    description: 'Vous voulez utiliser Excel gratuitement ? Découvrez des alternatives Excel intelligentes dans notre article de blog. Un tableur efficace'
+    title: 'Alternatives gratuites à Excel 2026 : 10 tableurs comparés'
+    description: "Les meilleures alternatives gratuites à Excel en 2026 : tableurs de bureau, tableurs en ligne et bases de données qui ressemblent à un tableur. Gratuité, plateformes, open source et hébergement comparés."
 date: 2025-03-06
+lastmod: 2026-12-11
 categories:
     - 'best-practice'
 tags:
@@ -15,193 +16,213 @@ aliases:
 color: '#6d9c70'
 ---
 
-## Concurrence pour le leader du marché : celui qui propose Excel gratuitement
+**État : 11 décembre 2026.** Nous avons vérifié la gratuité, les plateformes et les licences sur les sites officiels des éditeurs le 11 décembre 2026. Les sources figurent à la fin de l'article.
 
-Bien qu'il ait été conçu comme **calculateur de table**, il n'y a guère d'autre programme informatique qui soit utilisé aujourd'hui pour autant de cas d'application différents que **Microsoft Excel** : Selon les estimations, jusqu'à un milliard de personnes travaillent régulièrement sur des feuilles de calcul en ligne avec Excel ! Avec certaines restrictions, il est même possible d'utiliser Excel gratuitement. Mais si vous ne voulez pas vous lier au quasi-monopole américain, vous avez l'embarras du choix : **Google Sheets, Apple Numbers, Calc et SeaTable** ne sont que les plus connus parmi les nombreux concurrents d'Excel.
+> **À propos de ce comparatif :** Nous sommes l'éditeur de SeaTable, une base de données IA no-code qui ressemble à un tableur. SeaTable ne remplace pas un tableur classique pour chaque usage : pour les calculs libres cellule par cellule, les tableurs présentés ici sont souvent le meilleur choix. Nous le disons dans chaque section.
 
-Découvrez ci-dessous comment utiliser Excel gratuitement et quels autres tableurs sont gratuits.
+## En bref
 
-## Comment utiliser Excel gratuitement
+- **Excel gratuit :** Excel pour le web est gratuit avec un compte Microsoft, mais les macros ne s'exécutent pas dans le navigateur.
+- **Meilleur tableur de bureau gratuit et open source :** LibreOffice Calc.
+- **Meilleure compatibilité avec les fichiers Excel :** FreeOffice PlanMaker et ONLYOFFICE.
+- **Meilleur tableur en ligne gratuit :** Google Sheets ; Zoho Sheet pour les particuliers qui ont besoin de macros VBA.
+- **Tableur en ligne auto-hébergé :** Collabora Online ou ONLYOFFICE Docs.
+- **Quand Excel sert en réalité de base de données** (listes de clients, suivis de projets, inventaires partagés) : une base de données qui ressemble à un tableur, comme SeaTable ou Grist.
 
-Excel est le tableur du géant américain de la technologie Microsoft et fait partie des applications Microsoft 365. Avec un **compte Microsoft gratuit**, vous pouvez utiliser Excel exclusivement en ligne - y compris 5 gigaoctets de mémoire cloud. Comme Microsoft propose également l'application mobile Excel gratuitement, vous pouvez installer Excel gratuitement sur les appareils Android et iOS. Pour certaines applications, cela peut suffire.
+## Utiliser Excel gratuitement
 
-Mais si vous avez besoin de la version de bureau complète pour Windows ou macOS, vous devrez mettre la main à la poche. Un abonnement \*\*Microsoft 365 pour une personne coûte 69 euros par an ou 7 euros par mois à la maison et même 11,70 euros HT par utilisateur et par mois pour les entreprises. Il vaut donc en tout cas la peine de s'intéresser à d'autres fournisseurs et de tester gratuitement l'un ou l'autre des tableurs.
+Avec un **compte Microsoft gratuit**, vous utilisez Excel pour le web dans le navigateur, avec 5 Go de stockage OneDrive. Pour travailler à plusieurs, les fichiers doivent être enregistrés et partagés dans OneDrive.
 
-## Tableurs qui, contrairement à Excel, sont gratuits
+La version web a des limites par rapport à Excel de bureau : les classeurs avec macros s'ouvrent, mais « les macros ne s'exécutent pas dans une fenêtre de navigateur » ([Microsoft](https://support.microsoft.com/fr-fr/office/differences-entre-l-utilisation-d-un-classeur-dans-le-navigateur-et-dans-excel-f0dc28ed-b85d-4e1d-be6d-5878005db3b6)). Les feuilles protégées peuvent seulement être consultées. Pour l'application de bureau complète sous Windows ou macOS, il faut un abonnement Microsoft 365 payant.
 
-Si vous souhaitez simplement avoir un aperçu rapide, consultez le tableau ci-dessous, qui compare les principaux tableurs. Une description détaillée suit plus loin, après une catégorisation des tableurs considérés ici.
+Si la version web ne vous suffit pas ou si vous ne voulez pas dépendre de Microsoft, les alternatives ci-dessous sont gratuites.
 
-| **Logiciel**  | **Développé par**        | **Systèmes d'exploitation** |
-| ------------- | ------------------------ | --------------------------- |
-| Calc          | LibreOffice / OpenOffice | Windows, Mac, Linux         |
-| PlanMaker     | SoftMaker                | Windows, Mac, Linux         |
-| Google Sheets | Google                   | basé sur le navigateur      |
-| Zoho Sheet    | Zoho                     | basé sur le navigateur      |
-| Ethercalc     | projet open source       | basé sur un navigateur      |
-| SeaTable      | Seafile                  | basé sur un navigateur      |
+## Les alternatives gratuites à Excel en un coup d'œil
 
-Dans cette comparaison, seules les applications locales supportant au moins deux familles de systèmes d'exploitation ont été prises en compte. C'est la raison pour laquelle Apple Numbers, qui est un simple tableur pour MacOS/iOS, n'y figure pas, pas plus que Gnumeric, qui est depuis 2014 une simple application pour Linux.
+| Outil | Type | Gratuit | Plateformes | Open source | Éditeur |
+|---|---|---|---|---|---|
+| **LibreOffice Calc** | tableur de bureau | oui, entièrement | Windows, macOS, Linux | oui (MPL 2.0) | The Document Foundation, Allemagne |
+| **Collabora** | tableur de bureau et en ligne | bureau : oui ; en ligne : édition de développement pour tests et usage domestique | Windows, macOS, Linux, navigateur (auto-hébergé) | oui | Collabora Productivity, Royaume-Uni |
+| **ONLYOFFICE** | tableur de bureau et en ligne | bureau : oui ; Docs Community Edition auto-hébergée | Windows, macOS, Linux, navigateur | oui (AGPL v3) | Ascensio System SIA, Lettonie |
+| **FreeOffice PlanMaker** | tableur de bureau | oui, usage privé et professionnel | Windows, macOS, Linux, Android, iOS | non | SoftMaker, Allemagne |
+| **Google Sheets** | tableur en ligne | oui, avec un compte Google | navigateur, Android, iOS | non | Google, États-Unis |
+| **Zoho Sheet** | tableur en ligne | oui, pour les particuliers | navigateur, Android, iOS, bureau | non | Zoho, Inde |
+| **Apple Numbers** | tableur | oui, fonctions premium payantes | Mac, iPad, iPhone, navigateur (iCloud) | non | Apple, États-Unis |
+| **EtherCalc** | tableur en ligne simple | oui | navigateur (auto-hébergé) | oui | projet communautaire |
+| **Grist** | tableur et base de données | 5 000 enregistrements par document, 10 membres | navigateur, auto-hébergement | oui (Community Edition, Apache 2.0) | Grist Labs, États-Unis |
+| **SeaTable** | base de données qui ressemble à un tableur | 10 000 lignes, 25 utilisateurs ; auto-hébergement gratuit jusqu'à 3 utilisateurs | navigateur, auto-hébergement | non | SeaTable GmbH, Allemagne |
 
-Un acteur émergent parmi les tableurs est SeaTable, qui, en tant que [base de données d'IA No-Code et App-Builder]({{< relref "/" >}}), présente une gamme de fonctions nettement plus étendue qu'Excel et d'autres solutions, ce qui relance la concurrence. Comme les autres solutions présentées dans cet article, la version gratuite de SeaTable est également gratuite, contrairement à Excel.
+Gnumeric ne figure pas dans ce comparatif, car il n'est plus maintenu que pour Linux.
 
-### Classement des tableurs
+## Tableur ou base de données : que remplacez-vous ?
 
-Les deux propriétés **Mode d'exploitation** et **Disponibilité du code source** ne figurent pas dans la comparaison sous forme de tableau. Nous allons maintenant nous en occuper ! Une matrice couvrant ces deux critères vous donnera une base pour votre décision.
+Avant de choisir, demandez-vous à quoi vous sert Excel.
 
-![Classification des tableurs](Excel_Alternativen_Matrix.jpg)
+- **Calculs, budgets, analyses ponctuelles :** un tableur suffit. LibreOffice Calc, PlanMaker, Google Sheets ou ONLYOFFICE reprennent l'essentiel des fonctions d'Excel.
+- **Listes que plusieurs personnes tiennent à jour chaque jour** (clients, commandes, projets, stocks) : ici, Excel atteint ses limites, avec des conflits de versions et des erreurs de saisie. Une base de données qui ressemble à un tableur, comme SeaTable ou Grist, est alors plus adaptée : types de colonnes, liens entre tables, droits par utilisateur et automatisations.
 
-Il y a 15 ans, une comparaison des tableurs aurait montré exclusivement des **applications locales** comme Calc et Apple Numbers dans les deux quadrants inférieurs. Avec le triomphe du [cloud computing]({{< relref "posts/cloud-computing" >}}), les **tableurs basés sur un navigateur** ont gagné d'énormes parts de marché et sont devenus de plus en plus les applications leaders. Ce n'est pas sans raison qu'Excel est désormais disponible gratuitement en tant qu'application web du package Microsoft 365, en plus de la version de bureau classique.
+Pour ce second cas, notre page [Alternative à Excel : la base de données qui ressemble à un tableur]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}) explique le passage d'Excel à SeaTable en détail.
 
-### Avantages des solutions Cloud
+## Tableurs de bureau
 
-Les avantages des solutions hébergées sur serveur ne sont pas à négliger. Il y a d'abord la **indépendance du lieu et de l'appareil** des applications en nuage. Un navigateur est tout ce dont vous avez besoin ! Le terminal et son système d'exploitation ne jouent plus aucun rôle. Que ce soit sur un ordinateur de bureau ou un appareil mobile, au travail ou en déplacement, vous avez toujours accès à vos données.
+### LibreOffice Calc – le tableur open source de référence
 
-Le thème de la **collaboration** est tout aussi important. Les modifications apportées par un utilisateur sont immédiatement visibles pour les autres - on travaille ensemble comme si l'on était assis devant le tableau. Toutes les solutions cloud permettent la collaboration sur les tableaux **en temps réel**. Enfin, et ce n'est pas le moins important, les solutions cloud sont d'une **convivialité** sans précédent, tant pour les administrateurs que pour les utilisateurs, car l'installation et la maintenance décentralisées du logiciel sur les postes de travail ne sont plus nécessaires.
+**Calc** fait partie de LibreOffice, la suite bureautique libre de The Document Foundation. Il est gratuit pour un usage privé et professionnel et fonctionne sous Windows, macOS et Linux. La version actuelle est LibreOffice 26.8.
 
-### Avantages des solutions locales
+![LibreOffice Calc, tableur gratuit et open source](Screenshot_Calc.jpg)
 
-S'il est vrai que les tableurs locaux ont fait leur temps, ils n'en conservent pas moins leur raison d'être. Le principal argument de leur côté est l'**indépendance de l'accès à Internet**. Celui qui veut faire quelques modifications lors d'un voyage avec une connexion Internet instable ne pourra plus s'en passer jusqu'à nouvel ordre. Un autre argument, même s'il perd de son importance, est la plus large disponibilité des extensions, comme par exemple les **macros**, indispensables dans de nombreuses entreprises. Dans de nombreux cas, celles-ci ne sont disponibles que pour les versions de bureau.
+**Points forts :** fonctions de tableur complètes, styles de cellules et de pages, tableaux croisés dynamiques, import de nombreux formats (Numbers, anciens fichiers Lotus 1-2-3 ou MS Works). Le format standard est ODS, un format ouvert et indépendant des éditeurs.
 
-## Calc
+**Limites par rapport à Excel :** les macros VBA ne fonctionnent que partiellement, l'interface est organisée différemment, et les fichiers XLSX complexes peuvent perdre une partie de leur mise en forme. The Document Foundation qualifie elle-même de « partielle » la prise en charge des formats OOXML de Microsoft ([Document Foundation](https://wiki.documentfoundation.org/Feature_Comparison:_LibreOffice_-_Microsoft_Office)).
 
-### Le tableur open source de la suite LibreOffice et OpenOffice
+**Verdict :** le meilleur choix gratuit pour remplacer Excel sur un poste de travail, en particulier dans les organisations qui veulent des logiciels libres.
 
-Avant le boom des solutions de tableur basées sur le cloud, **Calc** était le numéro 2 incontesté après Excel et chez les utilisateurs privés, Calc jouit encore aujourd'hui d'une grande popularité. À l'époque comme aujourd'hui, Calc a su convaincre par ses nombreuses fonctions, son large support de plateforme avec des supports d'installation pour Windows, Mac et Linux ainsi qu'une grande communauté d'utilisateurs qui offre une documentation complète. Un autre avantage de Calc : vous pouvez l'utiliser à titre privé ou professionnel et, contrairement à Excel, gratuitement.
+### Collabora Office et Collabora Online – LibreOffice pour le navigateur
 
-Vous trouverez Calc sous une forme similaire, mais pas identique, dans **OpenOffice** et **LibreOffice Suite**. La raison en est le passé commun des deux suites. En 2010, LibreOffice s'est séparé en tant que projet séparé d'OpenOffice, qui était alors dominé par Oracle et n'accordait que peu d'attention au projet. Depuis lors, le développement de LibreOffice se poursuit indépendamment de The Document Foundation. Peu après, Oracle s'est complètement retiré du projet et l'a transmis à l'Apache Software Foundation, qui a depuis donné son nom à OpenOffice.
+Collabora développe une suite basée sur LibreOffice. **Collabora Office** pour Windows, macOS et Linux est gratuit. **Collabora Online** apporte le tableur dans le navigateur et s'intègre à des solutions de partage de fichiers comme Nextcloud. L'édition de développement est gratuite pour les tests et l'usage domestique ; en entreprise, l'offre Business coûte 3 € par utilisateur et par mois, jusqu'à 99 utilisateurs.
 
-![Calc est gratuit, contrairement à Excel](screenshot_Calc.jpg)
+**Verdict :** une bonne option pour un tableur en ligne sur vos propres serveurs, avec le moteur de LibreOffice.
 
-### Fonctionnalités : tableur complet
+### ONLYOFFICE – proche d'Excel, sur le bureau ou en ligne
 
-En ce qui concerne les fonctions de base, Calc n'a rien à envier à son modèle Excel ! En y regardant de plus près, on trouve aussi quelques fonctionnalités qu'Excel gratuit ne propose pas. Calc montre une force particulière dans le domaine des **formules**. L'assistant de formules de Calc connaît environ 30 fonctions de plus que son concurrent de Microsoft. De plus, en tant qu'alternative open source, Calc offre un bon support du standard OpenFormula. Calc se montre également flexible en matière de **formatage**. En plus des formatages de cellules habituels, Calc connaît des styles de cellules et de pages qui permettent d'obtenir rapidement des tableaux attrayants et homogènes.
+ONLYOFFICE est développé par Ascensio System, à Riga. Les **Desktop Editors** sont gratuits pour Windows, macOS et Linux. **ONLYOFFICE Docs Community Edition** s'auto-héberge gratuitement sous licence AGPL v3 ; depuis la version 9.4 de mai 2026, elle n'est plus limitée à 20 connexions simultanées.
 
-Suivant le paradigme de l'open source, Calc favorise également la **portabilité des données** : Les fichiers Apple Numbers et Gnumeric peuvent être importés, tout comme de nombreux formats plus anciens (par ex. MS Works, Lotus 1-2-3). La possibilité de comparer deux fichiers de tableau est une autre fonction Calc que les utilisateurs d'Excel attendaient en vain jusqu'à présent. Les administrateurs apprécient également la possibilité de lancer et d'exécuter OpenOffice comme LibreOffice directement à partir d'une clé USB sans installation.
+**Points forts :** interface proche de Microsoft Office et format XLSX utilisé par défaut.
 
-### Inconvénients de Calc par rapport à Excel
+**Verdict :** le bon choix si vos équipes sont habituées à Excel et échangent beaucoup de fichiers XLSX.
 
-La vérité, c'est que Calc n'offre qu'un **support macro limité** et n'est pas flexible pour la connexion de sources de données externes. Il ne convient donc pas à de nombreux utilisateurs professionnels. Pour les utilisateurs intensifs, le **manque de capacité multithreading** et l'absence de **Power Pivot** sont des arguments de poids contre Calc. Les utilisateurs moins ambitieux remarqueront surtout le **choix réduit de types de graphiques**. Les graphiques en cascade et les histogrammes, par exemple, ne sont pas disponibles.
+### FreeOffice PlanMaker – la meilleure compatibilité XLSX
 
-Si vous ne travaillez que très peu avec les fonctions avancées, vous n'aurez aucun problème à vous lancer ou à passer à Calc. L'interface utilisateur de Calc est claire et les menus sont structurés de manière logique. Il en va tout autrement pour les utilisateurs expérimentés d'Excel. Ceux-ci verront leur efficacité de travail diminuer au début, car ils devront chercher plus souvent les fonctions souhaitées. Ce n'est pas l'aspect moins moderne de l'interface utilisateur qui est déterminant, mais l'organisation différente des fonctions et de leur fonctionnement.
+**PlanMaker** est le tableur de SoftMaker, à Nuremberg. La version **FreeOffice** est gratuite pour un usage privé et professionnel, sous Windows, macOS et Linux, ainsi que sur Android et iOS. La suite complète SoftMaker Office est payante.
 
-Un autre obstacle au passage à Calc est la prise en charge incomplète du format de fichier XLSX utilisé par Excel. Les documents **XLSX** peuvent être ouverts dans Calc, mais le formatage et les fonctions peuvent être perdus. Les développeurs de LibreOffice eux-mêmes qualifient de "partiel" le [support de l'importation et de l'exportation vers les fichiers OOXML de Microsoft](https://wiki.documentfoundation.org/Feature_Comparison:_LibreOffice_-_Microsoft_Office). Le format de fichier standard de LibreOffice et d'OpenOffice est ODS, un format de document indépendant du fabricant et conforme à l'Open Document Standard.
+![PlanMaker de SoftMaker](Screenshot_PlanMaker.jpg)
 
-## PlanMaker
+**Points forts :** interface proche d'Excel et très bonne compatibilité avec le format XLSX, utilisé par défaut.
 
-### Excel concurrent de la maison SoftMaker
+**Limites :** logiciel propriétaire ; certaines fonctions avancées sont réservées à la version payante.
 
-**PlanMaker** est le tableur de la suite bureautique SoftMaker, développée par la société SoftMaker Software GmbH de Nuremberg. Outre PlanMaker, la suite bureautique des pays germaniques contient également le traitement de texte **TextMaker** et l'application **Presentations**.
+**Verdict :** idéal si vous échangez beaucoup de fichiers avec des utilisateurs d'Excel.
 
-![PlanMaker](Screenshot_PlanMaker.jpg)
+### Apple Numbers – gratuit sur les appareils Apple
 
-Si vous cherchez un tableur que vous pouvez utiliser gratuitement, contrairement à Excel, vous serez d'abord déçu par PlanMaker : l'abonnement annuel pour cinq postes de travail coûte environ 200 euros, la licence pour cinq ordinateurs privés du même ménage ou un ordinateur professionnel est de 29,90 euros par an ou 2,99 euros par mois. Si vous ne voulez absolument rien dépenser, vous trouverez sous le nom de **FreeOffice** une version à fonctions limitées de SoftMaker Office Suite, qui vous permet d'utiliser gratuitement et durablement une modification d'Excel.
+**Numbers** est gratuit sur Mac, iPad et iPhone et s'utilise aussi dans le navigateur via iCloud. Depuis 2026, l'abonnement payant Apple Creator Studio ajoute des modèles premium et des fonctions d'IA ; l'usage de base reste gratuit.
 
-### Mêmes fonctionnalités qu'Excel
+**Verdict :** pratique dans un environnement Apple, moins adapté aux équipes mixtes Windows et Linux.
 
-Si vous souhaitez toutefois vous éloigner de Microsoft et que vous recherchez une variante Excel performante et confortable, vous serez parfaitement servi par PlanMaker. PlanMaker offre un ensemble complet de fonctions, une interface utilisateur attrayante et très proche d'Excel, ainsi qu'une **excellente compatibilité avec le format de fichier XLSX** d'Excel. En effet, les applications de la suite SoftMaker peuvent utiliser par défaut les formats de fichiers OOXML de Microsoft pour le stockage des fichiers. Dans cette mesure, PlanMaker élimine de nombreux inconvénients qui s'opposent à ce que Calc remplace Excel.
+## Tableurs en ligne
 
-Mais PlanMaker peut aussi marquer des points contre Excel sur un autre point : PlanMaker fonctionne sur toutes les principales plates-formes de bureau et constitue ainsi un tableur attrayant pour Mac et Linux. Le logiciel gratuit FreeOffice est également disponible pour les trois familles de systèmes d'exploitation.
+### Google Sheets – le tableur en ligne le plus répandu
 
-## Google Sheets
+**Google Sheets** est gratuit avec un compte Google. Les 15 Go de stockage gratuits sont partagés entre Gmail, Google Drive et Google Photos.
 
-### Le tableur en ligne de Google
+![Google Sheets, tableur en ligne gratuit](Screenshot_Google_Sheets.jpg)
 
-**Sheets** est l'application web de tableur de la maison Alphabet. Il offre une interface utilisateur attrayante, des fonctions d'analyse de données riches ainsi que des fonctions d'équipe pratiques. Tout ce dont vous avez besoin pour commencer à utiliser Sheets, c'est d'un **compte Google gratuit** - et qui n'en a pas ? Il n'est donc pas étonnant que de nombreuses personnes préfèrent actuellement utiliser Google Sheets gratuitement en remplacement d'Excel !
+**Points forts :** collaboration en temps réel, partage en quelques clics, historique des versions, modules complémentaires. Les débutants s'y retrouvent souvent plus vite que dans Excel.
 
-![Google Sheets est gratuit par rapport à Excel](screenshot_Google_Sheets.jpg)
+**Limites :** les macros s'écrivent en Apps Script (JavaScript), pas en VBA ; les fichiers Excel complexes perdent parfois des formules ou des graphiques à l'import. Les données sont stockées par Google.
 
-### Tableur collaboratif pour le navigateur
+**Verdict :** le meilleur tableur en ligne gratuit pour travailler à plusieurs, si l'hébergement par Google vous convient.
 
-Avec Sheets, les développeurs de Google ont créé une application dans laquelle les débutants comme les utilisateurs exigeants se sentent à l'aise. Il suffit de créer un tableau, de l'enregistrer gratuitement et de le partager avec d'autres ! L'interface **basée sur le web fonctionne de manière fluide**, les menus sont bien organisés et même les utilisateurs engagés n'auront guère de souhaits fonctionnels non satisfaits. D'autre part, c'est justement le fait de renoncer à certaines fonctions qui rend Google Sheets attractif pour les débutants.
+### Zoho Sheet – avec macros VBA
 
-C'est surtout lorsque le **travail en commun** sur les tableaux est au premier plan que Sheets peut faire valoir ses atouts en tant qu'application web. Les tableaux de Google Sheets sont enregistrés dans Google Drive, qui est également lié au compte Google. De là, les tableaux peuvent être partagés avec d'autres utilisateurs en quelques clics. En cas de traitement simultané, tous les utilisateurs voient **en temps réel** la position du curseur et les saisies des autres. Un chat intégré permet d'échanger directement avec des collègues.
+**Zoho Sheet** fait partie de la suite bureautique de Zoho. Il est gratuit pour les particuliers ; les organisations ont besoin d'une offre payante, sauf si elles utilisent déjà Zoho Workplace ou Zoho One. Un classeur peut contenir jusqu'à 10 millions de cellules.
 
-### Seuls quelques petits sacrifices et gratuit par rapport à Excel
+![Zoho Sheet, tableur en ligne](Screenshot_Zoho_Sheet.jpg)
 
-Alors que Google Sheets brille dans le domaine de la collaboration, il faut accepter certaines restrictions par rapport à Excel en ce qui concerne les fonctions avancées. En particulier pour la visualisation, les possibilités ne sont pas encore tout à fait au niveau de l'original. Les options permettant de créer des graphiques de haute qualité et homogènes sont un peu plus variées dans Excel.
+**Points forts :** interface proche de Google Sheets, solveur et valeur cible intégrés, et surtout la prise en charge des **macros VBA**, rare parmi les tableurs en ligne.
 
-Google est en bonne voie pour combler l'écart avec Microsoft. Depuis ses débuts modestes en 2006, Sheets a connu un développement fulgurant. Et le développement se poursuit. Début 2020, un **historique des modifications** a par exemple été intégré. Si les fonctions existantes de Sheets ne vous suffisent pas, vous pouvez ajouter d'autres fonctionnalités telles que la fonction de valeur cible et le solveur sous forme de module complémentaire à partir de G Suite Marketplace.
+**Verdict :** une bonne alternative pour les particuliers qui passent d'Excel avec des macros existantes.
 
-Les débutants auront probablement plus de facilité avec Sheets qu'avec Excel. Les débutants s'y retrouveront également rapidement après une courte phase de découverte. Le problème lors du changement se présente moins au niveau de l'utilisation que de la **migration des données**. Il est certes impressionnant de voir à quel point Google Sheets reconnaît et importe de nombreuses fonctionnalités d'Excel, mais il existe toujours des rapports de formules qui ne fonctionnent plus ou de diagrammes détruits après l'importation.
+### EtherCalc – le tableur collaboratif minimaliste
 
-## Zoho Sheet
+**EtherCalc** est un tableur web open source, toujours maintenu par une petite communauté. Il s'installe sur votre propre serveur, par exemple avec Docker.
 
-### Le tableur en ligne de la suite Zoho Office
+![EtherCalc, tableur web open source](Screenshot_Ethercalc.jpg)
 
-**Zoho Sheet** est le tableur web de la société indienne Zoho Corporation et fait partie de la suite bureautique Zoho Office. Celle-ci a attiré l'attention ces dernières années, notamment parce que les particuliers peuvent l'utiliser gratuitement en remplacement d'Excel. D'autres éléments de la suite Office sont **Zoho Writer** (traitement de texte), **Zoho Show** (présentations) et **Zoho Notebook** (notes). En outre, l'offre de Zoho comprend plus de 40 applications Office intégrées et basées sur le web et se présente ainsi comme une alternative à G Suite. Cela vaut donc la peine d'y regarder de plus près.
+**Limites :** interface rudimentaire et fonctions réduites (mise en forme, analyse, graphiques).
 
-### Une orientation claire vers Google Sheets
+**Verdict :** utile pour collecter rapidement des données à plusieurs dans le navigateur, pas pour remplacer Excel au quotidien.
 
-Si, en raison du nom et de la prétention à être le tueur de G Suite, vous supposez d'autres similitudes avec Google Sheets, vous avez raison : à première vue, Zoho Sheet apparaît comme un clone de Google Sheets. La **structure des menus est quasiment identique** ; les différences n'apparaissent qu'au deuxième coup d'œil. Même en comparant directement les fonctions, Zoho Sheet et Google Sheets sont proches l'une de l'autre. Formulaires web, tableaux croisés dynamiques, mise en forme conditionnelle, versionnement et **nombreuses fonctions de collaboration**, y compris le partage, la collaboration en temps réel et le chat, sont disponibles dans les deux. Ceux qui s'en sortent avec Google Sheets n'auront aucun mal à remplacer Excel gratuitement avec Zoho Sheet.
+## Bases de données qui ressemblent à un tableur
 
-Mais c'est faire injure à Zoho Sheet que de lui dénier toute individualité ! Dans le domaine de l'analyse des données, il offre plus que son équivalent Google avec un solveur et une fonction de valeur cible. En raison de son rôle moins dominant sur le marché, il se montre aussi agréablement **intégratif**. Les tableaux créés dans Zoho Sheet peuvent être sauvegardés dans un propre espace de stockage en ligne - **Zoho Docs** pour les personnes privées, **Zoho WorkDrive** pour les équipes - ou dans un compte intégré de Google Drive, OneDrive ou Dropbox. L'exportation de fichiers est possible dans des fichiers de type .csv, .xlsx et .ods.
+### SeaTable – base de données IA no-code avec App Builder
 
-![Capture d'écran Zoho Sheet](Screenshot_Zoho_Sheet.jpg)
+**SeaTable** ressemble à un tableur, mais fonctionne comme une base de données. Chaque colonne a un type : texte, nombre, date, liste de choix, case à cocher, fichier, image, utilisateur ou lien vers une autre table. Les données restent ainsi cohérentes, même quand plusieurs personnes les modifient en même temps.
 
-### Avantages et inconvénients si vous souhaitez l'utiliser gratuitement en remplacement d'Excel
+![SeaTable, base de données qui ressemble à un tableur](Screenshot_SeaTable.jpg)
 
-L'un des points forts de Zoho Sheet, qui le rend particulièrement recommandable pour les personnes qui passent d'Excel à Excel, est son **support de macros**, qui en comprend également un pour Visual Basic for Applications (VBA). Le puissant moteur de script de Google Sheets nécessite des scripts basés sur JavaScript pour les macros Google Apps. Pour les utilisateurs d'Excel qui développaient jusqu'à présent en VBA, cela signifie un changement d'habitude massif ou l'apprentissage d'un nouveau langage de programmation.
+**Ce que SeaTable fait de plus qu'un tableur :**
+- **Liens entre tables :** une commande renvoie au client et aux produits, sans copier les données.
+- **Vues :** grille, formulaire, galerie, calendrier, Kanban et chronologie, avec filtres, tris et regroupements.
+- **[App Builder no-code]({{< relref "pages/landing-pages/use-cases/no-code-app-builder" >}}) :** des applications avec des pages et des droits par utilisateur, par exemple des masques de saisie pour le terrain.
+- **Automatisations, scripts Python et IA :** dans SeaTable Cloud, le chat IA et les actions IA utilisent un modèle de langage que SeaTable exploite lui-même chez Exoscale en Allemagne.
+- **Hébergement :** dans le cloud en Allemagne, conforme au RGPD, ou sur votre propre serveur.
 
-La course entre Zoho Sheet et Google Sheets est très serrée et la question de la supériorité du tableur ne peut pas être résolue sans tenir compte du contexte de l'application concrète. C'est justement pour la **visualisation de données** que Zoho Sheet offre moins d'options que Google Sheets. Le dessin n'est pas non plus pris en charge par Zoho. Pour certains utilisateurs, la **limitation à 65.000 lignes et 256 colonnes** peut également constituer une restriction importante. En tout cas, Zoho Sheet est un bon programme de tableur pour tous ceux qui changent de méthode et qui ne considèrent pas une feuille Excel sans macro comme un véritable tableur Excel.
+![Statistiques et graphiques dans SeaTable](Screenshot_SeaTable_Statistics.jpg)
 
-## Ethercalc
+**Limites par rapport à un tableur :** les formules s'appliquent à une colonne entière, pas à des cellules isolées. Les feuilles de calcul libres, avec des calculs dispersés sur la page, ne se reprennent pas telles quelles. L'[import de fichiers XLSX et CSV]({{< relref "help/startseite/import-von-daten/import-von-excel-dateien-in-seatable" >}}) ne reprend pas les graphiques ni les références croisées.
 
-### Le tableur open source pour une collaboration facile
+**Gratuit :** 10 000 lignes et 25 utilisateurs dans le cloud, sans limite de durée ; en auto-hébergement, gratuit jusqu'à 3 utilisateurs.
 
-Moins connu, **Ethercalc** est une application de tableur simple basée sur le web et développée par une petite communauté. Comme il s'agit d'un logiciel open source, vous pouvez télécharger **gratuitement** Ethercalc en remplacement d'Excel et l'utiliser sans restriction. Les développeurs mettent à disposition des paquets pour toutes les plates-formes de serveurs importantes, y compris une image Docker. [Ici](https://ethercalc.net) vous pouvez tester et utiliser l'application sans inscription d'utilisateur.
+**Verdict :** le meilleur choix quand Excel sert de base de données partagée et que vous voulez des droits, des automatisations et des applications sans programmer.
 
-### Fonctionnalités réduites
+### Grist – tableur et base de données, open source
 
-Au premier coup d'œil, on remarque chez Ethercalc une interface utilisateur rudimentaire, à l'aspect un peu poussiéreux. De même, les fonctions mises à disposition par Ethercalc sont plutôt limitées par rapport à Excel et aux autres tableurs basés sur le cloud. Cela se remarque déjà au niveau du formatage et des analyses de données simples comme le tri. Alors que les assistants d'Excel et de ses semblables rendent ces travaux simples et confortables, ceux d'Ethercalc nécessitent un certain nombre de clics via les menus correspondants. Les possibilités de visualisation des données sont très limitées, il manque complètement une fonction de filtrage.
+**Grist** associe un tableur et une base de données relationnelle, avec des formules en Python. La Community Edition est open source (Apache 2.0) et s'auto-héberge gratuitement. En France, la DINUM propose Grist gratuitement aux agents publics dans La Suite numérique. Le cloud gratuit est limité à 5 000 enregistrements par document et 10 membres.
 
-![Ethercalc est gratuit, contrairement à Excel, mais ne peut pas rivaliser en termes de fonctions](Screenshot_Ethercalc.jpg)
+**Verdict :** un bon choix pour les agents publics et pour ceux qui veulent un logiciel open source. Notre comparatif [Grist vs SeaTable]({{< relref "pages/landing-pages/compare/grist-seatable" >}}) détaille les différences.
 
-En termes de fonctionnalités et de confort, Ethercalc n'est pas à la hauteur des autres tableurs. Cela s'explique d'une part par la petite communauté de développeurs, mais aussi par l'objectif général du projet. L'objectif principal d'Ethercalc n'est pas l'évaluation de grands ensembles de données, mais la **collaboration** et la **collecte de données sans contrainte de lieu** dans le navigateur.
+## Cloud ou bureau ?
 
-Pour le tableau web, on n'a pas besoin d'un programme installé, mais on peut faire des adaptations en déplacement via un téléphone portable ou une tablette et grâce au **support en temps réel**, toutes les modifications sont immédiatement visibles dans Ethercalc pour tous les autres utilisateurs. Pour l'analyse des données saisies, une fonction d'exportation est ensuite disponible, permettant un transfert simple vers XLSX, ODS, CSV et HTML.
+**Les outils en ligne** fonctionnent sur tous les appareils, sans installation, et permettent de travailler à plusieurs en temps réel. Vérifiez où les données sont hébergées : Google Sheets et Excel pour le web stockent les fichiers chez leurs éditeurs américains ; Collabora Online, ONLYOFFICE Docs, EtherCalc, Grist et SeaTable peuvent aussi tourner sur vos propres serveurs.
 
-## SeaTable
+**Les tableurs de bureau** fonctionnent sans connexion Internet et offrent souvent plus de fonctions avancées, par exemple pour les macros.
 
-### La base de données collaborative no-code pour plus que des chiffres et du texte
+## Quelle alternative à Excel choisir ?
 
-SeaTable est l'application la plus récente dans le cercle des tableurs considérés ici. Comme Google Sheets, Zoho Sheet et Ethercalc, SeaTable est un **tableur basé sur le web** que vous pouvez utiliser gratuitement, contrairement à Excel. La base de données No-Code associe une interface utilisateur attrayante à l'aspect d'une feuille de calcul à de puissantes fonctions d'analyse et de collaboration. De plus, SeaTable permet de nombreux nouveaux cas d'utilisation qui ne sont pas possibles dans Excel et autres.
+- **Vous voulez un tableur de bureau gratuit et libre :** LibreOffice Calc.
+- **Vous échangez beaucoup de fichiers XLSX :** FreeOffice PlanMaker ou ONLYOFFICE.
+- **Vous travaillez à plusieurs dans le navigateur :** Google Sheets.
+- **Vous voulez un tableur en ligne sur vos propres serveurs :** Collabora Online ou ONLYOFFICE Docs.
+- **Vous êtes sur Mac, iPad et iPhone :** Apple Numbers.
+- **Excel vous sert de base de données partagée :** SeaTable ; Grist si vous êtes agent public ou si l'open source est indispensable.
 
-La différence entre SeaTable et les autres tableurs saute aux yeux dès la première ouverture d'un tableau. Au lieu d'une grille de tableau uniforme qui ne comprend que du texte, des chiffres et des formules, vous pouvez également enregistrer des **images et des fichiers**, des cases à cocher, des données de position ainsi que des références utilisateur dans un tableau SeaTable. Les autres [types de colonnes]({{< relref "help/base-editor/spalten/uebersicht-alle-spaltentypen" >}}) proposés par SeaTable sont les **sélections simples et multiples**.
+## FAQ
 
-Les sélections simples sont similaires aux listes déroulantes que vous pouvez mapper dans Excel via la validation des données, mais elles sont plus flexibles et plus faciles à utiliser. Les sélections multiples, qui n'ont pas d'équivalent dans Excel, aident à catégoriser et à indexer les données. Ces types de colonnes avancés permettent de stocker tous les types d'informations imaginables dans un tableau. **Les différents emplacements** pour les différents types de données appartiennent ainsi au passé.
+{{< faq "Peut-on utiliser Excel gratuitement ?" >}}
+Oui, dans le navigateur. Excel pour le web est gratuit avec un compte Microsoft et 5 Go de stockage OneDrive. Les macros ne s'y exécutent pas, et l'application de bureau complète nécessite un abonnement Microsoft 365.
+{{< /faq >}}
 
-![Capture d'écran SeaTable Datenorganisation](Screenshot_SeaTable.jpg)
+{{< faq "Quelle est la meilleure alternative gratuite à Excel ?" >}}
+Pour un tableur de bureau, LibreOffice Calc : gratuit, open source et disponible sous Windows, macOS et Linux. Pour travailler à plusieurs en ligne, Google Sheets. Si Excel vous sert de base de données partagée, une base de données qui ressemble à un tableur comme SeaTable est plus adaptée.
+{{< /faq >}}
 
-### Tableur avec la puissance des bases de données No-Code et des constructeurs d'applications
+{{< faq "Quelle alternative à Excel est open source ?" >}}
+LibreOffice Calc, Collabora, ONLYOFFICE, EtherCalc et la Community Edition de Grist sont open source. FreeOffice, Google Sheets, Zoho Sheet, Apple Numbers et SeaTable ne le sont pas.
+{{< /faq >}}
 
-Une autre fonction de SeaTable, qui n'est disponible dans aucune autre application, est celle des **concaténations**. Les jointures permettent de mettre en relation des ensembles de données et de représenter des dépendances et des appartenances (à ne pas confondre avec les références de cellules dans Excel). Cela est possible aussi bien à l'intérieur d'une table qu'à travers [toutes les tables d'une base de données]({{< relref "posts/relationale-datenbank" >}}). Grâce aux **fonctions d'analyse** correspondantes, les données liées peuvent être facilement évaluées sous forme de graphiques et de tableaux dans le tableur basé sur un navigateur. SeaTable apporte des fonctionnalités que l'on ne trouve habituellement que dans les bases de données et constitue la solution optimale pour pouvoir utiliser gratuitement des feuilles de calcul comme dans Excel.
+{{< faq "Quelle alternative à Excel peut-on héberger soi-même ?" >}}
+Collabora Online, ONLYOFFICE Docs Community Edition, EtherCalc, Grist et SeaTable (gratuit jusqu'à 3 utilisateurs) s'installent sur vos propres serveurs.
+{{< /faq >}}
 
-Les débutants de SeaTable devront d'abord s'habituer à définir les types de colonnes avant de saisir les données et à penser en termes de logique **de base de données** pour l'ensemble des tableaux. L'interface utilisateur **intuitive** rend toutefois ce défi gérable. La migration depuis Excel est facilitée par [les fonctions d'importation pour les fichiers CSV et XLSX]({{< relref "help/startseite/import-von-daten/import-von-excel-dateien-in-seatable" >}}). En raison des formats de données utilisés par SeaTable, des pertes d'informations peuvent toutefois survenir lors de l'importation.
+{{< faq "Faut-il passer d'Excel à une base de données ?" >}}
+Oui, si plusieurs personnes modifient chaque jour les mêmes listes et que vous avez des conflits de versions ou des erreurs de saisie. Une base de données qui ressemble à un tableur garde l'interface familière, mais ajoute des types de colonnes, des liens entre tables et des droits par utilisateur.
+{{< /faq >}}
 
-### Plus d'options de visualisation que les autres tableurs
+## Sources
 
-Bien entendu, SeaTable dispose également des fonctions classiques d'un tableur : **filtres**, **triages** et **groupements** permettent de classer les données dans l'ordre souhaité, les **tableaux croisés dynamiques** permettent d'évaluer rapidement de grands ensembles de données et les divers **types de graphiques** représentent les données de manière visuelle. Mais comme pour les types de données supportés, SeaTable va plus loin que les autres concurrents d'Excel en ce qui concerne les options de représentation.
+Vérifiées le 11 décembre 2026.
 
-![Capture d'écran SeaTable Possibilités d'évaluation pour la visualisation des données](Screenshot_SeaTable_Statistics.jpg)
+- Microsoft : [Microsoft 365 pour le web](https://www.microsoft.com/fr-fr/microsoft-365/free-office-online-for-the-web), [différences entre le navigateur et Excel](https://support.microsoft.com/fr-fr/office/differences-entre-l-utilisation-d-un-classeur-dans-le-navigateur-et-dans-excel-f0dc28ed-b85d-4e1d-be6d-5878005db3b6)
+- LibreOffice : [téléchargement et licence](https://www.libreoffice.org/download/download-libreoffice/), [LibreOffice 26.8](https://blog.documentfoundation.org/blog/2026/08/26/libreoffice-26-8/), [comparaison avec Microsoft Office](https://wiki.documentfoundation.org/Feature_Comparison:_LibreOffice_-_Microsoft_Office)
+- Collabora : [tarifs](https://www.collaboraoffice.com/pricing/), [Collabora Office 26.04](https://www.collaboraoffice.com/blog/collabora-office-26-04-release/)
+- ONLYOFFICE : [éditions](https://www.onlyoffice.com/compare-editions.aspx), [ONLYOFFICE Docs 9.4](https://www.onlyoffice.com/blog/2026/05/onlyoffice-docs-9-4)
+- SoftMaker : [FreeOffice](https://www.freeoffice.com/fr/)
+- Google : [stockage du compte Google](https://support.google.com/googleone/answer/9312312)
+- Zoho : [tarifs de la suite bureautique](https://www.zoho.com/officesuite/pricing.html), [Zoho Sheet](https://www.zoho.com/sheet/)
+- Apple : [Numbers](https://support.apple.com/numbers), [Apple Creator Studio](https://www.apple.com/uk/newsroom/2026/01/introducing-apple-creator-studio-an-inspiring-collection-of-creative-apps/)
+- EtherCalc : [GitHub](https://github.com/audreyt/ethercalc)
+- Grist : [tarifs](https://www.getgrist.com/pricing/)
+- SeaTable : [tarifs]({{< relref "pages/prices" >}})
 
-SeaTables [Plugins]({{< relref "help/base-editor/plugins/alle-plugins-in-der-uebersicht" >}}) offre des options de visualisation avancées pour les types de données non numériques : Le plug-in de carte permet de représenter les données d'adresse et de géoposition sur une carte et la vue de galerie affiche clairement les données d'image stockées dans une table dans des albums. Les données de rendez-vous saisies dans un tableau peuvent être affichées dans la vue de calendrier ou dans la vue de ligne de temps et la vue Kanban représente des flux de travail avec différentes phases, comme on ne le connaît normalement que dans les applications [Gestion de projet]({{< relref "pages/landing-pages/industry-solutions/project-management" >}}).
-
-De plus, SeaTable vous permet de créer vos propres apps sans connaissances en programmation. Une app se compose de pages que vous pouvez composer dans le [No-Code-App-Builder]({{< relref "help/app-builder/app-verwaltung/universelle-app" >}}) à l'aide de différents types de pages. Une app accède aux données de SeaTable et les présente de manière optimale à l'utilisateur. L'avantage est que la conception de l'application permet de contrôler précisément les données qu'un utilisateur voit, la manière dont les données sont visualisées et la manière dont il peut interagir avec les données. Les flux de travail peuvent ainsi être représentés avec précision.
-
-### Dans le cloud ou sur ses propres serveurs
-
-En tant qu'arme polyvalente et flexible, SeaTable ne fait pas non plus de compromis en matière de **mode d'exploitation**. SeaTable peut être utilisé confortablement dans le [nuage]({{< relref "pages/product/seatable-cloud" >}}) ou comme [solution auto-hébergée]({{< relref "pages/product/seatable-server" >}}). Contrairement aux autres concurrents Excel basés sur le web, SeaTable existe donc aussi en tant que logiciel pour son propre serveur. De cette manière, SeaTable est idéal pour tous ceux qui sont confrontés à des exigences strictes en matière de protection des données.
-
-L'[abonnement gratuit]({{< relref "pages/prices" >}}) est gratuit en permanence et suffit pour un usage privé. Les versions payantes Plus et Enterprise offrent des fonctionnalités avancées pour une utilisation en entreprise, telles que les partages personnalisés, l'automatisation et la personnalisation. Le [nuage dédié]({{< relref "pages/product/seatable-dedicated" >}}) dispose en outre d'une authentification centrale des utilisateurs et d'une prise en charge du stockage d'objets.
-
-SeaTable suit une voie similaire à celle de Google Sheets - agréablement conventionnelle pour les développeurs - en ce qui concerne les extensions. Grâce à l'API et au SDK, il est possible de développer des extensions telles que des automatisations, des intégrations et des compléments de fonctions à un coût raisonnable. Vu le jeune âge de la solution, il sera intéressant de voir quelles nouveautés seront ajoutées à l'avenir.
-
-## Utiliser des tableurs qui sont gratuits par rapport à Excel
-
-Si vous souhaitez disposer d'un tableur performant, vous n'êtes pas obligé de recourir à Excel ! Les tableurs disponibles n'ont pas à rougir de leurs fonctionnalités ni de leur facilité d'utilisation. Nombre d'entre eux peuvent être utilisés gratuitement, contrairement à Excel.
-
-Les tableurs connus présentés dans ce comparatif sont fonctionnellement similaires à Excel et offrent une expérience utilisateur similaire. Les solutions cloud sont des concurrents d'Excel adultes qui reproduisent l'essentiel des fonctions d'Excel et marquent en outre des points avec des fonctions de collaboration.
-
-SeaTable se distingue de la masse par ses formats de données avancés, ses fonctions de base de données et son constructeur d'applications. SeaTable est la seule application de ce comparatif à être disponible à la fois en tant qu'application en nuage et en tant qu'application auto-hébergée. Chaque utilisateur peut ainsi choisir librement entre la souveraineté des données et le confort.
-
-[S'inscrire gratuitement et essayer SeaTable maintenant]({{< relref "pages/registration" >}})
+[S'inscrire gratuitement et essayer SeaTable]({{< relref "pages/registration" >}})
