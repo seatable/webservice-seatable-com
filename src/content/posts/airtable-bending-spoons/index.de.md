@@ -1,5 +1,5 @@
 ---
-title: 'Airtable und Bending Spoons: Was Kunden jetzt wissen sollten'
+title: 'Airtable und Bending Spoons: Daten exportieren und Wechsel prüfen'
 description: "Airtable gehört seit September 2026 Bending Spoons. Was sich seitdem geändert hat, was das Unternehmen nach früheren Übernahmen getan hat, wie Sie alle Daten aus Airtable exportieren – und wie Sie entscheiden, ob Sie abwarten oder wechseln."
 date: 2026-12-11
 author: 'cdb'
@@ -10,7 +10,7 @@ categories:
 tags:
     - 'Toolings & Plugins'
 seo:
-    title: 'Airtable nach der Übernahme durch Bending Spoons'
+    title: 'Airtable-Daten exportieren: was nach der Übernahme zu tun ist'
     description: "Airtable nach der Übernahme durch Bending Spoons: Fakten mit Quellen, Stellenabbau, offizielle Aussagen zu Preisen, Export aller Daten aus Airtable und eine Checkliste für die Entscheidung über einen Wechsel."
 register:
    show: true

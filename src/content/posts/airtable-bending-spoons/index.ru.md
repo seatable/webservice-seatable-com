@@ -1,5 +1,5 @@
 ---
-title: 'Airtable и Bending Spoons: что важно знать клиентам'
+title: 'Airtable и Bending Spoons: как экспортировать данные'
 description: "С сентября 2026 года Airtable принадлежит Bending Spoons. Что изменилось с тех пор, что компания делала после прежних поглощений, как выгрузить все свои данные из Airtable и как решить, ждать или переходить."
 date: 2026-12-11
 author: 'cdb'
@@ -10,7 +10,7 @@ categories:
 tags:
     - 'Инструменты и плагины'
 seo:
-    title: 'Airtable после покупки Bending Spoons: что знать клиентам'
+    title: 'Экспорт данных из Airtable после покупки Bending Spoons'
     description: "Airtable после поглощения Bending Spoons: факты с источниками, сокращения, официальные заявления о ценах, как выгрузить все данные из Airtable и чек-лист для решения о переходе."
 register:
    show: true
