@@ -87,9 +87,7 @@ Beachten Sie: Admins im Enterprise-Tarif können CSV-Downloads einschränken. Fe
 
 ## Daten in SeaTable übernehmen
 
-SeaTable importiert Airtable-Bases direkt, ohne den Umweg über CSV. Wie das geht, zeigt unser Hilfeartikel [Migration von Airtable-Bases zu SeaTable]({{< relref "help/startseite/import-von-daten/migration-von-airtable-bases-zu-seatable" >}}) ausführlich. Das How-to-Video zeigt den Import Schritt für Schritt:
-
-{{< youtube id="32Vq2R0fzQs" title="How-to: Airtable-Bases in SeaTable importieren" >}}
+SeaTable importiert Airtable-Bases direkt, ohne den Umweg über CSV. Wie das geht, zeigt unser Hilfeartikel [Migration von Airtable-Bases zu SeaTable]({{< relref "help/startseite/import-von-daten/migration-von-airtable-bases-zu-seatable" >}}) mit How-to-Video.
 
 ## Abwarten oder wechseln? Eine Checkliste
 

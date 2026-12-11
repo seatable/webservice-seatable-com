@@ -87,9 +87,7 @@ Bending Spoons, софтверная группа из Милана, объяв�
 
 ## Перенос данных в SeaTable
 
-SeaTable импортирует базы Airtable напрямую, без промежуточного CSV. Как это сделать, показывает наша справочная статья [Перенос баз Airtable в SeaTable]({{< relref "help/startseite/import-von-daten/migration-von-airtable-bases-zu-seatable" >}}) подробно. How-to-видео показывает импорт шаг за шагом:
-
-{{< youtube id="32Vq2R0fzQs" title="How-to: импорт баз Airtable в SeaTable" >}}
+SeaTable импортирует базы Airtable напрямую, без промежуточного CSV. Как это сделать, показывает наша справочная статья [Перенос баз Airtable в SeaTable]({{< relref "help/startseite/import-von-daten/migration-von-airtable-bases-zu-seatable" >}}) с how-to-видео.
 
 ## Ждать или переходить? Чек-лист
 
