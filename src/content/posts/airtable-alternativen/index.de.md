@@ -332,7 +332,7 @@ Das lässt sich nicht pauschal beantworten. Airtable ist ein US-Unternehmen und 
 {{< /faq >}}
 
 {{< faq "Was ändert sich durch die Übernahme durch Bending Spoons?" >}}
-Die Übernahme wurde am 4. September 2026 abgeschlossen. Konkrete Änderungen an Preisen und Tarifen sind bisher nicht angekündigt.
+Die Übernahme wurde am 4. September 2026 abgeschlossen. Konkrete Änderungen an Preisen und Tarifen sind bisher nicht angekündigt. Was das für Kunden bedeutet und wie Sie Ihre Daten exportieren: [Airtable und Bending Spoons]({{< relref "posts/airtable-bending-spoons" >}}).
 {{< /faq >}}
 
 {{< faq "Gibt es eine kostenlose Airtable-Alternative?" >}}
