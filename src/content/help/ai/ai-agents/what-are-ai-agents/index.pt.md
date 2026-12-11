@@ -4,8 +4,8 @@ description: 'Os agentes de IA acedem diretamente aos seus dados do SeaTable via
 weight: 1
 url: '/pt/ajuda/o-que-sao-agentes-de-ia'
 seo:
-    title: 'O que são agentes de IA e como funcionam com o SeaTable?'
-    description: 'Os agentes de IA ligam-se diretamente aos seus dados do SeaTable através do servidor MCP. Leia, escreva e analise os seus dados em linguagem natural — sem conhecimentos de programação.'
+    title: 'Servidor MCP do SeaTable: ligue agentes de IA aos seus dados'
+    description: 'O servidor MCP oficial do SeaTable (mcp.seatable.com, open source sob licença MIT) liga agentes de IA como Claude, ChatGPT e Cursor aos seus dados: ler, escrever e analisar em linguagem natural.'
 ---
 
 Os assistentes de IA como Claude, ChatGPT ou Copilot são ferramentas poderosas — mas têm um problema fundamental: não conhecem os seus dados. Se quiser fazer uma pergunta sobre os seus projetos, clientes ou inventário, primeiro tem de exportar os dados, colá-los no chat e explicar à IA o que significam as colunas. Isto é moroso e propenso a erros.

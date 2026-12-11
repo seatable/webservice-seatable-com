@@ -4,8 +4,8 @@ description: 'Подключите ChatGPT к вашей базе SeaTable че�
 weight: 5
 url: '/ru/pomosh/podklyuchit-ii-agenta-k-chatgpt'
 seo:
-    title: 'Подключение SeaTable к ChatGPT — настройка за 5 минут'
-    description: 'Как подключить ChatGPT к вашей базе SeaTable через MCP-сервер: создать приложение, авторизоваться через OAuth и задать первый вопрос.'
+    title: 'Подключение ChatGPT к SeaTable через MCP-сервер'
+    description: 'Подключите ChatGPT к своей базе SeaTable с помощью официального MCP-сервера SeaTable (mcp.seatable.com) – пошагово и без программирования.'
 ---
 
 В этом руководстве вы подключите ChatGPT к вашей базе SeaTable. После настройки вы сможете задавать ChatGPT вопросы о ваших данных и редактировать записи прямо из чата. Настройка занимает около пяти минут.

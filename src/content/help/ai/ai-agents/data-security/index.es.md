@@ -4,8 +4,8 @@ description: 'Cómo controlar el acceso a datos de los agentes de IA y qué ocur
 weight: 10
 url: '/es/ayuda/permisos-privacidad-agentes-ia'
 seo:
-    title: 'Agentes de IA: permisos y protección de datos en SeaTable'
-    description: 'Descubra cómo controlar el acceso a datos de los agentes de IA, qué datos se transmiten al proveedor de IA y cómo mantener el máximo control sobre sus datos.'
+    title: 'Agentes de IA y servidor MCP: permisos y protección de datos'
+    description: 'Cómo controla el servidor MCP de SeaTable el acceso de los agentes de IA: token de API por base, opción de solo lectura, confirmación antes de cambios y autoalojamiento.'
 ---
 
 Cuando conecta un agente de IA a su base de SeaTable, le está otorgando acceso a datos empresariales. Este artículo explica cómo controlar ese acceso, qué ocurre con sus datos y qué opciones tiene para ajustar el nivel de seguridad a sus requisitos.
