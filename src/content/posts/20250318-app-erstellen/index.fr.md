@@ -130,7 +130,7 @@ Pour utiliser un modèle prédéfini, cliquez sur l'icône plus dans la section 
 
 ### Étape 2 : Ajouter une app universelle
 
-En haut à droite, vous pouvez maintenant ajouter une app universelle en cliquant sur le bouton App. Après avoir donné un nom à l'app, une nouvelle interface s'ouvre. Celle-ci est encore vide, mais vous pouvez maintenant l'adapter individuellement à vos besoins.
+En haut à droite, vous pouvez maintenant ajouter une application en cliquant sur le bouton App. Après avoir donné un nom à l'app, une nouvelle interface s'ouvre. Celle-ci est encore vide, mais vous pouvez maintenant l'adapter individuellement à vos besoins.
 
 ![Capture d'écran Créez votre première app avec SeaTable](Step-2.jpg)
 
@@ -191,6 +191,6 @@ Un App Builder est un outil qui permet de créer des applications sans connaissa
 Les app builders sont idéaux pour les entreprises, les indépendants et les start-ups qui ont besoin de solutions personnalisées, mais qui n'ont ni le temps ni le budget pour développer des apps de manière traditionnelle. Les développeurs peuvent également profiter de ces outils pour tester des prototypes ou concevoir des interfaces utilisateur.
 {{< /faq >}}
 {{< faq "Comment créer sa propre app?" >}}
-Pour créer votre propre app, choisissez un app builder no-code comme SeaTable. Vous créez ainsi une app en quelques étapes simples : créer une base, ajouter une app universelle, configurer des pages et intégrer des éléments tels que des calendriers, des formulaires ou des tableaux.
+Pour créer votre propre app, choisissez un app builder no-code comme SeaTable. Vous créez ainsi une app en quelques étapes simples : créer une base, ajouter une application, configurer des pages et intégrer des éléments tels que des calendriers, des formulaires ou des tableaux.
 
 {{< /faq >}}
