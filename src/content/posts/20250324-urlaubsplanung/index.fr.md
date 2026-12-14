@@ -1,10 +1,11 @@
 ---
-title: 'Planifier avec succès les congés conformément à la loi fédérale sur les congés : conseils pour le personnel'
-description: "Le chaos dans le calendrier ? Lorsque trop de collaborateurs sont absents en même temps, la situation devient vite critique. Avec des stratégies intelligentes et des outils numériques, vous veillez à ce que les souhaits de vacances soient satisfaits sans perturber le fonctionnement de l'entreprise. Découvrez comment une planification intelligente des vacances peut rendre tout le monde heureux."
+title: 'Planification des congés payés : règles du Code du travail et outils pour les employeurs'
+description: "Congés payés, période de prise, ordre des départs, fractionnement, report : ce que dit le Code du travail et comment organiser la planification des congés de votre équipe sans chevauchements, avec un outil adapté."
 seo:
-    title: 'Planification des congés pour les employés : conseils pour le personnel'
-    description: "Planification efficace des congés en équipe : comment coordonner de manière optimale les absences des collaborateurs et éviter les goulets d'étranglement.conseils et modèles"
+    title: 'Planification des congés payés : règles, délais et outils pour employeurs'
+    description: "Planifier les congés de vos salariés : 2,5 jours ouvrables par mois, période du 1er mai au 31 octobre, ordre des départs, fractionnement, report. Règles du Code du travail et outils."
 date: 2025-03-24
+lastmod: 2026-12-14
 categories:
     - 'best-practice'
 color: '#fdf505'
@@ -13,127 +14,146 @@ aliases:
     - '/fr/urlaubsplanung'
 ---
 
-## Comment coordonner les demandes de congé sans problème
+**En bref :** en France, chaque salarié acquiert **2,5 jours ouvrables de congés payés par mois**, soit **5 semaines par an**. L'employeur fixe la période de prise des congés et l'ordre des départs, après avis du CSE, sauf si un accord d'entreprise ou la convention collective en décide autrement. La période de prise comprend toujours la période du **1er mai au 31 octobre**, et l'ordre des départs doit être communiqué à chaque salarié **un mois avant son départ**. Un outil de planification des congés vous aide à recueillir les demandes, à repérer les chevauchements et à suivre les soldes.
 
-La planification des congés de vos collaborateurs est un processus important dans la gestion des ressources humaines, que vous devez bien organiser. Il faut absolument éviter les pénuries de personnel dues à un trop grand chevauchement des congés, afin de ne pas déséquilibrer le fonctionnement de votre entreprise.
+Cet article résume les règles du Code du travail utiles à la planification et présente des outils pour l'organiser. Il ne remplace pas votre convention collective, qui peut prévoir des règles plus favorables. Les sources sont listées en fin d'article.
 
-Dans cet article, nous ne nous contentons pas de jeter un coup d'œil aux planificateurs de congés utiles pour gérer efficacement les congés, mais nous examinons également la loi fédérale sur les congés ainsi que d'autres dispositions légales qui sont importantes pour la planification des congés dans votre entreprise.
+## Les congés payés en bref
 
-## La loi fédérale sur les congés en bref
+-   **Acquisition** : 2,5 jours ouvrables par mois de travail effectif chez le même employeur, soit 30 jours ouvrables (5 semaines) par an (art. L3141-3 du Code du travail).
+-   **Jours ouvrables ou jours ouvrés** : les jours ouvrables sont les six jours du lundi au samedi (hors jours fériés), les jours ouvrés sont les jours réellement travaillés dans l'entreprise, en général cinq. Un décompte en jours ouvrés (25 jours par an) est possible s'il n'est pas moins favorable au salarié.
+-   **Période de référence** : par défaut du 1er juin de l'année précédente au 31 mai de l'année en cours (art. R3141-4). Un accord collectif peut fixer d'autres dates.
+-   **Arrêt maladie** : depuis la loi du 22 avril 2024, un salarié en arrêt pour maladie non professionnelle acquiert 2 jours ouvrables par mois, dans la limite de 24 jours par période de référence. En cas d'accident du travail ou de maladie professionnelle, il acquiert 2,5 jours par mois, quelle que soit la durée de l'absence (art. L3141-5 et L3141-5-1).
 
-Dans le droit du travail, les congés de vos employés sont clairement réglementés. Selon la loi fédérale sur les congés, vos salariés ont droit à quatre semaines de congés payés par an. Pour une semaine de 5 jours, cela correspond à au moins 20 jours ouvrables par an, et pour 6 jours ouvrables, à un total de 24 jours ouvrables. En tant qu'employeur, vous pouvez bien entendu fixer des jours de congé supplémentaires dans le contrat de travail, en plus du droit légal aux congés. En Allemagne, il est désormais courant de disposer de 30 jours de congé, soit 20 par la loi et 10 par l'employeur.
+![Planification des congés : un chapeau de paille, des lunettes de soleil et un appareil photo](Das-Bundesurlaubsgesetz-kurz-erklaert.jpg)
 
-Dans de nombreuses entreprises, cela inclut toutefois des vacances d'entreprise fixes, pendant lesquelles toute l'entreprise est arrêtée pendant plusieurs jours. Cela se produit généralement de Noël au Nouvel An, car plusieurs jours fériés sont alors réunis, ce qui interrompt de toute façon l'activité. Lorsqu'une entreprise annonce des congés d'entreprise, les travailleurs doivent obligatoirement prendre des congés pendant ces périodes. Comme les congés d'entreprise sont déduits du droit aux congés annuels des travailleurs, ceux-ci ne disposent pas de la totalité de leurs jours de congé.
+## Période de prise et ordre des départs
 
-![Planification des vacances - l'image montre des lunettes de soleil, un vieil appareil photo, un chapeau de paille et un verre de jus d'orange](Das-Bundesurlaubsgesetz-kurz-erklaert.jpg)
+### Qui fixe les dates ?
 
-## Quand vos employés doivent-ils demander des congés ?
+Les règles sont d'abord fixées par un accord d'entreprise ou la convention collective (art. L3141-15). À défaut, l'employeur définit la période de prise des congés et l'ordre des départs **après avis du CSE** (art. L3141-16). Pour l'ordre des départs, il tient compte :
 
-En règle générale, chaque salarié a le droit de prendre des congés, mais il n'est pas certain qu'il les obtienne exactement au moment souhaité. En effet, il existe des exigences et des besoins de l'entreprise auxquels les souhaits de congé sont soumis. Il peut s'agir par exemple d'une pénurie de personnel due à un licenciement ou à une maladie, mais aussi de fluctuations saisonnières des commandes, d'un inventaire ou de congés déjà approuvés par d'autres salariés.
+-   de la situation de famille, notamment des possibilités de congé du conjoint ou du partenaire de PACS et de la présence au foyer d'un enfant ou d'un adulte handicapé ou d'une personne âgée en perte d'autonomie ;
+-   de l'ancienneté dans l'entreprise ;
+-   de l'activité chez un ou plusieurs autres employeurs.
 
-Pour ces raisons, vos employés devraient annoncer leurs congés au moins six semaines à l'avance. Néanmoins, une étroite concertation au sein de l'équipe est nécessaire pour éviter que tout le monde ne veuille prendre des vacances aux mêmes périodes (par exemple pendant les vacances scolaires) et qu'il ne reste trop de congés non autorisés à la fin de l'année.
+Les conjoints et partenaires de PACS travaillant dans la même entreprise ont droit à un congé simultané (art. L3141-14).
 
-Pour trouver une répartition équitable des congés des collaborateurs au cours de l'année, il existe différentes approches. Le premier arrivé, premier servi ne s'applique pas forcément aux demandes de congés. Pour les congés que plusieurs salariés souhaitent prendre en même temps, vous devez tenir compte de certaines circonstances. Il s'agit par exemple des enfants scolarisés ou des compromis des années précédentes. Dans de tels cas, c'est alors le supérieur hiérarchique qui décide quel collaborateur aura la priorité.
+### Les délais à respecter
 
-![Deux employés sont assis devant leur ordinateur portable et inscrivent leurs congés](Wann-Ihre-Mitarbeiter-Urlaub-beantragen-sollten.jpg)
+-   **Période de prise** : elle comprend dans tous les cas la période du 1er mai au 31 octobre (art. L3141-13). Les salariés en sont informés au moins deux mois avant son ouverture (art. D3141-5).
+-   **Ordre des départs** : il est communiqué à chaque salarié, par tout moyen, un mois avant son départ (art. D3141-6).
+-   **Modification** : moins d'un mois avant la date de départ prévue, l'employeur ne peut plus modifier l'ordre et les dates des départs, sauf circonstances exceptionnelles (art. L3141-16).
 
-## A partir de quand le congé est considéré comme approuvé
+### Congé principal et fractionnement
 
-Lorsque vous parlez de vacances avec vos collaborateurs, même un accord oral est déjà considéré comme accepté. Il est toutefois préférable d'enregistrer les demandes de congé par écrit ou sous forme numérique et d'y répondre, afin de pouvoir prouver le déroulement des événements avec des données documentées en cas de doute. En tant qu'employeur, vous avez jusqu'à un mois pour répondre aux demandes de congé soumises.
+-   Un salarié ne peut pas prendre plus de **24 jours ouvrables d'affilée**, sauf exceptions individuelles (art. L3141-17).
+-   Le congé principal peut être fractionné, mais une fraction d'au moins **12 jours ouvrables continus** doit être prise entre le 1er mai et le 31 octobre. Au-delà de 12 jours, le fractionnement nécessite l'accord du salarié, sauf fermeture de l'entreprise (art. L3141-19).
+-   **Jours de fractionnement** : sauf accord contraire, le salarié a droit à 2 jours supplémentaires s'il prend au moins 6 jours de congé principal en dehors de la période du 1er mai au 31 octobre, et à 1 jour s'il en prend 3 à 5. La cinquième semaine n'est pas prise en compte, et le salarié peut renoncer à ces jours par accord individuel (art. L3141-23).
 
-L'employé et l'employeur ne peuvent annuler le congé après coup que pour des raisons particulières et dans des cas tout à fait exceptionnels, par exemple si l'entreprise est fortement menacée ou en cas de problèmes imprévus. Dans la pratique, cela n'arrive que très rarement. Bien entendu, les congés doivent alors être récupérés à un autre moment afin que tous les jours de congé soient utilisés à la fin de l'année.
+![Deux collaborateurs posent leurs congés sur leur ordinateur portable](Wann-Ihre-Mitarbeiter-Urlaub-beantragen-sollten.jpg)
 
-Remarque : prendre des jours de congé dans la nouvelle année
-La loi ne stipule pas que les salariés peuvent simplement reporter les congés non utilisés sur l'année suivante. Les jours de congé accordés en plus du droit légal peuvent notamment être perdus. Si l'employeur a pris des dispositions particulières à ce sujet, les jours de congé devraient néanmoins être utilisés au plus tard fin mars.
+## Demandes de congé : refus, report et congés non pris
 
-![Congés non payés - un pouce levé](Ab-wann-der-Urlaub-als-genehmigt-gilt.jpg)
+-   **Refus** : l'employeur peut refuser une demande de congé, par exemple pour assurer la continuité du service ou en période de forte activité, à condition que le refus ne soit pas abusif. Le salarié prend alors ses congés à un autre moment.
+-   **Traçabilité** : enregistrez les demandes et les réponses par écrit ou dans un outil. Vous pouvez ainsi prouver qui a demandé quoi et quand, et respecter les délais ci-dessus.
+-   **Congés non pris** : en dehors de la maladie, les congés non pris à la fin de la période ne sont reportés que par accord entre l'employeur et le salarié, ou si un accord collectif le prévoit ; sinon, ils sont perdus. Organisez donc la prise des congés tout au long de l'année.
+-   **Maladie ou accident** : les congés qui n'ont pas pu être pris pour cette raison sont reportés pendant 15 mois. L'employeur informe le salarié de ses jours et de la date limite dans le mois qui suit la reprise, par exemple sur le bulletin de paie (art. L3141-19-1 et L3141-19-3).
+-   **Indemnité compensatrice** : les congés non pris ne sont payés qu'à la fin du contrat de travail (art. L3141-28).
 
-## Le cas particulier du congé non payé
+![Congés validés : un pouce levé](Ab-wann-der-Urlaub-als-genehmigt-gilt.jpg)
 
-Le congé sans solde offre aux travailleurs la possibilité de prendre une pause dans leur travail - sans percevoir de salaire. Il s'agit d'un accord volontaire entre l'employé et l'employeur, car il n'existe pas de droit légal en Allemagne. Alors que la loi fédérale sur les congés réglemente clairement le nombre de jours de congés payés, les congés non payés restent une question de négociation. Les entreprises peuvent refuser des demandes, surtout si des raisons opérationnelles telles que le manque de personnel s'y opposent.
+## Autres absences à prévoir dans le planning
 
-Les travailleurs choisissent de prendre des congés non payés pour diverses raisons, même s'il n'existe pas de droit général à ces congés. En droit du travail, il existe toutefois des circonstances spécifiques qui peuvent donner lieu à un droit. Il s'agit notamment des soins apportés à un membre de la famille tombé subitement malade ou de situations d'urgence imprévues. Les cas de congé parental ou d'exercice de certaines fonctions bénévoles peuvent également justifier légalement un congé non payé.
+-   **Congés pour événements familiaux** : ils ne peuvent pas être refusés et n'entraînent pas de perte de salaire. Le Code du travail prévoit au minimum 4 jours pour le mariage ou le PACS du salarié, 3 jours pour une naissance ou une adoption, 1 jour pour le mariage d'un enfant, 3 jours pour le décès du conjoint, d'un parent, d'un frère ou d'une sœur, et 12 à 14 jours pour le décès d'un enfant (art. L3142-4). Votre convention collective peut prévoir davantage.
+-   **RTT** : les jours de réduction du temps de travail n'existent que si un accord collectif les prévoit, en général lorsque la durée de travail dépasse 35 heures par semaine.
+-   **Congé sans solde** : il n'est pas prévu par la loi. L'employeur n'est pas obligé de l'accepter, sauf disposition conventionnelle. Pendant le congé, le contrat est suspendu et le salaire n'est pas versé.
+-   **Jours fériés** : le Code du travail compte 11 jours fériés (plus deux en Alsace-Moselle). Seul le 1er mai est obligatoirement chômé, sauf exceptions ; pour les autres jours, c'est l'accord collectif ou l'employeur qui décide.
 
-Un point crucial : un congé non payé prolongé peut avoir une influence sur la sécurité sociale. Si le congé dure plus d'un mois, le travailleur doit organiser lui-même son assurance maladie et sa retraite. Il convient de bien peser ces conséquences avant de prendre une décision.
-
-![Deux chaises longues sont visibles après que le congé a été déposé avec succès](Sonderfall-unbezahlter-Urlaub.jpg)
+![Deux chaises longues au soleil](Sonderfall-unbezahlter-Urlaub.jpg)
 
 ## Pourquoi une planification structurée des congés est utile
 
-La planification des congés est un processus qui peut prendre beaucoup de temps et entraîner des désaccords au sein de l'équipe. Si un employeur accorde 30 jours de congé par an, chaque employé doit planifier environ 6 semaines de congé, qu'il peut répartir sur des jours ou des périodes spécifiques. Il s'agit alors de prendre en compte toutes les demandes en temps voulu et de les coordonner avec succès.
+Avec 5 semaines de congés payés, des RTT et des congés pour événements familiaux, les absences se cumulent vite, surtout l'été et pendant les vacances scolaires. Dans une petite équipe, deux absences simultanées suffisent pour bloquer un projet ou un service. Une planification structurée vous permet de :
 
-C'est surtout dans les petites équipes que vous devez veiller à ce qu'il n'y ait pas trop de chevauchements dans la planification des congés de vos collaborateurs, afin de garantir la continuité de l'activité et une charge de travail raisonnable pour l'équipe. Dans les grandes équipes, les chevauchements ne peuvent pas être complètement évités ; les remplacements de congés et les transferts sont monnaie courante, ce qui rend la coordination d'autant plus importante. Pour régler tout cela en douceur, un planificateur de vacances numérique est vivement recommandé.
+-   recueillir les souhaits tôt, avant de fixer l'ordre des départs ;
+-   repérer les chevauchements dans un calendrier d'équipe ;
+-   appliquer des critères transparents (situation de famille, ancienneté) ;
+-   respecter les délais d'information et suivre les soldes de congés ;
+-   garder une trace des demandes, des validations et des refus.
 
-![Planification des vacances - vue du calendrier](Warum-eine-strukturierte-Urlaubsplanung-sinnvoll-ist.jpg)
+## Outils pour la planification des congés
 
-## Outils pratiques pour la planification des vacances
+Un tableur partagé atteint vite ses limites : pas de validation, pas de notifications, des versions qui se contredisent. Voici les solutions les plus utilisées en France.
 
-La planification des vacances est un processus que l'on aime structurer et automatiser à l'aide d'outils, d'applications ou de programmes. Cela permet de gagner du temps, d'assurer une gestion efficace et de satisfaire toutes les personnes concernées grâce à un traitement rapide et sans erreur. L'époque où un plan de vacances était établi dans Excel est révolue depuis longtemps. À la place, ces six outils pratiques peuvent vous aider à planifier les absences.
+### Les SIRH avec module absences
 
-### SAP Fiori
+-   **Lucca (module Absences)** : un éditeur français dont le module Absences gère les demandes, les validations et les compteurs de congés. Les prix sont publiés par module.
+-   **Eurécia** : un SIRH français avec un module congés et absences, ainsi que les temps, le planning et les entretiens.
+-   **Factorial** : une suite RH tout-en-un dans laquelle la gestion des congés est un module parmi d'autres.
+-   **PayFit** : la gestion des congés est incluse dans les offres de paie et alimente directement les bulletins.
+-   **Kelio** : un spécialiste de la gestion des temps (pointage, planning) avec gestion des congés et absences.
 
-L'outil Fiori s'adresse aux entreprises qui utilisent SAP. La gestion des absences est déjà représentée dans SAP. Les services du personnel utilisent SAP PA (Personnel Administration), tandis que les gestionnaires de temps utilisent TMW (Time Manager Workplace). Pour les employés, il reste une lacune que vous pouvez combler avec un planificateur de congés dans Fiori. L'add-on réunit toutes les informations nécessaires pour que la planification des congés soit dorénavant entièrement gérée dans SAP.
+Ces outils proposent des compteurs et des règles de congés prêts à l'emploi. Vous trouverez une comparaison détaillée dans notre [comparatif des logiciels RH]({{< relref "posts/hr-software" >}}).
 
-### Personizer
+### SeaTable : un planning des congés sur mesure
 
-Personizer est une solution plus légère. Elle a pour objectif de permettre une gestion simple du personnel pour les entreprises. Vous y trouverez un outil qui vous permettra de gérer parfaitement la planification des congés et la saisie des temps. Ces deux fonctions sont disponibles à différents degrés lors de l'octroi de la licence.
+SeaTable n'est pas un SIRH : c'est une base de données no-code avec laquelle vous construisez votre propre processus de demande de congé, gratuitement jusqu'à 25 utilisateurs. SeaTable fonctionne dans le cloud ou sur vos propres serveurs. Avec le modèle de gestion des congés, vous obtenez :
 
-### TimeTac
+-   un formulaire web pour que vos collaborateurs déposent leurs demandes ;
+-   des notifications automatiques pour les nouvelles demandes et les validations ;
+-   une vue calendrier de toutes les absences de l'équipe pour repérer les chevauchements ;
+-   le calcul du solde de congés avec des formules que vous adaptez à vos règles (jours ouvrables ou ouvrés, accords d'entreprise) ;
+-   des vues et une app dans lesquelles chaque collaborateur ne voit que ses propres demandes.
 
-TimeTac propose à la fois une solution basée sur le web et une application. L'application pour la planification des congés a actuellement plutôt de mauvaises évaluations dans le Google Play Store. La solution web promet cependant un système global couvrant les modules temps de travail, temps de projet ainsi que planificateur de congés et absences.
-
-### timetape
-
-timetape fait également sa publicité auprès d'un certain nombre d'entreprises de taille moyenne qui utilisent déjà l'outil comme planificateur de congés ou pour la saisie des temps. Il permet de gérer facilement les demandes de congé et un processus de validation automatisé assure la transparence nécessaire. Les demandeurs et les supérieurs peuvent tout voir d'un coup d'œil dans le calendrier, ce qui devrait garantir une structure et une décharge pour vos cadres et vos collaborateurs.
-
-### Timebutler
-
-Il paraît que plus de 300.000 personnes utilisent la saisie du temps en ligne, le planificateur de vacances et la gestion des absences de Timebutler. L'entreprise allemande d'Eltville marque des points avec la protection européenne des données et la sécurité élevée des données. Timebutler ne propose certes pas d'application, mais vous pouvez bien sûr ouvrir le programme basé sur le web dans votre navigateur sur tous les terminaux.
-
-### SeaTable
-
-SeaTable est également basé sur le web et peut être exploité dans le cloud ou sur votre propre serveur. La base de données No-Code de la société allemande SeaTable GmbH offre en outre des fonctions qui permettent de nombreux cas d'utilisation supplémentaires. Avec SeaTable comme planificateur de vacances en ligne, vous obtenez :
-
-- Des formulaires web simples permettant à vos employés de soumettre des demandes de congés.
-- Des notifications automatiques pour les nouvelles demandes et approbations de congés.
-- Un aperçu du calendrier de tous les congés
-- Un aperçu interne des jours de vacances restants
-- Une vue personnalisée pour chaque employé
-
-## Conclusion
-
-Il existe de nombreux planificateurs de vacances pour les employés. La plupart sont toutefois des solutions isolées spécifiques qui ne peuvent vraiment rien couvrir d'autre que la planification des congés et la saisie des temps. Il vaut mieux miser sur une solution flexible qui permette de planifier les congés ainsi que d'autres cas d'application.
-
-Le modèle gratuit de SeaTable vous permet de gérer toutes les demandes de congé de vos employés. De la demande via un formulaire web au traitement dans un tableau Kanban, SeaTable rend l'ensemble du processus plus efficace.
+SeaTable ne calcule pas la paie et ne contient pas de règles de congés prêtes à l'emploi selon votre convention collective : c'est vous qui définissez les règles. Cela convient aux petites équipes et aux entreprises qui veulent un processus adapté à leur organisation, en complément de leur logiciel de paie.
 
 {{< template id="a4065ce03d4d4bd5959c" >}}
 
-Grâce aux notifications automatiques, vous ne manquez aucune demande et pouvez réagir en temps réel aux souhaits de vos collaborateurs. La vue du calendrier vous permet d'identifier directement les éventuels chevauchements et de décider ainsi rapidement quelles demandes vous pouvez approuver ou rejeter. Des formules intelligentes vous permettent de calculer automatiquement les jours de congé et d'obtenir en un coup d'œil un aperçu du nombre de jours déjà pris.
+## Conclusion
 
-Inscrivez-vous gratuitement à SeaTable dès aujourd'hui et découvrez les nombreuses fonctionnalités qui vont révolutionner la planification de vos congés.
+Planifier les congés, c'est respecter quelques règles claires du Code du travail : 2,5 jours ouvrables par mois, une période de prise qui inclut le 1er mai au 31 octobre, un ordre des départs fixé après avis du CSE et communiqué un mois avant le départ. Un outil qui recueille les demandes, affiche les absences de l'équipe et garde une trace des validations vous fait gagner du temps et évite les conflits. Choisissez un SIRH si vous voulez des règles prêtes à l'emploi, ou construisez votre propre processus avec SeaTable si vous préférez un outil flexible.
 
 ## Questions fréquentes
 
-{{< faq "Quelle est la durée minimale légale du congé ?" >}}
-En Allemagne, pour une semaine de 5 jours, le droit légal (selon la loi fédérale sur les congés) est d'au moins 20 jours de congés par an.
+{{< faq "Combien de jours de congés payés un salarié acquiert-il ?" >}}
+2,5 jours ouvrables par mois de travail effectif, soit 30 jours ouvrables ou 5 semaines par an. En jours ouvrés, cela correspond à 25 jours. La convention collective peut prévoir des jours supplémentaires.
 {{< /faq >}}
 
-{{< faq "Que dit la loi fédérale sur les congés ?" >}}
-La loi fédérale sur les congés régit le droit des travailleurs aux congés payés et fixe le minimum légal de quatre semaines de congés par an.
+{{< faq "Quand les congés payés doivent-ils être pris ?" >}}
+Pendant la période de prise fixée par accord ou par l'employeur, qui comprend toujours la période du 1er mai au 31 octobre. Au moins 12 jours ouvrables continus doivent être pris pendant cette période.
 {{< /faq >}}
 
-{{< faq "Ai-je droit à des congés sans solde?" >}}
-Les employés doivent soumettre leurs congés au moins six semaines à l'avance afin de permettre une planification adéquate.
+{{< faq "L'employeur peut-il refuser une demande de congé ?" >}}
+Oui, par exemple pour assurer la continuité du service, à condition que le refus ne soit pas abusif. Les congés pour événements familiaux, en revanche, ne peuvent pas être refusés.
 {{< /faq >}}
 
-{{< faq "Quand les employés doivent-ils poser leurs congés au plus tard?" >}}
-Les employés doivent poser leurs congés au moins 6 semaines à l'avance afin de permettre une planification adéquate.
+{{< faq "Quand l'employeur doit-il communiquer l'ordre des départs ?" >}}
+Un mois avant le départ de chaque salarié. Moins d'un mois avant la date prévue, l'employeur ne peut plus modifier les dates, sauf circonstances exceptionnelles.
 {{< /faq >}}
 
-{{< faq "Quand les congés sont-ils considérés comme approuvés ?" >}}
-Les congés sont considérés comme approuvés lorsque l'employeur confirme la demande par écrit ou par voie numérique. Un accord oral peut également être considéré comme une approbation. Si l'employeur ne répond pas à la demande dans un délai d'un mois, le travailleur peut considérer la demande comme approuvée.
+{{< faq "Que deviennent les congés non pris ?" >}}
+En dehors de la maladie, ils sont perdus à la fin de la période, sauf accord entre l'employeur et le salarié ou accord collectif prévoyant un report. Les congés non pris pour cause de maladie ou d'accident sont reportés pendant 15 mois.
 {{< /faq >}}
 
-{{< faq "Combien coûtent les planificateurs de vacances pour entreprises ?" >}}
-Certains planificateurs de vacances pour entreprises sont disponibles gratuitement, comme SeaTable par exemple. D'autres fournisseurs proposent leurs outils à un prix de base et facturent en outre une petite somme par employé.
+{{< faq "Ai-je droit à un congé sans solde ?" >}}
+Le congé sans solde n'est pas prévu par la loi. L'employeur peut l'accepter ou le refuser, sauf si votre convention collective prévoit des règles.
 {{< /faq >}}
+
+{{< faq "Combien coûte un outil de planification des congés ?" >}}
+Les SIRH facturent généralement par collaborateur et par mois, souvent par module. SeaTable est gratuit jusqu'à 25 utilisateurs ; le modèle de gestion des congés s'importe gratuitement.
+{{< /faq >}}
+
+## Sources
+
+Consultées le 14 décembre 2026.
+
+-   Service-public : Congés payés du salarié dans le secteur privé : https://entreprendre.service-public.gouv.fr/vosdroits/F2258
+-   Code du travail, art. L3141-5 (acquisition pendant les absences) : https://code.travail.gouv.fr/code-du-travail/l3141-5
+-   Code du travail, art. L3141-16 (ordre des départs) : https://code.travail.gouv.fr/code-du-travail/l3141-16
+-   Code du travail, art. D3141-6 (communication de l'ordre des départs) : https://code.travail.gouv.fr/code-du-travail/d3141-6
+-   Code du travail, art. L3141-19-1 (report en cas de maladie) : https://code.travail.gouv.fr/code-du-travail/l3141-19-1
+-   Code du travail, art. L3141-23 (jours de fractionnement) : https://code.travail.gouv.fr/code-du-travail/l3141-23
+-   Code du travail, art. L3142-4 (congés pour événements familiaux) : https://code.travail.gouv.fr/code-du-travail/l3142-4
+-   Service-public : Congé sans solde : https://www.service-public.gouv.fr/particuliers/vosdroits/F10431
+-   Service-public : Jours fériés : https://entreprendre.service-public.gouv.fr/vosdroits/F2405
