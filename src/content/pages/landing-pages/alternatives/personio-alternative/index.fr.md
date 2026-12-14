@@ -57,7 +57,7 @@ sections:
 
 
     - name: content-12
-      weight: 3
+      weight: 4
       classes: 
         - curved
         - bg-white
@@ -74,7 +74,7 @@ sections:
       image_alt: 'SeaTable Personio Alternative pour le travail en équipe'    
 
     - name: "content-4"
-      weight: 5
+      weight: 6
       title: Numérisation RH en sécurité et conforme au RGPD avec SeaTable
       subtitle: Pas de compromis sur la protection des données
       text: 'La protection des données sensibles des collaborateurs est particulièrement importante. SeaTable offre des autorisations d''accès détaillées, l''[authentification unique]({{< relref "posts/single-sign-on" >}}) avec l''abonnement Enterprise et stocke les données de SeaTable Cloud dans des centres de données à Francfort et à Munich.'
@@ -90,7 +90,7 @@ sections:
         text: "Chaque utilisateur peut activer l'authentification à deux facteurs. L'authentification unique est disponible avec l'abonnement Enterprise."
 
     - name: 'content-8'
-      weight: 4
+      weight: 5
       title: Comment se lancer dans la gestion des ressources humaines avec SeaTable ?
       subtitle: Modèles pratiques
       description: "Pour vous faciliter au maximum le démarrage, il existe des modèles gratuits pour la gestion RH, des vidéos YouTube et une formation en ligne gratuite qui vous accompagne dans vos premiers pas. Inscrivez-vous dès aujourd'hui et essayez SeaTable gratuitement ! <br/><br/>**Importez des modèles dans votre compte SeaTable en un seul clic**"
@@ -109,7 +109,7 @@ sections:
             link: "templates/human-resources"
 
     - name: banner-2
-      weight: 6
+      weight: 7
       title: "Une gestion du personnel transparente – sans coûts cachés"
       text: 
       buttons:
@@ -118,7 +118,7 @@ sections:
             id: fr-personio-registration-2
 
     - name: content-25
-      weight: 7
+      weight: 8
       title: "Processus RH avec SeaTable"
       subtitle: Fonctions et applications
       items:
@@ -143,7 +143,7 @@ sections:
         image_alt: "Vue de l'organigramme de SeaTable pour représenter la structure de l'entreprise"
 
     - name: 'content-3'
-      weight: 10
+      weight: 11
       title: "Alternative à Personio auto-hébergée : gardez le contrôle des données RH"
       subtitle: Cloud ou sur site
       description: 'Avec SeaTable, vous avez le choix entre trois options de déploiement puissantes :'
@@ -162,7 +162,7 @@ sections:
             image_alt: 'Environnement SeaTable Dedicated réservé à votre organisation pour la gestion RH'
 
     - name: content-5
-      weight: 8
+      weight: 9
       items:
       - title: "Automatismes IA pour les tâches de routine"
         subtitle: "Utilisez l'intelligence artificielle"
@@ -175,7 +175,7 @@ sections:
         text: "Commencez avec la **version gratuite** de SeaTable Cloud – pour jusqu'à 25 membres d'équipe, 10 000 lignes et 2 Go de stockage – afin de stocker les données des collaborateurs de façon centralisée et sécurisée. Les **prix et conditions générales de SeaTable** sont consultables publiquement sur notre site."
 
     - name: banner-2
-      weight: 12
+      weight: 13
       title: Essayez l'alternative flexible à Personio
       buttons:
         - label: Commencez maintenant gratuitement
@@ -183,7 +183,7 @@ sections:
           id: fr-personio-registration-3
 
     - name: price-table
-      weight: 9
+      weight: 3
       classes:
           - padding
       title: "SeaTable, Personio, Lucca, Factorial, PayFit : quelle différence ? (état : décembre 2026)"
@@ -214,7 +214,7 @@ sections:
                 values: ['Processus RH sur mesure, petites équipes, complément au SIRH', 'PME et ETI, aussi en Allemagne', 'PME et ETI avec paie externalisée', 'PME qui veulent une suite complète', 'TPE et PME qui internalisent la paie']
 
     - name: "content-21"
-      weight: 11
+      weight: 12
       title: Passez à SeaTable maintenant – c'est aussi simple que ça !
       subtitle: Votre alternative à Personio
       items:
@@ -228,7 +228,7 @@ sections:
         text: "Commencez par la version gratuite de SeaTable et adaptez-la à vos besoins. Si vous avez besoin de fonctionnalités avancées, de plus de comptes d'employés ou de capacité de stockage, il vous suffit de passer à une version premium moins chère."
 
     - name: faq
-      weight: 13
+      weight: 14
       title: FAQ – SeaTable comme alternative à Personio
       items:
           - q: "SeaTable peut-il remplacer Personio ?"
