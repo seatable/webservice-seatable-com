@@ -1,19 +1,20 @@
 ---
-title: 'SeaTable On-Premises : contrôle total sur son propre serveur'
-description: ''
+title: 'SeaTable On-Premises : la base de données no-code auto-hébergée, conforme au RGPD'
+description: "SeaTable Server sur vos propres serveurs : base de données IA no-code auto-hébergée, gratuite jusqu'à 3 utilisateurs, avec toutes les fonctions Enterprise. Hébergement, RGPD, SecNumCloud et IA expliqués."
 date: '2025-03-30'
+lastmod: 2026-12-14
 url: '/fr/on-premises'
 seo:
-    title: 'On-Premises : base de données sécurisée entreprise'
-    description: 'Vos données sur votre serveur, accès gérés sur mesure. SeaTable On-Premises : sécurité et autonomie pour entreprises exigeantes.'
+    title: 'Base de données no-code auto-hébergée et conforme au RGPD | SeaTable Server'
+    description: "Hébergez SeaTable sur vos propres serveurs : base de données no-code avec App Builder, automatisations et IA, gratuite jusqu'à 3 utilisateurs. RGPD, SecNumCloud et hébergement expliqués."
 
 
 sections:
     - name: hero-5
       weight: 1
-      title: 'Toutes les fonctionnalités de SeaTable sur votre propre serveur'
+      title: 'La base de données no-code auto-hébergée, conforme au RGPD'
       subtitle: SeaTable Server
-      text: 'Installer SeaTable On-Premises sur vos propres serveurs est la solution idéale pour les entreprises qui veulent un contrôle total sur leurs données. Avec une seule instance - votre propre infrastructure - vous conservez une souveraineté absolue sur vos données et pouvez personnaliser entièrement le système selon vos besoins.'
+      text: "Installez SeaTable sur vos propres serveurs ou chez l'hébergeur de votre choix : vos données ne quittent pas votre infrastructure. SeaTable Server contient toutes les fonctions de SeaTable, de l'App Builder aux automatisations et à l'IA, et il est gratuit jusqu'à 3 utilisateurs."
       classes:
           - bg-gray-100
 
@@ -25,8 +26,8 @@ sections:
       title: Un grand pouvoir implique de grandes responsabilités
       subtitle: Indépendance géographique
       items:
-          - text: "SeaTable est l'une des rares solutions cloud également disponible en version on-premise."
-          - text: 'Vous obtenez une licence SeaTable Enterprise Server et pouvez installer le logiciel serveur où vous le souhaitez.'
+          - text: "SeaTable existe dans le cloud et sous forme de logiciel serveur, avec les mêmes fonctions."
+          - text: "Vous obtenez une licence SeaTable Enterprise Server et installez le logiciel avec Docker Compose où vous le souhaitez : dans votre centre de données, sur un cloud privé ou chez un hébergeur européen."
           - text: 'Profitez de toutes les fonctionnalités de SeaTable tout en conservant votre indépendance : vous décidez du niveau de support que vous attendez de nous.'
       image: '/images/Product-Page-SeaTable-Server-700x450-1.png'
       image_position: left
@@ -48,6 +49,21 @@ sections:
       buttons:
           - label: Voir les tarifs
             link: pages/prices
+
+    - name: content-3
+      weight: 5
+      title: Où hébergez-vous SeaTable ?
+      subtitle: Hébergement et RGPD
+      description: Vous choisissez l'endroit où vos données sont stockées.
+      items:
+          - headline: SeaTable Cloud
+            text: "Prêt à l'emploi, exploité par SeaTable dans des centres de données d'Exoscale à Francfort et Munich, en Allemagne. Formules Gratuit, Plus et Entreprise."
+            image: /images/template-projektplan.png
+            image_alt: 'SeaTable Cloud avec modèle de plan de projet'
+          - headline: SeaTable Server
+            text: "Vous exploitez SeaTable vous-même, dans votre centre de données ou chez l'hébergeur de votre choix, y compris un prestataire qualifié SecNumCloud. Vos données restent sur votre infrastructure."
+            image: "/images/template-massnahmenplan.jpg"
+            image_alt: "SeaTable Server avec modèle de plan d'action, exploité sur vos propres serveurs"
 
     - name: content-4
       weight: 6
@@ -79,4 +95,21 @@ sections:
       weight: 7
       title: Les trois produits SeaTable en un coup d'œil
       subtitle: Comparaison de nos produits
+
+    - name: faq
+      weight: 8
+      title: FAQ – SeaTable sur vos propres serveurs
+      items:
+          - q: 'Quelles bases de données no-code peut-on héberger sur ses propres serveurs ?'
+            a: "Plusieurs bases de données no-code s'auto-hébergent, notamment SeaTable, Baserow, NocoDB, Grist et Teable. SeaTable Server se distingue par l'App Builder, les automatisations, les scripts Python et l'IA inclus. Il est gratuit jusqu'à 3 utilisateurs, toutes fonctions Enterprise comprises. Notre comparatif [Baserow vs NocoDB vs SeaTable]({{< relref \"pages/landing-pages/compare/baserow-nocodb-seatable\" >}}) détaille les différences."
+          - q: 'SeaTable est-il conforme au RGPD ?'
+            a: "Oui. SeaTable GmbH est une entreprise allemande soumise au RGPD. SeaTable Cloud est hébergé en Allemagne chez Exoscale, et un contrat de sous-traitance est disponible. Avec SeaTable Server, vos données restent entièrement sur votre propre infrastructure."
+          - q: 'SeaTable est-il qualifié SecNumCloud ?'
+            a: "Non. SeaTable Cloud ne dispose pas de la qualification SecNumCloud. Si vos données l'exigent, vous pouvez installer SeaTable Server dans votre propre centre de données ou sur l'infrastructure d'un prestataire qualifié SecNumCloud. La qualification porte alors sur l'hébergement, pas sur le logiciel SeaTable."
+          - q: "Peut-on utiliser l'IA de SeaTable sur ses propres serveurs ?"
+            a: "Oui. Avec SeaTable Server, vous choisissez le modèle de langage : un fournisseur pris en charge par LiteLLM ou tout service compatible avec l'API d'OpenAI, y compris un modèle que vous exploitez vous-même. Les données n'ont ainsi pas besoin de quitter votre infrastructure."
+          - q: 'Combien coûte SeaTable Server ?'
+            a: "SeaTable Server est gratuit jusqu'à 3 utilisateurs, avec toutes les fonctions Enterprise. Au-delà, la licence est annuelle et dépend du nombre d'utilisateurs ; les prix figurent sur notre page de tarifs."
+          - q: 'Comment installer SeaTable Server ?'
+            a: "SeaTable Server s'installe avec Docker Compose sur un serveur Linux. Le [manuel d'administration](https://admin.seatable.com) décrit la configuration requise, l'installation et les mises à jour. Sur demande, nous nous chargeons de l'installation."
 ---
