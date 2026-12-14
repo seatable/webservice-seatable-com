@@ -18,7 +18,7 @@ register:
    show: true
 ---
 
-**En bref :** pour créer son propre CRM sans coder, on utilise une base de données no-code : des tables liées pour les contacts, les entreprises et les opportunités, une vue Kanban pour le pipeline, des formulaires et des automatisations. Les outils les plus utilisés sont **Airtable**, **Notion**, **Baserow** et **SeaTable**. Ils se distinguent surtout par les limites de l'offre gratuite, le prix et l'hébergement des données : Airtable et Notion hébergent aux États-Unis (résidence dans l'UE seulement en Enterprise), Baserow et SeaTable hébergent en Allemagne et peuvent être installés sur vos propres serveurs. Si votre processus correspond à un CRM standard, un CRM prêt à l'emploi comme Pipedrive, folk ou Brevo est souvent plus rapide à mettre en place.
+**En bref :** pour créer son propre CRM sans coder, on utilise une base de données no-code : des tables liées pour les contacts, les entreprises et les opportunités, une vue Kanban pour le pipeline, des formulaires et des automatisations. Les outils les plus utilisés sont **Airtable**, **Notion**, **Baserow** et **SeaTable**. Ils se distinguent surtout par les limites de l'offre gratuite, le prix et l'hébergement des données : Airtable et Notion hébergent aux États-Unis (résidence dans l'UE seulement en Enterprise), Baserow et SeaTable hébergent en Europe et peuvent être installés sur vos propres serveurs. Si votre processus correspond à un CRM standard, un CRM prêt à l'emploi comme Pipedrive, folk ou Brevo est souvent plus rapide à mettre en place.
 
 ## Qu'est-ce qu'un CRM no-code ?
 
@@ -63,7 +63,7 @@ Notion convient aux petites équipes qui veulent un CRM léger dans leur espace 
 
 ### Baserow
 
-Baserow est une base de données no-code proche d'Airtable, hébergée en Allemagne et installable sur vos propres serveurs. L'offre gratuite du cloud est limitée à 3 000 lignes par espace de travail.
+Baserow est une base de données no-code proche d'Airtable, hébergée en Europe et installable sur vos propres serveurs. L'offre gratuite du cloud est limitée à 3 000 lignes par espace de travail.
 
 ### SeaTable
 
@@ -115,7 +115,7 @@ Ce que contient le modèle :
 ## Questions fréquentes sur le CRM no-code
 
 {{< faq "Quel outil permet de créer son propre CRM sans coder ?" >}}
-Les outils les plus utilisés sont Airtable, Notion, Baserow et SeaTable. Airtable est la référence, mais héberge aux États-Unis et limite l'offre gratuite à 1 000 enregistrements par base. Baserow et SeaTable hébergent en Allemagne et s'installent aussi sur vos propres serveurs ; SeaTable offre la plus grande offre gratuite (25 utilisateurs, 10 000 lignes) et un App Builder no-code intégré.
+Les outils les plus utilisés sont Airtable, Notion, Baserow et SeaTable. Airtable est la référence, mais héberge aux États-Unis et limite l'offre gratuite à 1 000 enregistrements par base. Baserow et SeaTable hébergent en Europe et s'installent aussi sur vos propres serveurs ; SeaTable offre la plus grande offre gratuite (25 utilisateurs, 10 000 lignes) et un App Builder no-code intégré.
 {{< /faq >}}
 
 {{< faq "Peut-on créer un CRM gratuit ?" >}}
