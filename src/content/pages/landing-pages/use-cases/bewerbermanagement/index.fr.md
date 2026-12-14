@@ -5,7 +5,7 @@ seo:
     title: "Numérisez votre gestion des candidats dans l'entreprise"
     description: 'Des processus clairs et une organisation intelligente rendent la gestion des candidatures plus efficace, ce qui est idéal pour les petits et les grands services de ressources humaines.'
 date: '2025-07-22'
-lastmod: '2026-11-27'
+lastmod: '2026-12-14'
 url: '/fr/gestion-des-candidatures/'
 
 sections:
@@ -62,10 +62,25 @@ sections:
       image_position: left
       image_alt: "Candidats regroupés par poste et par évaluation"
 
-    - name: 'content-4'
+    - name: content-1
       weight: 7
+      title: "Pré-trier les candidatures avec l'IA, dans le respect du RGPD"
+      subtitle: "L'IA prépare, votre équipe décide"
+      description: "Avec les [automatisations IA]({{< relref \"pages/landing-pages/use-cases/ai-automations\" >}}) de SeaTable, l'action Extract lit les informations utiles des CV en PDF (diplômes, expérience, langues) et l'action Summarize résume les lettres de motivation. Dans SeaTable Cloud, le modèle d'IA est hébergé chez Exoscale en Allemagne. Le pré-tri par l'IA est toutefois encadré par la loi."
+      items:
+      - headline: "Une décision humaine, pas de refus automatique"
+        text: "Le RGPD (art. 22) interdit en principe les décisions entièrement automatisées. Selon la CNIL, un outil de tri dont seuls les meilleurs dossiers sont regardés peut déjà en être une. Faites examiner chaque candidature par une personne : l'IA résume et structure, elle ne rejette pas."
+      - headline: "Informer les candidats et le CSE"
+        text: "Les candidats doivent être informés au préalable des méthodes d'aide au recrutement utilisées (art. L1221-8 du Code du travail). Dans les entreprises d'au moins 50 salariés, le CSE est informé avant leur mise en œuvre (art. L2312-38). La CNIL considère l'analyse d'impact (AIPD) comme obligatoire pour une sélection par algorithme."
+      - headline: "Le règlement européen sur l'IA"
+        text: "Les systèmes d'IA servant à filtrer les candidatures et à évaluer les candidats sont classés à haut risque (annexe III, point 4). Les obligations correspondantes s'appliquent à partir du 2 décembre 2027 ; la reconnaissance des émotions au travail est interdite depuis février 2025."
+      image: /images/landing_page_ki-automatisierung_05.png
+      image_alt: "Résumés de CV préparés par l'IA dans SeaTable, avant examen par l'équipe RH"
+
+    - name: 'content-4'
+      weight: 8
       title: "Gérer les données des candidats dans le respect de la protection des données"
-      subtitle: Security and data protection
+      subtitle: Sécurité et protection des données
       text: "SeaTable Cloud stocke vos données dans des **centres de données à Francfort et à Munich (Allemagne)**, et vous concluez le contrat de sous-traitance en ligne. Vous pouvez aussi exploiter SeaTable **on-premises** sur vos propres serveurs. Vous décidez qui voit quelles données – dans une app, par exemple, les services ne voient que les candidatures pour leurs propres postes."
       items:
           - icon: terminal
@@ -81,7 +96,7 @@ sections:
             text: "Chaque utilisateur peut activer l’authentification à deux facteurs. L’authentification unique (SSO) est disponible avec l’abonnement Enterprise."
 
     - name: 'banner-2'
-      weight: 10
+      weight: 11
       title: "SeaTable est prêt à l'emploi en quelques secondes seulement"
       buttons:
           - label: Inscrivez-vous gratuitement et commencez à travailler
@@ -89,7 +104,7 @@ sections:
             id:
 
     - name: 'content-8'
-      weight: 8
+      weight: 9
       title: Modèles gratuits dans SeaTable
       subtitle: Modèles personnalisables
       description: 'Avec les modèles de gestion des ressources humaines et des candidatures de Seatable, vous pouvez créer un système de gestion des candidatures personnalisé basé sur un principe modulaire. Importez nos modèles dans votre compte SeaTable en un seul clic.'
@@ -108,7 +123,7 @@ sections:
             link: 'templates'
 
     - name: 'content-10'
-      weight: 12
+      weight: 13
       title: Des processus de recrutement efficaces et allégés
       subtitle: "Gain de temps grâce à l'automatisation"
       description: "L'automatisation est un autre avantage de SeaTable. Créez des notifications automatisées ou envoyez des e-mails directement depuis le système en appuyant sur un bouton. Optimisez et automatisez vos flux de travail en toute transparence grâce à des intégrations telles que Zapier, Make ou n8n."
@@ -119,7 +134,7 @@ sections:
           - image: '/images/logos/seatable-api.svg'
 
     - name: 'content-3'
-      weight: 15
+      weight: 16
       title: SeaTable offre des fonctions étendues dans tous les modèles de prix
       subtitle: En nuage ou sur site ?
       description:
@@ -138,7 +153,7 @@ sections:
             image_alt: "Baie de serveurs avec câbles réseau"
 
     - name: 'content-4'
-      weight: 14
+      weight: 15
       title: Tous les processus de gestion des candidatures dans un seul outil
       subtitle: Gestion collaborative des applications
       text: "SeaTable est adaptable et évolue avec vos besoins – un outil léger pour votre gestion des candidatures."
@@ -154,7 +169,7 @@ sections:
             icon: chart-line
 
     - name: 'banner-2'
-      weight: 16
+      weight: 17
       title: Votre gestion idéale des candidats - avec SeaTable
       buttons:
           - label: Register now for free and get started
@@ -162,7 +177,7 @@ sections:
             id:
 
     - name: faq
-      weight: 17
+      weight: 18
       title: FAQ – SeaTable comme logiciel de gestion des candidatures
       items:
           - q: "SeaTable est-il un logiciel de recrutement complet ?"
@@ -175,6 +190,8 @@ sections:
             a: "Même si vous disposez d'un modèle Excel gratuit pour la gestion des candidatures, il est judicieux de comparer les logiciels de gestion des candidatures. Excel n'offre pas autant de fonctions dans ce domaine que d'autres outils de gestion des candidatures, dont certains sont gratuits."
           - q: Comment puis-je optimiser mon processus de gestion des candidatures ?
             a: Si vous cherchez un guide complet sur la gestion des candidatures et le recrutement social, vous le trouverez dans notre article de blog [Recrutement] ({{< relref "posts/20250317-recruiting/" >}}). Vous y trouverez de précieux conseils et stratégies pour optimiser la gestion de vos candidatures.
+          - q: "Peut-on trier automatiquement les CV avec l'IA en respectant le RGPD ?"
+            a: "Oui, si l'IA prépare et qu'une personne décide. Avec SeaTable, l'IA extrait les informations des CV et résume les lettres de motivation ; votre équipe examine chaque dossier. Informez les candidats au préalable, réalisez une analyse d'impact (AIPD) et respectez les durées de conservation : selon la CNIL, deux ans au maximum après le dernier contact pour un vivier de candidats. Sources : [guide recrutement de la CNIL](https://www.cnil.fr/fr/le-guide-du-recrutement), [règlement (UE) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)."
           - q: SeaTable propose-t-il une version gratuite ?
             a: "Oui, SeaTable Cloud peut être utilisé comme logiciel gratuit de gestion des candidatures avec l’abonnement Free – pour jusqu’à 25 membres d’équipe avec au total 10 000 lignes et 2 Go de stockage. Vous pouvez déjà utiliser presque toutes les fonctions nécessaires à une gestion des candidatures efficace et transparente. Si vous avez besoin de fonctions avancées et de plus d’espace de stockage, vous pouvez passer à tout moment à l’une de nos versions premium abordables."
           - q: 'Quel logiciel de gestion des candidatures est gratuit et sécurisé ?'

@@ -2,16 +2,17 @@
 title: 'Automatisation par IA pour votre entreprise sans risque pour les données'
 description: ''
 seo:
-    title: Découvrez les avantages de l'automatisation par l'IA | SeaTable
-    description: 'Automatisations IA sans programmation : résumer et classer des textes, extraire des données et OCR directement dans la base de données no-code. Serveur IA propre en Allemagne, les données restent dans l''UE.'
+    title: "Automatiser avec l'IA sans coder, données dans l'UE | SeaTable"
+    description: "Factures, formulaires, candidatures, demandes entrantes : automatisez avec l'IA sans coder, directement dans votre base de données no-code. Modèle d'IA hébergé chez Exoscale en Allemagne."
 date: '2026-03-04'
+lastmod: '2026-12-14'
 url: '/fr/automatisation-intelligence-artificielle'
 
 sections:
     - name: hero-5
       weight: 1
       title: Automatisation IA pour votre entreprise – conforme au RGPD
-      text: De nombreuses entreprises expérimentent des outils GPT externes sans savoir exactement où finissent les données ou documents sensibles. Avec la base de données IA no-code SeaTable, vous créez votre automatisation IA là où se trouvent vos données, **de manière transparente et conforme au RGPD**.
+      text: "Extraire les données des factures, classer les réponses à un formulaire, résumer des candidatures, trier les demandes entrantes : avec la base de données IA no-code SeaTable, vous automatisez ces tâches **sans coder, là où se trouvent vos données**. Le modèle d'IA est hébergé chez Exoscale en Allemagne, vos données ne quittent pas l'UE."
       classes:
           - bg-gray-200
       template: 1acd19d97c8f4ed3ad38
@@ -51,7 +52,7 @@ sections:
       
       - icon: shield
         headline: Gouvernance des données
-        text: "Les automatisations IA s'exécutent sur le serveur IA propre à SeaTable en Allemagne. Chaque exécution figure dans l'historique d'exécution de l'automatisation, ce qui constitue un avantage significatif par rapport aux outils externes."
+        text: "Les automatisations IA utilisent un modèle d'IA hébergé chez Exoscale en Allemagne. Chaque exécution figure dans l'historique d'exécution de l'automatisation, ce qui constitue un avantage significatif par rapport aux outils externes."
         
     - name: content-12
       weight: 3
@@ -66,7 +67,7 @@ sections:
         - text: "Transparence grâce à **l'historique d'exécution** de chaque automatisation"
         - text: "**Visualisations et tableaux de bord** pour le suivi et les rapports"
         - text: "**Disponible en tant que modèle cloud ou auto-hébergé** : utilisez SeaTable conformément à vos exigences de conformité"
-        - text: "Automatisations IA conformes au RGPD sur **le serveur IA propre à SeaTable en Allemagne**"
+        - text: "Automatisations IA conformes au RGPD avec **un modèle d'IA hébergé chez Exoscale en Allemagne**"
         - text: "**Amélioration de la collaboration** au sein des équipes grâce à la fonctionnalité de chat intégrée et aux notifications"
       image: /images/landing_page_ki-automatisierung_01.png
       image_alt: "Automatisations IA de SeaTable dans l'éditeur d'automatisation"    
@@ -96,25 +97,29 @@ sections:
                  
     - name: content-25
       weight: 7
-      title: Automatisation avec des fonctions d'intelligence artificielle  
-      subtitle: Exemples de processus d'IA
+      title: "Cinq tâches que vous automatisez avec l'IA, sans coder"
+      subtitle: Exemples concrets
       items:
-      - headline: Traitement des factures et finances
-        text: Les factures entrantes sont transférées par e-mail ou téléchargées dans une base de données ; **les automatisations IA extraient le numéro de facture, la date, les montants ou le fournisseur** et les inscrivent dans des champs clairement définis, y compris le changement de statut pour les workflows de validation. En cas de retard de paiement, **vous générez automatiquement des e-mails de relance** qui peuvent être envoyés directement depuis SeaTable.
+      - headline: "Extraire les données des factures reçues dans un tableau"
+        text: "Déposez les factures PDF dans une colonne fichier, directement ou via un formulaire web : l'action IA [Extract]({{< relref \"help/ai/ai-automations/extract\" >}}) lit le fichier et remplit des colonnes distinctes, par exemple fournisseur, numéro de facture, date, montant HT et TTC. Pour les photos de factures, l'action [OCR]({{< relref \"help/ai/ai-automations/ocr\" >}}) reconnaît d'abord le texte de l'image. Un statut et une vue Kanban organisent ensuite la validation et le paiement."
         image: /images/landing_page_ki-automatisierung_03.png
-        image_alt: 'Traitement des factures SeaTable avec fonction IA'
-      - headline: Assistance informatique
-        text: Les demandes d'assistance ou les [tickets internes]({{< relref "templates/it-engineering/it-helpdesk" >}}) sont automatiquement analysés, classés et hiérarchisés avant d'être transmis aux collaborateurs compétents. Les commentaires techniques des administrateurs informatiques sont transformés en descriptions concises destinées aux clients et aux utilisateurs finaux. Le travail manuel nécessaire à la classification et à la documentation diminue, tandis que la qualité et la transparence augmentent, conformément à [la gestion des services informatiques]({{< relref "pages/landing-pages/industry-solutions/software-development" >}}).
-        image: /images/landing_page_ki-automatisierung_04.png
-        image_alt: "Classez les tickets directement à l'aide des fonctions d'IA"
-      - headline: Analyse de documents et de contrats
-        text: "Les **fonctions OCR et d'extraction** lisent le contenu des images ou des fichiers PDF et extraient les informations dont vous avez besoin pour les contrôles de conformité, les rapports ou la gestion des contrats. Par exemple, les durées des contrats, les délais de préavis, les parties contractantes ou les clauses réglementaires pertinentes peuvent être automatiquement transférées dans des champs structurés et intégrées dans des aperçus, des rappels ou des processus de validation."
+        image_alt: "Données de facture extraites par l'IA dans des colonnes SeaTable"
+      - headline: "Classer et résumer les réponses à un formulaire"
+        text: "Chaque réponse à un formulaire web devient une ligne. L'action [Classify]({{< relref \"help/ai/ai-automations/classify\" >}}) l'attribue à une catégorie que vous définissez (demande commerciale, réclamation, question technique…), et l'action [Summarize]({{< relref \"help/ai/ai-automations/summarize\" >}}) en tire un résumé court. Des filtres et des notifications envoient ensuite la demande à la bonne personne."
+        image: /images/landing_page_ki-automatisierung_02.png
+        image_alt: "Réponses d'un formulaire de tickets classées et priorisées par l'IA"
+      - headline: "Préparer le tri des candidatures"
+        text: "L'action Extract lit les informations utiles des CV en PDF (diplômes, expérience, langues) et l'action Summarize résume les lettres de motivation. La décision reste humaine : l'IA prépare les dossiers, votre équipe choisit. Pour les obligations liées au RGPD, voir notre page [gestion des candidatures]({{< relref \"pages/landing-pages/use-cases/bewerbermanagement\" >}})."
         image: /images/landing_page_ki-automatisierung_05.png
-        image_alt: "Résumer des textes et des documents à l'aide de processus d'IA intelligents"
-      - headline: Générer des rapports à partir des notes de réunion
-        text: Les équipes documentent souvent les réunions, les décisions et les évaluations des risques dans des champs de texte libre. Avec SeaTable, ces notes sont enregistrées de manière centralisée sous forme d'enregistrements, par exemple dans une base de gestion de projet. Grâce aux actions IA intégrées, les longs rapports, protocoles ou notes sont **automatiquement transformés en résumés standardisés** pour les chefs de projet, les parties prenantes ou les rapports de gestion.
+        image_alt: "Candidatures résumées et préparées par l'IA dans SeaTable"
+      - headline: "Traiter les demandes entrantes et les tickets"
+        text: "Les demandes ou les [tickets internes]({{< relref \"templates/it-engineering/it-helpdesk\" >}}) sont automatiquement classés et priorisés avant d'être attribués. Les commentaires techniques sont transformés en réponses claires pour les clients. Pour des workflows qui relient de nombreuses applications externes, combinez SeaTable avec n8n, Make ou Zapier."
+        image: /images/landing_page_ki-automatisierung_04.png
+        image_alt: "Commentaire technique transformé par l'IA en réponse claire pour le client"
+      - headline: "Résumer des comptes rendus et des documents"
+        text: "Les comptes rendus de réunion ou les documents déposés dans une base sont **automatiquement transformés en résumés standardisés** pour les chefs de projet, les parties prenantes ou les rapports de gestion."
         image: /images/landing_page_ki-automatisierung_06.png
-        image_alt: "Générer automatiquement des rapports et des résumés grâce à l'automatisation par l'intelligence artificielle"  
+        image_alt: "Comptes rendus de réunion résumés automatiquement par l'IA"
 
     - name: "content-4"
       weight: 6
@@ -123,8 +128,8 @@ sections:
       text: '**Les automatisations IA de SeaTable ne quittent pas l''UE.** SeaTable exploite pour cela son propre serveur IA avec le modèle open-weights Qwen 3.8 27B chez Exoscale à Francfort. Les données ne sont pas transmises à OpenAI, Google ou d''autres fournisseurs américains. SeaTable Cloud fonctionne dans des centres de données certifiés à Francfort et Munich. Nous sommes **un partenaire fiable pour les entreprises ayant des exigences élevées en matière de protection des données et de conformité**, qui souhaitent éviter les outils GPT accessibles au public et protéger leur [souveraineté numérique]({{< relref "posts/digitale-souveraenitaet" >}}).'
       items:
       - icon: terminal
-        headline: Serveur IA dédié
-        text: "Pour les automatisations IA, SeaTable héberge son propre modèle d'IA sur un serveur allemand. Les requêtes sont transmises de manière chiffrée et restent dans le réseau SeaTable."
+        headline: Modèle d'IA hébergé en Allemagne
+        text: "Le modèle d'IA (Qwen 3.8 27B, open weights) est hébergé chez Exoscale en Allemagne, le même prestataire que SeaTable Cloud. Les requêtes sont transmises de manière chiffrée, sans autre fournisseur d'IA."
 
       - icon: user-plus
         headline: Conforme au RGPD
@@ -162,12 +167,20 @@ sections:
             a: "L'automatisation basée sur l'IA dans SeaTable signifie que des **fonctions intelligentes telles que le résumé, la classification, l'extraction ou l'OCR** sont directement disponibles sous forme d'actions dans les automatisations. Au lieu d'exécuter des invites individuelles dans des outils externes connectés à vos systèmes via des flux de travail dans des outils tels que n8n ou make et API, SeaTable vous permet de tout créer dans un seul système, garantissant ainsi une transparence et un contrôle maximaux. Vous gérez ainsi vos processus de manière efficace, concevez une automatisation des processus allégée basée sur l'IA et réduisez le travail manuel et les efforts techniques, le tout dans un seul système."
           - q : Comment fonctionne l'IA intégrée à SeaTable ?   
             a: SeaTable héberge le modèle Qwen 3.8 27B sur son propre serveur dans le centre de données allemand Exoscale à Francfort. Votre automatisation IA transmet les contenus pertinents sous forme cryptée au modèle, et l'IA réécrit les résultats de manière structurée dans votre base SeaTable. 
+          - q: "Comment extraire automatiquement avec l'IA les données des factures et les ranger dans un tableau ?"
+            a: "Créez une table avec une colonne fichier pour les factures et une colonne par information (fournisseur, numéro, date, montants). Une automatisation « lorsqu'une ligne est ajoutée » lance l'action IA Extract, qui lit le PDF et remplit les colonnes. Pour des photos de factures, ajoutez avant l'action OCR. Le guide [Extraire les données des factures avec l'IA]({{< relref \"posts/ki-rechnungen-auslesen\" >}}) décrit chaque étape."
+          - q: "Quel outil no-code propose des automatisations IA sans que les données quittent l'UE ?"
+            a: "Dans SeaTable Cloud, les données et le modèle d'IA des automatisations sont hébergés chez Exoscale en Allemagne ; aucune donnée n'est transmise à OpenAI, Google ou d'autres fournisseurs américains, ni utilisée pour entraîner des modèles. Pour des workflows entre de nombreuses applications, n8n (auto-hébergé) ou Make sont des compléments courants."
+          - q: "Peut-on interroger ses données en langage naturel sans les envoyer aux États-Unis ?"
+            a: "Oui. Le [chat IA]({{< relref \"help/ai/ai-chat/introduction\" >}}) de SeaTable Cloud répond à vos questions sur une base en langage naturel et utilise par défaut le modèle d'IA hébergé chez Exoscale en Allemagne. Si vous connectez votre propre clé API (Anthropic, OpenAI ou Mistral), les données de la question sont transmises à ce fournisseur."
+          - q: "SeaTable remplace-t-il n8n, Make ou Zapier ?"
+            a: "Pas entièrement. SeaTable automatise le traitement de vos données avec l'IA directement dans la base : extraire, classer, résumer, notifier. Pour des workflows qui relient de nombreuses applications externes, n8n, Make ou Zapier restent utiles ; SeaTable s'y connecte via son API et des intégrations prêtes à l'emploi."
           - q: Pouvons-nous utiliser nos propres modèles d'IA ?
             a: Les clients SeaTable Server peuvent utiliser le [composant SeaTable AI](https://admin.seatable.com/installation/advanced/seatable-ai-standalone/) pour connecter différents LLM et fournisseurs via une API compatible OpenAI pour leurs automatisations IA. Vous avez le choix entre des modèles auto-hébergés ou des GPT cloud. Les utilisateurs de SeaTable Cloud ne peuvent actuellement pas connecter leurs propres modèles.  
           - q: Nos données sont-elles protégées conformément au RGPD lors de l'utilisation de l'IA ?
             a: Absolument, la protection de vos données est une priorité pour SeaTable et nous accordons une grande importance à ce que tous les processus d'IA soient conformes au RGPD. C'est pourquoi nous hébergeons notre propre modèle d'IA sur des serveurs allemands pour les automatisations IA. Avec les automatisations IA, vos données sont traitées exclusivement au sein de l'infrastructure SeaTable et ne sont pas transmises à des fournisseurs externes ni utilisées pour former des systèmes d'IA externes. Si vous traitez des données particulièrement sensibles ou si vous devez respecter des exigences très strictes en matière de protection des données, vous pouvez également utiliser SeaTable avec la fonction IA entièrement sur site.
           - q: "Cela vaut-il aussi pour le chat IA et les agents IA via MCP ?"
-            a: 'Non, ici c''est vous qui décidez. Pour le plugin de chat IA et pour les agents IA comme Claude Desktop, ChatGPT ou Cursor, vous choisissez un fournisseur d''IA externe, par exemple Anthropic, OpenAI ou Mistral. Les données que le chat ou l''agent interroge pour votre question sont transmises à ce fournisseur. Les autorisations du jeton API vous permettent de définir à quelles bases l''agent peut accéder et s''il peut seulement lire. Si vous ne souhaitez transmettre aucune donnée à des fournisseurs externes, hébergez SeaTable vous-même et connectez un modèle de langage local. Plus d''informations dans l''aide : [Autorisations et protection des données lors de l''utilisation d''agents IA]({{< relref "help/ai/ai-agents/data-security" >}}).'
+            a: 'Pour le chat IA, oui par défaut : dans SeaTable Cloud, il utilise le modèle d''IA hébergé chez Exoscale en Allemagne. Si vous connectez votre propre clé API Anthropic, OpenAI ou Mistral, ou si vous utilisez des agents IA comme Claude Desktop, ChatGPT ou Cursor via MCP, les données que le chat ou l''agent interroge pour votre question sont transmises à ce fournisseur. Les autorisations du jeton API vous permettent de définir à quelles bases l''agent peut accéder et s''il peut seulement lire. Si vous ne souhaitez transmettre aucune donnée à des fournisseurs externes, hébergez SeaTable vous-même et connectez un modèle de langage local. Plus d''informations dans l''aide : [Autorisations et protection des données lors de l''utilisation d''agents IA]({{< relref "help/ai/ai-agents/data-security" >}}).'
           - q: L'utilisation de la fonction IA dans SeaTable est-elle incluse dans l'abonnement ?
             a: Oui, la fonction IA peut être utilisée sans frais supplémentaires. Toutefois, si vous effectuez de nombreuses requêtes IA, des frais supplémentaires peuvent s'appliquer. Chaque utilisateur SeaTable reçoit, en fonction de son modèle d'abonnement, un certain quota mensuel de crédits IA gratuits, nécessaires à l'utilisation de l'IA dans les automatisations. Des frais supplémentaires ne s'appliquent que si des crédits supplémentaires sont nécessaires au-delà de ce quota. 
           - q: Puis-je comprendre à quoi sert l'automatisation par l'IA ?
