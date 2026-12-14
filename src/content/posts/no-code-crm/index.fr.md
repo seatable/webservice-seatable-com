@@ -48,7 +48,7 @@ Prix et limites relevés le 14 décembre 2026 sur les sites des éditeurs (sourc
 |---|---|---|---|---|
 | **Offre gratuite** | 1 000 enregistrements par base, 5 éditeurs | Limitée en blocs dès plusieurs membres | 3 000 lignes par espace de travail | 25 utilisateurs, 10 000 lignes |
 | **Première offre payante** | Team : 20 $ par licence et par mois | Plus : 9,50 € par membre et par mois | Premium : 10 $ par utilisateur et par mois | Plus : 7 € par utilisateur et par mois |
-| **Hébergement** | AWS aux États-Unis ; UE seulement en Enterprise Scale | AWS aux États-Unis ; UE seulement en Enterprise | Allemagne | Exoscale en Allemagne |
+| **Hébergement** | AWS aux États-Unis ; UE seulement en Enterprise Scale | AWS aux États-Unis ; UE seulement en Enterprise | Europe | Exoscale en Allemagne |
 | **Sur vos propres serveurs** | Non | Non | Oui | Oui |
 
 *Prix en facturation annuelle, hors TVA.*
