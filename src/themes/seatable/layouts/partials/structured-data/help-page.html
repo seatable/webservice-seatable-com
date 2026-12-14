@@ -31,8 +31,13 @@
             "headline": "{{ .Title | safeJS }}",
             "description": "{{ .Params.seo.description | safeJS }}",
             "url": {{ .Permalink | plainify }},
+            {{- /* Pages without a date (e.g. help categories) would output 0001-01-01: leave the field out instead */}}
+            {{- if not .Date.IsZero }}
             "datePublished": "{{ .Date.Format "2006-01-02T15:04:05Z07:00" | safeJS }}",
+            {{- end }}
+            {{- if not .Lastmod.IsZero }}
             "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" | safeJS }}",
+            {{- end }}
             "inLanguage": "{{ .Language.Lang | safeJS }}",
             "author": {
                 "@type": "Organization",

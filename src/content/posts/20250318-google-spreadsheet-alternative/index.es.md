@@ -4,8 +4,8 @@ description: 'Herramientas tradicionales como Excel y Google Sheets a menudo lle
 seo:
     title: 'Alternativa a Google Spreadsheet: comparativa con SeaTable'
     description: 'Solución de hoja de cálculo más flexible que Google Sheets. Nuestra entrada de blog te presenta alternativas que ofrecen más opciones de personalización'
-fecha: 2025-03-18
-categorías:
+date: 2025-03-18
+categories:
     - 'best-practice'
 tags:
     - 'Herramientas y plugins'

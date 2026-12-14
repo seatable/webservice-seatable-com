@@ -4,10 +4,10 @@ description: 'El éxito de un huerto empieza por una planificación bien pensada
 seo:
     title: 'Plan de siembra y rotación de cultivos: consejos de expertos para su huerto'
     description: 'Este artículo le muestra cómo crear un plan de plantación de hortalizas, camas elevadas y camas perennes para obtener una buena cosecha a largo plazo'
-fecha: 2025-03-31
-categorías:
+date: 2025-03-31
+categories:
     - 'best-practice'
-etiquetas:
+tags:
 color: '#c4d69f'
 url: '/es/plan-siembra-y-rotacion-de-cultivos'
 aliases:
