@@ -5,6 +5,7 @@ seo:
     title: 'Portail des crèches & gestion des crèches : défis et solutions'
     description: "De l'attribution des places en crèche au taux d'encadrement : découvrez comment collectivités et gestionnaires surmontent les obstacles administratifs"
 date: 2026-10-27
+author: 'kgr'
 lastmod: '2026-11-27'
 url: '/fr/portail-creches-gestion/'
 categories:

@@ -5,6 +5,7 @@ seo:
     title: 'Building IT infrastructure in your company | SeaTable'
     description: 'Secure IT infrastructure in your company: how your remote IT team enables remote work in a GDPR-compliant way & without shadow IT.'
 date: 2026-06-25
+author: 'kgr'
 url: '/it-infrastructure'
 categories:
     - 'best-practice'

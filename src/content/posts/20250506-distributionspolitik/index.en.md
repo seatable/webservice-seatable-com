@@ -5,6 +5,7 @@ seo:
     title: 'Distribution policy | Definition, channels, targets'
     description: 'Read this article to find out how to use distribution policy as a lever for your sales activities'
 date: 2025-05-06
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

@@ -2,6 +2,7 @@
 title: 'Liquiditätsplanung: Tipps für Ihren Liquiditätsplan'
 description: 'Liquiditätsplanung ist nicht nur eine Vorsichtsmaßnahme, es ist vielmehr die Vorraussetzung für ein zukunfssicheres Unternehmen. Erfahren Sie in unserem Artikel, wie Ihre Liquidität auch langfristig stabil bleibt.'
 date: 2025-06-28
+author: 'nsc'
 lastmod: '2025-06-28'
 url: '/de/liquiditaetsplanung'
 category:

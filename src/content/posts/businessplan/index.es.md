@@ -5,6 +5,7 @@ seo:
     title: 'Empiece con éxito: cree un plan de negocio'
     description: 'Su clave para empezar con éxito: descubra cómo crear un plan de negocio profesional y conducir su empresa al éxito.'
 date: 2026-06-17
+author: 'kgr'
 tags:
     - 'Construya su empresa'
 categories:

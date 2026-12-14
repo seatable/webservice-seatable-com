@@ -5,6 +5,7 @@ seo:
     title: "Shadow IT fantôme sous contrôle : comment la reconnaître et l'éviter"
     description: "Dans cet article, vous trouverez tout ce qu'il faut savoir, de la définition du Shadow IT à la gestion du Shadow IT, en passant par des exemples, des causes et des risques."
 date: 2026-01-27
+author: 'kgr'
 url: '/fr/shadow-it/'
 categories:
     - 'best-practice'

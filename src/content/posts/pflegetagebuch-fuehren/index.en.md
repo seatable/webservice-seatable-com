@@ -5,6 +5,7 @@ seo:
     title: 'Keeping a Care Journal: Properly Documenting Care Needs'
     description: 'How to Keep a Care Journal Correctly: How to Comprehensively Document Care Needs, Avoid Errors During Assessments, and Ensure the Correct Care Classification'
 date: 2026-08-31
+author: 'fhe'
 url: '/keeping-a-care-diary/'
 categories:
     - 'best-practice'

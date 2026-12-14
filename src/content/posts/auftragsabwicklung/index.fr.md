@@ -5,6 +5,7 @@ seo:
     title: 'Gestion des commandes : traitement numérique des commandes pour les PME'
     description: "Comment optimiser le processus de gestion des commandes dans les moyennes entreprises – centraliser, numériser et automatiser le traitement des commandes."
 date: 2026-05-29
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

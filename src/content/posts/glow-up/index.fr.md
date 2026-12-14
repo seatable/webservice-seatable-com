@@ -5,6 +5,7 @@ seo:
     title: 'Conseils pour se mettre en valeur : le guide des soins de la peau et du développement personnel'
     description: "Découvrez des conseils pratiques pour rehausser votre routine de soins de la peau et vous épanouir. Embarquez dès maintenant sur la voie d'un teint plus éclatant !"
 date: 2026-08-13
+author: 'nsc'
 url: '/fr/glow-up-tipps'
 tags:
     - 'Vie Quotidienne'

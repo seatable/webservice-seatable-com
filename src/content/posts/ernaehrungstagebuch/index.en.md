@@ -2,6 +2,7 @@
 title: 'Food diary: recognizing intolerances, changing habits'
 description: 'A food diary is the quickest and easiest way to keep track of what you eat and when. And the basis for successfully changing your diet or habits. We explain what you need to look out for and the benefits of a digital food diary.'
 date: 2025-07-18
+author: 'fhe'
 lastmod: 
 url: '/food-diary'
 seo:

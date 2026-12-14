@@ -5,6 +5,7 @@ seo:
     title: 'Lean management with no-code software for freelancers'
     description: "No-code software for freelancers: marketing, accounting, CRM - with no-code you stay organized and don't need any other tools."
 date: 2025-12-11
+author: 'fhe'
 url: '/no-code-freelancer'
 tags:
     - 'No Code & Low Code'

@@ -5,6 +5,7 @@ seo:
     title: 'Crea tu plan de medicación y evita errores'
     description: 'Descubre cómo un plan de medicación te ayuda a controlar dosis, horarios y posibles interacciones para tomar tus fármacos con seguridad.'
 date: 2025-08-13
+author: 'nsc'
 url: '/es/plan-de-medicacion'
 aliases:
     - '/es/plan-de-medicamentos'

@@ -2,6 +2,7 @@
 title: 'How you can counter the IT skills shortage with No Code'
 description: 'Does it often take up to a year to fill your IT vacancies? Are you receiving hardly any applications from suitable IT experts and are they demanding salaries that your company cannot afford? Then you are like the vast majority of companies. Find out in this article what solutions there are for the shortage of IT professionals and how you can regain the upper hand with No Code.'
 date: 2025-10-16
+author: 'kgr'
 url: '/it-skills-shortage-no-code'
 seo:
     title: 'IT skills shortage can be mitigated by No Code'

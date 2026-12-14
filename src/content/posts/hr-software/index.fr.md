@@ -5,6 +5,7 @@ seo:
     title: 'Comparatif SIRH 2026 : Lucca, PayFit, Factorial, Eurécia | prix, paie, RGPD'
     description: "Quel SIRH pour une PME ? Lucca, PayFit, Factorial, Eurécia, Personio et Kelio comparés : modules, paie et DSN, prix publiés, hébergement des données. Et quand un outil no-code suffit."
 date: 2026-03-18
+author: 'kgr'
 lastmod: 2026-12-14
 url: '/fr/logiciels-rh'
 categories:

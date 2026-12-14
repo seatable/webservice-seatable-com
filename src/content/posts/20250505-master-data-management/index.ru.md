@@ -5,6 +5,7 @@ seo:
     title: 'Управление основными данными | Master Data Management'
     description: 'Откройте для себя управление мастер-данными и узнайте, почему вашей компании выгодно эффективное управление мастер-данными'
 date: 2025-05-05
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

@@ -5,6 +5,7 @@ seo:
     title: 'Ticketing Systeme für Ihr Beschwerdemanagement'
     description: 'Erfahren Sie, warum ein zuverlässiges Ticketing System unverzichtbar ist und welches kostenlose Tool Ihnen die beste Lösung bietet.'
 date: 2025-05-21
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

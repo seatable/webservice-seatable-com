@@ -2,6 +2,7 @@
 title: 'Diseño de bases de datos: cómo evitar errores y planificar su esquema de base de datos'
 description: 'Las bases de datos planificadas a corto plazo frenan el crecimiento. Conozca los 5 errores más frecuentes al crear un esquema de base de datos y cómo evitarlos.'
 date: 2026-11-27
+author: 'nsc'
 url: '/es/errores-diseno-base-de-datos'
 seo:
     title: 'Diseño de bases de datos: cómo evitar errores y planificar su esquema de base de datos'

@@ -5,6 +5,7 @@ seo:
     title: 'Crear una infraestructura informática en la empresa | SeaTable'
     description: 'Infraestructura informática segura en la empresa: cómo su equipo de TI remoto permite el trabajo independiente de la ubicación conforme al RGPD y sin TI en la sombra.'
 date: 2026-06-25
+author: 'kgr'
 url: '/es/infraestructura-ti'
 categories:
     - 'best-practice'

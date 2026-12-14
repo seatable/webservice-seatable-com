@@ -5,6 +5,7 @@ seo:
     title: 'Vorteile von No-Code im Arbeitsalltag – Prozesse optimieren'
     description: 'Die Vorteile von No-Code: Sechs Zeitfresser im Arbeitsalltag eliminieren – weniger manuelle Aufgaben, Datensilos und IT-Abhängigkeit.'
 date: 2025-12-17
+author: 'fhe'
 url: '/de/no-code-vorteile'
 tags:
     - 'No Code & Low Code'

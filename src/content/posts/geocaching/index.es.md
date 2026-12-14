@@ -2,6 +2,7 @@
 title: "Geocaching: la búsqueda del tesoro moderna, desde la primera búsqueda hasta el evento perfecto"
 description: "Tanto si sales solo, con amigos o estás organizando una fiesta de cumpleaños infantil, el geocaching te lleva a la naturaleza y te sumerge en una auténtica aventura. Con la ayuda de coordenadas GPS, descubrirás nuevos lugares y resolverás acertijos emocionantes. En este artículo descubrirás cómo empezar, encontrar tu primer caché y organizar la experiencia a la perfección."
 date: 2026-04-07
+author: 'nsc'
 url: "/es/geocaching"
 seo:
   title: "Guía de geocaching: cómo planificar la búsqueda del tesoro perfecta"

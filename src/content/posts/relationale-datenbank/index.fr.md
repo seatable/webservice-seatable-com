@@ -5,6 +5,7 @@ seo:
     title: 'Base de données relationnelle : bases, avantages, types'
     description: "Découvrez ce qu'est une base de données relationnelle, comment elle fonctionne par rapport aux autres types de bases de données et quels sont ses avantages."
 date: 2026-03-03
+author: 'kgr'
 url: '/fr/base-de-donnees-relationnelle/'
 categories:
     - 'best-practice'

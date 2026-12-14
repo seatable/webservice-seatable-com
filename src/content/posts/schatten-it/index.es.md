@@ -5,6 +5,7 @@ seo:
     title: 'La TI en la sombra bajo control: cómo detectarla y evitarla'
     description: 'En este artículo encontrará desde la definición de la TI en la sombra hasta ejemplos, causas y riesgos y cómo hacer frente a la TI en la sombra.'
 date: 2026-01-27
+author: 'kgr'
 url: '/es/ti-en-la-sombra/'
 categories:
     - 'best-practice'

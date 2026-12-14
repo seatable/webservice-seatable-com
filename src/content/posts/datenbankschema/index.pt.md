@@ -2,6 +2,7 @@
 title: 'Conceção de bases de dados: como evitar erros e planear o seu esquema de base de dados'
 description: 'As bases de dados planeadas à pressa travam o crescimento. Conheça os 5 erros mais comuns na criação de um esquema de base de dados – e como evitá-los.'
 date: 2026-11-27
+author: 'nsc'
 url: '/pt/erros-concecao-base-de-dados'
 seo:
     title: 'Conceção de bases de dados: como evitar erros e planear o seu esquema de base de dados'

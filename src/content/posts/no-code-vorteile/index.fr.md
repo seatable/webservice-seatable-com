@@ -5,6 +5,7 @@ seo:
     title: 'Les avantages du no-code dans le travail quotidien - Optimiser les processus'
     description: 'Les avantages du no-code : Éliminer six dévoreurs de temps dans le travail quotidien - moins de tâches manuelles, de silos de données et de dépendance informatique.'
 date: 2025-12-17
+author: 'fhe'
 url: '/fr/avantages-no-code'
 tags:
     - 'No Code & Low Code'

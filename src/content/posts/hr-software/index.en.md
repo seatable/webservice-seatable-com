@@ -5,6 +5,7 @@ seo:
     title: 'HR software comparison 2026: prices, payroll, data hosting'
     description: 'BambooHR, HiBob, Personio, Factorial, Rippling, Zoho People and Sage HR compared: modules, payroll countries, published prices and where data is hosted. Plus: when a no-code tool is enough.'
 date: 2026-03-18
+author: 'kgr'
 lastmod: 2026-12-14
 url: '/hr-software'
 categories:

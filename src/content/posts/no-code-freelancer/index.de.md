@@ -5,6 +5,7 @@ seo:
     title: 'Schlanke Verwaltung mit No-Code Software für Freelancer'
     description: 'No-Code Software für Freelancer: Marketing, Buchhaltung, CRM – mit No-Code bleiben Sie organisiert und brauchen keine weiteren Tools.'
 date: 2025-12-11
+author: 'fhe'
 url: '/de/no-code-freelancer'
 tags:
     - 'No Code & Low Code'

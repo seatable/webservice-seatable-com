@@ -5,6 +5,7 @@ seo:
     title: 'Créez votre plan de médication en toute sécurité'
     description: 'Un plan de médication clair vous aide à suivre doses, horaires et interactions et à prendre vos traitements chaque jour en toute sérénité.'
 date: 2025-08-13
+author: 'nsc'
 url: '/fr/plan-de-medication'
 tags:
     - 'Vie Quotidienne'

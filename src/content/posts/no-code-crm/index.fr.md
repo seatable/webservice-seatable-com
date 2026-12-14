@@ -5,6 +5,7 @@ seo:
     title: 'Créer son propre CRM sans coder : comparatif des outils no-code 2026'
     description: "CRM no-code : quand le construire soi-même, quel outil choisir (Airtable, Notion, Baserow, SeaTable), avec prix, limites et hébergement des données. Méthode en 5 étapes et modèle gratuit."
 date: 2026-02-05
+author: 'kgr'
 lastmod: 2026-12-14
 url: '/fr/no-code-crm'
 tags:

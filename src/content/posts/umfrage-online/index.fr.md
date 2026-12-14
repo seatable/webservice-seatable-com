@@ -2,6 +2,7 @@
 title: 'Lancez votre prochaine enquête en ligne - 7 outils populaires comparés'
 description: "Vous souhaitez connaître les besoins de votre groupe cible ou savoir comment optimiser votre produit ? Les enquêtes en ligne s'avèrent être un outil extrêmement efficace pour collecter des données. Dans cette comparaison d'outils, nous vous présentons sept outils prometteurs que vous pouvez utiliser pour lancer votre prochaine enquête en ligne."
 date: '2024-02-21'
+author: 'fhe'
 lastmod: '2025-08-06'
 url: '/fr/comparaison-outils-enquete-en-ligne'
 aliases:

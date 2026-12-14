@@ -5,6 +5,7 @@ seo:
     title: 'Get off to a successful start: Create a business plan'
     description: 'Your key to a successful start: Learn how to create a professional business plan and lead your company to success!'
 date: 2026-06-17
+author: 'kgr'
 tags:
     - 'Build your Business'
 categories:

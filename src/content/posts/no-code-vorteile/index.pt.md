@@ -5,6 +5,7 @@ seo:
     title: 'Vantagens do no-code no trabalho quotidiano - otimização dos processos'
     description: 'As vantagens do no-code: Elimine seis perdas de tempo no quotidiano profissional - menos tarefas manuais, silos de dados e dependência de TI.'
 date: 2025-12-17
+author: 'fhe'
 url: '/pt/vantagens-no-code'
 tags:
     - 'No Code & Low Code'

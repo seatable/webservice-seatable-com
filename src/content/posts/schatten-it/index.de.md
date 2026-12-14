@@ -5,6 +5,7 @@ seo:
     title: 'Schatten-IT voll Griff: Wie Sie sie erkennen und vermeiden'
     description: 'In diesem Artikel finden Sie alles von der Schatten IT Definition über Beispiele, Ursachen und Risiken bis hin zum Umgang mit Schatten-IT.'
 date: 2026-01-27
+author: 'kgr'
 url: '/de/schatten-it/'
 categories:
     - 'best-practice'

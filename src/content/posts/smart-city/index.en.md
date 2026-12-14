@@ -5,6 +5,7 @@ seo:
     title: 'Smart City Data Management: Shaping the City of the Future'
     description: 'Build a data-driven smart city: Break down data silos in municipal operations. Connect IoT sensors, parking garages & processes in line with GDPR.'
 date: 2026-11-05
+author: 'kgr'
 url: '/smart-city-database-system/'
 categories:
     - 'best-practice'

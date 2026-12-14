@@ -5,6 +5,7 @@ seo:
     title: 'Artificial intelligence: definition, use, opportunities and risks'
     description: 'What does artificial intelligence actually mean and how can you use AI? Find out more here.'
 date: 2026-01-12
+author: 'kgr'
 lastmod: 2026-11-24
 url: '/ai-artificial-intelligence'
 categories:

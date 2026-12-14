@@ -5,6 +5,7 @@ seo:
     title: 'Airtable review | Airtable pricing | Airtable free'
     description: 'What is Airtable and what is Airtable used for? This Airtable review looks at the Airtable experience of other users and Airtable pricing.'
 date: 2025-08-21
+author: 'kgr'
 lastmod: '2026-12-08'
 categories:
     - 'best-practice'

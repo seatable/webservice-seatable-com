@@ -5,6 +5,7 @@ seo:
     title: 'Relational database: basics, advantages, types'
     description: 'Learn what a relational database is, how it compares to other database types and what its benefits are'
 date: 2026-03-03
+author: 'kgr'
 url: '/relational-database/'
 categories:
     - 'best-practice'

@@ -2,6 +2,7 @@
 title: 'Observación de aves y birdwatching: la guía para principiantes'
 description: 'La observación de aves está en pleno auge como nunca antes, y esto se da en todas las generaciones. Bajo el hashtag #BirdTok, cada vez más personas comparten sus avistamientos, lo que está dando a esta afición una imagen totalmente nueva. Te mostramos cómo iniciarte en esta actividad y por qué merece la pena documentar tus avistamientos.'
 date: 2026-07-20
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

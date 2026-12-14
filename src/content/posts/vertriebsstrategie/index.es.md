@@ -5,6 +5,7 @@ seo:
     title: 'Desarrolla una Estrategia de Ventas Exitosa – Consejos'
     description: 'Optimice su estrategia de ventas: planifique, gestione y analice el progreso y los recursos en tiempo real, de forma eficiente y basada en datos.'
 date: 2025-07-03
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

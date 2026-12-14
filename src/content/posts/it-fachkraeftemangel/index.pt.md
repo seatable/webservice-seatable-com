@@ -2,6 +2,7 @@
 title: 'Como pode combater a falta de especialistas em TI com No Code'
 description: 'Demora muitas vezes até um ano a preencher as suas vagas de TI? Quase não recebe candidaturas de especialistas em TI e os especialistas em TI adequados exigem salários que a sua empresa não pode pagar? Então é como a grande maioria das empresas. Descubra neste artigo que soluções existem para a falta de especialistas em TI e como pode recuperar a vantagem com No Code.'
 date: 2025-10-16
+author: 'kgr'
 url: '/pt/falta-de-especialistas-em-ti-e-no-code'
 seo:
     title: 'Atenuar a escassez de especialistas em TI com No Code'

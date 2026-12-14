@@ -5,6 +5,7 @@ seo:
     title: 'Airtable Pricing | Precios | Experiencia'
     description: '¿Qué es Airtable? Este artículo examina la experiencia de Airtable de otros usuarios, los precios de Airtable y si Airtable cumple la GDPR.'
 date: 2025-08-21
+author: 'kgr'
 lastmod: '2026-12-08'
 categories:
     - 'best-practice'

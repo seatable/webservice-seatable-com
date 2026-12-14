@@ -6,6 +6,7 @@ seo:
     description: "Real-world insights into Asana: We take a closer look at Asana's pricing, hidden costs, and the limitations of the free version. Read now."
 url: '/asana-reviews'
 date: 2026-06-08
+author: 'fhe'
 lastmod: '2026-12-04'
 categories:
     - 'best-practice'

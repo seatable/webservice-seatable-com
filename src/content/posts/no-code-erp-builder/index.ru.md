@@ -5,6 +5,7 @@ seo:
     title: 'Создание ERP-системы no-code — доступная альтернатива для малых и средних предприятий'
     description: 'Стоимость внедрения системы ERP зачастую оказывается слишком высокой для малых и средних предприятий. Конструкторы ERP no-code предлагают масштабируемую альтернативу'
 date: 2026-05-12
+author: 'fhe'
 url: '/ru/konstruktor-erp-sistem-bez-programmirovaniya'
 tags:
     - 'No Code & Low Code'

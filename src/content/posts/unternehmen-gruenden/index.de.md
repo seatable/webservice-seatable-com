@@ -5,6 +5,7 @@ seo:
     title: 'Unternehmen gründen: Das haben Sie zum Start zu beachten'
     description: 'Starten Sie Ihre Selbständigkeit erfolgreich: Von der Geschäftsidee bis zur Gründung – strukturiert, sicher und mit System.'
 date: 2025-09-25
+author: 'nsc'
 url: '/de/unternehmen-gruenden'
 tags:
     - 'Build your Business'

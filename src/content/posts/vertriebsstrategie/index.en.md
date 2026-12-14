@@ -5,6 +5,7 @@ seo:
     title: 'Develop a Successful Sales Strategy – Tips & Tools'
     description: 'Optimize your sales strategy: plan, manage, and analyze progress and resources in real time – efficient and data-driven'
 date: 2025-07-03
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

@@ -5,6 +5,7 @@ seo:
     title: 'Développez un système ERP no-code : une alternative abordable pour les PME'
     description: "Le coût de mise en place d'un système ERP est souvent trop élevé pour les petites et moyennes entreprises. Les outils de création d'ERP no-code offrent une alternative évolutive"
 date: 2026-05-12
+author: 'fhe'
 url: '/fr/generateur-erp-no-code'
 tags:
     - 'No Code & Low Code'

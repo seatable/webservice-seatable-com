@@ -5,6 +5,7 @@ seo:
     title: 'No-Code Governance: How Companies Combine IT Security and Agility'
     description: 'No-code governance creates clear structures for secure applications in your company. Learn how to avoid shadow IT and strengthen IT security.'
 date: 2026-10-19
+author: 'nsc'
 url: '/no-code-governance/'
 tags:
     - 'No Code & Low Code'

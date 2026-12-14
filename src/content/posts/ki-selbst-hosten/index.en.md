@@ -5,6 +5,7 @@ seo:
     title: 'Self-Host AI – Maximum Control with SeaTable'
     description: 'Learn how to self-host an AI, protect sensitive data and become independent of cloud AI with your own AI server.'
 date: 2026-09-14
+author: 'kgr'
 url: '/self-host-ai'
 categories:
     - 'best-practice'

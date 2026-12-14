@@ -2,6 +2,7 @@
 title: 'Inicie su próxima encuesta en línea: comparación de 7 herramientas populares'
 description: '¿Desea averiguar cuáles son las necesidades de su grupo objetivo o cómo puede optimizar aún más su producto? Las encuestas en línea resultan ser una herramienta muy eficaz para recopilar datos. En esta comparativa de herramientas, le presentamos siete herramientas prometedoras que puede utilizar para iniciar su próxima encuesta en línea.'
 date: '2024-02-21'
+author: 'fhe'
 lastmod: '2025-08-06'
 url: '/es/comparativa-herramientas-encuestas-online'
 aliases:    

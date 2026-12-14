@@ -5,6 +5,7 @@ seo:
     title: "Create your personal medication plan easily"
     description: "Learn how a digital medication plan helps you track doses, times and interactions so you take all medicines correctly and safely every day."
 date: 2025-08-13
+author: 'nsc'
 url: '/medication-plan'
 tags:
     - 'Everyday Life & Leisure'

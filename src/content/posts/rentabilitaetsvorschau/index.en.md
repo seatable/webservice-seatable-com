@@ -2,6 +2,7 @@
 title: 'Profitability forecast: Indicator for your future business success'
 description: 'The profitability forecast plays a decisive role for company founders, managing directors, investors and analysts. It allows you to find out to what extent your business will be profitable in the future. In the following article, we explain how to create a profitability forecast and calculate the key figures – from return on sales to return on assets – each with a formula, example and explanation.'
 date: 2025-07-24
+author: 'kgr'
 lastmod: '2025-07-24'
 url: '/profitability-forecast'
 category:

@@ -5,6 +5,7 @@ seo:
     title: 'Autenticação de início de sessão único para maior segurança de TI'
     description: 'Single Sign-On explicado: como o SSO elimina a confusão de palavras-passe, maximiza a segurança de TI e economiza tempo valioso no login.'
 date: 2026-02-02
+author: 'fhe'
 url: '/pt/single-sign-on/'
 categories:
     - 'best-practice'

@@ -5,6 +5,7 @@ seo:
     title: 'Parkraumbewirtschaftung: Probleme & Lösungen für Städte'
     description: 'Warum stößt das Bewohnerparken an seine Grenzen? Entdecken Sie Ursachen der Parkplatznot und moderne Lösungsansätze für effizientes Parkraummanagement.'
 date: 2026-09-21
+author: 'kgr'
 url: '/de/parkraumbewirtschaftung-loesungen'
 categories:
     - 'best-practice'

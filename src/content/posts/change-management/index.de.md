@@ -2,6 +2,7 @@
 title: 'Erfolgreiches Change Management in Unternehmen'
 description: 'Change Management ist heute ein zentrales Thema für Unternehmen jeder Größe. Doch wie wird Ihr Change-Projekt erfolgreich? Welche Voraussetzungen müssen vorliegen und wie holen Sie alle Beteiligten und Stakeholder an Bord? In diesem Artikel erfahren Sie, was der Begriff überhaupt bedeutet, wie ein erfolgreicher Change Management Prozess durchgeführt werden kann und welche Rolle moderne Technologien dabei spielen.'
 date: 2025-10-16
+author: 'fhe'
 url: '/de/change-management'
 seo:
     title: 'Change Management im Unternehmen erfolgreich umsetzen'

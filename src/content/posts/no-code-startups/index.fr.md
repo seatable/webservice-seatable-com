@@ -5,6 +5,7 @@ seo:
     title: "Créer une start-up avec structure : comment No Code aide les start-ups"
     description: "Créer une start-up avec succès : Découvrez comment numériser les processus, réduire les coûts et évoluer de manière flexible grâce au No-Code."
 date: 2026-02-16
+author: 'kgr'
 url: '/fr/no-code-startups'
 tags:
     - 'No Code & Low Code'

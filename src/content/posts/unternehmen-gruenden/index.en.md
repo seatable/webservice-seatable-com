@@ -5,6 +5,7 @@ seo:
     title: 'Starting a business made easy - explained step by step'
     description: 'Start your own business successfully: from idea to launch – structured, secure, and systemized'
 date: 2025-09-25
+author: 'nsc'
 url: '/company-foundation'
 tags:
     - 'Build your Business'

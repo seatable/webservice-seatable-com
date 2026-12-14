@@ -5,6 +5,7 @@ seo:
     title: 'Experiência com o Notion em 2026: até que ponto esta ferramenta é realmente boa?'
     description: 'Para quem vale a pena usar o Notion? Analisamos os preços do Notion, a versão gratuita para estudantes e se vale a pena investir na IA do Notion.'
 date: 2026-05-08
+author: 'fhe'
 url: '/pt/experiencias-com-o-notion'
 tags:
     - 'Ferramentas e plugins'

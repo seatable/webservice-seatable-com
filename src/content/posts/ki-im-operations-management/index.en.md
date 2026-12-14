@@ -5,6 +5,7 @@ seo:
     title: 'AI in Operations Management: Integrating Lean Processes'
     description: 'A Single Source of Truth Instead of Data Silos: How to Seamlessly Integrate AI into Operations Management for Maximum Process Optimization.'
 date: 2026-06-29
+author: 'fhe'
 categories:
     - 'best-practice'
 tags:

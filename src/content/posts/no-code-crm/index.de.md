@@ -5,6 +5,7 @@ seo:
     title: 'No-Code CRM: eigenes CRM ohne Programmieren bauen | Vergleich 2026'
     description: 'No-Code CRM: wann Sie es selbst bauen sollten, welches Tool passt (Airtable, Notion, Baserow, SeaTable) mit Preisen, Limits und Hosting. Anleitung in 5 Schritten und kostenlose Vorlage.'
 date: 2026-02-05
+author: 'kgr'
 lastmod: 2026-12-14
 url: '/de/no-code-crm'
 tags:

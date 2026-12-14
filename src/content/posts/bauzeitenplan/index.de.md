@@ -5,6 +5,7 @@ seo:
     title: 'Bauzeitenplan erstellen: Schritt für Schritt zum Traumhaus'
     description: 'Bauzeitenplan: Erfahren Sie, wie Sie Bauprojekte effizient planen, steuern und überwachen, um sie erfolgreich abzuschließen.'
 date: 2025-11-04
+author: 'nsc'
 url: '/de/bauzeitenplan'
 tags:
     - 'Alltag & Freizeit'

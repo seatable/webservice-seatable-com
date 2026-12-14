@@ -2,6 +2,7 @@
 title: 'Liquidity planning: tips for your liquidity plan'
 description: 'Liquidity planning is not just a precautionary measure, it is the prerequisite for a future-proof company. Read our article to find out how to keep your liquidity stable in the long term.'
 date: 2025-06-28
+author: 'nsc'
 lastmod: '2025-06-28'
 url: '/liquidity-planning'
 category:

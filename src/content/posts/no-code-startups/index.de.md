@@ -5,6 +5,7 @@ seo:
     title: 'Start-up gründen mit Struktur: So hilft No Code Startups'
     description: 'Erfolgreich ein Start-up gründen: Erfahren Sie, wie Sie mit No-Code Prozesse digitalisieren, Kosten senken und flexibel skalieren.'
 date: 2026-02-16
+author: 'kgr'
 url: '/de/no-code-startups'
 tags:
     - 'No Code & Low Code'

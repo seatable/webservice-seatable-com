@@ -5,6 +5,7 @@ seo:
     title: 'No-Code Governance: как компаниям сочетать ИТ-безопасность и гибкость'
     description: 'No-Code Governance создаёт в вашей компании чёткие структуры для безопасных приложений. Узнайте, как избежать теневых ИТ и укрепить ИТ-безопасность.'
 date: 2026-10-19
+author: 'nsc'
 url: '/ru/no-code-governance/'
 tags:
     - 'No Code & Low Code'

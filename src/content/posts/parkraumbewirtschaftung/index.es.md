@@ -5,6 +5,7 @@ seo:
     title: 'Gestión del aparcamiento: problemas y soluciones para ciudades'
     description: '¿Por qué el aparcamiento para residentes llega a su límite? Descubra las causas de la escasez de plazas y enfoques modernos para una gestión eficiente del aparcamiento.'
 date: 2026-09-21
+author: 'kgr'
 url: '/es/gestion-del-aparcamiento-soluciones'
 categories:
     - 'best-practice'

@@ -2,6 +2,7 @@
 title: 'Start your next survey online – 7 popular tools compared'
 description: 'Would you like to find out what the needs of your target group are or how you can further optimize your product? Online surveys prove to be an extremely efficient tool for collecting data. In this tool comparison, we present seven promising tools that you can use to start your next survey online.'
 date: '2024-02-21'
+author: 'fhe'
 lastmod: '2025-08-06'
 url: '/survey-online-tool-comparison'
 aliases:

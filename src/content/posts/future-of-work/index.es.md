@@ -2,6 +2,7 @@
 title: 'Future of Work: descubra el mundo de los No-Code Developers'
 description: 'Future of Work está transformando el mundo laboral a un ritmo vertiginoso. En el campo de tensión entre la IA y la escasez de personal cualificado se requieren decisiones determinantes para que las empresas puedan seguir el ritmo también en el futuro. Esto afecta especialmente a los procesos de desarrollo. Descubra por qué, en la era de Future of Work, los No-Code Developers son la clave y cómo SeaTable le apoya en ello.'
 date: 2026-07-20
+author: 'nsc'
 url: '/es/future-of-work-no-code-developer'
 seo:
     title: 'Future of Work: descubra el mundo de los No-Code Developers'

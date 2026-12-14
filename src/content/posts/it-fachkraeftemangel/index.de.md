@@ -2,6 +2,7 @@
 title: 'Wie Sie dem IT-Fachkräftemangel mit No Code begegnen können'
 description: 'Die Besetzung Ihrer IT-Stellen dauert oft bis zu ein Jahr? Sie erhalten kaum Bewerbungen von ITlern und passende IT-Experten fordern Gehälter, die sich Ihr Unternehmen nicht leisten kann? Dann geht es Ihnen wie der überwiegenden Mehrheit der Unternehmen. Erfahren Sie in diesem Artikel, welche Lösungen es für den IT-Fachkräftemangel gibt und wie Sie mit No Code wieder die Oberhand gewinnen können.'
 date: 2025-10-16
+author: 'kgr'
 url: '/de/it-fachkraeftemangel-no-code'
 seo:
     title: 'IT-Fachkräftemangel mit No Code abfedern'

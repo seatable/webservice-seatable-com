@@ -5,6 +5,7 @@ seo:
     title: 'Crear una empresa, paso a paso'
     description: 'Emprende con éxito: de la idea al lanzamiento, de forma estructurada, segura y con método.'
 date: 2025-09-25
+author: 'nsc'
 url: '/es/fundacion-de-la-empresa'
 tags:
     - 'Construya su empresa'

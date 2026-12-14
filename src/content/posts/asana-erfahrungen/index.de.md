@@ -6,6 +6,7 @@ seo:
     description: 'Ehrliche Asana-Erfahrungen aus der Praxis: Wir prüfen das Asana-Pricing, versteckte Kosten und die Limits der Gratis-Version. Jetzt lesen.'
 url: '/de/asana-erfahrungen'
 date: 2026-06-08
+author: 'fhe'
 lastmod: '2026-12-04'
 categories:
     - 'best-practice'

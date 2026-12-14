@@ -5,6 +5,7 @@ seo:
     title: 'Glow-up Tipps: Der Guide für Skin Care & Self Improvement'
     description: 'Entdecken Sie praktische Glow-up Tipps für Ihre Skin Care Routine & Self Improvement. Starten Sie jetzt den Weg zu mehr Ausstrahlung!'
 date: 2026-08-13
+author: 'nsc'
 url: '/de/glow-up-tipps'
 tags:
     - 'Alltag & Freizeit'

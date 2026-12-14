@@ -5,6 +5,7 @@ seo:
     title: 'Autenticación de inicio de sesión único para una mayor seguridad informática'
     description: 'Explicación del inicio de sesión único: cómo el SSO pone fin al caos de las contraseñas, maximiza la seguridad informática y ahorra un tiempo valioso al iniciar sesión.'
 date: 2026-02-04
+author: 'fhe'
 url: '/es/inicio-de-sesion-unico/'
 categories:
     - 'best-practice'

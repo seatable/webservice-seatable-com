@@ -5,6 +5,7 @@ seo:
     title: "Airtable c'est quoi | Airtable Pricing | Airtable RGPD"
     description: "Airtable, c'est quoi ? Cet article examine l'utilisation d'Airtable, l'Airtable Pricing et la conformité d'Airtable au RGPD."
 date: 2025-08-21
+author: 'kgr'
 lastmod: '2026-12-08'
 categories:
     - 'best-practice'

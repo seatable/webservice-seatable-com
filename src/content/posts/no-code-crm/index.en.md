@@ -5,6 +5,7 @@ seo:
     title: 'No-code CRM: how to build your own CRM without coding (2026)'
     description: 'No-code CRM: when to build it yourself, which tool fits (Airtable, Notion, Baserow, SeaTable) with pricing, limits and hosting. A 5-step guide and a free template.'
 date: 2026-02-05
+author: 'kgr'
 lastmod: 2026-12-14
 url: '/no-code-crm'
 tags:

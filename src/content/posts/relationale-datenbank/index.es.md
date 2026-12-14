@@ -5,6 +5,7 @@ seo:
     title: 'Base de datos relacional: fundamentos, ventajas, tipos'
     description: 'Descubra qué es una base de datos relacional, cómo funciona en comparación con otros tipos de bases de datos y qué ventajas tiene.'
 date: 2026-03-03
+author: 'kgr'
 url: '/es/base-de-datos-relacional/'
 categories:
     - 'best-practice'

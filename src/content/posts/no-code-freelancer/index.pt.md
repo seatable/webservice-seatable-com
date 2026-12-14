@@ -5,6 +5,7 @@ seo:
     title: 'Gestão optimizada com software no-code para freelancers'
     description: 'Software no-code para freelancers: marketing, contabilidade, CRM - com o no-code, mantém-se organizado e não precisa de outras ferramentas.'
 date: 2025-12-11
+author: 'fhe'
 url: '/pt/no-code-freelancer'
 tags:
     - 'No Code & Low Code'

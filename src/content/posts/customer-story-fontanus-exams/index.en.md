@@ -5,6 +5,7 @@ seo:
     title: 'Johannes Fontanus College digitizes exam process'
     description: 'Johannes Fontanus College has successfully digitized its exam administration with SeaTable. Ko Smidt, Head of Exam, reported on her experiences.'
 date: 2025-09-08
+author: 'fhe'
 categories:
     - 'customer-story'
 tags:

@@ -2,6 +2,7 @@
 title: 'Successful change management in companies'
 description: 'Today, change management is a key issue for companies of all sizes. But how do you make your change project a success? What are the prerequisites and how do you get all participants and stakeholders on board? In this article, you will find out what the term actually means, how a successful change management process can be implemented and what role modern technologies play in this.'
 date: 2025-10-16
+author: 'fhe'
 url: '/change-management'
 seo:
     title: 'Successfully implementing change management in the company'

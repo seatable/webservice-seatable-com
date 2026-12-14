@@ -5,6 +5,7 @@ seo:
     title: 'Fiebre del heno y alergia al polen: síntomas, remedios caseros y ayuda'
     description: '¿Sufre de fiebre del heno? Descubra todo sobre los síntomas de la alergia al polen, los mejores remedios caseros y las opciones de tratamiento modernas.'
 date: 2026-06-09
+author: 'nsc'
 url: '/es/fiebre-del-heno'
 tags:
     - 'Vida cotidiana y ocio'

@@ -5,6 +5,7 @@ seo:
     title: 'Shadow IT under control: How to recognize and avoid it'
     description: 'In this article you will find everything from the definition of shadow IT to examples, causes and risks and how to deal with shadow IT.'
 date: 2026-01-27
+author: 'kgr'
 url: '/shadow-it/'
 categories:
     - 'best-practice'

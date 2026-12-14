@@ -6,6 +6,7 @@ seo:
     title: 'Planeamento do pessoal: identificar e cobrir as necessidades'
     description: 'Planeamento do pessoal facilitado: saiba como otimizar a sua equipa e evitar estrangulamentos.'
 date: 2025-06-30
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

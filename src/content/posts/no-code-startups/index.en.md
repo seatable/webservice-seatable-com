@@ -5,6 +5,7 @@ seo:
     title: 'Founding a start-up with structure: how No Code helps start-ups'
     description: 'Successfully founding a start-up: Learn how to digitize processes, reduce costs and scale flexibly with no-code.'
 date: 2026-02-16
+author: 'kgr'
 url: '/no-code-startups'
 tags:
     - 'No Code & Low Code'

@@ -5,6 +5,7 @@ seo:
     title: 'Colégio Johannes Fontanus: Suporte informático eficiente com o SeaTable'
     description: O Colégio Johannes Fontanus digitalizou com êxito o seu apoio informático com o SeaTable. Matthias van Laar relatou as suas experiências".
 date: 2025-09-08
+author: 'fhe'
 categories:
     - 'customer-story'
 tags:

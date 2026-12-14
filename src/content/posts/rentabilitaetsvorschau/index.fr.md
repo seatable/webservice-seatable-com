@@ -2,6 +2,7 @@
 title: "Prévision de la rentabilité: Un indicateur de la réussite future de votre entreprise"
 description: "Pour les fondateurs, les directeurs, les investisseurs ou les analystes d'une entreprise, les prévisions de rentabilité jouent un rôle crucial. Il vous permet de déterminer dans quelle mesure votre entreprise sera rentable à l'avenir. Dans l'article suivant, nous vous expliquons comment établir un prévisionnel de rentabilité et calculer les principaux ratios – de la rentabilité des ventes à la rentabilité du capital total – chacun avec une formule, un exemple et une explication."
 date: 2025-07-24
+author: 'kgr'
 lastmod: '2025-07-24'
 url: '/fr/prevision-de-rentabilite'
 category:

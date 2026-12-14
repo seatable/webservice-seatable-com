@@ -2,6 +2,7 @@
 title: '10 Hacks, wie Sie Ihren Kleiderschrank organisieren'
 description: Ihr Kleiderschrank platzt aus allen Nähten - und trotzdem haben Sie morgens nichts zum Anziehen? Dann ist es Zeit, dem Chaos stilvoll den Kampf anzusagen und aus Ihrem Schrank eine echte Wohlfühlzone zu machen.
 date: 2026-02-24
+author: 'nsc'
 url: '/de/kleiderschrank-organisieren'
 seo:
     title: 10 Hacks, wie Sie Ihren Kleiderschrank organisieren

@@ -2,6 +2,7 @@
 title: 'Journal alimentaire : reconnaître les intolérances, changer les habitudes'
 description: "Un journal alimentaire est le moyen le plus rapide et le plus simple de savoir ce que vous mangez et quand vous le mangez. C'est aussi la base d'un changement réussi de votre régime ou de vos habitudes. Nous vous expliquons ce à quoi vous devez faire attention et les avantages d'un journal alimentaire numérique."
 date: 2025-07-18
+author: 'fhe'
 lastmod: 
 url: '/fr/journal-alimentaire'
 seo:

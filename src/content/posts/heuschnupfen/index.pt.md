@@ -5,6 +5,7 @@ seo:
     title: 'Rinite alérgica e alergia ao pólen: sintomas, remédios caseiros e ajuda'
     description: 'Sofre de rinite alérgica? Saiba tudo sobre os sintomas da alergia ao pólen, os melhores remédios caseiros e as opções de tratamento modernas.'
 date: 2026-06-09
+author: 'nsc'
 url: '/pt/rinite-alergica'
 tags:
     - 'Vida cotidiana e lazer'

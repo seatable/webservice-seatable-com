@@ -2,6 +2,7 @@
 title: 'Starten Sie Ihre nächste Umfrage online - 7 beliebte Tools im Vergleich'
 description: 'Möchten Sie herausfinden, was die Bedürfnisse Ihrer Zielgruppe sind oder wie Sie Ihr Produkt weiter optimieren können? Online Umfragen erweisen sich als ein äußerst effizientes Werkzeug, um Daten zu erheben. In diesem Tool-Vergleich stellen wir Ihnen sieben vielversprechende Tools vor, mit denen Sie Ihre nächste Umfrage online starten.'
 date: '2024-02-21'
+author: 'fhe'
 lastmod: '2025-08-06'
 url: '/de/umfrage-online-tool-vergleich'
 aliases:

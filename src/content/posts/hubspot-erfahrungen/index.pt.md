@@ -5,6 +5,7 @@ seo:
     title: 'Experiência com a HubSpot em 2026: Custos, preços e análise'
     description: 'Vale a pena usar o HubSpot? Partilhamos experiências reais sobre os preços, custos e funcionalidades do HubSpot. Forme a sua própria opinião sobre o HubSpot.'
 date: 2026-04-29
+author: 'fhe'
 url: '/pt/experiencias-com-a-hubspot'
 categories:
     - 'best-practice'

@@ -5,6 +5,7 @@ seo:
     title: 'Scalable No-Code System Architecture in the Enterprise'
     description: 'Successfully Implementing Scalable No-Code Applications in the Enterprise: A Practical Guide to Agile, Future-Proof Systems.'
 date: 2026-06-09
+author: 'fhe'
 url: '/scalable-no-code-system-architecture'
 tags:
     - 'No Code & Low Code'

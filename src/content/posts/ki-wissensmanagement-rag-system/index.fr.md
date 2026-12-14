@@ -5,6 +5,7 @@ seo:
     title: 'Gestion des connaissances en IA et RAG : bases de données structurées'
     description: 'Découvrez pourquoi les systèmes RAG et les agents IA ont besoin de bases de données structurées no-code. Pour des données précises et une efficacité élevée des jetons'
 date: 2026-09-30
+author: 'fhe'
 url: '/fr/systeme-ki-de-gestion-des-connaissances-rag/'
 categories:
     - 'best-practice'

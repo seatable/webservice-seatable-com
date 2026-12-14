@@ -5,6 +5,7 @@ seo:
     title: 'Expérience Notion 2026 : que vaut réellement cet outil ?'
     description: "À qui s'adresse Notion ? Nous analysons les tarifs de Notion, la version gratuite pour les étudiants et nous examinons si les coûts liés à Notion AI en valent la peine."
 date: 2026-05-08
+author: 'fhe'
 url: '/fr/experiences-avec-notion'
 tags:
     - 'Outils & plugins'

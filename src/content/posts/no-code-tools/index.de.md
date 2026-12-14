@@ -5,6 +5,7 @@ seo:
     title: 'Die Top 10 No-Code-Tools im Vergleich'
     description: 'Entdecken Sie die besten No-Code-Tools auf dem Markt und erfahren Sie, wie Sie ohne Programmierkenntnisse Ihre Projekte umsetzen können!'
 date: 2026-01-14
+author: 'nsc'
 lastmod: 2026-12-11
 url: '/de/no-code-tools'
 tags:

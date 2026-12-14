@@ -2,6 +2,7 @@
 title: 'Planificación de la liquidez: consejos para su plan de liquidez'
 description: 'La planificación de la liquidez no es sólo una medida de precaución, sino el requisito previo para una empresa preparada para el futuro. Lea nuestro artículo para saber cómo mantener su liquidez estable a largo plazo.'
 date: 2025-06-28
+author: 'nsc'
 lastmod: '2025-06-28'
 url: '/es/planificacion-de-la-liquidez'
 category:

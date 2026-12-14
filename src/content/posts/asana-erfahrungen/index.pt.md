@@ -6,6 +6,7 @@ seo:
     description: 'Experiências reais com o Asana: analisamos os preços do Asana, os custos ocultos e os limites da versão gratuita. Leia agora.'
 url: '/pt/experiencias-com-o-asana'
 date: 2026-06-08
+author: 'fhe'
 lastmod: '2026-12-04'
 categories:
     - 'best-practice'

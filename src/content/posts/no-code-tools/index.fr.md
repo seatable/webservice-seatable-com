@@ -5,6 +5,7 @@ seo:
     title: 'Les 10 meilleurs outils no-code en 2026 : comparatif'
     description: 'Découvrez les meilleurs outils no-code disponibles sur le marché et apprenez à réaliser vos projets sans connaissances en programmation !'
 date: 2026-01-14
+author: 'nsc'
 lastmod: 2026-12-11
 url: '/fr/no-code-tools'
 tags:

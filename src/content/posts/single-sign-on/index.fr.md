@@ -5,6 +5,7 @@ seo:
     title: 'Authentification unique pour une sécurité informatique renforcée'
     description: "Explication de l'authentification unique : comment le SSO met fin à la complexité des mots de passe, optimise la sécurité informatique et permet de gagner un temps précieux lors de la connexion."
 date: 2026-02-04
+author: 'fhe'
 url: '/fr/authentification-unique/'
 categories:
     - 'best-practice'

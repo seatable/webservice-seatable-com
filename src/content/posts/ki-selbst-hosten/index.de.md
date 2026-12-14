@@ -5,6 +5,7 @@ seo:
     title: 'KI selbst hosten – maximale Kontrolle mit SeaTable'
     description: 'Erfahren Sie, wie Sie eine KI selbst hosten, sensible Daten schützen und sich mit einem eigenen KI Server unabhängig von Cloud KI machen.'
 date: 2026-09-14
+author: 'kgr'
 url: '/de/ki-selbst-hosten'
 categories:
     - 'best-practice'

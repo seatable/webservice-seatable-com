@@ -5,6 +5,7 @@ seo:
     title: 'Arquitetura de sistemas escalável e no-code nas empresas'
     description: 'Implementação bem-sucedida de aplicações escaláveis no-code na empresa: um guia prático para sistemas ágeis e preparados para o futuro.'
 date: 2026-06-09
+author: 'fhe'
 url: '/pt/arquitetura-de-sistema-escalável-no-code'
 tags:
     - 'No Code & Low Code'

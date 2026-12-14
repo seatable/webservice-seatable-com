@@ -5,6 +5,7 @@ seo:
     title: 'The top 10 no-code tools compared'
     description: 'Discover the best no-code tools on the market and learn how you can implement your projects without any programming knowledge!'
 date: 2026-01-14
+author: 'nsc'
 lastmod: 2026-12-11
 url: '/no-code-tools'
 aliases:

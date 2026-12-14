@@ -5,6 +5,7 @@ seo:
     title: 'Skalierbare No-Code-Systemarchitektur im Unternehmen'
     description: 'Skalierbare No-Code-Anwendungen im Unternehmen erfolgreich etablieren. Eine praktische Anleitung für agile, zukunftssichere Systeme.'
 date: 2026-06-09
+author: 'fhe'
 url: '/de/skalierbare-no-code-systemarchitektur'
 tags:
     - 'No Code & Low Code'

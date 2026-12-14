@@ -5,6 +5,7 @@ seo:
     title: 'Master Data Management for a Better Overview'
     description: 'Discover master data management and find out why your company benefits from efficient master data management processes'
 date: 2025-05-05
+author: 'kgr'
 categories:
     - 'best-practice'
 tags:

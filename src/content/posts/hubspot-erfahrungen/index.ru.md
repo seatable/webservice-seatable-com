@@ -5,6 +5,7 @@ seo:
     title: 'Обзор HubSpot 2026: стоимость, тарифы и обзор'
     description: 'Стоит ли использовать HubSpot?  Мы делимся реальным опытом по вопросам ценообразования, затрат и функций HubSpot. Сформируйте собственное мнение о HubSpot.'
 date: 2026-04-29
+author: 'fhe'
 url: '/ru/otzyvy-o-hubspot'
 categories:
     - 'best-practice'

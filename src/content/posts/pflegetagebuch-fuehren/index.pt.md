@@ -5,6 +5,7 @@ seo:
     title: 'Manter um diário de cuidados: documentar corretamente as necessidades de cuidados'
     description: 'Como preencher corretamente o diário de cuidados: veja como documentar de forma completa as necessidades de cuidados, evitar erros na avaliação e garantir a classificação adequada dos cuidados'
 date: 2026-08-31
+author: 'fhe'
 url: '/pt/manter-um-diario-de-cuidados/'
 categories:
     - 'best-practice'

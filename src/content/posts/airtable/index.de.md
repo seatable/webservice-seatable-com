@@ -5,6 +5,7 @@ seo:
     title: 'Airtable Erfahrungen | Airtable Pricing | Airtable kostenlos'
     description: 'Was ist Airtable und wie schneidet Airtable im Test ab? Dieser Artikel betrachtet die Airtable Erfahrungen anderer Nutzer, das Airtable Pricing und ob Airtable die DSGVO erfüllt.'
 date: 2025-08-21
+author: 'kgr'
 lastmod: '2026-12-08'
 categories:
     - 'best-practice'

@@ -5,6 +5,7 @@ seo:
     title: 'Personio Erfahrungen: Kosten, Service und Funktionen'
     description: 'Wie bewerten Kunden Personio? Bewertungen, Kosten, Stärken und Kritikpunkte im Überblick – und wann SeaTable eine Alternative ist.'
 date: 2026-02-18
+author: 'kgr'
 lastmod: '2026-11-26'
 url: '/de/personio-erfahrungen'
 categories:

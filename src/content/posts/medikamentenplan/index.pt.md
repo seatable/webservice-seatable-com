@@ -5,6 +5,7 @@ seo:
     title: 'Crie seu plano de medicação e ganhe segurança'
     description: 'Saiba como um plano de medicação ajuda a organizar doses, horários e interações para tomar seus remédios sempre de forma correta e segura.'
 date: 2025-08-13
+author: 'nsc'
 url: '/pt/plano-de-medicacao'
 tags:
     - 'Vida cotidiana e lazer'

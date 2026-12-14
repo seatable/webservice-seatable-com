@@ -5,6 +5,7 @@ seo:
     title: 'Single sign-on authentication for greater IT security'
     description: 'Single sign-on explained: How SSO puts an end to password chaos, maximizes IT security, and saves valuable time when logging in.'
 date: 2026-02-04
+author: 'fhe'
 url: '/single-sign-on/'
 categories:
     - 'best-practice'

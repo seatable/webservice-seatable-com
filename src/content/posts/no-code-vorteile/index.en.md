@@ -5,6 +5,7 @@ seo:
     title: 'Advantages of no-code in everyday work - optimize processes'
     description: 'The advantages of no-code: Eliminate six time wasters in your day-to-day work - fewer manual tasks, data silos and IT dependency.'
 date: 2025-12-17
+author: 'fhe'
 url: '/no-code-benefits'
 tags:
     - 'No Code & Low Code'

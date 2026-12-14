@@ -2,6 +2,7 @@
 title: 'Cómo puede contrarrestar la escasez de especialistas en TI con No Code'
 description: '¿Tarda a menudo hasta un año en cubrir sus vacantes de informáticos? ¿Apenas recibe solicitudes de especialistas en TI y los expertos en TI adecuados exigen salarios que su empresa no puede permitirse? Entonces es usted como la inmensa mayoría de las empresas. Descubra en este artículo qué soluciones existen para la escasez de especialistas en TI y cómo puede recuperar la ventaja con No Code.'
 date: 2025-10-16
+author: 'kgr'
 url: '/es/escasez-de-especialistas-en-ti-y-no-code'
 seo:
     title: 'Mitigar la escasez de especialistas en TI con No Code'

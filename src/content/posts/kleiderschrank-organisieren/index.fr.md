@@ -2,6 +2,7 @@
 title: '10 astuces pour organiser votre garde-robe'
 description: Votre garde-robe déborde, mais vous n'avez toujours rien à vous mettre le matin ? Il est temps de déclarer la guerre au chaos avec style et de transformer votre garde-robe en un véritable espace de bien-être.
 date: 2026-02-24
+author: 'nsc'
 url: '/fr/organiser-son-armoire'
 seo:
     title: 10 astuces pour organiser votre garde-robe

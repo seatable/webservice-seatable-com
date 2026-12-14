@@ -2,6 +2,7 @@
 title: 'Ernährungstagebuch: Unverträglichkeiten erkennen, Gewohnheiten ändern'
 description: 'Ein Ernährungstagebuch ist der schnellste und einfachste Weg, um zu verfolgen, was Sie wann essen. Und die Basis für eine erfolgreiche Umstellung Ihrer Ernährung oder Ihrer Gewohnheiten. Wir erklären, worauf Sie achten müssen und welche Vorteile ein digitales Ernährungstagebuch bietet.'
 date: 2025-07-18
+author: 'fhe'
 lastmod: 
 url: '/de/ernaehrungstagebuch'
 seo:

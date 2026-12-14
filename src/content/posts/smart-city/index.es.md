@@ -5,6 +5,7 @@ seo:
     title: 'Ciudad inteligente: gestión de datos para la ciudad del futuro'
     description: 'Ciudad inteligente basada en datos: elimine los silos de datos en la gestión municipal. Conecte sensores IoT, aparcamientos y procesos conforme al RGPD.'
 date: 2026-11-05
+author: 'kgr'
 url: '/es/ciudad-inteligente-sistema-base-de-datos/'
 categories:
     - 'best-practice'

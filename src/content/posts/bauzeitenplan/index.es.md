@@ -5,6 +5,7 @@ seo:
     title: 'Cree un calendario de construcción: Paso a paso hacia la casa de sus sueños'
     description: 'Descubra cómo un calendario de obras le ayuda a planificar los proyectos de construcción con eficacia y a terminarlos a tiempo.'
 date: 2025-11-04
+author: 'nsc'
 url: '/es/calendario-de-construccion'
 tags:
     - 'Vida cotidiana y ocio'

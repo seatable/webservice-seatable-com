@@ -5,6 +5,7 @@ seo:
     title: "Le Johannes Fontanus College numérise le processus d'examen"
     description: 'Le Johannes Fontanus College a utilisé SeaTable pour numériser avec succès la gestion de ses examens. Ko Smidt, responsable des examens, a fait part de son expérience.'
 date: 2025-09-08
+author: 'fhe'
 categories:
     - 'customer-story'
 tags:

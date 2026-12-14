@@ -5,6 +5,7 @@ seo:
     title: "Intelligence artificielle : Définition, opportunités et risques"
     description: "Que signifie réellement l'intelligence artificielle aujourd'hui et comment pouvez-vous l'utiliser ? Apprenez-en plus ici."
 date: 2026-01-12
+author: 'kgr'
 lastmod: 2026-11-24
 url: '/fr/ia-intelligence-artificielle'
 categories:

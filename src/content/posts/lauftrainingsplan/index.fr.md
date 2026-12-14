@@ -2,6 +2,7 @@
 title: "Créer un plan d'entraînement de course à pied et suivre ses progrès"
 description: "De la première sortie tranquille à la ligne d'arrivée, il faut plus que de la motivation. Avec un plan d'entraînement de course à pied structuré, vous réunissez objectifs d'entraînement, séances de course, phases de récupération et données vitales issues de vos trackers d'activité. Dans cet article, vous découvrirez ce qui fait un bon plan d'entraînement de course à pied."
 date: 2026-09-18
+author: 'fhe'
 url: '/fr/plan-entrainement-course-a-pied/'
 seo:
     title: "Plan d'entraînement course à pied : du débutant au marathon"

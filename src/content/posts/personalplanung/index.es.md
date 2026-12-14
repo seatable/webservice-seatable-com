@@ -6,6 +6,7 @@ seo:
     title: 'Planificación de personal: detectar y cubrir necesidades'
     description: 'Planificación de personal simplificada: descubra cómo optimizar su equipo y evitar cuellos de botella.'
 date: 2025-06-30
+author: 'nsc'
 categories:
     - 'best-practice'
 tags:

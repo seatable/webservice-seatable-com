@@ -5,6 +5,7 @@ seo:
     title: 'Create a construction schedule: Step by step to your dream home'
     description: 'Find out how a construction schedule helps you to plan construction projects efficiently and complete them on time.'
 date: 2025-11-04
+author: 'nsc'
 url: '/construction-schedule'
 tags:
     - 'Everyday Life & Leisure'
