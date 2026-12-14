@@ -5,7 +5,7 @@ seo:
     title: 'Customer Story Empresa china de instalaciones de construcción | SeaTable'
     description: 'Conozca cómo SeaTable reorganizó la gestión de pedidos e inició la transformación digital en una empresa de instalaciones de construcción'
 date: 2025-03-21
-categorías:
+categories:
     - 'best-practice'
     - 'customer-story'
 tags:
