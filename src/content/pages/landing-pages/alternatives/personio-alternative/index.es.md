@@ -150,16 +150,16 @@ sections:
       items:
           - headline: SeaTable Cloud
             text: Para empresas sin una gran infraestructura de TI que quieren empezar rápidamente.
-            image: /images/template-projektplan.png
-            image_alt: 'Plantilla de plan de proyecto SeaTable Cloud para planificar proyectos financieramente relevantes'
+            image: /images/seatable_cloud_v1.png
+            image_alt: 'SeaTable Cloud alojado en Alemania para procesos de RR. HH.'
           - headline: SeaTable Server
             text: Para empresas que desean conservar el control total de sus datos.
-            image: /images/template-massnahmenplan.jpg
-            image_alt: 'Plantilla del plan de acción del servidor SeaTable para paquetes de medidas financieras'
+            image: /images/seatable_server_v1.png
+            image_alt: 'SeaTable Server en sus propios servidores para controlar los datos del personal'
           - headline: SeaTable Dedicated
             text: La sencillez de la nube combinada con la flexibilidad de un sistema autoalojado.  
-            image: /images/asana-dedicated.jpg
-            image_alt: 'SeaTable dedicado para los procesos financieros y de planificación de toda la empresa'
+            image: /images/seatable_dedicated_v1.png
+            image_alt: 'SeaTable Dedicated como entorno propio de su organización para la gestión de RR. HH.'
 
     - name: content-5
       weight: 8

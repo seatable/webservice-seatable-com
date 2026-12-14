@@ -1,10 +1,11 @@
 ---
 title: 'Erfolgreiche Urlaubsplanung gemäß Bundesurlaubsgesetz: Tipps für Personaler'
-description: 'Chaos im Kalender? Wenn zu viele Mitarbeiter gleichzeitig fehlen, wird’s schnell kritisch. Mit cleveren Strategien und digitalen Tools sorgen Sie dafür, dass Urlaubswünsche erfüllt werden, ohne den Betriebsablauf zu stören. Erfahren Sie, wie eine smarte Urlaubsplanung alle Seiten glücklich macht.'
+description: 'Chaos im Kalender? Wenn zu viele Mitarbeiter gleichzeitig fehlen, wird’s schnell kritisch. Mit cleveren Strategien und digitalen Tools sorgen Sie dafür, dass Urlaubswünsche erfüllt werden, ohne den Betriebsablauf zu stören. Erfahren Sie, was das Bundesurlaubsgesetz vorgibt und wie eine smarte Urlaubsplanung alle Seiten glücklich macht.'
 seo:
-    title: 'Urlaubsplanung für Mitarbeiter: Tipps für Personaler'
-    description: 'Effiziente Urlaubsplanung im Team: So koordinieren Sie Mitarbeiterabwesenheiten optimal und vermeiden Engpässe.Tipps und Vorlagen'
+    title: 'Urlaubsplanung für Mitarbeiter: Bundesurlaubsgesetz, Fristen und Tools'
+    description: 'Urlaubsplanung im Team: Was das Bundesurlaubsgesetz vorgibt (Mindesturlaub, Übertragung, Verfall), wie Sie Überschneidungen vermeiden und welche Tools helfen. Mit Vorlage.'
 date: 2025-03-24
+lastmod: 2026-12-14
 categories:
     - 'best-practice'
 tags:
@@ -13,124 +14,137 @@ color: '#fdf505'
 url: '/de/urlaubsplanung'
 ---
 
+**Kurz gesagt:** Nach dem Bundesurlaubsgesetz haben Beschäftigte Anspruch auf mindestens 24 Werktage bezahlten Urlaub pro Jahr, bei einer 5-Tage-Woche also 20 Arbeitstage. Urlaubswünsche sind zu berücksichtigen, sofern keine dringenden betrieblichen Belange oder sozial vorrangige Wünsche anderer entgegenstehen. Übertragener Urlaub muss bis zum 31. März genommen werden, verfällt aber nur, wenn Sie als Arbeitgeber rechtzeitig darauf hingewiesen haben. Ein digitaler Urlaubsplaner hilft, Anträge zu sammeln, Überschneidungen zu erkennen und Resturlaub im Blick zu behalten.
+
 ## So koordinieren Sie Urlaubsanträge ohne Probleme
 
-Die Urlaubsplanung Ihrer Mitarbeiter ist ein wichtiger Prozess im Personalwesen, den Sie gut organisieren sollten. Personalmangel durch zu viele Überschneidungen bei den Urlauben gilt es unbedingt zu vermeiden, damit der Betrieb Ihres Unternehmens nicht aus dem Gleichgewicht gerät.  
+Die Urlaubsplanung Ihrer Mitarbeiter ist ein wichtiger Prozess im Personalwesen, den Sie gut organisieren sollten. Personalmangel durch zu viele Überschneidungen bei den Urlauben gilt es unbedingt zu vermeiden, damit der Betrieb Ihres Unternehmens nicht aus dem Gleichgewicht gerät.
 
-In diesem Artikel werfen wir nicht nur einen Blick auf nützliche Urlaubsplaner zur effektiven Urlaubsverwaltung, sondern beleuchten auch das Bundesurlaubsgesetz sowie andere rechtliche Bestimmungen, die bei der Urlaubsplanung in Ihrem Unternehmen von Bedeutung sind.
+In diesem Artikel werfen wir nicht nur einen Blick auf nützliche Urlaubsplaner zur effektiven Urlaubsverwaltung, sondern beleuchten auch das Bundesurlaubsgesetz sowie andere rechtliche Bestimmungen, die bei der Urlaubsplanung in Ihrem Unternehmen von Bedeutung sind. Die Quellen finden Sie am Ende des Artikels.
 
 ## Das Bundesurlaubsgesetz kurz erklärt
 
-Im Arbeitsrecht ist der Urlaub Ihrer Mitarbeiter klar geregelt. Nach dem Bundesurlaubsgesetz haben Ihre Beschäftigten das Recht auf vier Wochen bezahlten Urlaub pro Jahr. Bei einer 5-Tage-Woche entspricht das mindestens 20 Werktagen pro Jahr, bei 6 Arbeitstagen insgesamt 24 Werktagen. Natürlich können Sie als Arbeitgeber über den gesetzlichen Urlaubsanspruch hinaus noch zusätzliche Urlaubstage im Arbeitsvertrag festlegen. In Deutschland sind mittlerweile 30 Urlaubstage, also 20 per Gesetz und 10 vom Arbeitgeber üblich. 
+Nach § 3 Bundesurlaubsgesetz (BUrlG) beträgt der Urlaub jährlich mindestens 24 Werktage. Das Gesetz geht dabei von einer 6-Tage-Woche aus; bei einer 5-Tage-Woche entspricht das 20 Arbeitstagen, also vier Wochen. Als Arbeitgeber können Sie im Arbeitsvertrag zusätzliche Urlaubstage festlegen; viele Tarif- und Arbeitsverträge sehen 25 bis 30 Tage vor.
 
-Dazu zählen in vielen Betrieben allerdings festgelegte Betriebsferien, in denen der ganze Betrieb für mehrere Tage stillsteht. Das geschieht meist von Weihnachten bis Neujahr, da hier einige Feiertage zusammenkommen, die den Betrieb sowieso unterbrechen. Wenn ein Unternehmen Betriebsurlaub ankündigt, dann müssen Arbeitnehmer zu diesen Zeiten zwingend Urlaub nehmen. Da der Betriebsurlaub vom Jahresurlaubsanspruch der Arbeitnehmer abgezogen wird, steht ihnen nicht der volle Umfang an Urlaubstagen zur freien Verfügung.
+Viele Betriebe legen außerdem Betriebsferien fest, zum Beispiel zwischen Weihnachten und Neujahr. Betriebsurlaub wird vom Jahresurlaub abgezogen. Gibt es einen Betriebsrat, hat er bei allgemeinen Urlaubsgrundsätzen, beim Urlaubsplan und damit auch beim Betriebsurlaub ein Mitbestimmungsrecht (§ 87 Abs. 1 Nr. 5 BetrVG).
 
 ![Urlaubsplanung - Bild zeigt eine Sonnenbrille, eine ältere Kamera, einen Strohhut und ein Glas mit Orangensaft](Das-Bundesurlaubsgesetz-kurz-erklaert.jpg)
 
 ## Wann Ihre Mitarbeiter Urlaub beantragen sollten
 
-Generell hat zwar jeder Arbeitnehmer gesetzlichen Anspruch auf Urlaub, jedoch nicht darauf, dass er diesen genau zum gewünschten Zeitpunkt genehmigt bekommt. Denn es gibt betriebliche Belange und Erfordernisse, denen die Urlaubswünsche unterliegen. Das können zum Beispiel personelle Engpässe durch Kündigungen oder Krankheit, aber auch saisonale Schwankungen bei der Auftragslage, die Inventur oder bereits genehmigte Urlaube anderer Mitarbeiter sein.
+Jeder Arbeitnehmer hat Anspruch auf Urlaub, aber nicht darauf, ihn genau zum gewünschten Zeitpunkt zu bekommen. Nach § 7 Abs. 1 BUrlG müssen Sie Urlaubswünsche berücksichtigen, es sei denn, dringende betriebliche Belange oder Urlaubswünsche anderer Beschäftigter, die unter sozialen Gesichtspunkten Vorrang verdienen, stehen entgegen. Soziale Gesichtspunkte sind zum Beispiel schulpflichtige Kinder oder der Urlaub des Partners.
 
-Aus diesen Gründen sollten Ihre Arbeitnehmer ihren Urlaub schon mindestens 6 Wochen im Voraus ankündigen. Dennoch ist eine enge Abstimmung im Team notwendig, damit nicht alle zu den gleichen Zeiten (z. B. in den Schulferien) Urlaub nehmen wollen und am Jahresende zu viel ungenehmigter Urlaub übrigbleibt. 
-
-Um im Laufe des Jahres eine gerechte Urlaubsverteilung der Mitarbeiter zu finden, gibt es verschiedene Ansätze. First come, first serve gilt bei Urlaubsanträgen nicht unbedingt. Bei Urlauben, die mehrere Mitarbeiter zur gleichen Zeit nehmen möchten, müssen Sie bestimmte Umstände berücksichtigen. Das sind zum Beispiel schulpflichtige Kinder oder Kompromisse aus vorherigen Jahren. In solchen Fällen entscheidet dann der Vorgesetzte, welcher Mitarbeiter den Vorzug bekommt.
+Eine gesetzliche Frist für Urlaubsanträge gibt es nicht. Viele Unternehmen legen in einer Betriebsvereinbarung oder Richtlinie fest, dass Urlaub einige Wochen im Voraus beantragt wird, und sammeln die Wünsche für das ganze Jahr früh ein. So vermeiden Sie, dass alle zur gleichen Zeit (z. B. in den Schulferien) Urlaub nehmen wollen und am Jahresende zu viel Resturlaub übrigbleibt.
 
 ![Zwei Mitarbeiter sitzen an Ihrem Laptop und tragen Ihren Urlaub ein](Wann-Ihre-Mitarbeiter-Urlaub-beantragen-sollten.jpg)
 
 ## Ab wann der Urlaub als genehmigt gilt
 
-Wenn Sie mit Ihren Mitarbeitern über Urlaub sprechen, gilt auch eine mündliche Zusage bereits als Zusage. Besser ist es allerdings, wenn Sie Urlaubsanträge schriftlich bzw. digital erfassen und beantworten, um den Hergang im Zweifelsfall mit dokumentierten Daten belegen zu können. Als Arbeitgeber haben Sie bis zu einen Monat Zeit, eingereichte Urlaubsanträge zu beantworten; sollte es bedeutend länger dauern oder der Urlaubsbeginn schon kurz bevorstehen, steht es dem Arbeitnehmer allerdings frei, den Urlaubsantrag als genehmigt zu betrachten. 
+Urlaub ist genehmigt, wenn der Arbeitgeber ihn gewährt; das kann auch mündlich geschehen. Besser ist es, Urlaubsanträge schriftlich bzw. digital zu erfassen und zu beantworten, um den Hergang im Zweifelsfall belegen zu können. Eine gesetzliche Antwortfrist gibt es nicht, und ein unbeantworteter Antrag gilt nicht automatisch als genehmigt. Wer ohne Genehmigung in den Urlaub fährt, riskiert eine Abmahnung oder sogar die Kündigung. Entscheiden Sie deshalb zügig über Anträge; manche Betriebsvereinbarungen regeln eine Frist.
 
-Den Urlaub nachträglich noch streichen dürfen Arbeitnehmer und Arbeitgeber nur aus besonderen Gründen und in absoluten Ausnahmefällen, etwa wenn der Betrieb stark gefährdet ist oder unvorhergesehene Probleme vorliegen. Das passiert in der Praxis aber nur äußerst selten. Natürlich muss der Urlaub dann zu einem anderen Zeitpunkt nachgeholt werden, damit am Ende des Jahres alle Urlaubstage aufgebraucht sind.
+Einen genehmigten Urlaub nachträglich zu widerrufen, ist nur in absoluten Ausnahmefällen möglich, etwa wenn der Betrieb ohne den Mitarbeiter ernsthaft gefährdet wäre.
 
-Hinweis: Urlaubstage mit ins neue Jahr nehmen  
-Gesetzlich ist nicht geregelt, dass Arbeitnehmer ungenutzten Urlaub einfach in das nächste Jahr übertragen können. Besonders die zusätzlich zum gesetzlichen Anspruch gewährten Urlaubstage können verfallen. Sollte es von Seiten des Arbeitgebers eine gesonderte Regelung dazu geben, sollten die Urlaubstage dennoch bis spätestens Ende März verbraucht sein.
+**Resturlaub und Verfall:** Der Urlaub muss grundsätzlich im laufenden Kalenderjahr genommen werden. Eine Übertragung ins nächste Jahr ist nur aus dringenden betrieblichen oder persönlichen Gründen zulässig; dann muss der Urlaub bis zum 31. März genommen werden (§ 7 Abs. 3 BUrlG). Seit dem Urteil des Bundesarbeitsgerichts vom 19. Februar 2019 verfällt Urlaub aber nur, wenn Sie Ihre Mitarbeiter rechtzeitig aufgefordert haben, ihn zu nehmen, und auf den drohenden Verfall hingewiesen haben. Bei Langzeiterkrankten verfällt der Urlaub 15 Monate nach Ende des Urlaubsjahres, sofern der Mitarbeiter das ganze Urlaubsjahr arbeitsunfähig war; hat er in dem Jahr noch gearbeitet, gilt auch hier die Hinweispflicht. Für vertraglichen Mehrurlaub können abweichende Regeln vereinbart werden.
 
-![Unbezahlter Urlaub – Es wird ein Daumen hoch gezeigt](Ab-wann-der-Urlaub-als-genehmigt-gilt.jpg)
+![Urlaub genehmigt – es wird ein Daumen hoch gezeigt](Ab-wann-der-Urlaub-als-genehmigt-gilt.jpg)
 
 ## Der Sonderfall unbezahlter Urlaub
 
-Unbezahlter Urlaub bietet Arbeitnehmern die Möglichkeit, sich eine Auszeit vom Job zu nehmen – ohne dabei Gehalt zu beziehen. Dabei handelt es sich um eine freiwillige Vereinbarung zwischen Arbeitnehmer und Arbeitgeber, da in Deutschland kein gesetzlicher Anspruch darauf besteht. Während im Bundesurlaubsgesetz die Anzahl bezahlter Urlaubstage klar geregelt ist, bleibt unbezahlter Urlaub Verhandlungssache. Unternehmen können Anträge ablehnen, vor allem wenn betriebliche Gründe wie Personalmangel dagegensprechen. 
+Unbezahlter Urlaub bietet Arbeitnehmern die Möglichkeit, sich eine Auszeit vom Job zu nehmen – ohne dabei Gehalt zu beziehen. Einen allgemeinen gesetzlichen Anspruch darauf gibt es nicht; es handelt sich um eine Vereinbarung zwischen Arbeitnehmer und Arbeitgeber. Unternehmen können Anträge ablehnen, etwa wenn betriebliche Gründe dagegensprechen.
 
-Arbeitnehmer wählen aus verschiedenen Gründen unbezahlten Urlaub, auch wenn kein allgemeiner Anspruch darauf besteht. Im Arbeitsrecht gibt es jedoch spezifische Umstände, die einen Anspruch begründen können. Dazu zählen die Pflege eines plötzlich erkrankten Familienmitglieds oder unvorhergesehene Notlagen. Auch in Fällen von Elternzeit oder der Übernahme bestimmter Ehrenämter kann unbezahlter Urlaub rechtlich gerechtfertigt sein. 
+Für bestimmte Situationen gibt es eigene gesetzliche Freistellungen, zum Beispiel Elternzeit, Pflegezeit oder die kurzzeitige Arbeitsverhinderung bei akuter Pflege eines Angehörigen.
 
-Ein entscheidender Punkt: Längerer unbezahlter Urlaub kann Einfluss auf die Sozialversicherung haben. Dauert die Auszeit mehr als einen Monat, muss der Arbeitnehmer seine Kranken- und Rentenversicherung selbst organisieren. Diese Konsequenzen sollten vor der Entscheidung gut abgewogen werden.
+Wichtig für die Sozialversicherung: Bei unbezahltem Urlaub besteht das Beschäftigungsverhältnis sozialversicherungsrechtlich höchstens einen Monat fort (§ 7 Abs. 3 SGB IV). Dauert die Auszeit länger, muss sich der Arbeitnehmer selbst um seine Kranken- und Pflegeversicherung kümmern.
 
 ![Zwei Sonnenliegen sind zu sehen, nachdem der Urlaub erfolgreich eingereicht worden ist](Sonderfall-unbezahlter-Urlaub.jpg)
 
 ## Warum eine strukturierte Urlaubsplanung sinnvoll ist
 
-Die Urlaubsplanung ist ein Prozess, der viel Zeit kosten und zu Unstimmigkeiten im Team führen kann. Wenn ein Arbeitgeber 30 Urlaubstage pro Jahr gewährt, hat jeder Mitarbeiter rund 6 Wochen Urlaub zu verplanen, die er auf einzelne Tage oder Zeiträume verteilen kann. Dabei gilt es, alle Anträge zeitnah zu berücksichtigen und erfolgreich zu koordinieren. 
+Die Urlaubsplanung ist ein Prozess, der viel Zeit kosten und zu Unstimmigkeiten im Team führen kann. Wenn ein Arbeitgeber 30 Urlaubstage pro Jahr gewährt, hat jeder Mitarbeiter sechs Wochen Urlaub zu verplanen, die er auf einzelne Tage oder Zeiträume verteilen kann. Dabei gilt es, alle Anträge zeitnah zu berücksichtigen und erfolgreich zu koordinieren.
 
-Gerade in kleinen Teams sollten Sie darauf achten, dass es bei der Urlaubsplanung Ihrer Mitarbeiter nicht zu viele Überschneidungen gibt, um die Aufrechterhaltung des Betriebs und eine zumutbare Auslastung des Teams sicherzustellen. In größeren Teams lassen sich Überschneidungen nicht komplett vermeiden; Urlaubsvertretungen und Übergaben sind an der Tagesordnung, wodurch die Abstimmung umso wichtiger ist. Um das alles reibungslos zu regeln, ist ein digitaler Urlaubsplaner sehr zu empfehlen.
+Gerade in kleinen Teams sollten Sie darauf achten, dass es bei der Urlaubsplanung Ihrer Mitarbeiter nicht zu viele Überschneidungen gibt, um die Aufrechterhaltung des Betriebs und eine zumutbare Auslastung des Teams sicherzustellen. In größeren Teams lassen sich Überschneidungen nicht komplett vermeiden; Urlaubsvertretungen und Übergaben sind an der Tagesordnung, wodurch die Abstimmung umso wichtiger ist. Um das alles reibungslos zu regeln, ist ein digitaler Urlaubsplaner sehr zu empfehlen.
 
 ![Urlaubsplanung Kalenderansicht](Warum-eine-strukturierte-Urlaubsplanung-sinnvoll-ist.jpg)
 
 ## Praktische Tools für die Urlaubsplanung
 
-Die Urlaubsplanung ist ein Prozess, der gerne mit Tools, Apps oder Programmen strukturiert und automatisiert wird. Das spart Zeit, ermöglicht ein effizientes Management und stellt alle Beteiligten aufgrund der schnellen und fehlerfreien Bearbeitung zufrieden. Die Zeiten, in denen ein Urlaubsplan in Excel erstellt wurde, sind längst vorbei. Stattdessen können Ihnen diese sechs praktischen Tools bei der Planung von Fehlzeiten helfen.
+Ein Urlaubsplan in Excel stößt schnell an Grenzen: keine Freigaben, keine Benachrichtigungen, widersprüchliche Versionen. Diese Tools helfen bei der Planung von Fehlzeiten.
 
 ### SAP Fiori
 
-Das Fiori-Tool richtet sich an Unternehmen, die SAP im Einsatz haben. Die Abwesenheitsverwaltung ist bereits in SAP abgebildet. Personalabteilungen verwenden SAP PA (Personnel Administration), während Zeitbeauftragte den TMW (Time Manager Workplace) nutzen. Für Mitarbeiter bleibt eine Lücke, die Sie mit einem Urlaubsplaner in Fiori schließen können. Das Add-on vereint alle nötigen Informationen, um die Urlaubsplanung fortan komplett in SAP zu verwalten.
+Für Unternehmen, die SAP im Einsatz haben, gibt es in SAP Fiori die App „Meine Urlaubsanträge“ für Mitarbeiter und eine App zum Genehmigen für Vorgesetzte. Sie setzt auf der Abwesenheitsverwaltung in SAP HCM bzw. S/4HANA auf und ist kein eigenständiges Tool.
 
 ### Personizer
 
-Eine schlankere Lösung ist Personizer. Die Software hat zum Ziel, eine einfache Personalverwaltung für Unternehmen zu ermöglichen. Hier finden Sie ein Tool, mit dem Sie die Urlaubsplanung und die Zeiterfassung perfekt managen können. Diese zwei Funktionen sind bei der Lizenzierung in unterschiedlichem Umfang erhältlich.
+Personizer ist eine modulare HR-Software für die DACH-Region. Neben einem kostenlosen Basispaket gibt es einen Urlaubsplaner als Modul, der pro Mitarbeiter und Monat abgerechnet wird.
 
 ### TimeTac
 
-TimeTac bietet sowohl eine webbasierte Lösung als auch eine App an. Die App zur Urlaubsplanung hat derzeit eher schlechte Bewertungen im Google Play Store. Die Weblösung verspricht jedoch ein ganzheitliches System, das die Module Arbeitszeiten, Projektzeiten sowie Urlaubsplaner und Abwesenheiten abdeckt.
+TimeTac aus Graz (Österreich) bietet eine webbasierte Lösung und eine App mit den Modulen Arbeitszeiten, Projektzeiten sowie Urlaub und Abwesenheiten. Die Preise sind modular.
 
 ### timetape
 
-Auch timetape wirbt mit einer Reihe mittelständischer Unternehmen, die das Tool bereits als Urlaubsplaner oder für die Zeiterfassung nutzen. Hier können Sie einfach Urlaubsanträge verwalten und ein automatisierter Freigabeprozess sorgt für die nötige Transparenz. Antragsteller und Vorgesetzte können alles auf einen Blick in der Kalenderansicht einsehen, was Struktur und Entlastung für Ihre Führungskräfte und Mitarbeiter garantieren soll
+timetape ist auf Urlaubsplanung spezialisiert: Urlaubsanträge, ein automatisierter Freigabeprozess, eine Kalenderansicht für Antragsteller und Vorgesetzte und eine Outlook-Anbindung. Die Server stehen in Deutschland.
 
 ### Timebutler
 
-Angeblich nutzen mehr als 300.000 Personen die Online-Zeiterfassung, den Urlaubsplaner und die Abwesenheitsverwaltung von Timebutler. Das deutsche Unternehmen aus Eltville punktet mit europäischem Datenschutz und hoher Datensicherheit. Timebutler bietet zwar keine App an, Sie können das webbasierte Programm aber selbstverständlich auf allen Endgeräten im Browser öffnen
+Timebutler kombiniert Urlaubsplaner, Abwesenheitsverwaltung und Online-Zeiterfassung. Laut Anbieter nutzen mehr als 350.000 Mitarbeitende in über 12.500 Firmen das Tool. Timebutler hat seinen Sitz in Schönefeld bei Berlin und rechnet nach Teamgröße ab.
 
 ### SeaTable
 
-SeaTable ist ebenfalls webbasiert und kann in der Cloud oder auf Ihrem eigenen Server betrieben werden. Die No-Code-Datenbank der deutschen SeaTable GmbH bietet darüber hinaus Funktionen, die viele zusätzliche Anwendungsfälle ermöglichen. Mit SeaTable als Online-Urlaubsplaner erhalten Sie: 
+SeaTable ist ebenfalls webbasiert und kann in der Cloud oder auf Ihrem eigenen Server betrieben werden. Die No-Code-Datenbank bietet darüber hinaus Funktionen, die viele zusätzliche Anwendungsfälle ermöglichen. Mit SeaTable als Online-Urlaubsplaner erhalten Sie:
 
 - Einfache Webformulare, über die Ihre Mitarbeiter Urlaubsanträge einreichen können
 - Automatische Benachrichtigungen bei neuen Urlaubsanfragen und -genehmigungen
 - Eine Kalender-Übersicht aller Urlaube
-- Einen internen Überblick über verbleibende Urlaubstage
+- Einen Überblick über verbleibende Urlaubstage, berechnet mit Formeln, die Sie an Ihre Regeln anpassen
 - Eine eigene Ansicht für jeden Mitarbeiter
+
+SeaTable enthält keine fertigen Urlaubsregeln nach Tarifvertrag; die Regeln legen Sie selbst fest.
 
 ## Fazit
 
-Urlaubsplaner für Mitarbeiter gibt es viele. Die meisten sind jedoch spezifische Insellösungen, die wirklich nichts außer Urlaubsplanung und Zeiterfassung abdecken können. Besser ist es, auf eine flexible Lösung zu setzen, die sowohl die Urlaubsplanung als auch andere Anwendungsfälle ermöglicht. 
+Urlaubsplaner für Mitarbeiter gibt es viele. Die meisten sind spezialisierte Lösungen für Urlaub und Zeiterfassung. Wenn Sie weitere Prozesse im selben Tool abbilden möchten, lohnt sich eine flexible Lösung, die sowohl die Urlaubsplanung als auch andere Anwendungsfälle ermöglicht.
 
-   
-Mit der kostenlosen Vorlage von SeaTable können Sie alle Urlaubsanträge Ihrer Mitarbeiter verwalten. Vom Antrag über ein Webformular bis hin zur Bearbeitung in einem Kanban-Board – mit SeaTable wird der gesamte Prozess effizienter gestaltet. 
+Mit der kostenlosen Vorlage von SeaTable können Sie alle Urlaubsanträge Ihrer Mitarbeiter verwalten. Vom Antrag über ein Webformular bis hin zur Bearbeitung in einem Kanban-Board – mit SeaTable wird der gesamte Prozess effizienter gestaltet.
 
 {{< template id="a4065ce03d4d4bd5959c" >}}
 
-Durch automatische Benachrichtigungen verpassen Sie keinen Antrag und können zeitnah auf die Wünsche Ihrer Mitarbeiter reagieren. Die Kalenderansicht ermöglicht es Ihnen, etwaige Überschneidungen direkt zu identifizieren und so schnell zu entscheiden, welche Anträge Sie genehmigen oder ablehnen können. Mit intelligenten Formeln können Sie automatisch Urlaubstage berechnen und erhalten so auf einen Blick eine Übersicht darüber, wie viele Tage bereits in Anspruch genommen wurden. 
+Durch automatische Benachrichtigungen verpassen Sie keinen Antrag und können zeitnah auf die Wünsche Ihrer Mitarbeiter reagieren. Die Kalenderansicht ermöglicht es Ihnen, etwaige Überschneidungen direkt zu identifizieren und so schnell zu entscheiden, welche Anträge Sie genehmigen oder ablehnen können. Mit Formeln berechnen Sie automatisch die Urlaubstage und sehen auf einen Blick, wie viele Tage bereits genommen wurden.
 
-   
-Registrieren Sie sich noch heute kostenlos bei SeaTable und entdecken Sie die zahlreichen Funktionen, die Ihre Urlaubsplanung revolutionieren werden.
+Registrieren Sie sich noch heute kostenlos bei SeaTable und probieren Sie die Vorlage mit Ihrem Team aus.
 
 ## Häufig gestellte Fragen
 
 {{< faq "Wie lang ist der gesetzliche Mindesturlaub?" >}}
-In Deutschland besteht bei einer 5-Tage-Woche ein gesetzlicher (gemäß Bundesurlaubsgesetz) Urlaubsanspruch von mindestens 20 Urlaubstagen pro Jahr.
+Nach § 3 BUrlG mindestens 24 Werktage pro Jahr bei einer 6-Tage-Woche. Bei einer 5-Tage-Woche sind das 20 Arbeitstage, also vier Wochen.
 {{< /faq >}}
 {{< faq "Was besagt das Bundesurlaubsgesetz?" >}}
-Das Bundesurlaubsgesetz regelt das Recht der Arbeitnehmer auf bezahlten Urlaub und legt den gesetzlichen Mindesturlaub von vier Wochen pro Jahr fest.
+Das Bundesurlaubsgesetz regelt den Anspruch auf bezahlten Erholungsurlaub: die Mindestdauer, die Wartezeit von sechs Monaten bis zum vollen Anspruch, die Berücksichtigung von Urlaubswünschen und die Übertragung ins nächste Jahr bis zum 31. März.
 {{< /faq >}}
 {{< faq "Habe ich Anspruch auf unbezahlten Urlaub?" >}}
-Mitarbeiter sollten ihren Urlaub mindestens 6 Wochen im Voraus einreichen, um eine angemessene Planung zu ermöglichen.
+Einen allgemeinen gesetzlichen Anspruch gibt es nicht. Unbezahlter Urlaub ist eine Vereinbarung mit dem Arbeitgeber. Ausnahmen sind gesetzliche Freistellungen wie Elternzeit oder Pflegezeit.
 {{< /faq >}}
 {{< faq "Wann sollten Mitarbeiter Ihren Urlaub spätestens einreichen?" >}}
-Mitarbeiter sollten ihren Urlaub mindestens 6 Wochen im Voraus einreichen, um eine angemessene Planung zu ermöglichen. 
+Gesetzlich gibt es keine Frist. Viele Unternehmen regeln in einer Betriebsvereinbarung oder Richtlinie, wie früh Urlaub beantragt werden muss, und sammeln die Wünsche für das Jahr früh ein.
 {{< /faq >}}
 {{< faq "Wann gilt Urlaub als genehmigt?" >}}
-Urlaub gilt als genehmigt, wenn der Arbeitgeber den Antrag schriftlich oder digital bestätigt. Eine mündliche Zusage kann ebenfalls als Genehmigung betrachtet werden. Wenn der Arbeitgeber nicht innerhalb eines Monats auf den Antrag reagiert, kann der Arbeitnehmer den Antrag als genehmigt ansehen.  
+Wenn der Arbeitgeber ihn gewährt, schriftlich, digital oder mündlich. Ein unbeantworteter Antrag gilt nicht automatisch als genehmigt, es sei denn, eine Betriebsvereinbarung oder der Arbeitsvertrag regelt das.
+{{< /faq >}}
+{{< faq "Verfällt nicht genommener Urlaub?" >}}
+Übertragener Urlaub muss bis zum 31. März genommen werden. Er verfällt aber nur, wenn der Arbeitgeber rechtzeitig zur Urlaubsnahme aufgefordert und auf den Verfall hingewiesen hat.
 {{< /faq >}}
 {{< faq "Wie viel kosten Urlaubsplaner für Unternehmen?" >}}
-Einige Urlaubsplaner für Firmen sind kostenlos erhältlich, so zum Beispiel SeaTable. Andere Anbieter bieten ihre Tools zu einem Basispreis an und berechnen zusätzlich eine geringe Gebühr pro Mitarbeiter.
+Spezialisierte Urlaubsplaner kosten meist einen Betrag pro Mitarbeiter und Monat oder einen Festpreis nach Teamgröße. SeaTable ist bis 25 Nutzer kostenlos; die Vorlage für die Urlaubsverwaltung können Sie kostenlos importieren.
 {{< /faq >}}
+
+## Quellen
+
+Abgerufen am 14. Dezember 2026.
+
+- Bundesurlaubsgesetz, § 3 (Dauer des Urlaubs): https://www.gesetze-im-internet.de/burlg/__3.html
+- Bundesurlaubsgesetz, § 7 (Zeitpunkt, Übertragbarkeit): https://www.gesetze-im-internet.de/burlg/__7.html
+- Betriebsverfassungsgesetz, § 87 (Mitbestimmungsrechte): https://www.gesetze-im-internet.de/betrvg/__87.html
+- SGB IV, § 7 (Beschäftigung): https://www.gesetze-im-internet.de/sgb_4/__7.html
+- Bundesarbeitsgericht, Urteil vom 19.02.2019 – 9 AZR 541/15: https://www.bundesarbeitsgericht.de/entscheidung/9-azr-541-15/
+- Bundesarbeitsgericht, Verfall von Urlaub aus gesundheitlichen Gründen: https://www.bundesarbeitsgericht.de/presse/verfall-von-urlaub-aus-gesundheitlichen-gruenden/

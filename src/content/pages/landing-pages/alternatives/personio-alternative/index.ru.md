@@ -150,16 +150,16 @@ sections:
       items:
           - headline: SeaTable Cloud
             text: Для компаний, которые хотят начать работу быстро и без инфраструктуры.
-            image: /images/template-projektplan.png
-            image_alt: 'Шаблон плана проекта SeaTable Cloud для планирования финансово значимых проектов'
+            image: /images/seatable_cloud_v1.png
+            image_alt: 'SeaTable Cloud с хостингом в Германии для HR-процессов'
           - headline: SeaTable Server
             text: Для компаний, которые хотят сохранить полный контроль над своими данными.
-            image: /images/template-massnahmenplan.jpg
-            image_alt: 'Шаблон плана действий SeaTable Server для пакетов финансовых мероприятий'
+            image: /images/seatable_server_v1.png
+            image_alt: 'SeaTable Server на ваших серверах для полного контроля над данными сотрудников'
           - headline: SeaTable Dedicated
             text: Простота облака в сочетании с гибкостью самостоятельной системы.  
-            image: /images/asana-dedicated.jpg
-            image_alt: 'SeaTable Выделенная среда для финансовых и плановых процессов всей компании'
+            image: /images/seatable_dedicated_v1.png
+            image_alt: 'SeaTable Dedicated — отдельная среда вашей организации для управления персоналом'
 
     - name: content-5
       weight: 8
