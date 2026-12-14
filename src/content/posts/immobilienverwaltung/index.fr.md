@@ -1,5 +1,6 @@
 ---
 title: 'Immobilier : 4 modèles utiles pour les locataires et les bailleurs'
+description: 'Quatre modèles SeaTable gratuits pour l''immobilier : gérer vos biens, coordonner les gardiens, organiser votre recherche de logement et votre déménagement.'
 date: 2022-04-17
 lastmod: '2023-11-06'
 author: 'cdb'

@@ -1,5 +1,6 @@
 ---
 title: 'SeaTable 1.2 agora ao vivo! Dando passos gigantescos para uma melhor gestão de dados - SeaTable'
+description: 'SeaTable 1.2: cores e ícones para as bases, exportação de ficheiros em ZIP, snapshots, duplicação de vistas e permissões de partilha mais detalhadas.'
 date: 2020-08-12
 lastmod: '2023-07-27'
 author: 'mwu'
@@ -9,7 +10,7 @@ categories:
     - 'product-features'
 seo:
     title:
-    description:
+    description: 'SeaTable 1.2: cores e ícones para as bases, exportação de ficheiros em ZIP, snapshots, duplicação de vistas e permissões de partilha mais detalhadas.'
 ---
 
 SeaTable é a solução final para a gestão de dados e colaboração online. Com os seus múltiplos tipos de campo, organização, grupo, gestão de equipas e características de colaboração, bem como numerosos modelos e plugins, o SeaTable liberta a produtividade total da sua equipa.

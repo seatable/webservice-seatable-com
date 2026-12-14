@@ -1,5 +1,6 @@
 ---
 title: 'Real estate: 4 useful templates for tenants and landlords'
+description: 'Four free SeaTable templates for real estate: manage properties, coordinate janitorial work, organize your apartment search and plan your next move.'
 date: 2022-04-17
 lastmod: '2023-11-06'
 coverImage: 'seatable-immobilien-vorlagen.jpg'

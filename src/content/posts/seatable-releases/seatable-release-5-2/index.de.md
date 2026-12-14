@@ -1,5 +1,6 @@
 ---
 title: 'SeaTable 5.2: Erweiterte Filter in der Base und ein neues Plugin'
+description: 'SeaTable 5.2: Filtergruppen mit UND/ODER, spaltenübergreifende bedingte Formatierung, Verbesserungen im App Builder, neues Whiteboard-Plugin und API-Änderungen.'
 date: 2025-02-25
 lastmod: '2025-02-25'
 author: 'rdb'
