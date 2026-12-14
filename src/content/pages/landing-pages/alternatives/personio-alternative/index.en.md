@@ -159,7 +159,7 @@ sections:
           - headline: SeaTable Dedicated
             text: The simplicity of the cloud combined with the flexibility of a self-hosted system.  
             image: /images/seatable_dedicated_v1.png
-            image_alt: 'SeaTable Dedicated as a separate environment for your organization's HR management'
+            image_alt: "SeaTable Dedicated as a separate environment for your organization's HR management"
 
     - name: content-5
       weight: 8
