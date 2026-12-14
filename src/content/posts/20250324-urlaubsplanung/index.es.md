@@ -1,10 +1,11 @@
 ---
-title: 'Planificar con éxito las vacaciones de acuerdo con la Ley Federal de Vacaciones: consejos para los responsables de RRHH'
-description: '¿Caos en el calendario? Si demasiados empleados se ausentan al mismo tiempo, las cosas se ponen críticas rápidamente. Con estrategias inteligentes y herramientas digitales, puede asegurarse de que las solicitudes de vacaciones se cumplan sin interrumpir las operaciones. Descubra cómo una planificación inteligente de las vacaciones hace felices a todos.'
+title: 'Planificación de vacaciones en equipo: normas, procesos y herramientas para RR. HH.'
+description: '¿Demasiadas personas de vacaciones a la vez? Esta guía explica cómo planificar las vacaciones de la plantilla sin dejar huecos: qué suele exigir la ley, cómo recoger y aprobar las solicitudes de forma justa, qué hacer con los días pendientes y los permisos no retribuidos, y qué herramientas ayudan.'
 seo:
-    title: 'Planificación de las vacaciones de los empleados: consejos para los responsables de RRHH'
-    description: 'Planificación eficaz de las vacaciones en equipo: cómo coordinar de forma óptima las ausencias de los empleados y evitar cuellos de botella Consejos y plantillas'
+    title: 'Planificación de vacaciones de empleados: proceso, ley y herramientas'
+    description: 'Cómo planificar las vacaciones de la plantilla: recoger solicitudes con antelación, evitar solapamientos, aprobar con criterios justos y controlar los saldos. Mínimos legales en la UE, Reino Unido y EE. UU. y herramientas comparadas. Con plantilla gratuita.'
 date: 2025-03-24
+lastmod: 2026-12-14
 categories:
     - 'best-practice'
 color: '#fdf505'
@@ -13,122 +14,124 @@ aliases:
     - '/es/urlaubsplanung'
 ---
 
-## Cómo coordinar las solicitudes de vacaciones sin problemas
+**En resumen:** una buena planificación de vacaciones consiste en recoger las solicitudes con tiempo, comprobarlas frente a la cobertura del equipo, decidir con criterios claros y justos, y dejar constancia de cada solicitud, aprobación y saldo pendiente. Las normas legales dependen del país: en la UE, todo trabajador tiene derecho a un mínimo de cuatro semanas de vacaciones retribuidas al año; en el Reino Unido, a 5,6 semanas; en Estados Unidos no existe ninguna obligación federal de conceder vacaciones pagadas. Un calendario compartido o una herramienta de gestión de ausencias permite detectar los solapamientos antes de que se conviertan en un problema.
 
-La planificación de las vacaciones de sus empleados es un importante proceso de RRHH que debe organizar bien. Es esencial evitar la escasez de personal provocada por el solapamiento de demasiadas solicitudes de vacaciones para que el funcionamiento de su empresa no se desequilibre.
+Este artículo describe un proceso que funciona en cualquier país. Consulte siempre la legislación laboral local y los convenios colectivos o acuerdos de empresa aplicables. Al final encontrará las fuentes.
 
-En este artículo, no sólo echamos un vistazo a útiles planificadores de vacaciones para una gestión eficaz de las mismas, sino que también analizamos la Ley Federal Alemana de Vacaciones y otras disposiciones legales que son importantes para la planificación de las vacaciones en su empresa.
+## Bases legales: qué revisar en su país
 
-## Breve explicación de la Ley Federal de Vacaciones
+Las normas sobre vacaciones retribuidas varían mucho. Algunos ejemplos:
 
-La legislación laboral regula claramente las vacaciones de sus empleados. Según la Ley Federal de Vacaciones, sus empleados tienen derecho a cuatro semanas de vacaciones pagadas al año. Con una semana de 5 días, esto corresponde a un mínimo de 20 días laborables al año, con 6 días laborables un total de 24 días laborables. Por supuesto, como empresario puede estipular en el contrato de trabajo días de vacaciones adicionales a los que le corresponden por ley. En Alemania, actualmente son habituales 30 días de vacaciones, es decir, 20 por ley y 10 por parte del empresario.
+| País o región | Mínimo legal de vacaciones retribuidas |
+|---|---|
+| Unión Europea | Al menos 4 semanas al año (Directiva 2003/88/CE sobre el tiempo de trabajo, art. 7); cada Estado miembro fija los detalles |
+| Reino Unido | 5,6 semanas al año, como máximo 28 días |
+| Estados Unidos | Ninguna obligación federal; las vacaciones pagadas se acuerdan entre empresa y trabajador |
+| España | 30 días naturales; el trabajador debe conocer sus fechas al menos dos meses antes (art. 38 ET) |
+| Portugal | 22 días laborables |
 
-En muchas empresas, sin embargo, esto incluye las vacaciones de empresa fijas, durante las cuales toda la empresa cierra durante varios días. Esto suele ocurrir de Navidad a Año Nuevo, ya que hay varios días festivos que interrumpen las operaciones de todos modos. Si una empresa anuncia días festivos de empresa, los trabajadores deben coger vacaciones durante esos periodos. Como las vacaciones de empresa se descuentan de las vacaciones anuales, los trabajadores no disponen de todos los días de vacaciones.
+Preguntas que su política de vacaciones debería responder para su país:
 
-![Planificación de las vacaciones - la foto muestra gafas de sol, una cámara antigua, un sombrero de paja y un vaso de zumo de naranja](Das-Bundesurlaubsgesetz-kurz-erklaert.jpg)
+-   **Derecho:** cuántos días corresponden, si se cuentan como laborables o naturales y cómo se aplica al trabajo a tiempo parcial.
+-   **Quién fija las fechas:** si deben tenerse en cuenta los deseos de la plantilla y si hay que contar con el comité de empresa o los representantes de los trabajadores.
+-   **Días pendientes:** si los días no disfrutados pueden pasar al año siguiente, hasta cuándo y si pueden caducar. En la UE, las vacaciones mínimas no pueden sustituirse por una compensación económica, salvo al terminar la relación laboral.
+-   **Plazos:** si la ley o los acuerdos fijan plazos para presentar las solicitudes o para que la empresa responda.
 
-## Cuándo deben solicitar vacaciones sus empleados
+![Planificación de vacaciones: un sombrero de paja, gafas de sol, una cámara antigua y un vaso de zumo de naranja](Das-Bundesurlaubsgesetz-kurz-erklaert.jpg)
 
-En general, todo empleado tiene derecho legal a vacaciones, pero no a que se las aprueben exactamente cuando lo desea. Esto se debe a que hay cuestiones operativas y requisitos a los que están sujetas las solicitudes de vacaciones. Pueden ser, por ejemplo, la escasez de personal por despidos o enfermedad, pero también las fluctuaciones estacionales en la situación de los pedidos, la realización de inventarios o las vacaciones ya aprobadas por otros empleados.
+## Cuándo deben solicitar las vacaciones los empleados
 
-Por estas razones, sus empleados deben anunciar sus vacaciones con al menos 6 semanas de antelación. No obstante, es necesaria una estrecha coordinación dentro del equipo para que no todos quieran coger vacaciones al mismo tiempo (por ejemplo, durante las vacaciones escolares) y queden demasiadas vacaciones sin aprobar al final del año.
+Todos los empleados tienen derecho a vacaciones, pero no necesariamente en las fechas exactas que desean. Las necesidades de la empresa, como las temporadas altas, el inventario, la falta de personal o las vacaciones ya aprobadas a otros compañeros, pueden tener prioridad.
 
-Existen varios enfoques para encontrar una distribución equitativa de las vacaciones de los empleados a lo largo del año. El orden de llegada no se aplica necesariamente a las solicitudes de vacaciones. En el caso de las vacaciones que varios empleados quieren disfrutar al mismo tiempo, hay que tener en cuenta determinadas circunstancias. Se trata, por ejemplo, de hijos en edad escolar o de compromisos de años anteriores. En estos casos, el superior jerárquico decidirá qué empleado tendrá prioridad.
+Por eso, la mayoría de las empresas establece una norma interna: por ejemplo, las vacaciones largas se solicitan con varias semanas de antelación, y los deseos para el verano y para final de año se recogen a principios de año. Coordínese con el equipo para que no todo el mundo quiera ausentarse durante las vacaciones escolares y para que no queden demasiados días pendientes a final de año.
 
-![Dos empleados se sientan ante su portátil e introducen sus vacaciones](Wann-Ihre-Mitarbeiter-Urlaub-beantragen-sollten.jpg)
+El orden de llegada no siempre es justo. Cuando varias personas quieren el mismo periodo, ayudan criterios como tener hijos en edad escolar, que la pareja tenga fechas de vacaciones fijas o los compromisos de años anteriores. Ponga los criterios por escrito para que las decisiones sean transparentes.
 
-## A partir de cuándo se considera aprobada la excedencia
+![Dos empleados frente a un portátil registrando sus vacaciones](Wann-Ihre-Mitarbeiter-Urlaub-beantragen-sollten.jpg)
 
-Cuando hable con sus empleados sobre las vacaciones, un acuerdo verbal también se considera un acuerdo. Sin embargo, es mejor que registre y responda a las solicitudes de vacaciones por escrito o digitalmente para poder aportar pruebas documentadas en caso de duda. Como empresario, tienes hasta un mes para responder a las solicitudes de vacaciones presentadas; sin embargo, si tardas mucho más o el inicio de las vacaciones es inminente, el empleado es libre de considerar aprobada la solicitud de vacaciones.
+## Aprobar las solicitudes
 
-Los trabajadores y los empresarios sólo pueden anular las vacaciones posteriormente por motivos especiales y en casos absolutamente excepcionales, por ejemplo si la empresa corre un gran riesgo o hay problemas imprevistos. En la práctica, sin embargo, esto sólo ocurre en contadas ocasiones. Por supuesto, las vacaciones deben disfrutarse en otro momento, de modo que se agoten todos los días de vacaciones antes de que finalice el año.
+-   **Decida rápido:** responda a las solicitudes cuanto antes para que los empleados puedan reservar su viaje. No cuente con que una solicitud sin respuesta se considere aprobada o rechazada; en muchos países, la ley no lo regula.
+-   **Documente cada decisión:** registre solicitudes, aprobaciones y rechazos por escrito o en una herramienta, para poder demostrar quién pidió qué y cuándo.
+-   **Anular vacaciones ya aprobadas:** solo en casos realmente excepcionales y tras revisar la normativa local.
+-   **Controle los saldos:** mantenga visibles los días pendientes de cada empleado y recuerde a la plantilla que disfrute sus vacaciones a tiempo, sobre todo donde los días no disfrutados pueden caducar.
 
-Nota: Aprovechar los días de vacaciones en el nuevo año
-La ley no prevé que los trabajadores puedan trasladar las vacaciones no disfrutadas al año siguiente. En particular, los días de vacaciones concedidos además del derecho legal pueden caducar. Si la empresa dispone de una normativa especial al respecto, los días de vacaciones deben utilizarse como muy tarde a finales de marzo.
+![Vacaciones aprobadas: un pulgar hacia arriba](Ab-wann-der-Urlaub-als-genehmigt-gilt.jpg)
 
-![Permiso no retribuido - Se muestra un pulgar hacia arriba](Ab-wann-der-Urlaub-als-genehmigt-gilt.jpg)
+## Permisos no retribuidos
 
-## El caso especial de las vacaciones no retribuidas
+Un permiso no retribuido permite a los empleados tomarse un descanso sin cobrar el salario. En la mayoría de los países no existe un derecho general a este tipo de permiso: es un acuerdo entre empresa y trabajador, y la empresa puede denegarlo. Otros permisos especiales, como la excedencia por cuidado de hijos o de familiares, suelen estar regulados por separado. Un permiso no retribuido largo puede afectar al seguro de salud y a la seguridad social, así que conviene revisar las consecuencias antes de acordarlo.
 
-Los permisos no retribuidos ofrecen a los empleados la oportunidad de tomarse un descanso de su trabajo, sin recibir un salario. Se trata de un acuerdo voluntario entre empleado y empleador, ya que en Alemania no existe ningún derecho legal al respecto. Mientras que la Ley Federal de Vacaciones regula claramente el número de días de permiso retribuido, el permiso no retribuido es objeto de negociación. Las empresas pueden rechazar las solicitudes, sobre todo si existen razones operativas como la escasez de personal.
+![Dos tumbonas tras la aprobación de la solicitud de vacaciones](Sonderfall-unbezahlter-Urlaub.jpg)
 
-Los trabajadores optan por disfrutar de permisos no retribuidos por diversas razones, aunque no exista un derecho general a ello. En la legislación laboral, sin embargo, hay circunstancias específicas que pueden dar lugar a un derecho. Entre ellas figuran el cuidado de un familiar enfermo repentinamente o emergencias imprevistas. Los permisos no retribuidos también pueden estar legalmente justificados en casos de permiso parental o la asunción de determinados cargos honoríficos.
+## Por qué compensa una planificación de vacaciones estructurada
 
-Un punto crucial: un permiso no retribuido prolongado puede repercutir en la seguridad social. Si la excedencia dura más de un mes, el trabajador debe organizar su propio seguro de enfermedad y pensiones. Estas consecuencias deben sopesarse cuidadosamente antes de tomar una decisión.
+Con cuatro a seis semanas de vacaciones por persona, más los días festivos, las ausencias se acumulan rápidamente, sobre todo en verano y durante las vacaciones escolares. En un equipo pequeño, basta con que dos personas falten a la vez para paralizar un proyecto o un servicio. Una planificación estructurada le ayuda a:
 
-![Se pueden ver dos tumbonas después de que el permiso se haya presentado con éxito](Sonderfall-unbezahlter-Urlaub.jpg)
+-   recoger los deseos con tiempo, antes de confirmar fechas;
+-   ver los solapamientos en un calendario compartido del equipo;
+-   aplicar criterios transparentes;
+-   tener bajo control los saldos y los plazos;
+-   dejar constancia de solicitudes, aprobaciones y rechazos.
 
-## Por qué tiene sentido planificar las vacaciones de forma estructurada
+## Herramientas para planificar las vacaciones
 
-La planificación de las vacaciones es un proceso que lleva mucho tiempo y puede dar lugar a desacuerdos dentro del equipo. Si una empresa concede 30 días de vacaciones al año, cada empleado dispone de unas 6 semanas de vacaciones para planificar, que puede repartir en días o periodos individuales. Es importante estudiar todas las solicitudes con prontitud y coordinarlas con éxito.
+Una hoja de cálculo compartida se queda corta enseguida: no hay aprobaciones, no hay notificaciones y circulan versiones contradictorias. Estas herramientas son muy habituales:
 
-En los equipos pequeños, en particular, hay que asegurarse de que no haya demasiados solapamientos en la planificación de las vacaciones de los empleados para garantizar el mantenimiento de las operaciones y una utilización razonable del equipo. En equipos más grandes, los solapamientos no pueden evitarse por completo; las sustituciones y los traspasos de vacaciones son habituales, lo que hace que la coordinación sea aún más importante. Un planificador de vacaciones digital es muy recomendable para que todo funcione a la perfección.
+-   **Suites de RR. HH. con módulo de ausencias**, como BambooHR, Personio o Factorial: la gestión de vacaciones es un módulo entre muchos e incluye políticas y saldos predefinidos.
+-   **Gestores de ausencias específicos**, como Timetastic, Vacation Tracker o Calamari: herramientas sencillas para solicitudes, aprobaciones y calendario del equipo, con precio por usuario y mes y, normalmente, con prueba gratuita.
+-   **Una base de datos flexible como SeaTable**, si quiere diseñar el proceso a su medida o combinarlo con otros procesos de RR. HH.
 
-![Vista del calendario de planificación de vacaciones](Warum-eine-strukturierte-Urlaubsplanung-sinnvoll-ist.jpg)
+### SeaTable como planificador de vacaciones
 
-## Herramientas prácticas para planificar las vacaciones
+SeaTable es una base de datos no-code con aspecto de hoja de cálculo. Funciona en la nube o en su propio servidor y es gratuita para hasta 25 usuarios. Con la plantilla de gestión de vacaciones obtiene:
 
-La planificación de las vacaciones es un proceso que suele estructurarse y automatizarse mediante herramientas, aplicaciones o programas. Esto ahorra tiempo, permite una gestión eficiente y satisface a todos los implicados gracias a un procesamiento rápido y sin errores. Atrás quedaron los días en los que había que crear un plan de vacaciones en Excel. En su lugar, estas seis prácticas herramientas pueden ayudarle a planificar las ausencias.
+-   un formulario web para que los empleados envíen sus solicitudes;
+-   notificaciones automáticas de nuevas solicitudes y aprobaciones;
+-   una vista de calendario con todas las ausencias del equipo, para detectar solapamientos;
+-   el cálculo de los días pendientes mediante fórmulas que adapta a sus normas (días laborables o naturales, políticas de la empresa);
+-   vistas y una app en la que cada empleado solo ve sus propias solicitudes.
 
-### SAP Fiori
-
-La herramienta Fiori está dirigida a las empresas que utilizan SAP. La gestión del absentismo ya está mapeada en SAP. Los departamentos de RRHH utilizan SAP PA (Administración de Personal), mientras que los administradores de tiempo utilizan TMW (Time Manager Workplace). Esto deja un vacío para los empleados, que se puede cerrar con un planificador de vacaciones en Fiori. El complemento combina toda la información necesaria para gestionar la planificación de vacaciones completamente en SAP a partir de ahora.
-
-### Personalizador
-
-Una solución más racionalizada es Personizer. El objetivo del software es permitir una administración de personal sencilla para las empresas. Aquí encontrará una herramienta con la que podrá gestionar perfectamente la planificación de las vacaciones y el registro del tiempo. Estas dos funciones están disponibles con diferentes niveles de licencia.
-
-### TimeTac
-
-TimeTac ofrece tanto una solución basada en web como una app. La aplicación de planificación de vacaciones tiene actualmente una valoración bastante baja en Google Play Store. Sin embargo, la solución web promete un sistema holístico que cubre los módulos de horas de trabajo, tiempos de proyecto, planificador de vacaciones y ausencias.
-
-### timetape
-
-timetape también se anuncia con una serie de medianas empresas que ya utilizan la herramienta como planificador de vacaciones o para el registro de tiempos. Aquí puede gestionar fácilmente las solicitudes de vacaciones y un proceso de aprobación automatizado garantiza la transparencia necesaria. Los solicitantes y los supervisores pueden ver todo de un vistazo en la vista de calendario, lo que debería garantizar la estructura y el alivio para sus gerentes y empleados
-
-### Timebutler
-
-Se dice que más de 300.000 personas utilizan el seguimiento online del tiempo, el planificador de vacaciones y la gestión de ausencias de Timebutler. La empresa alemana de Eltville destaca por la protección de datos europea y la alta seguridad de los datos. Aunque Timebutler no ofrece una aplicación, puede abrir el programa basado en web en su navegador en todos los dispositivos finales.
-
-### SeaTable
-
-SeaTable también se basa en la web y puede funcionar en la nube o en su propio servidor. La base de datos sin código de la empresa alemana SeaTable GmbH también ofrece funciones que permiten muchos casos de uso adicionales. Con SeaTable como planificador de vacaciones en línea obtendrá:
-
-- Formularios web sencillos que sus empleados pueden utilizar para enviar solicitudes de vacaciones.
-- Notificaciones automáticas de nuevas solicitudes y aprobaciones de vacaciones
-- Un calendario general de todas las vacaciones
-- Un resumen interno de los días de vacaciones restantes
-- Una vista independiente para cada empleado
-
-## Conclusión
-
-Existen muchos planificadores de vacaciones para empleados. Sin embargo, la mayoría de ellos son soluciones específicas independientes que realmente no pueden cubrir nada más que la planificación de las vacaciones y el registro del tiempo. Es mejor confiar en una solución flexible que permita la planificación de las vacaciones, así como otros casos de uso.
-
-Con la plantilla gratuita de SeaTable, podrá gestionar todas las solicitudes de vacaciones de sus empleados. Desde la solicitud a través de un formulario web hasta el procesamiento en un tablero Kanban, SeaTable hace que todo el proceso sea más eficiente.
+SeaTable no incluye normas de vacaciones predefinidas para su país o convenio colectivo: las reglas las define usted. Es una buena opción para equipos pequeños y empresas que quieren un proceso adaptado a su organización.
 
 {{< template id="a4065ce03d4d4bd5959c" >}}
 
-Gracias a las notificaciones automáticas, nunca perderá una solicitud y podrá responder rápidamente a las peticiones de sus empleados. La vista de calendario le permite identificar directamente cualquier solapamiento y decidir rápidamente qué solicitudes puede aprobar o rechazar. Puede utilizar fórmulas inteligentes para calcular automáticamente los días de vacaciones y obtener una visión general de cuántos días se han tomado ya de un vistazo.
+## Conclusión
 
-Regístrese gratis en SeaTable hoy mismo y descubra las numerosas funciones que revolucionarán la planificación de sus vacaciones.
+Una buena planificación de vacaciones sigue un proceso sencillo: recoger las solicitudes con tiempo, comprobarlas frente a la cobertura del equipo, decidir con criterios justos y dejar constancia de todo. El marco legal depende del país, así que revise el mínimo legal de vacaciones, las normas sobre días pendientes y el papel de los representantes de los trabajadores. Una suite de RR. HH. le ofrece reglas ya preparadas; una herramienta flexible como SeaTable le permite construir exactamente el proceso que necesita.
 
-## Preguntas más frecuentes
+## Preguntas frecuentes
 
-{{< faq "¿Cuál es la duración de las vacaciones mínimas legales?" >}}
-En Alemania, con una semana de 5 días, existe un derecho legal a vacaciones (de acuerdo con la Ley Federal de Vacaciones) de al menos 20 días de vacaciones al año.
+{{< faq "¿Cuántos días de vacaciones retribuidas corresponden a los empleados?" >}}
+Depende del país. En la UE, el mínimo es de cuatro semanas al año; en el Reino Unido, 5,6 semanas; en España, 30 días naturales; en Portugal, 22 días laborables. En Estados Unidos no existe ninguna obligación federal. Los contratos y convenios colectivos suelen conceder más.
 {{< /faq >}}
-{{< faq "¿Qué dice la Ley Federal de Vacaciones?" >}}
-La Ley Federal de Vacaciones regula el derecho de los trabajadores a vacaciones retribuidas y establece el permiso mínimo legal de cuatro semanas al año.
+
+{{< faq "¿Con cuánta antelación deben solicitarse las vacaciones?" >}}
+En la mayoría de los países no hay un plazo legal general. Muchas empresas fijan una norma interna, por ejemplo varias semanas de antelación para las vacaciones largas, y recogen los deseos para el verano a principios de año.
 {{< /faq >}}
-{{< faq "¿Tengo derecho a vacaciones no retribuidas?" >}}
-Los empleados deben solicitar sus vacaciones con al menos 6 semanas de antelación para poder planificarlas adecuadamente.
+
+{{< faq "¿Puede la empresa denegar una solicitud de vacaciones?" >}}
+Por lo general sí, por necesidades del negocio, pero el empleado debe poder disfrutar de todos sus días a lo largo del año. Consulte la normativa local sobre cómo deben tenerse en cuenta sus preferencias.
 {{< /faq >}}
-{{< faq "¿Cuándo deben presentar los trabajadores sus vacaciones?" >}}
-Los empleados deben presentar sus vacaciones con al menos 6 semanas de antelación para permitir una planificación adecuada.
+
+{{< faq "¿Se pueden pasar al año siguiente los días no disfrutados?" >}}
+Depende de la ley y de los acuerdos aplicables. En la UE, las vacaciones mínimas no pueden pagarse en lugar de disfrutarse, salvo al terminar la relación laboral. Muchos países limitan el traspaso a unos pocos meses del año siguiente.
 {{< /faq >}}
-{{< faq "¿Cuándo se consideran aprobadas las vacaciones?" >}}
-Las vacaciones se consideran aprobadas cuando el empresario confirma la solicitud por escrito o digitalmente. Una confirmación verbal también puede considerarse una autorización. Si el empresario no responde a la solicitud en el plazo de un mes, el trabajador puede considerar que la solicitud está autorizada.
+
+{{< faq "¿Tienen los empleados derecho a un permiso no retribuido?" >}}
+En la mayoría de los países no existe un derecho general. El permiso no retribuido es un acuerdo entre empresa y trabajador; los permisos especiales, como el permiso parental, se regulan por separado.
 {{< /faq >}}
-{{< faq "¿Cuánto cuestan los planificadores de vacaciones para empresas?" >}}
-Algunos planificadores de vacaciones para empresas son gratuitos, como SeaTable. Otros proveedores ofrecen sus herramientas a un precio básico y cobran una pequeña tarifa adicional por empleado.
+
+{{< faq "¿Cuánto cuestan las herramientas de planificación de vacaciones?" >}}
+Los gestores de ausencias específicos suelen cobrar una pequeña cantidad por usuario y mes; las suites de RR. HH. cobran por empleado, a menudo por módulo. SeaTable es gratuita para hasta 25 usuarios, y la plantilla de gestión de vacaciones se puede importar sin coste.
 {{< /faq >}}
+
+## Fuentes
+
+Consultado el 14 de diciembre de 2026.
+
+-   Directiva 2003/88/CE relativa a determinados aspectos de la ordenación del tiempo de trabajo: https://eur-lex.europa.eu/eli/dir/2003/88/oj/eng
+-   GOV.UK, Holiday entitlement: https://www.gov.uk/holiday-entitlement-rights
+-   U.S. Department of Labor, Vacation leave: https://www.dol.gov/general/topic/workhours/vacation_leave
+-   España, Estatuto de los Trabajadores, art. 38: https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a38
+-   Portugal, Código do Trabalho: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475

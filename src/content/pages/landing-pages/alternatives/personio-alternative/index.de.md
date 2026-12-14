@@ -5,7 +5,7 @@ seo:
     title: 'Personio Alternative: flexibel, kosteneffizient, DSGVO-konform'
     description: 'Entdecken Sie die flexible, kosteneffiziente und DSGVO-konforme Personio Alternative: Prozesse, Apps und KI-Automationen mit SeaTable.'
 date: '2026-02-26'
-lastmod: '2026-11-27'
+lastmod: '2026-12-14'
 url: '/de/personio-alternative'
 
 sections:
@@ -56,8 +56,39 @@ sections:
         text: "Alle Preise und Konditionen sind öffentlich einsehbar. Bei Fragen finden Sie schnell Rat im Hilfebereich und in der Community."
 
 
-    - name: content-12
+    - name: price-table
       weight: 3
+      classes:
+          - padding
+      title: 'SeaTable, Personio, HRworks, Factorial, HeavenHR: Was ist der Unterschied? (Stand: Dezember 2026)'
+      table:
+          head: ['SeaTable', 'Personio', 'HRworks', 'Factorial', 'HeavenHR']
+          rows:
+              - type: section
+                label: 'Ansatz'
+              - key: 'Art des Tools'
+                values: ['No-Code-Datenbank', 'HR-Software', 'HR-Software', 'All-in-one-HR-Suite', 'HR-Software mit Lohnabrechnung']
+              - key: 'Prozesse'
+                values: ['Bauen Sie selbst', 'Vorgegeben', 'Vorgegeben', 'Vorgegeben', 'Vorgegeben']
+              - key: 'Lohnabrechnung'
+                values: ['Nein', 'Modul für Deutschland', 'Vorbereitung, Übergabe an DATEV oder ADDISON', 'Vorbereitung, DATEV-Schnittstelle', 'Ja, für Deutschland']
+              - type: section
+                label: 'Preis (ohne MwSt.)'
+              - key: 'Veröffentlichter Preis'
+                values: ['0 € bis 25 Nutzer, danach 7 € oder 14 € pro Nutzer und Monat (jährlich)', 'Auf Anfrage', 'Auf Anfrage, mindestens 20 Nutzer', 'Ab 8 € pro Nutzer und Monat', '5,50 € pro Mitarbeiter und Monat, mindestens 99 €; Lohn 12,50 €']
+              - type: section
+                label: 'Daten'
+              - key: 'Hosting'
+                values: ['Exoscale, Frankfurt und München', 'AWS, Frankfurt', 'AWS, Dublin', 'AWS, Frankfurt', 'Frankfurt']
+              - key: 'Auf eigenen Servern'
+                values: ['+', '-', '-', '-', '-']
+              - type: section
+                label: 'Ideal für'
+              - key: 'Einsatz'
+                values: ['Individuelle HR-Prozesse, kleine Teams, Ergänzung zur HR-Software', 'Mittelstand mit HR-Suite', 'Mittelstand, Lohn beim Steuerberater', 'KMU, die eine komplette Suite wollen', 'Kleine Unternehmen, die die Lohnabrechnung abgeben wollen']
+
+    - name: content-12
+      weight: 4
       classes: 
         - curved
         - bg-white
@@ -74,7 +105,7 @@ sections:
       image_alt: 'SeaTable Personio Alternative für Teamarbeit'    
 
     - name: "content-4"
-      weight: 5
+      weight: 6
       title: Sichere und DSGVO-konforme HR-Digitalisierung mit SeaTable 
       subtitle: Keine Kompromisse beim Datenschutz
       text: 'Der Schutz sensibler Mitarbeiterdaten ist besonders wichtig. SeaTable bietet granulare Zugriffsberechtigungen, [Single Sign-on]({{< relref "posts/single-sign-on" >}}) im Enterprise-Abo und speichert die Daten von SeaTable Cloud in Rechenzentren in Frankfurt und München.'
@@ -90,7 +121,7 @@ sections:
         text: 'Jeder Nutzer kann die Zwei-Faktor-Authentifizierung aktivieren. Single Sign-on steht im Enterprise-Abo zur Verfügung.'
 
     - name: 'content-8'
-      weight: 4
+      weight: 5
       title: So gelingt der Einstieg ins HR-Management mit SeaTable
       subtitle: Praktische Vorlagen
       description: "Um Ihnen den Einstieg so einfach wie möglich zu machen, gibt es kostenlose Templates für das HR-Management, YouTube Videos und einen kostenlosen Online-Kurs, der Sie bei den ersten Schritten begleitet. Registrieren Sie sich noch heute und probieren Sie SeaTable kostenlos aus! <br/><br/>**Importieren Sie Vorlagen mit nur einem Klick in Ihren SeaTable Account**"
@@ -109,7 +140,7 @@ sections:
             link: "templates/human-resources"
 
     - name: banner-2
-      weight: 6
+      weight: 7
       title: "Transparentes Personalmanagement – ohne versteckte Kosten"
       text: 
       buttons:
@@ -118,7 +149,7 @@ sections:
             id: de-personio-registration-2
 
     - name: content-25
-      weight: 7
+      weight: 8
       title: HR-Abläufe mit SeaTable
       subtitle: Funktionen und Anwendungen
       items:
@@ -143,26 +174,26 @@ sections:
         image_alt: 'SeaTable Organigrammansicht zur Darstellung der Unternehmensstruktur'
 
     - name: 'content-3'
-      weight: 10
+      weight: 11
       title: Personio Alternative selbst hosten für maximale Compliance
       subtitle: Cloud oder On-Premises
       description: 'Mit SeaTable haben Sie die Wahl zwischen drei leistungsfähigen Bereitstellungsoptionen:'
       items:
           - headline: SeaTable Cloud
             text: Für Unternehmen, die schnell und ohne große IT-Infrastruktur starten möchten.
-            image: /images/template-projektplan.png
-            image_alt: 'SeaTable Cloud Projektplan-Vorlage zur Planung finanzrelevanter Projekte'
+            image: /images/seatable_cloud_v1.png
+            image_alt: 'SeaTable Cloud mit Hosting in Deutschland für HR-Prozesse'
           - headline: SeaTable Server
             text: Für Unternehmen, die die volle Kontrolle über ihre Daten behalten möchten.
-            image: /images/template-massnahmenplan.jpg
-            image_alt: 'SeaTable Server Maßnahmenplan-Vorlage für finanzielle Maßnahmenpakete'
+            image: /images/seatable_server_v1.png
+            image_alt: 'SeaTable Server auf eigenen Servern für volle Kontrolle über Personaldaten'
           - headline: SeaTable Dedicated
             text: Die Einfachheit der Cloud kombiniert mit der Flexibilität eines selbst gehosteten Systems.  
-            image: /images/asana-dedicated.jpg
-            image_alt: 'SeaTable Dedicated Umgebung für unternehmensweite Finanz- und Planungsprozesse'
+            image: /images/seatable_dedicated_v1.png
+            image_alt: 'SeaTable Dedicated als eigene Umgebung für Ihre Organisation im Personalwesen'
 
     - name: content-5
-      weight: 8
+      weight: 9
       items:
       - title: "KI-Automationen für Routineaufgaben"
         subtitle: "Nutzen Sie künstliche Intelligenz"
@@ -175,7 +206,7 @@ sections:
         text: 'Starten Sie mit der **kostenlosen Version** von SeaTable Cloud – für bis zu 25 Teammitglieder, 10.000 Zeilen und 2 GB Speicher –, um Mitarbeiterdaten zentral und sicher zu speichern. Die **Preise und Geschäftsbedingungen von SeaTable** sind auf unserer Webseite öffentlich einsehbar.'
 
     - name: banner-2
-      weight: 12
+      weight: 13
       title: Testen Sie die flexible Personio Alternative
       buttons:
         - label: Jetzt kostenlos starten
@@ -183,7 +214,7 @@ sections:
           id: de-personio-registration-3
 
     - name: "content-21"
-      weight: 11
+      weight: 12
       title: Wechseln Sie jetzt zu SeaTable – so leicht geht’s!
       subtitle: Ihre Alternative zu Personio
       items:
@@ -197,7 +228,7 @@ sections:
         text: "Starten Sie mit der kostenlosen Version von SeaTable und skalieren Sie ganz nach Ihrem Bedarf: Wenn Sie erweiterte Funktionen, mehr Mitarbeiterkonten oder Speicherkapazitäten benötigen, können Sie einfach auf eine kostengünstige Premium-Version upgraden."
 
     - name: faq
-      weight: 13
+      weight: 14
       title: FAQs – SeaTable als Personio Alternative
       items:
           - q: "Kann SeaTable Personio ersetzen?"

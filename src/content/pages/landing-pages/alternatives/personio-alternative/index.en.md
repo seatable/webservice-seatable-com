@@ -150,16 +150,16 @@ sections:
       items:
           - headline: SeaTable Cloud
             text: For companies that want to get started quickly and without a large IT infrastructure.
-            image: /images/template-projektplan.png
-            image_alt: 'SeaTable Cloud project plan template for planning financially relevant projects'
+            image: /images/seatable_cloud_v1.png
+            image_alt: 'SeaTable Cloud hosted in Germany for HR processes'
           - headline: SeaTable Server
             text: For companies that want to retain full control over their data.
-            image: /images/template-massnahmenplan.jpg
-            image_alt: 'SeaTable Server action plan template for financial action packages'
+            image: /images/seatable_server_v1.png
+            image_alt: 'SeaTable Server on your own servers for full control of employee data'
           - headline: SeaTable Dedicated
             text: The simplicity of the cloud combined with the flexibility of a self-hosted system.  
-            image: /images/asana-dedicated.jpg
-            image_alt: 'SeaTable Dedicated environment for company-wide finance and planning processes'
+            image: /images/seatable_dedicated_v1.png
+            image_alt: "SeaTable Dedicated as a separate environment for your organization's HR management"
 
     - name: content-5
       weight: 8

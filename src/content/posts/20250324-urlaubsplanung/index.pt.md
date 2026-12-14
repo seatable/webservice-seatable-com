@@ -1,10 +1,11 @@
 ---
-title: 'Planeamento bem sucedido das férias de acordo com a Lei Federal das Férias: dicas para os gestores de RH'
-description: 'Caos no calendário? Se demasiados empregados estiverem ausentes ao mesmo tempo, as coisas tornam-se rapidamente críticas. Com estratégias inteligentes e ferramentas digitais, pode garantir que os pedidos de férias são satisfeitos sem perturbar as operações. Descubra como o planeamento inteligente das férias faz com que todos fiquem felizes.'
+title: 'Planeamento de férias em equipa: regras, processos e ferramentas para RH'
+description: 'Demasiadas pessoas de férias ao mesmo tempo? Este guia mostra como planear as férias dos colaboradores sem deixar falhas: o que a lei costuma exigir, como recolher e aprovar pedidos de forma justa, o que fazer com dias transitados e licenças sem vencimento, e que ferramentas ajudam.'
 seo:
-    title: 'Planeamento das férias dos trabalhadores: dicas para os gestores de RH'
-    description: 'Planeamento eficiente das férias em equipa: como coordenar da melhor forma as ausências dos trabalhadores e evitar estrangulamentos Dicas e modelos'
+    title: 'Planeamento de férias dos colaboradores: processo, lei e ferramentas'
+    description: 'Como planear as férias dos colaboradores: recolher pedidos cedo, evitar sobreposições, aprovar com critérios justos e controlar saldos. Mínimos legais na UE, Reino Unido e EUA e ferramentas comparadas. Com modelo gratuito.'
 date: 2025-03-24
+lastmod: 2026-12-14
 categories:
     - 'best-practice'
 tags:
@@ -15,122 +16,124 @@ aliases:
     - '/pt/urlaubsplanung'
 ---
 
-## Como coordenar os pedidos de férias sem problemas
+**Em resumo:** um bom planeamento de férias passa por recolher os pedidos cedo, verificá-los face à cobertura da equipa, decidir com critérios claros e justos e manter registo de cada pedido, aprovação e saldo de dias. As regras legais dependem do país: na UE, todos os trabalhadores têm direito a pelo menos quatro semanas de férias pagas por ano; no Reino Unido, a 5,6 semanas; nos Estados Unidos, não existe qualquer obrigação federal de férias pagas. Um calendário partilhado ou uma ferramenta de gestão de ausências ajuda a detetar sobreposições antes de se tornarem um problema.
 
-O planeamento das férias dos seus empregados é um processo importante de RH que deve ser bem organizado. É essencial evitar a falta de pessoal devido a uma sobreposição excessiva de férias, para que as operações da sua empresa não fiquem desequilibradas.
+Este artigo descreve um processo que funciona em qualquer país. Verifique sempre a legislação laboral local e os instrumentos de regulamentação coletiva ou acordos de empresa aplicáveis. As fontes encontram-se no final.
 
-Neste artigo, não só damos uma vista de olhos a planificadores de férias úteis para uma gestão eficaz das férias, como também analisamos a Lei Federal Alemã sobre Férias e outras disposições legais que são importantes para o planeamento das férias na sua empresa.
+## Enquadramento legal: o que verificar no seu país
 
-## Breve explicação da Lei Federal de Férias
+As regras sobre férias pagas variam muito. Alguns exemplos:
 
-A legislação laboral regula claramente as férias dos seus empregados. De acordo com a Lei Federal de Férias, os seus empregados têm direito a quatro semanas de férias pagas por ano. Com uma semana de 5 dias, isto corresponde a pelo menos 20 dias de trabalho por ano, com 6 dias de trabalho, num total de 24 dias de trabalho. Como entidade patronal, pode, naturalmente, estipular no contrato de trabalho dias de férias adicionais para além do direito legal de férias. Atualmente, na Alemanha, são 30 dias de férias, ou seja, 20 por lei e 10 pela entidade patronal.
+| País ou região | Mínimo legal de férias pagas |
+|---|---|
+| União Europeia | Pelo menos 4 semanas por ano (Diretiva 2003/88/CE relativa ao tempo de trabalho, art. 7.º); cada Estado-Membro define os pormenores |
+| Reino Unido | 5,6 semanas por ano, no máximo 28 dias |
+| Estados Unidos | Nenhuma obrigação federal; as férias pagas são acordadas entre empregador e trabalhador |
+| Espanha | 30 dias de calendário |
+| Portugal | 22 dias úteis |
 
-No entanto, em muitas empresas, isto inclui feriados fixos da empresa, durante os quais toda a empresa é encerrada durante vários dias. Esta situação ocorre geralmente entre o Natal e o Ano Novo, uma vez que existem vários feriados que, de qualquer modo, interrompem a atividade. Se uma empresa anunciar feriados, os trabalhadores devem gozar férias durante esses períodos. Uma vez que as férias da empresa são deduzidas do direito anual de férias dos trabalhadores, estes não dispõem da totalidade dos dias de férias.
+Perguntas a que a sua política de férias deve responder para o seu país:
 
-![Planeamento das férias - a fotografia mostra óculos de sol, uma máquina fotográfica antiga, um chapéu de palha e um copo de sumo de laranja](Das-Bundesurlaubsgesetz-kurz-erklaert.jpg)
+-   **Direito a férias:** quantos dias, se são contados como dias úteis ou de calendário e como se aplica ao trabalho a tempo parcial.
+-   **Quem marca as datas:** se as preferências dos trabalhadores têm de ser tidas em conta e se é necessário envolver a comissão de trabalhadores ou os representantes dos trabalhadores.
+-   **Dias transitados:** se os dias não gozados podem passar para o ano seguinte, até quando e se podem caducar. Na UE, as férias mínimas não podem ser substituídas por uma compensação em dinheiro, exceto quando o contrato de trabalho termina.
+-   **Prazos:** se a lei ou os acordos fixam prazos para os pedidos ou para a resposta do empregador.
 
-## Quando é que os seus empregados devem pedir férias
+![Planeamento de férias: um chapéu de palha, óculos de sol, uma máquina fotográfica antiga e um copo de sumo de laranja](Das-Bundesurlaubsgesetz-kurz-erklaert.jpg)
 
-Em geral, todos os trabalhadores têm o direito legal a férias, mas não a que estas sejam aprovadas exatamente quando o desejam. Isto deve-se ao facto de existirem questões e requisitos operacionais aos quais os pedidos de férias estão sujeitos. Pode tratar-se, por exemplo, de falta de pessoal devido a despedimentos ou doença, mas também de flutuações sazonais na situação das encomendas, de inventário ou de férias já aprovadas por outros trabalhadores.
+## Quando devem os colaboradores pedir férias
 
-Por estas razões, os seus empregados devem anunciar as suas férias com pelo menos 6 semanas de antecedência. No entanto, é necessária uma coordenação estreita no seio da equipa para que nem todos queiram gozar férias ao mesmo tempo (por exemplo, durante as férias escolares) e para que não fiquem demasiadas férias não aprovadas no final do ano.
+Todos os colaboradores têm direito a férias, mas não necessariamente nas datas exatas que pretendem. As necessidades da empresa, como épocas altas, inventários, falta de pessoal ou férias já aprovadas a colegas, podem ter prioridade.
 
-Existem várias abordagens para encontrar uma distribuição justa das férias dos trabalhadores ao longo do ano. O princípio "primeiro a chegar, primeiro a ser servido" não se aplica necessariamente aos pedidos de férias. Para as férias que vários trabalhadores pretendem gozar ao mesmo tempo, é necessário ter em conta determinadas circunstâncias. Estas incluem, por exemplo, filhos em idade escolar ou compromissos de anos anteriores. Nestes casos, o superior hierárquico decidirá qual o trabalhador a que será dada prioridade.
+Por isso, a maioria das empresas define uma regra interna: por exemplo, as férias mais longas são pedidas com várias semanas de antecedência, e as preferências para o verão e para o fim do ano são recolhidas no início do ano. Coordene a equipa para que nem todos queiram estar ausentes durante as férias escolares e para que não fiquem demasiados dias por gozar no fim do ano.
 
-![Dois trabalhadores sentam-se ao computador portátil e introduzem as suas férias](Wann-Ihre-Mitarbeiter-Urlaub-beantragen-sollten.jpg)
+Quem pede primeiro nem sempre é o critério mais justo. Quando várias pessoas querem o mesmo período, ajudam critérios como ter filhos em idade escolar, o cônjuge ter datas de férias fixas ou cedências feitas em anos anteriores. Registe os critérios por escrito para que as decisões sejam transparentes.
 
-## A partir do momento em que as férias são consideradas aprovadas
+![Dois colaboradores num portátil a registar as suas férias](Wann-Ihre-Mitarbeiter-Urlaub-beantragen-sollten.jpg)
 
-Quando fala com os seus empregados sobre férias, um acordo verbal também é considerado um acordo. No entanto, é preferível registar e responder aos pedidos de férias por escrito ou em formato digital, para que possa apresentar provas documentais em caso de dúvida. Como empregador, tem até um mês para responder aos pedidos de férias apresentados; no entanto, se demorar muito mais tempo ou se o início das férias estiver iminente, o trabalhador é livre de considerar o pedido de férias como aprovado.
+## Aprovar os pedidos
 
-Os trabalhadores e as entidades patronais só podem anular as férias numa data posterior por razões especiais e em casos absolutamente excepcionais, por exemplo, se a empresa estiver em grande risco ou se houver problemas imprevistos. Na prática, porém, isto só acontece muito raramente. Naturalmente, as férias devem ser gozadas noutra altura, de modo a que todos os dias de férias sejam utilizados até ao final do ano.
+-   **Decida depressa:** responda aos pedidos rapidamente para que os colaboradores possam reservar a viagem. Não parta do princípio de que um pedido sem resposta conta como aprovado ou recusado; em muitos países, isso não está previsto na lei.
+-   **Documente todas as decisões:** registe pedidos, aprovações e recusas por escrito ou numa ferramenta, para poder demonstrar quem pediu o quê e quando.
+-   **Cancelar férias já aprovadas:** apenas em situações verdadeiramente excecionais e depois de verificar as regras locais.
+-   **Acompanhe os saldos:** mantenha visíveis os dias restantes de cada colaborador e lembre as pessoas de gozarem as férias a tempo, sobretudo quando os dias não gozados podem caducar.
 
-Nota: gozar os dias de férias no ano novo
-A lei não estipula que os trabalhadores possam simplesmente transferir as férias não gozadas para o ano seguinte. Em particular, os dias de férias concedidos para além do direito legal podem expirar. Se a entidade patronal tiver um regulamento especial sobre esta matéria, os dias de férias devem ser gozados, o mais tardar, até ao final de março.
+![Férias aprovadas: um polegar para cima](Ab-wann-der-Urlaub-als-genehmigt-gilt.jpg)
 
-![Licença sem vencimento - Um polegar para cima é mostrado](Ab-wann-der-Urlaub-als-genehmigt-gilt.jpg)
+## Licença sem vencimento
 
-## O caso especial da licença sem vencimento
+A licença sem vencimento permite aos colaboradores fazer uma pausa sem receber salário. Na maioria dos países, não existe um direito geral a esta licença: trata-se de um acordo entre empregador e trabalhador, e o empregador pode recusá-la. Licenças especiais, como a licença parental ou a licença para assistência a familiares, são muitas vezes reguladas à parte. Uma licença sem vencimento prolongada pode afetar a proteção na saúde e a segurança social, por isso convém verificar as consequências antes de a acordar.
 
-A licença sem vencimento oferece aos trabalhadores a oportunidade de fazer uma pausa no seu trabalho - sem receber um salário. Trata-se de um acordo voluntário entre o trabalhador e a entidade patronal, uma vez que não existe qualquer direito legal na Alemanha. Enquanto a Lei Federal de Férias regula claramente o número de dias de férias pagas, a licença sem vencimento é uma questão de negociação. As empresas podem recusar pedidos, especialmente se existirem razões operacionais, como a falta de pessoal.
+![Duas espreguiçadeiras depois de o pedido de férias ter sido aprovado](Sonderfall-unbezahlter-Urlaub.jpg)
 
-Os trabalhadores optam por gozar uma licença sem vencimento por várias razões, mesmo que não tenham direito a ela. No entanto, no direito do trabalho, há circunstâncias específicas que podem dar origem a um direito. Estas incluem a prestação de cuidados a um familiar subitamente doente ou emergências imprevistas. A licença sem vencimento também pode ser legalmente justificada em caso de licença parental ou de assunção de determinados cargos honoríficos.
+## Porque compensa um planeamento de férias estruturado
 
-Um ponto crucial: uma licença sem vencimento prolongada pode ter consequências para a segurança social. Se a licença durar mais de um mês, o trabalhador deve organizar o seu próprio seguro de saúde e de pensão. Estas consequências devem ser cuidadosamente ponderadas antes de tomar uma decisão.
+Com quatro a seis semanas de férias por pessoa, mais os feriados, as ausências acumulam-se depressa, sobretudo no verão e durante as férias escolares. Numa equipa pequena, duas pessoas ausentes ao mesmo tempo podem parar um projeto ou um serviço. Um planeamento de férias estruturado ajuda a:
 
-![Duas espreguiçadeiras podem ser vistas depois de a licença ter sido submetida com sucesso](Sonderfall-unbezahlter-Urlaub.jpg)
+-   recolher as preferências cedo, antes de confirmar datas;
+-   ver as sobreposições num calendário partilhado da equipa;
+-   aplicar critérios transparentes;
+-   acompanhar saldos e prazos;
+-   manter registo de pedidos, aprovações e recusas.
 
-## Porque é que o planeamento estruturado das férias faz sentido
+## Ferramentas para o planeamento de férias
 
-O planeamento das férias é um processo que demora muito tempo e pode levar a desacordos no seio da equipa. Se um empregador conceder 30 dias de férias por ano, cada trabalhador tem cerca de 6 semanas de férias para planear, que podem ser repartidas por dias ou períodos individuais. É importante considerar prontamente todos os pedidos e coordená-los com êxito.
+Uma folha de cálculo partilhada depressa chega aos seus limites: não há aprovações, não há notificações e circulam versões contraditórias. Estas ferramentas são muito utilizadas:
 
-Em particular nas pequenas equipas, deve certificar-se de que não há demasiadas sobreposições no planeamento das férias dos seus empregados, a fim de garantir que as operações podem ser mantidas e que a equipa pode ser razoavelmente utilizada. Em equipas maiores, as sobreposições não podem ser completamente evitadas; as substituições e as transferências de férias são comuns, o que torna a coordenação ainda mais importante. Um planeador de férias digital é altamente recomendado para garantir que tudo corre bem.
+-   **Suites de RH com módulo de ausências**, como BambooHR, Personio ou Factorial: a gestão de férias é um módulo entre muitos e inclui políticas e saldos predefinidos.
+-   **Ferramentas dedicadas à gestão de ausências**, como Timetastic, Vacation Tracker ou Calamari: ferramentas simples para pedidos, aprovações e calendário da equipa, com preço por utilizador e por mês e, normalmente, com período de teste gratuito.
+-   **Uma base de dados flexível como o SeaTable**, se quiser desenhar o processo à sua medida ou combiná-lo com outros processos de RH.
 
-![Visualização do calendário de planeamento de férias](Warum-eine-strukturierte-Urlaubsplanung-sinnvoll-ist.jpg)
+### O SeaTable como planeador de férias
 
-## Ferramentas práticas para o planeamento das férias
+O SeaTable é uma base de dados no-code com aspeto de folha de cálculo. Funciona na cloud ou no seu próprio servidor e é gratuito para até 25 utilizadores. Com o modelo de gestão de férias, obtém:
 
-O planeamento das férias é um processo que é frequentemente estruturado e automatizado através de ferramentas, aplicações ou programas. Isto poupa tempo, permite uma gestão eficiente e satisfaz todos os envolvidos graças a um processamento rápido e sem erros. Já lá vai o tempo em que se criava um plano de férias no Excel. Em vez disso, estas seis ferramentas práticas podem ajudá-lo a planear as ausências.
+-   um formulário web para os colaboradores submeterem os pedidos;
+-   notificações automáticas de novos pedidos e aprovações;
+-   uma vista de calendário com todas as ausências da equipa, para detetar sobreposições;
+-   o cálculo dos dias restantes com fórmulas que adapta às suas regras (dias úteis ou de calendário, políticas da empresa);
+-   vistas e uma app em que cada colaborador vê apenas os seus próprios pedidos.
 
-### SAP Fiori
-
-A ferramenta Fiori destina-se a empresas que utilizam SAP. A gestão de ausências já está mapeada no SAP. Os departamentos de RH utilizam o SAP PA (Administração de Pessoal), enquanto os administradores de tempos utilizam o TMW (Time Manager Workplace). Isto deixa uma lacuna para os empregados, que pode ser colmatada com um planeador de férias em Fiori. O add-on combina todas as informações necessárias para gerir o planeamento de férias completamente no SAP a partir de agora.
-
-### Personificação
-
-Uma solução mais simplificada é o Personizer. O objetivo do software é permitir uma administração de pessoal simples para as empresas. Aqui encontrará uma ferramenta com a qual pode gerir perfeitamente o planeamento de férias e o registo de tempo. Estas duas funções estão disponíveis com diferentes níveis de licenciamento.
-
-### TimeTac
-
-O TimeTac oferece uma solução baseada na Web e uma aplicação. A aplicação de planeamento de férias tem atualmente classificações bastante baixas na Google Play Store. No entanto, a solução web promete um sistema holístico que abrange os módulos de horas de trabalho, tempos de projeto, planificador de férias e ausências.
-
-### timetape
-
-O timetape também faz publicidade a uma série de empresas de média dimensão que já utilizam a ferramenta como um planeador de férias ou para registo de tempo. Aqui pode gerir facilmente os pedidos de férias e um processo de aprovação automatizado garante a transparência necessária. Os candidatos e supervisores podem ver tudo num relance na vista de calendário, o que deve garantir estrutura e alívio para os seus gestores e funcionários
-
-### Timebutler
-
-Diz-se que mais de 300.000 pessoas utilizam o controlo de tempo online, o planeador de férias e a gestão de ausências da Timebutler. A empresa alemã de Eltville pontua com proteção de dados europeia e elevada segurança de dados. Embora o Timebutler não ofereça uma aplicação, pode abrir o programa baseado na Web no seu navegador em todos os dispositivos finais
-
-### SeaTable
-
-O SeaTable também é baseado na web e pode ser operado na nuvem ou no seu próprio servidor. A base de dados sem código da empresa alemã SeaTable GmbH também oferece funções que permitem muitos casos de utilização adicionais. Com o SeaTable como um planeador de férias online, obtém:
-
-- Formulários Web simples que os seus empregados podem utilizar para apresentar pedidos de férias
-- Notificações automáticas para novos pedidos e aprovações de férias
-- Uma visão geral do calendário de todos os feriados
-- Uma visão geral interna dos dias de férias restantes
-- Uma vista separada para cada empregado
-
-## Conclusão
-
-Existem muitos planeadores de férias para os empregados. No entanto, a maior parte deles são soluções autónomas específicas que não podem abranger mais nada para além do planeamento de férias e do registo de horas. É preferível recorrer a uma solução flexível que permita o planeamento de férias, bem como outros casos de utilização.
-
-Com o modelo gratuito do SeaTable, pode gerir todos os pedidos de férias dos seus empregados. Desde o pedido através de um formulário Web até ao processamento num quadro Kanban - o SeaTable torna todo o processo mais eficiente.
+O SeaTable não inclui regras de férias predefinidas para o seu país ou convenção coletiva: é o utilizador que define as regras. É indicado para equipas pequenas e empresas que querem um processo ajustado à sua organização.
 
 {{< template id="a4065ce03d4d4bd5959c" >}}
 
-As notificações automáticas significam que nunca perde um pedido e que pode responder prontamente aos pedidos dos seus empregados. A vista de calendário permite-lhe identificar diretamente quaisquer sobreposições e decidir rapidamente quais os pedidos que pode aprovar ou rejeitar. Pode utilizar fórmulas inteligentes para calcular automaticamente os dias de férias e obter uma visão geral de quantos dias já foram gozados num relance.
+## Conclusão
 
-Registe-se hoje gratuitamente no SeaTable e descubra as inúmeras funções que irão revolucionar o seu planeamento de férias.
+Um bom planeamento de férias segue um processo simples: recolher os pedidos cedo, verificá-los face à cobertura da equipa, decidir com critérios justos e manter registo. O enquadramento legal depende do país, por isso verifique o mínimo legal de férias, as regras sobre dias transitados e o papel dos representantes dos trabalhadores. Uma suite de RH oferece regras já prontas; uma ferramenta flexível como o SeaTable permite construir exatamente o processo de que precisa.
 
-## Perguntas mais frequentes
+## Perguntas frequentes
 
-{{< faq "Qual é a duração mínima das férias legais?" >}}
-Na Alemanha, com uma semana de 5 dias, existe um direito legal a férias (de acordo com a Lei Federal de Férias) de pelo menos 20 dias de férias por ano.
+{{< faq "A quantos dias de férias pagas têm direito os colaboradores?" >}}
+Depende do país. Na UE, o mínimo é de quatro semanas por ano; no Reino Unido, 5,6 semanas; em Espanha, 30 dias de calendário; em Portugal, 22 dias úteis. Nos Estados Unidos, não existe qualquer obrigação federal. Os contratos e as convenções coletivas concedem muitas vezes mais.
 {{< /faq >}}
-{{< faq "O que diz a Lei Federal de Férias?" >}}
-A Lei Federal de Férias regula o direito dos trabalhadores a férias pagas e estipula o período mínimo legal de férias de quatro semanas por ano.
+
+{{< faq "Com quanta antecedência devem ser pedidas as férias?" >}}
+Na maioria dos países, não existe um prazo legal geral. Muitas empresas definem uma regra interna, por exemplo várias semanas de antecedência para férias mais longas, e recolhem as preferências para o verão no início do ano.
 {{< /faq >}}
-{{< faq "Tenho direito a férias não remuneradas?" >}}
-Os trabalhadores devem apresentar as suas férias com pelo menos 6 semanas de antecedência, de modo a permitir um planeamento adequado.
+
+{{< faq "O empregador pode recusar um pedido de férias?" >}}
+Normalmente sim, por razões de serviço, mas o colaborador tem de conseguir gozar todos os dias a que tem direito ao longo do ano. Verifique as regras locais sobre a forma como as preferências devem ser tidas em conta.
 {{< /faq >}}
-{{< faq "Quando é que os trabalhadores devem apresentar as suas férias, o mais tardar?" >}}
-Os trabalhadores devem apresentar as suas férias com pelo menos 6 semanas de antecedência, de modo a permitir um planeamento adequado.
+
+{{< faq "Os dias de férias não gozados podem passar para o ano seguinte?" >}}
+Depende da lei e dos acordos aplicáveis. Na UE, as férias mínimas não podem ser pagas em vez de gozadas, exceto quando o contrato de trabalho termina. Muitos países limitam a transição a poucos meses do ano seguinte.
 {{< /faq >}}
-{{< faq "Quando é que as férias são consideradas aprovadas?" >}}
-As férias são consideradas autorizadas quando a entidade patronal confirma o pedido por escrito ou por via eletrónica. Uma confirmação verbal também pode ser considerada como uma autorização. Se a entidade patronal não responder ao pedido no prazo de um mês, o trabalhador pode considerar o pedido como autorizado.
+
+{{< faq "Os colaboradores têm direito a licença sem vencimento?" >}}
+Na maioria dos países, não existe um direito geral. A licença sem vencimento é um acordo entre empregador e trabalhador; licenças especiais, como a licença parental, são reguladas à parte.
 {{< /faq >}}
-{{< faq "Quanto custam as planificações de férias para as empresas?" >}}
-Alguns planificadores de férias para empresas estão disponíveis gratuitamente, como o SeaTable. Outros fornecedores oferecem as suas ferramentas a um preço de base e cobram uma pequena taxa adicional por empregado.
+
+{{< faq "Quanto custam as ferramentas de planeamento de férias?" >}}
+As ferramentas dedicadas à gestão de ausências cobram normalmente um valor reduzido por utilizador e por mês; as suites de RH cobram por colaborador, muitas vezes por módulo. O SeaTable é gratuito para até 25 utilizadores, e o modelo de gestão de férias pode ser importado gratuitamente.
 {{< /faq >}}
+
+## Fontes
+
+Consultado em 14 de dezembro de 2026.
+
+-   Diretiva 2003/88/CE relativa a determinados aspetos da organização do tempo de trabalho: https://eur-lex.europa.eu/eli/dir/2003/88/oj/eng
+-   GOV.UK, Holiday entitlement: https://www.gov.uk/holiday-entitlement-rights
+-   U.S. Department of Labor, Vacation leave: https://www.dol.gov/general/topic/workhours/vacation_leave
+-   Espanha, Estatuto de los Trabajadores, art. 38: https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430#a38
+-   Portugal, Código do Trabalho: https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475
