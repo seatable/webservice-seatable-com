@@ -334,7 +334,7 @@ No se puede responder de forma general. Airtable es una empresa estadounidense y
 {{< /faq >}}
 
 {{< faq "¿Qué cambia con la adquisición por parte de Bending Spoons?" >}}
-La adquisición se completó el 4 de septiembre de 2026. Hasta ahora no se han anunciado cambios concretos en precios ni planes.
+La adquisición se completó el 4 de septiembre de 2026. Hasta ahora no se han anunciado cambios concretos en precios ni planes. Qué significa para los clientes y cómo exportar sus datos: [Airtable y Bending Spoons]({{< relref "posts/airtable-bending-spoons" >}}).
 {{< /faq >}}
 
 {{< faq "¿Existe una alternativa gratuita a Airtable?" >}}

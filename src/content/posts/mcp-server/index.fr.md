@@ -2,7 +2,7 @@
 title: "Accédez directement à vos données avec l'IA : SeaTable et le Model Context Protocol"
 description: "Le serveur MCP officiel de SeaTable connecte ChatGPT, Claude et Cursor à vos données. Posez vos questions comme à un collègue : l'IA lit, analyse et écrit directement dans votre base."
 date: 2026-03-04
-lastmod: '2026-03-04'
+lastmod: '2026-12-11'
 url: '/fr/seatable-mcp-parlez-a-votre-base-de-donnees'
 seo:
     title: "Discutez avec vos données : l'IA rencontre SeaTable via MCP"
@@ -155,6 +155,10 @@ Vous vous demandez peut-être : ne puis-je pas simplement utiliser ChatGPT et y 
 Le point clé : MCP n'est ni un contournement ni un bricolage. C'est un standard ouvert porté par l'ensemble de l'industrie de l'IA. Ce que vous utilisez aujourd'hui avec Claude fonctionnera demain avec d'autres assistants IA. Vous n'investissez pas dans une impasse, mais dans une approche pérenne.
 
 ## Questions fréquemment posées
+
+{{< faq "Comment permettre à un assistant IA de lire et de mettre à jour les données de l'équipe sans tout exporter ?" >}}
+Avec un serveur MCP, l'assistant IA accède directement à la base de données, au lieu de recevoir des exports. Chez SeaTable, l'accès est limité à une base précise, et vous choisissez s'il autorise la lecture seule ou aussi l'écriture. L'assistant ne voit alors que cette base, et les modifications passent par les droits que vous avez définis. Le serveur MCP officiel est disponible sous `mcp.seatable.com/mcp` ; si vous hébergez SeaTable vous-même, vous l'exploitez sur votre propre infrastructure.
+{{< /faq >}}
 
 {{< faq "Ai-je besoin de compétences en programmation ?" >}}
 

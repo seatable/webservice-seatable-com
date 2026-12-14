@@ -4,8 +4,8 @@ description: 'How to control AI agent data access and what happens to your data.
 weight: 10
 url: '/help/permissions-data-privacy-ai-agents'
 seo:
-    title: 'AI Agents: Permissions and Data Privacy at SeaTable'
-    description: 'Learn how to control AI agent data access, which data is transmitted to the AI provider and how to maintain maximum control over your data.'
+    title: 'AI Agents and MCP Server: Permissions and Data Privacy'
+    description: 'How the SeaTable MCP server controls AI agent access: API token per base, read-only option, confirmation before changes and self-hosting.'
 ---
 
 When you connect an AI agent to your SeaTable base, you are granting it access to business data. This article explains how to control that access, what happens to your data and what options you have to adjust the security level to your requirements.

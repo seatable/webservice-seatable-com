@@ -4,8 +4,8 @@ description: 'Connectez Claude Desktop à votre base SeaTable via le serveur MCP
 weight: 2
 url: '/fr/aide/connecter-agent-ia-avec-claude-desktop'
 seo:
-    title: 'Connecter SeaTable avec Claude Desktop — Configuration en 5 minutes'
-    description: 'Comment connecter Claude Desktop à votre base SeaTable via le serveur MCP : créer un jeton API, ajouter la configuration et poser votre première question.'
+    title: 'Connecter Claude Desktop à SeaTable via le serveur MCP'
+    description: 'Connectez Claude Desktop à votre base SeaTable avec le serveur MCP officiel de SeaTable (mcp.seatable.com) – étape par étape, sans programmation.'
 ---
 
 Dans ce guide, vous allez connecter Claude Desktop à votre base SeaTable. Une fois la configuration terminée, vous pourrez poser des questions à Claude sur vos données et lui faire modifier des entrées directement depuis le chat. La configuration prend environ cinq minutes.

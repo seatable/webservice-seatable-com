@@ -1,10 +1,11 @@
 ---
-title: 'Modernization of public processes - The objectives of the Conseil Départemental de la Manche'
+title: 'Conseil départemental de la Manche: from Excel spreadsheets to SeaTable on its own server'
 description: "The Conseil Départemental de la Manche has set itself the goal of optimizing the management and modernization of its authority's data processes. To meet the growing demands, the Directorate of Information Systems and Modernization (DSIM) worked to find more efficient solutions for data management. Excel spreadsheets were previously a central tool, but the increasing restrictions on centralization and the management of access rights made a new solution necessary."
 seo:
-    title: 'Customer Story Modernisation of public processes | SeaTable'
+    title: 'Département de la Manche: data management with SeaTable'
     description: 'Learn how SeaTable modernised and automated the public processes of the Conseil Départemental de la Manche in France.'
 date: 2024-10-21
+lastmod: 2026-12-10
 categories:
     - 'customer-story'
 tags:
@@ -17,6 +18,14 @@ aliases:
     - '/en/customer-story-fr-la-manche/'
     - '/customer-story-fr-la-manche/'
 ---
+
+{{< info-box headline="At a glance" >}}
+- **Organization:** Conseil départemental de la Manche (France), directorate of information systems and modernization (DSIM)
+- **Before:** Excel spreadsheets that were hard to centralize and to protect with access rights
+- **Use cases:** inventory of servers and infrastructure, project management, reporting
+- **Deployment:** first a test environment, then the department's own production server with SeaTable Enterprise
+- **Result:** centralized data, finely graded permissions and clearer reports
+{{< /info-box >}}
 
 ## Challenges in the management of sensitive data
 
@@ -53,6 +62,12 @@ In addition, sharing best practices with other municipalities also using SeaTabl
 The introduction of SeaTable has enabled the Conseil Départemental de la Manche to significantly modernize its data management processes. Thanks to centralized management, improved collaboration and increased data security, SeaTable has become an indispensable tool for the authority. The careful preparation, gradual introduction and active involvement of users ensured that the transformation went smoothly.
 
 ![Improved cooperation between public authorities](jason-goodman-Oalh2MojUuk-unsplash.jpg)
+
+## Further reading
+
+- [SeaTable for digital government]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}): templates, security and deployment options
+- [SeaTable Server]({{< relref "pages/product/seatable-server" >}}): run SeaTable in your own data center
+- [Government open-source workplaces in Europe]({{< relref "posts/staatliche-tools-kommunen-frankreich" >}})
 
 ## Revolutionize your data management with SeaTable
 

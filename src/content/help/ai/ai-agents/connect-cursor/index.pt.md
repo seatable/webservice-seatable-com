@@ -4,8 +4,8 @@ description: 'Ligue o Cursor à sua base SeaTable através do servidor MCP — e
 weight: 4
 url: '/pt/ajuda/ligar-agente-ia-ao-cursor'
 seo:
-    title: 'Ligar o SeaTable ao Cursor — Configuração em 5 minutos'
-    description: 'Como ligar o Cursor à sua base SeaTable através do servidor MCP: criar um token API, adicionar o servidor MCP e fazer a primeira pergunta.'
+    title: 'Ligar o Cursor ao SeaTable através do servidor MCP'
+    description: 'Ligue o Cursor à sua base do SeaTable com o servidor MCP oficial do SeaTable (mcp.seatable.com), passo a passo e sem programação.'
 ---
 
 Neste guia, vai ligar o Cursor à sua base SeaTable. O Cursor é um editor de código com assistência de IA cuja função de chat é excelente para interagir com os seus dados. Após a configuração, pode fazer perguntas sobre os seus dados SeaTable no chat do Cursor e editar entradas diretamente. A configuração demora cerca de cinco minutos.

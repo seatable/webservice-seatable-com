@@ -4,8 +4,8 @@ description: 'Подключите Cursor к вашей базе SeaTable чер
 weight: 4
 url: '/ru/pomoshch/podklyuchenie-ii-agenta-k-cursor'
 seo:
-    title: 'Подключение SeaTable к Cursor — настройка за 5 минут'
-    description: 'Как подключить Cursor к вашей базе SeaTable через сервер MCP: создайте API-токен, добавьте сервер MCP и задайте первый вопрос.'
+    title: 'Подключение Cursor к SeaTable через MCP-сервер'
+    description: 'Подключите Cursor к своей базе SeaTable с помощью официального MCP-сервера SeaTable (mcp.seatable.com) – пошагово и без программирования.'
 ---
 
 В этом руководстве вы подключите Cursor к вашей базе SeaTable. Cursor — это редактор кода с поддержкой ИИ, чат-функция которого отлично подходит для работы с вашими данными. После настройки вы сможете задавать вопросы о данных SeaTable в чате Cursor и редактировать записи напрямую. Настройка занимает около пяти минут.

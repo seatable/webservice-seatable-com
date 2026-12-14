@@ -65,24 +65,36 @@ sections:
         headline: 'Solo lectura, sin cuenta'
         text: 'Si el cliente solo debe consultar el estado, basta con un enlace externo a una vista filtrada o una app pública con contraseña. El cliente no necesita cuenta, pero no puede editar ni comentar nada. Cualquiera que conozca el enlace ve los mismos datos.'
 
-    - name: content-21
+    - name: content-25
       weight: 4
       title: 'Cómo configurar un portal de clientes'
       text: 'Con el ejemplo de «una app por cliente», en seis pasos.'
       items:
       - headline: '1. Proyectos en una base'
         text: 'Cree sus proyectos en una tabla con una columna para el cliente, por ejemplo como vínculo a una tabla de clientes. O empiece con la plantilla Plan de proyecto.'
+        image: /images/landing-page-kundenportal-01.png
+        image_alt: 'Enlaces a una tabla de clientes en una base de SeaTable' 
       - headline: '2. Crear la app'
         text: 'Añada una app a la base y elija las páginas que debe ver el cliente: por ejemplo, Kanban para el estado, línea de tiempo para las fechas y un formulario para las solicitudes.'
+        image: /images/landing-page-kundenportal-02.png
+        image_alt: 'Crear una aplicación de SeaTable fácilmente'
       - headline: '3. Filtrar por cliente'
-        text: 'En cada página, establezca un filtro preestablecido sobre el cliente y oculte las columnas internas. En la configuración de la app, desactive la lista de colaboradores y los comentarios de la base si los clientes no deben verlos.'
+        text: 'En cada página, establezca un filtro preestablecido sobre el cliente y oculte las columnas    internas. En la configuración de la app, desactive la lista de colaboradores y los comentarios de la base si los clientes no deben verlos.'
+        image: /images/landing-page-kundenportal-03.png
+        image_alt: 'Personalizar los filtros de una aplicación para clientes de forma flexible' 
       - headline: '4. Comprobar la vista previa'
         text: 'Abra la vista previa de la app y compruebe lo que ve el cliente: solo sus proyectos, sin columnas internas.'
+        image: /images/landing-page-kundenportal-04.png
+        image_alt: 'Vista previa de una aplicación de proyectos para clientes en SeaTable'
       - headline: '5. Invitar a los clientes'
         text: 'En la gestión de usuarios y roles, cree un enlace de invitación con rol, contraseña y fecha de caducidad, y envíeselo al cliente.'
+        image: /images/landing-page-kundenportal-05.png
+        image_alt: 'Configuración detallada para la gestión de usuarios y roles' 
       - headline: '6. Copiar para otros clientes'
         text: 'Copie la app para el siguiente cliente y cambie solo el filtro.'
-
+        image: /images/landing-page-kundenportal-06.png
+        image_alt: 'Varias aplicaciones basadas en una única base de SeaTable' 
+        
     - name: banner-2
       weight: 5
       title: 'Su primer portal de clientes en pocos minutos, con SeaTable'

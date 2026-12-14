@@ -1,5 +1,5 @@
 ---
-title: 'Statistiken und Datenanalyse'
+title: 'Статистика и анализ данных'
 date: 2022-08-25
 lastmod: '2024-03-18'
 categories:
@@ -13,37 +13,36 @@ seo:
     description: 'Узнайте, как фильтровать, группировать данные, строить диаграммы и использовать все возможности модуля статистики и аналитики SeaTable.'
 ---
 
-Dank der Auswertungswerkzeuge **Filter, Sortierung und Gruppierung** lassen sich einfache Analysen mit wenigen Klicks ausführen. SeaTable kennt zudem verschiedene **Operationen zur Datenverarbeitung**, mit denen Sie beispielsweise kumulierte Werte errechnen oder Ranglisten erstellen können. Für detaillierte Auswertungen mit Pivot-Tabellen, Diagrammen und grafischen Darstellungen bietet SeaTable das **Statistik-Modul**.
+Благодаря инструментам анализа – **фильтрам, сортировке и группировке** – простой анализ можно выполнить всего за несколько кликов. Кроме того, SeaTable поддерживает различные **операции обработки данных**, с помощью которых вы можете, например, рассчитывать накопленные значения или составлять рейтинги. Для детального анализа с помощью сводных таблиц, диаграмм и графических представлений SeaTable предлагает **модуль статистики**.
 
-Wie Sie mit SeaTable statistische Auswertungen und ansprechende Grafiken erstellen können, lernen Sie in diesem Artikel.
+Из этой статьи вы узнаете, как создавать статистические отчеты и наглядные графики в SeaTable.
 
-## Filter, Sortierung und Gruppierung
+## Фильтры, сортировка и группировка
 
-Mit [Filtern, Gruppierungen und Sortierungen]({{< relref "help/base-editor/ansichten/gruppierung-sortierung-und-filter" >}}) bringen Sie in Windeseile Ordnung Ihre Daten und bereiten sie für Ihre verschiedenen Anwendungsfälle auf. Durch die Kombination dieser einfachen Analysewerkzeuge, die Sie zentral in jeder Tabellenansicht finden, werden auch große Datenmengen strukturiert und überschaubar. Sie können unterschiedliche [Ansichten]({{< relref "help/base-editor/ansichten/was-ist-eine-ansicht" >}}
-) speichern, um später auf diese zurückzugreifen.
+С помощью [фильтров, группировок и сортировок]({{< relref "help/base-editor/ansichten/gruppierung-sortierung-und-filter" >}}) вы в два счета наведете порядок в своих данных и подготовите их для различных сценариев использования. Благодаря сочетанию этих простых инструментов анализа, которые доступны в каждом представлении таблицы, даже большие объемы данных становятся структурированными и наглядными. Вы можете сохранять различные [представления]({{< relref "help/base-editor/ansichten/was-ist-eine-ansicht" >}}), чтобы вернуться к ним позже.
 
-An der [Status-Zeile]({{< relref "help/base-editor/ansichten/die-status-zeile-und-ihre-funktionen" >}}) können Sie dabei die **Zeilenanzahl** in einer Ansicht und bestimmte **Spaltenwerte** ablesen. Zur Auswahl stehen die Summe, der Durchschnitt, der Median, das Maximum oder das Minimum aus allen Werten in einer Spalte. Diese Spaltenwerte können Sie ebenso für einzelne Gruppierungen ermitteln.
+В [строке состояния]({{< relref "help/base-editor/ansichten/die-status-zeile-und-ihre-funktionen" >}}) вы можете увидеть **количество строк** в представлении и определенные **значения столбцов**. На выбор доступны сумма, среднее значение, медиана, максимум или минимум всех значений столбца. Эти значения можно также определить для отдельных группировок.
 
-## Operationen zur Datenverarbeitung
+## Операции обработки данных
 
-Mithilfe der [Datenverarbeitungsfunktion]({{< relref "help/base-editor/datenverarbeitung/datenverarbeitungsoperationen-anlegen" >}}) können Sie diverse **Operationen** durchführen. Dabei können Sie sowohl **mathematische Berechnungen** über alle Werte einer Spalte hinweg vornehmen als auch Werte miteinander in Beziehung setzen, wenn Einträge in zwei verschiedenen Tabellen identisch sind. Nützliche statistische Auswertungen sind zum Beispiel **kumulierte Werte**, **prozentuale Anteile** oder **Ranglisten**.
+С помощью [функции обработки данных]({{< relref "help/base-editor/datenverarbeitung/datenverarbeitungsoperationen-anlegen" >}}) вы можете выполнять различные **операции**. При этом вы можете как проводить **математические вычисления** по всем значениям столбца, так и сопоставлять значения друг с другом, если записи в двух разных таблицах совпадают. Полезными статистическими показателями являются, например, **накопленные значения**, **процентные доли** или **рейтинги**.
 
-## Statistiken
+## Статистика
 
-Für umfangreichere Datenauswertungen bietet SeaTable Ihnen verschiedene Statistiken. Wie bei den Ansichten können Sie Ihre statistischen Auswertungen natürlich festhalten, um in Zukunft jederzeit darauf zurückzugreifen.
+Для более обширного анализа данных SeaTable предлагает вам различные виды статистики. Как и представления, ваши статистические отчеты, разумеется, можно сохранить, чтобы в будущем в любой момент к ним вернуться.
 
-Mit dem [Statistik-Modul]({{< relref "help/base-editor/statistiken/statistiken" >}}) können Sie Daten in **Diagrammen** visualisieren oder mittels **Pivot-Tabellen** detailliert auswerten. In jeder Base können Sie eine beliebige Anzahl solcher Auswertungen erstellen und speichern.
+С помощью [модуля статистики]({{< relref "help/base-editor/statistiken/anleitung-zum-statistik-modul" >}}) вы можете визуализировать данные в **диаграммах** или детально анализировать их с помощью **сводных таблиц**. В каждой базе вы можете создать и сохранить любое количество таких отчетов.
 
-Die Verwaltung von Diagrammen und Pivot-Tabellen erfolgt auf dem Dashboard des Statistik-Moduls. Alle erstellten Diagramme und Pivot-Tabellen werden dort gespeichert und stehen jederzeit für den erneuten Abruf bereit. Alle bestehenden Statistiken werden **automatisch aktualisiert**, wenn Sie Daten in der Tabelle ändern. Sie müssen also nie an die Aktualisierung der Statistiken denken – das macht SeaTable für Sie!
+Управление диаграммами и сводными таблицами осуществляется на панели модуля статистики. Все созданные диаграммы и сводные таблицы сохраняются там и всегда доступны для повторного просмотра. Вся существующая статистика **обновляется автоматически**, когда вы изменяете данные в таблице. Так что вам никогда не придется думать об обновлении статистики – SeaTable сделает это за вас!
 
-![Verschiedene Statistiken im Modul](images/Statistiken.png)
+![Различная статистика в модуле](images/Statistiken.png)
 
-Die im Statistik-Modul angezeigten Auswertungen beziehen sich immer auf **eine Tabelle** in der geöffneten Base. Die Datengrundlage für die Visualisierung und Auswertung legen Sie durch die Wahl der anzuwendenden **Ansicht** fest. Wenn Sie ein Diagramm oder eine Pivot-Tabelle nur für einen **Teil der Daten** in einer Tabelle erstellen wollen, dann legen Sie eine geeignete Ansicht an. Im Statistik-Modul selbst werden Sie keine **Filterfunktionen** finden. Aus diesem Grund müssen Sie vor der Erstellung einer Statistik immer die relevanten Daten in einer Ansicht definieren.
+Отчеты, отображаемые в модуле статистики, всегда относятся к **одной таблице** открытой базы. Исходные данные для визуализации и анализа вы определяете, выбирая **представление**. Если вы хотите создать диаграмму или сводную таблицу только для **части данных** таблицы, создайте подходящее представление. В самом модуле статистики вы не найдете **функций фильтрации**. Поэтому перед созданием статистики всегда определяйте нужные данные в представлении.
 
-Das Statistik-Modul unterstützt eine Vielzahl an **Diagrammtypen**, zum Beispiel:
+Модуль статистики поддерживает множество **типов диаграмм**, например:
 
-- Balken- und Säulendiagramme (für die Darstellung von Häufigkeitsverteilungen)
-- Liniendiagramme (für die die Darstellung eines Werts im zeitlichen Verlauf)
-- Kuchendiagramme (für die einfache Visualisierung von Anteilen)
+- Горизонтальные и вертикальные столбчатые диаграммы (для отображения распределения частот)
+- Линейные графики (для отображения изменения значения во времени)
+- Круговые диаграммы (для простой визуализации долей)
 
-Nehmen Sie die [Anleitung zum Statistik-Modul]({{< relref "help/base-editor/statistiken/statistiken" >}}) zur Hand, um Schritt für Schritt **ein neues Diagramm zu erstellen**. Aufgrund der Einfachheit mancher Diagrammtypen sind dort die Einstellungsmöglichkeiten im Vergleich zu den anderen Typen begrenzt.
+Воспользуйтесь [руководством по модулю статистики]({{< relref "help/base-editor/statistiken/anleitung-zum-statistik-modul" >}}), чтобы шаг за шагом **создать новую диаграмму**. Из-за простоты некоторых типов диаграмм их настройки там ограничены по сравнению с другими типами.

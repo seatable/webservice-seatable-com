@@ -5,6 +5,7 @@ seo:
     title: 'Excel for free | Spreadsheets | Tools in comparison'
     description: 'Would you like to use Excel for free? Discover clever Excel alternatives in our blog post. Efficient spreadsheets'
 date: 2025-03-06
+lastmod: 2026-12-11
 categories:
     - 'best-practice'
 tags:
@@ -27,7 +28,7 @@ Find out below how to use Excel for free and which other spreadsheet programs ar
 
 Excel is the spreadsheet program from US tech giant Microsoft and is one of the Microsoft 365 applications. With a **free Microsoft account**, you can use Excel exclusively online - including 5 gigabytes of cloud storage. As Microsoft also offers the mobile Excel app for free, you can install Excel on Android and iOS devices for free. This may be sufficient for some applications.
 
-However, if you need the full desktop version for Windows or macOS instead, you will have to dig deep into your pockets. A **Microsoft 365 subscription** for one person costs 69 euros per year or 7 euros per month for home users and as much as 11.70 euros plus VAT per user and month for companies. It is therefore definitely worth looking at other providers and testing one or other spreadsheet program free of charge.
+However, if you need the full desktop version for Windows or macOS instead, you will have to dig deep into your pockets. This requires a paid **Microsoft 365 subscription**. It is therefore definitely worth looking at other providers and testing one or other spreadsheet program free of charge.
 
 ## Spreadsheets that are free of charge, unlike Excel
 
@@ -82,7 +83,7 @@ In keeping with the open source paradigm, Calc also promotes **data portability*
 
 ### Disadvantages of Calc compared to Excel
 
-The truth is, however, that Calc only offers **limited macro support** and is not flexible when it comes to connecting external data sources. This makes it unsuitable for many commercial users. For heavy users, the **lack of multithreading capability** and the absence of **Power Pivot** are further weighty arguments against Calc. Less ambitious users will most likely notice the **reduced selection of chart types**. Waterfall charts and histograms, for example, are not available.
+The truth is, however, that Calc only offers **limited macro support** and is not flexible when it comes to connecting external data sources. This makes it unsuitable for many commercial users. For heavy users, the absence of **Power Pivot** is a further weighty argument against Calc.
 
 If you only work a little with the advanced functions, you will have no problems getting started or switching to Calc. Calc's user interface is clear and the menus are logically structured. It is a different story for experienced Excel users. They will see their work efficiency decrease at the beginning as they have to search for the desired functions more frequently. It is not the less modern look of the **user interface** that is decisive here, but the different organization of functions and how they work.
 
@@ -96,7 +97,7 @@ Another obstacle to switching to Calc is the incomplete support of the XLSX file
 
 ![Screenshot PlanMaker](Screenshot_PlanMaker.jpg)
 
-If you are looking for a spreadsheet application that you can use free of charge, unlike Excel, you will be disappointed with PlanMaker at first: the annual subscription for five workstations costs around 200 euros, the license for five private computers in the same household or one business computer is 29.90 euros per year or 2.99 euros per month. If you don't want to spend anything at all, you can find a limited-function version of the SoftMaker Office Suite under the name **FreeOffice**, which allows you to use a modification of Excel permanently free of charge.
+The full SoftMaker Office suite is paid. Under the name **FreeOffice**, however, there is a version with fewer features that is permanently free for private and business use.
 
 ### Same range of functions as Excel
 
@@ -144,13 +145,13 @@ But you would be doing Zoho Sheet an injustice if you denied it complete individ
 
 One of Zoho Sheet's strengths, which makes it particularly recommendable for people switching from Excel, is its **macro support**, which also includes support for Visual Basic for Applications (VBA). The powerful scripting engine of Google Sheets requires JavaScript-based scripts for Google Apps macros. For Excel users who previously developed in VBA, this means a massive adjustment or learning a new programming language.
 
-The race between Zoho Sheet and Google Sheets is a close one and the question of which spreadsheet is superior cannot be answered without the context of the specific application. Especially when it comes to **data visualization**, Zoho Sheet offers fewer options than Google Sheets. Zoho also does not support drawing. For some users, the **limit of 65,000 rows and 256 columns** may also be a significant limitation. In any case, Zoho Sheet is a good spreadsheet program for all those new users who do not consider an Excel sheet without a macro to be a real Excel spreadsheet.
+The race between Zoho Sheet and Google Sheets is a close one and the question of which spreadsheet is superior cannot be answered without the context of the specific application. Especially when it comes to **data visualization**, Zoho Sheet offers fewer options than Google Sheets. Zoho also does not support drawing. For some users, the **limit of 10 million cells per spreadsheet** may also be a limitation. In any case, Zoho Sheet is a good spreadsheet program for all those new users who do not consider an Excel sheet without a macro to be a real Excel spreadsheet.
 
 ## Ethercalc
 
 ### The open source spreadsheet program for easy collaboration
 
-The lesser known **Ethercalc** is a simple, web-based spreadsheet application developed by a small community. As it is open source software, you can download Ethercalc as a replacement for Excel **for free** and use it without restrictions. The developers provide packages for all major server platforms including a Docker image. [Here](https://ethercalc.net) you can test and use the application without user registration.
+The lesser known **Ethercalc** is a simple, web-based spreadsheet application developed by a small community. As it is open source software, you can download Ethercalc as a replacement for Excel **for free** and use it without restrictions. The developers provide packages for all major server platforms including a Docker image.
 
 ### Small range of functions
 
@@ -176,7 +177,7 @@ Single selection fields are similar to the drop-down lists that you can display 
 
 ### Spreadsheets with the power of no-code databases and app builders
 
-Another function of SeaTable that is not available in any of the other applications is **links**. With links, data records can be related to each other and dependencies and affiliations can be mapped (not to be confused with cell references in Excel). This is possible both within a table and [across all tables in a database]({{< relref "posts/relationale-datenbank" >}}). The linked data can be easily analyzed graphically and tabularly in the browser-based spreadsheet using the associated **analysis functions**. SeaTable offers functionalities that are otherwise only known from databases and is the ideal solution for using spreadsheets like Excel free of charge.
+Another function of SeaTable that none of the other spreadsheets in this comparison offers is **links**. With links, data records can be related to each other and dependencies and affiliations can be mapped (not to be confused with cell references in Excel). This is possible both within a table and [across all tables in a database]({{< relref "posts/relationale-datenbank" >}}). The linked data can be easily analyzed graphically and tabularly in the browser-based spreadsheet using the associated **analysis functions**. SeaTable offers functionalities that are otherwise only known from databases and is the ideal solution for using spreadsheets like Excel free of charge.
 
 SeaTable beginners will first have to get used to defining the column types before entering data and to thinking in terms of **database logic** across tables. However, the **intuitive user interface** makes this challenge manageable. Migration from Excel is made easier with [import functions for CSV and XLSX files]({{< relref "help/startseite/import-von-daten/import-von-excel-dateien-in-seatable" >}}). However, due to the data formats used by SeaTable, information may be lost during import.
 
@@ -188,15 +189,15 @@ Of course, SeaTable also has the classic functions of a spreadsheet: **filters**
 
 SeaTables [Plugins]({{< relref "help/base-editor/plugins/alle-plugins-in-der-uebersicht" >}}) offer advanced visualization options for non-numeric data types: In the map plugin, address and geoposition data can be displayed on a map and the gallery view displays the image data stored in a table clearly in albums. Appointment data entered in a table can be displayed in the calendar or timeline view and the Kanban view displays workflows with different phases, as is otherwise only known from [project management]({{< relref "pages/landing-pages/industry-solutions/project-management" >}}) applications.
 
-You can also create your own apps with SeaTable without any programming knowledge. An app consists of pages that you can put together in the integrated [No-Code-App-Builder]({{< relref "help/app-builder/app-verwaltung/universelle-app" >}}) using various page types. An app accesses the data in SeaTable and displays it optimally for the user. The advantage: The app design can be used to precisely control which data a user sees, how the data is visualized and how they can interact with the data. This allows workflows to be mapped accurately.
+You can also create your own apps with SeaTable without any programming knowledge. An app consists of pages that you can put together in the integrated [no-code app builder]({{< relref "pages/landing-pages/use-cases/no-code-app-builder" >}}) using various page types. An app accesses the data in SeaTable and displays it optimally for the user. The advantage: The app design can be used to precisely control which data a user sees, how the data is visualized and how they can interact with the data. This allows workflows to be mapped accurately.
 
 ### In the cloud or on your own servers
 
-As a flexible all-purpose weapon, SeaTable also makes no compromises when it comes to **operating mode**. SeaTable can be conveniently used in the [cloud]({{< relref "pages/product/seatable-cloud" >}}) or as a [self-hosted solution]({{< relref "pages/product/seatable-server" >}}). Unlike the other web-based Excel competitors, SeaTable is also available as software for your own server. In this way, SeaTable is ideal for all those who are confronted with strict data protection requirements.
+As a flexible all-purpose weapon, SeaTable also makes no compromises when it comes to **operating mode**. SeaTable can be conveniently used in the [cloud]({{< relref "pages/product/seatable-cloud" >}}) or as a [self-hosted solution]({{< relref "pages/product/seatable-server" >}}). Unlike Google Sheets and Zoho Sheet, SeaTable is also available as software for your own server. In this way, SeaTable is ideal for all those who are confronted with strict data protection requirements.
 
 The [Free Subscription]({{< relref "pages/prices" >}}) is permanently free and sufficient for private use. The paid versions Plus and Enterprise offer extended functions for corporate use, such as user-defined approvals, automations and customizing. The [Dedicated Cloud]({{< relref "pages/product/seatable-dedicated" >}}) also has central user authentication and object storage support.
 
-SeaTable follows a similar path to Google Sheets - pleasantly conventional for developers - when it comes to extensions. Extensions such as automations, integrations and functional additions can be developed with manageable effort via API and SDK. Given the young age of the solution, it will be exciting to see what new features will be added in the future.
+SeaTable follows a similar path to Google Sheets - pleasantly conventional for developers - when it comes to extensions. Extensions such as automations, integrations and functional additions can be developed with manageable effort via API and SDK.
 
 ## Use spreadsheets that are free of charge compared to Excel
 
@@ -204,6 +205,6 @@ If you want a powerful spreadsheet, you don't have to use Excel! The available s
 
 The well-known spreadsheet programs in this comparison are functionally similar to Excel and offer a similar user experience. The cloud solutions are full-fledged Excel competitors that map the majority of Excel functions and also score points with collaboration functions.
 
-SeaTable stands out from the crowd thanks to its extended data formats, database functions and app builder. SeaTable is the only application in this comparison that is available both as a cloud and self-hosted application. This means that every user is free to choose between data sovereignty and convenience.
+SeaTable stands out from the crowd thanks to its extended data formats, database functions and app builder. Like Ethercalc, SeaTable can be used both in the cloud and on your own server, but with far more features. This means that every user is free to choose between data sovereignty and convenience.
 
 [Register now for free and try SeaTable]({{< relref "pages/registration" >}})

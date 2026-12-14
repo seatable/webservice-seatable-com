@@ -1,17 +1,17 @@
 ---
-title: 'No-Code App Builder : base de données et application en un'
+title: 'Créer des applications internes : App Builder no-code avec base de données'
 description: 'Créez des applications internes, des portails et des formulaires sans programmation, directement sur votre base de données SeaTable – avec formulaires, rôles et droits par personne.'
 seo:
-    title: 'No-Code App Builder avec sa propre base de données | SeaTable'
+    title: 'Plateforme no-code pour créer des applications internes | SeaTable'
     description: 'Des applications internes sans développeurs : vos tables deviennent une application avec formulaires, rôles et vues, dans laquelle chaque personne ne voit que ses propres entrées. Base de données et application en un, hébergement en Allemagne ou auto-hébergé.'
 date: '2026-11-27'
-lastmod: '2026-12-04'
+lastmod: '2026-12-11'
 url: '/fr/createur-app-no-code'
 
 sections:
     - name: hero-5
       weight: 1
-      title: 'No-Code App Builder : vos tables deviennent une application'
+      title: 'Créer des applications internes : vos tables deviennent une application'
       text: 'Vous gérez vos processus dans des tables et souhaitez en faire une application pour votre équipe – avec des formulaires, des vues par rôle et des droits, sans développeurs ? Avec SeaTable, vous créez l''application directement sur votre base de données. Pas besoin d''un deuxième outil qui se connecte à Airtable ou Google Sheets : données, automatisations et application se trouvent sur une seule plateforme, dans des centres de données allemands ou sur vos propres serveurs.'
       classes:
           - bg-gray-200
@@ -26,7 +26,7 @@ sections:
 
     - name: "content-4"
       weight: 2
-      title: 'Ce que le No-Code App Builder de SeaTable sait faire'
+      title: 'Ce que l''App Builder no-code de SeaTable sait faire'
       subtitle: 'Base de données et application en un'
       text:
       items:
@@ -95,7 +95,7 @@ sections:
       weight: 6
       title: 'Quand l''App Builder convient – et quand il ne convient pas'
       subtitle: 'Un classement honnête'
-      text: 'Le No-Code App Builder est conçu pour des applications qui travaillent sur vos propres données : outils internes, portails et formulaires pour les équipes, la clientèle ou les partenaires. Pour certaines tâches, d''autres outils sont un meilleur choix.'
+      text: 'L''App Builder no-code est conçu pour des applications qui travaillent sur vos propres données : outils internes, portails et formulaires pour les équipes, la clientèle ou les partenaires. Pour certaines tâches, d''autres outils sont un meilleur choix.'
       items:
       - icon: check
         headline: 'Bien adapté'
@@ -147,7 +147,7 @@ sections:
 
     - name: faq
       weight: 99
-      title: 'FAQ – No-Code App Builder de SeaTable'
+      title: 'FAQ – App Builder no-code de SeaTable'
       items:
           - q: 'Avec quel outil pouvons-nous créer des applications internes basées sur nos données, sans développeurs ?'
             a: 'Il existe trois approches : des app builders qui s''appuient sur une source de données existante (par exemple Softr sur Airtable, Glide ou AppSheet sur Google Sheets, Power Apps sur Microsoft 365), des outils pour développeurs comme Retool pour des bases de données SQL existantes – ou une plateforme qui réunit base de données et application, comme SeaTable. SeaTable convient si vos données se trouvent encore dans Excel ou dans des listes dispersées, si vous souhaitez vous passer de programmation et réunir données, automatisations et application dans un seul outil, avec hébergement en Allemagne ou sur vos propres serveurs.'
@@ -157,7 +157,7 @@ sections:
             a: 'Oui, si vous souhaitez réunir base de données et application dans un seul outil. Softr et Glide excellent à transformer rapidement une source de données existante en application, Glide surtout pour les applications mobiles. Avec SeaTable, vous n''avez pas besoin d''une deuxième source de données : tables, liens, automatisations et application se trouvent sur une seule plateforme, avec une gestion des droits commune.'
           - q: 'Des personnes sans compte SeaTable peuvent-elles utiliser l''application ?'
             a: 'Oui. Vous pouvez partager une application publiquement, de sorte que toute personne disposant du lien puisse l''utiliser sans se connecter, ou créer un lien d''invitation avec un rôle et un mot de passe facultatif. Aucun compte utilisateur n''est nécessaire pour utiliser des applications publiques. Les personnes qui doivent saisir ou modifier des données dans l''application se connectent.'
-          - q: 'Combien coûte le No-Code App Builder ?'
+          - q: 'Combien coûte l''App Builder no-code ?'
             a: 'L''App Builder est inclus dans tous les abonnements, y compris SeaTable Free pour jusqu''à 25 membres d''équipe. Les autorisations par page et par rôle sont disponibles à partir de l''abonnement Enterprise. Vous trouverez les prix actuels sur notre [page des tarifs]({{< relref "pages/prices" >}}).'
           - q: 'Puis-je publier mon application dans l''App Store ?'
             a: 'Non. Les applications SeaTable sont des applications web qui fonctionnent dans le navigateur – y compris sur smartphone et tablette. Si votre application doit apparaître dans l''App Store ou sur Google Play, un outil pour applications natives est un meilleur choix. Des applications SeaTable natives pour iOS et Android, qui vous permettent d''utiliser vos bases en mobilité, ont été annoncées.'

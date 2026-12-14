@@ -4,8 +4,8 @@ description: 'Connectez Cursor à votre base SeaTable via le serveur MCP — exp
 weight: 4
 url: '/fr/aide/connecter-agent-ia-avec-cursor'
 seo:
-    title: 'Connecter SeaTable avec Cursor — Configuration en 5 minutes'
-    description: 'Comment connecter Cursor à votre base SeaTable via le serveur MCP : créer un token API, ajouter le serveur MCP et poser votre première question.'
+    title: 'Connecter Cursor à SeaTable via le serveur MCP'
+    description: 'Connectez Cursor à votre base SeaTable avec le serveur MCP officiel de SeaTable (mcp.seatable.com) – étape par étape, sans programmation.'
 ---
 
 Dans ce guide, vous allez connecter Cursor à votre base SeaTable. Cursor est un éditeur de code assisté par IA dont la fonction de chat est idéale pour interagir avec vos données. Une fois configuré, vous pouvez poser des questions sur vos données SeaTable dans le chat de Cursor et faire modifier des entrées directement. La configuration prend environ cinq minutes.

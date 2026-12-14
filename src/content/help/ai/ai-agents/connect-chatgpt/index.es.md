@@ -4,8 +4,8 @@ description: 'Conecte ChatGPT con su base de SeaTable a través del servidor MCP
 weight: 5
 url: '/es/ayuda/conectar-agente-ia-con-chatgpt'
 seo:
-    title: 'Conectar SeaTable con ChatGPT — Configuración en 5 minutos'
-    description: 'Cómo conectar ChatGPT con su base de SeaTable a través del servidor MCP: crear una app, autorizar mediante OAuth y hacer su primera pregunta.'
+    title: 'Conectar ChatGPT a SeaTable mediante el servidor MCP'
+    description: 'Conecte ChatGPT a su base de SeaTable con el servidor MCP oficial de SeaTable (mcp.seatable.com), paso a paso y sin programar.'
 ---
 
 En esta guía, conectará ChatGPT con su base de SeaTable. Una vez configurado, podrá hacer preguntas a ChatGPT sobre sus datos y hacer que edite entradas directamente desde el chat. La configuración tarda unos cinco minutos.

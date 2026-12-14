@@ -4,8 +4,8 @@ description: 'Connect ChatGPT to your SeaTable base via the MCP server — expla
 weight: 5
 url: '/en/help/connect-ai-agent-with-chatgpt'
 seo:
-    title: 'Connect SeaTable with ChatGPT — Setup in 5 Minutes'
-    description: 'How to connect ChatGPT to your SeaTable base via MCP server: create an app, authorize via OAuth, and ask your first question.'
+    title: 'Connect ChatGPT to SeaTable via MCP Server'
+    description: 'Connect ChatGPT to your SeaTable base with the official SeaTable MCP server (mcp.seatable.com) – step by step, no programming required.'
 ---
 
 In this guide, you will connect ChatGPT to your SeaTable base. Once set up, you can ask ChatGPT questions about your data and have it edit entries directly from the chat. The setup takes about five minutes.

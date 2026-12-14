@@ -5,6 +5,7 @@ seo:
     title: 'Excel grátis | Folhas de cálculo | Ferramentas em comparação'
     description: 'Gostaria de utilizar o Excel gratuitamente? Descubra alternativas inteligentes ao Excel na nossa publicação do blogue. Folhas de cálculo eficientes'
 date: 2025-03-06
+lastmod: 2026-12-11
 categories:
     - 'best-practice'
 tags:
@@ -26,7 +27,7 @@ Descubra abaixo como utilizar o Excel gratuitamente e que outros programas de fo
 
 O Excel é o programa de folha de cálculo do gigante tecnológico norte-americano Microsoft e é uma das aplicações do Microsoft 365. Com uma **conta Microsoft gratuita**, pode utilizar o Excel exclusivamente online - incluindo 5 gigabytes de armazenamento na nuvem. Como a Microsoft também oferece a aplicação móvel Excel gratuitamente, pode instalar o Excel em dispositivos Android e iOS gratuitamente. Isto pode ser suficiente para algumas aplicações.
 
-No entanto, se necessitar da versão completa para ambiente de trabalho para Windows ou macOS, terá de fazer uma grande aposta. Uma assinatura **Microsoft 365** para uma pessoa custa 69 euros por ano ou 7 euros por mês para utilizadores domésticos e até 11,70 euros mais IVA por utilizador e mês para empresas. Por isso, vale mesmo a pena procurar outros fornecedores e testar gratuitamente um ou outro programa de folha de cálculo.
+No entanto, se necessitar da versão completa para ambiente de trabalho para Windows ou macOS, terá de fazer uma grande aposta. Para isso é necessária uma **assinatura paga do Microsoft 365**. Por isso, vale mesmo a pena procurar outros fornecedores e testar gratuitamente um ou outro programa de folha de cálculo.
 
 ## Folhas de cálculo gratuitas, ao contrário do Excel
 
@@ -81,7 +82,7 @@ De acordo com o paradigma de código aberto, o Calc também promove a **portabil
 
 ### Desvantagens do Calc em relação ao Excel
 
-A verdade, porém, é que o Calc oferece apenas **suporte limitado a macros** e não é flexível quando se trata de conectar fontes de dados externas. Isto torna-o inadequado para muitos utilizadores comerciais. Para os utilizadores mais exigentes, a **falta de capacidade de multithreading** e a ausência de **Power Pivot** são outros argumentos de peso contra o Calc. Os utilizadores menos ambiciosos irão provavelmente notar a **reduzida seleção de tipos de gráficos**. Os gráficos em cascata e os histogramas, por exemplo, não estão disponíveis.
+A verdade, porém, é que o Calc oferece apenas **suporte limitado a macros** e não é flexível quando se trata de conectar fontes de dados externas. Isto torna-o inadequado para muitos utilizadores comerciais. Para os utilizadores mais exigentes, a ausência de **Power Pivot** é outro argumento de peso contra o Calc.
 
 Se trabalhar apenas um pouco com as funções avançadas, não terá problemas em começar ou mudar para o Calc. A interface de utilizador do Calc é clara e os menus estão estruturados de forma lógica. A história é diferente para os utilizadores experientes do Excel. No início, verão a sua eficiência de trabalho diminuir, uma vez que têm de procurar as funções pretendidas com mais frequência. Não é o aspeto menos moderno da **interface do utilizador** que é decisivo aqui, mas a diferente organização das funções e a forma como funcionam.
 
@@ -95,7 +96,7 @@ O **PlanMaker** é o aplicativo de planilha eletrônica do SoftMaker Office Suit
 
 ![PlanMaker](Screenshot_PlanMaker.jpg)
 
-Se procura uma aplicação de folha de cálculo que possa utilizar gratuitamente, ao contrário do Excel, ficará desiludido com o PlanMaker à partida: a subscrição anual para cinco estações de trabalho custa cerca de 200 euros, a licença para cinco computadores privados no mesmo agregado familiar ou um computador empresarial custa 29,90 euros por ano ou 2,99 euros por mês. Se não quiser gastar nada, pode encontrar uma versão de funções limitadas do SoftMaker Office Suite sob o nome **FreeOffice**, que lhe permite utilizar uma modificação do Excel permanentemente de forma gratuita.
+A suite completa SoftMaker Office é paga. Com o nome **FreeOffice** existe, no entanto, uma versão com menos funções que é gratuita de forma permanente para uso privado e profissional.
 
 ### A mesma gama de funções do Excel
 
@@ -143,13 +144,13 @@ Mas estaria a fazer uma injustiça ao Zoho Sheet se lhe negasse toda a sua indiv
 
 Um dos pontos fortes do Zoho Sheet, que o torna particularmente recomendável para pessoas que estão a mudar do Excel, é o seu **suporte macro**, que também inclui suporte para Visual Basic for Applications (VBA). O poderoso motor de scripting do Google Sheets requer scripts baseados em JavaScript para as macros do Google Apps. Para os utilizadores do Excel que anteriormente desenvolviam em VBA, isto significa um grande ajustamento ou a aprendizagem de uma nova linguagem de programação.
 
-A corrida entre o Zoho Sheet e o Google Sheets é renhida e a questão de qual é a melhor folha de cálculo não pode ser respondida sem o contexto da aplicação específica. Especialmente quando se trata de **visualização de dados**, o Zoho Sheet oferece menos opções do que o Google Sheets. O Zoho também não suporta desenhos. Para alguns utilizadores, o **limite de 65.000 linhas e 256 colunas** também pode ser uma limitação significativa. Em todo o caso, o Zoho Sheet é um bom programa de folhas de cálculo para todos os novos utilizadores que não consideram uma folha de cálculo do Excel sem uma macro como uma verdadeira folha de cálculo do Excel.
+A corrida entre o Zoho Sheet e o Google Sheets é renhida e a questão de qual é a melhor folha de cálculo não pode ser respondida sem o contexto da aplicação específica. Especialmente quando se trata de **visualização de dados**, o Zoho Sheet oferece menos opções do que o Google Sheets. O Zoho também não suporta desenhos. Para alguns utilizadores, o **limite de 10 milhões de células por folha de cálculo** também pode ser uma limitação. Em todo o caso, o Zoho Sheet é um bom programa de folhas de cálculo para todos os novos utilizadores que não consideram uma folha de cálculo do Excel sem uma macro como uma verdadeira folha de cálculo do Excel.
 
 ## Ethercalc
 
 ### O programa de folha de cálculo de código aberto para uma colaboração fácil
 
-O menos conhecido **Ethercalc** é uma aplicação de folha de cálculo simples, baseada na Web, desenvolvida por uma pequena comunidade. Como é um software de código aberto, pode descarregar o Ethercalc como substituto do Excel **de graça** e utilizá-lo sem restrições. Os criadores fornecem pacotes para todas as principais plataformas de servidores, incluindo uma imagem Docker. [Aqui](https://ethercalc.net) pode testar e utilizar a aplicação sem registo de utilizador.
+O menos conhecido **Ethercalc** é uma aplicação de folha de cálculo simples, baseada na Web, desenvolvida por uma pequena comunidade. Como é um software de código aberto, pode descarregar o Ethercalc como substituto do Excel **de graça** e utilizá-lo sem restrições. Os criadores fornecem pacotes para todas as principais plataformas de servidores, incluindo uma imagem Docker.
 
 ### Pequeno leque de funções
 
@@ -175,7 +176,7 @@ Os campos de seleção simples são semelhantes às listas pendentes que podem s
 
 ### Folhas de cálculo com o poder das bases de dados sem código e dos criadores de aplicações
 
-Outra função do SeaTable que não está disponível em nenhuma das outras aplicações são as **ligações**. Com as ligações, os registos de dados podem ser relacionados entre si e as dependências e afiliações podem ser mapeadas (não confundir com as referências de células no Excel). Isto é possível tanto dentro de uma tabela como em [todas as tabelas de uma base de dados]({{< relref "posts/relationale-datenbank" >}}). Os dados ligados podem ser facilmente analisados graficamente e tabularmente na folha de cálculo baseada no browser, utilizando as **funções de análise** associadas. SeaTable oferece funcionalidades que, de outra forma, só são conhecidas a partir de bases de dados e é a solução ideal para utilizar folhas de cálculo como o Excel gratuitamente.
+Outra função do SeaTable que nenhuma das outras folhas de cálculo desta comparação oferece são as **ligações**. Com as ligações, os registos de dados podem ser relacionados entre si e as dependências e afiliações podem ser mapeadas (não confundir com as referências de células no Excel). Isto é possível tanto dentro de uma tabela como em [todas as tabelas de uma base de dados]({{< relref "posts/relationale-datenbank" >}}). Os dados ligados podem ser facilmente analisados graficamente e tabularmente na folha de cálculo baseada no browser, utilizando as **funções de análise** associadas. SeaTable oferece funcionalidades que, de outra forma, só são conhecidas a partir de bases de dados e é a solução ideal para utilizar folhas de cálculo como o Excel gratuitamente.
 
 Os principiantes no SeaTable terão primeiro de se habituar a definir os tipos de colunas antes de introduzir dados e a pensar em termos de **lógica de base de dados** entre tabelas. No entanto, a **interface intuitiva do utilizador** torna este desafio controlável. A migração a partir do Excel é facilitada com [funções de importação para ficheiros CSV e XLSX]({{< relref "help/startseite/import-von-daten/import-von-excel-dateien-in-seatable" >}}). No entanto, devido aos formatos de dados utilizados pelo SeaTable, a informação pode perder-se durante a importação.
 
@@ -187,15 +188,15 @@ Naturalmente, SeaTable também tem as funções clássicas de uma folha de cálc
 
 Os [Plugins]({{< relref "help/base-editor/plugins/alle-plugins-in-der-uebersicht" >}}) do SeaTables oferecem opções de visualização avançadas para tipos de dados não numéricos: No plugin de mapa, os dados de endereço e geoposição podem ser apresentados num mapa e a vista de galeria apresenta claramente os dados de imagem armazenados numa tabela em álbuns. Os dados de compromissos introduzidos numa tabela podem ser visualizados na vista de calendário ou de cronologia e a vista Kanban apresenta fluxos de trabalho com diferentes fases, como só é conhecido nas aplicações de [gestão de projectos]({{< relref "pages/landing-pages/industry-solutions/project-management" >}}).
 
-Também é possível criar as suas próprias aplicações com SeaTable sem quaisquer conhecimentos de programação. Uma aplicação é constituída por páginas que pode reunir no [No-Code-App-Builder]({{< relref "help/app-builder/app-verwaltung/universelle-app" >}}) integrado, utilizando vários tipos de páginas. Uma aplicação acede aos dados do SeaTable e apresenta-os de forma optimizada para o utilizador. A vantagem: O design da aplicação pode ser utilizado para controlar com precisão os dados que um utilizador vê, a forma como os dados são visualizados e como podem interagir com os dados. Isto permite que os fluxos de trabalho sejam mapeados com precisão.
+Também é possível criar as suas próprias aplicações com SeaTable sem quaisquer conhecimentos de programação. Uma aplicação é constituída por páginas que pode reunir no [criador de apps no-code]({{< relref "pages/landing-pages/use-cases/no-code-app-builder" >}}) integrado, utilizando vários tipos de páginas. Uma aplicação acede aos dados do SeaTable e apresenta-os de forma optimizada para o utilizador. A vantagem: O design da aplicação pode ser utilizado para controlar com precisão os dados que um utilizador vê, a forma como os dados são visualizados e como podem interagir com os dados. Isto permite que os fluxos de trabalho sejam mapeados com precisão.
 
 ### Na nuvem ou nos seus próprios servidores
 
-Como uma arma flexível para todos os fins, SeaTable também não faz concessões no que diz respeito ao **modo de funcionamento**. SeaTable pode ser convenientemente utilizado na [nuvem]({{< relref "pages/product/seatable-cloud" >}}) ou como uma [solução auto-hospedada]({{< relref "pages/product/seatable-server" >}}). Ao contrário dos outros concorrentes do Excel baseados na Web, SeaTable também está disponível como software para o seu próprio servidor. Desta forma, SeaTable é ideal para todos aqueles que são confrontados com requisitos rigorosos de proteção de dados.
+Como uma arma flexível para todos os fins, SeaTable também não faz concessões no que diz respeito ao **modo de funcionamento**. SeaTable pode ser convenientemente utilizado na [nuvem]({{< relref "pages/product/seatable-cloud" >}}) ou como uma [solução auto-hospedada]({{< relref "pages/product/seatable-server" >}}). Ao contrário do Google Sheets e do Zoho Sheet, SeaTable também está disponível como software para o seu próprio servidor. Desta forma, SeaTable é ideal para todos aqueles que são confrontados com requisitos rigorosos de proteção de dados.
 
 A [Subscrição Gratuita]({{< relref "pages/prices" >}}) é permanentemente gratuita e suficiente para utilização privada. As versões pagas Plus e Enterprise oferecem funções alargadas para utilização empresarial, tais como aprovações definidas pelo utilizador, automatizações e personalizações. A [Nuvem Dedicada]({{< relref "pages/product/seatable-dedicated" >}}) também possui autenticação de utilizador central e suporte para armazenamento de objectos.
 
-SeaTable segue um caminho semelhante ao do Google Sheets – agradavelmente convencional para os programadores – no que diz respeito às extensões. Extensões como automatizações, integrações e adições funcionais podem ser desenvolvidas com um esforço gerível através da API e do SDK. Dada a pouca idade da solução, será interessante ver que novas funcionalidades serão adicionadas no futuro.
+SeaTable segue um caminho semelhante ao do Google Sheets – agradavelmente convencional para os programadores – no que diz respeito às extensões. Extensões como automatizações, integrações e adições funcionais podem ser desenvolvidas com um esforço gerível através da API e do SDK.
 
 ## Utilizar folhas de cálculo que são gratuitas em comparação com o Excel
 
@@ -203,6 +204,6 @@ Se quiser uma folha de cálculo poderosa, não precisa de usar o Excel! Os progr
 
 Os programas de folha de cálculo conhecidos nesta comparação são funcionalmente semelhantes ao Excel e oferecem uma experiência de utilização semelhante. As soluções na nuvem são concorrentes de pleno direito do Excel que mapeiam a maioria das funções do Excel e também ganham pontos com as funções de colaboração.
 
-O SeaTable destaca-se da multidão graças aos seus formatos de dados alargados, funções de base de dados e criador de aplicações. SeaTable é a única aplicação nesta comparação que está disponível tanto como uma aplicação na nuvem como auto-hospedada. Isto significa que cada utilizador é livre de escolher entre a soberania dos dados e a conveniência.
+O SeaTable destaca-se da multidão graças aos seus formatos de dados alargados, funções de base de dados e criador de aplicações. Tal como o Ethercalc, SeaTable pode ser utilizado na nuvem e no seu próprio servidor, mas com muito mais funções. Isto significa que cada utilizador é livre de escolher entre a soberania dos dados e a conveniência.
 
 [Registe-se agora gratuitamente e experimente o SeaTable]({{< relref "pages/registration" >}})

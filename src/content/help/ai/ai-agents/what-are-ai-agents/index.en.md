@@ -4,8 +4,8 @@ description: 'AI agents access your SeaTable data directly via MCP. Learn how it
 weight: 1
 url: '/help/what-are-ai-agents'
 seo:
-    title: 'What Are AI Agents and How Do They Work with SeaTable?'
-    description: 'AI agents connect directly to your SeaTable data via the MCP Server. Read, write and analyze your data in natural language — no programming skills required.'
+    title: 'SeaTable MCP Server: Connect AI Agents to Your Data'
+    description: 'The official SeaTable MCP server (mcp.seatable.com, open source under MIT) connects AI agents like Claude, ChatGPT and Cursor to your data: read, write and analyze in natural language.'
 ---
 
 AI assistants like Claude, ChatGPT or Copilot are powerful tools — but they have a fundamental problem: they don't know your data. If you want to ask a question about your projects, customers or inventory, you first have to export the data, paste it into the chat and explain to the AI what the columns mean. This is cumbersome and error-prone.

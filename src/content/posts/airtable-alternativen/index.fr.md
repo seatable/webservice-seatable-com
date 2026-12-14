@@ -332,7 +332,7 @@ Il n'y a pas de réponse générale. Airtable est une entreprise américaine sou
 {{< /faq >}}
 
 {{< faq "Qu'est-ce qui change avec le rachat par Bending Spoons ?" >}}
-Le rachat a été finalisé le 4 septembre 2026. Aucun changement concret des prix et des formules n'a été annoncé à ce jour.
+Le rachat a été finalisé le 4 septembre 2026. Aucun changement concret des prix et des formules n'a été annoncé à ce jour. Ce que cela signifie pour les clients et comment exporter vos données : [Airtable et Bending Spoons]({{< relref "posts/airtable-bending-spoons" >}}).
 {{< /faq >}}
 
 {{< faq "Existe-t-il une alternative gratuite à Airtable ?" >}}

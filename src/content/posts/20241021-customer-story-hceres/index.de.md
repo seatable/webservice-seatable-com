@@ -1,10 +1,11 @@
 ---
-title: 'Effektive Datenverwaltung beim Hcéres mit SeaTable'
+title: 'Hcéres ersetzt Excel-Tabellen durch SeaTable, um Evaluationen vorzubereiten'
 description: 'Lesen Sie mehr darüber, wie eine unabhängige öffentliche Behörde SeaTable nutzt.'
 seo:
-    title: 'Customer Story Hcéres: Effektive Datenverwaltung | SeaTable'
+    title: 'Hcéres: Daten für Evaluationen mit SeaTable verwalten'
     description: 'Erfahren Sie, wie SeaTable die Zusammenarbeit mit den Evaluationsabteilungen enorm verbesserte, intuitiv, anpassbar und sicher machte'
 date: 2024-10-21
+lastmod: 2026-12-10
 categories:
     - 'customer-story'
 tags:
@@ -17,6 +18,14 @@ aliases:
     - '/de/effektive-datenverwaltung-beim-hceres-mit-seatable'
     - '/de/customer-story/hceres-effektive-datenverwaltung'
 ---
+
+{{< info-box headline="Kurz gesagt" >}}
+- **Organisation:** Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (Hcéres), unabhängige Behörde in Frankreich
+- **Vorher:** Abläufe in Excel-Tabellen mit verstreuten Daten
+- **Start:** ein Proof of Concept in einer Abteilung für Vereinbarungen und Listen möglicher Gutachter
+- **Heute:** mehrere Abteilungen und Evaluationsbereiche, um Gutachtergremien zusammenzustellen und Evaluationen vorzubereiten
+- **Ergebnis:** eine zentrale Datenbank, abgestufte Rechte und schnelle Berichte über gefilterte Ansichten
+{{< /info-box >}}
 
 Der Haut Conseil de l’évaluation de la recherche et de l’enseignement supérieur (Hcéres) ist eine unabhängige öffentliche Behörde in Frankreich, die durch die Artikel L. 114-3-1 bis L. 114-3-6 sowie R. 114-1 bis R. 114-23 des französischen Forschungsgesetzes geregelt wird. Zu den Hauptaufgaben des Hcéres gehören:
 
@@ -41,7 +50,7 @@ Um die Herausforderungen der Datenverwaltung zu meistern, entschied sich das Dé
 
 ## Implementierung von SeaTable bei Hcéres
 
-Die Einführung von SeaTable begann mit einem Proof of Concept (POC) in einem einzigen Abteil. Diese Pilotphase konzentrierte sich auf die Verwaltung von Konventionen und potenziellen Expertenlisten. Aufgrund des Erfolgs dieses Tests wurde SeaTable schrittweise auf weitere Abteilungen und Evaluationsdienste des Hcéres ausgedehnt. Heute nutzt die Behörde die [No-Code-Plattform]({{< relref "/" >}}) SeaTable, um Evaluierungskomitees effizient zu bilden und den Vorbereitungsprozess für Evaluierungen zu straffen.
+Die Einführung von SeaTable begann mit einem Proof of Concept (POC) in einem einzigen Abteil. Diese Pilotphase konzentrierte sich auf die Verwaltung von Konventionen und potenziellen Expertenlisten. Aufgrund des Erfolgs dieses Tests wurde SeaTable schrittweise auf weitere Abteilungen und Evaluationsdienste des Hcéres ausgedehnt. Heute nutzt die Behörde die [KI No-Code-Plattform]({{< relref "/" >}}) SeaTable, um Evaluierungskomitees effizient zu bilden und den Vorbereitungsprozess für Evaluierungen zu straffen.
 
 ![Beratung beim digitalen Umbruch mit SeaTable](pexels-edmond-dantes-4342496-1.jpg)
 
@@ -62,6 +71,12 @@ Clément Bréhin, technischer Projektleiter, fügt hinzu: „SeaTable hat unsere
 ## Fazit: Hcéres verbessert seine Datenverwaltung – und Sie können das auch
 
 SeaTable hat sich als wertvolle Plattform erwiesen, um die Datenverwaltung und Zusammenarbeit beim Hcéres zu verbessern. Durch die Zentralisierung der Daten und die einfache Handhabung wurde die Effizienz gesteigert und die Prozesse vereinfacht. Andere Organisationen können ebenfalls von den Vorteilen dieser flexiblen Lösung profitieren.
+
+### Weiterlesen
+
+- [SeaTable für die digitale Verwaltung]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}): Vorlagen, Sicherheit und Betriebsarten
+- [SeaTable für Hochschulen und Forschung]({{< relref "pages/landing-pages/industry-solutions/higher-education" >}})
+- [openDesk und La Suite numérique: der Leitfaden]({{< relref "posts/staatliche-tools-kommunen-frankreich" >}})
 
 ### Optimieren Sie Ihre Datenverwaltung mit SeaTable
 

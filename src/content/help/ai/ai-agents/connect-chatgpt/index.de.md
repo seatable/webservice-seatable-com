@@ -4,8 +4,8 @@ description: 'Verbinden Sie ChatGPT über den MCP Server mit Ihrer SeaTable-Base
 weight: 5
 url: '/de/hilfe/ki-agent-mit-chatgpt-verbinden'
 seo:
-    title: 'SeaTable mit ChatGPT verbinden — Einrichtung in 5 Minuten'
-    description: 'So verbinden Sie ChatGPT per MCP Server mit Ihrer SeaTable-Base: App anlegen, OAuth-Verbindung herstellen und die erste Frage stellen.'
+    title: 'ChatGPT per MCP-Server mit SeaTable verbinden'
+    description: 'ChatGPT mit dem offiziellen MCP-Server von SeaTable (mcp.seatable.com) mit Ihrer Base verbinden – Schritt für Schritt, ohne Programmierung.'
 ---
 
 In dieser Anleitung verbinden Sie ChatGPT mit Ihrer SeaTable-Base. Nach der Einrichtung können Sie ChatGPT Fragen zu Ihren Daten stellen und Einträge direkt aus dem Chat heraus bearbeiten lassen. Die Einrichtung dauert etwa fünf Minuten.

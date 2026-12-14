@@ -5,6 +5,7 @@ seo:
     title: 'Excel kostenlos | Tabellenkalkulation | Tools im Vergleich'
     description: 'Möchten Sie Excel kostenlos nutzen? Entdecken Sie in unserem Blogbeitrag clevere Excel Alternativen. Effiziente Tabellenkalkulation'
 date: 2025-03-06
+lastmod: 2026-12-11
 categories:
     - 'best-practice'
 tags:
@@ -24,7 +25,7 @@ Erfahren Sie im Folgenden, wie Sie Excel kostenlos nutzen und welche anderen Tab
 
 Excel ist das Tabellenkalkulationsprogramm des US-amerikanischen Tech-Riesen Microsoft und gehört zu den Microsoft-365-Anwendungen. Mit einem **kostenlosen Microsoft-Konto** können Sie Excel ausschließlich online verwenden – samt 5 Gigabyte Cloudspeicher. Da Microsoft auch die mobile Excel App kostenlos anbietet, können Sie Excel gratis auf Android- und iOS-Geräten installieren. Für manche Anwendungsfälle mag dies bereits ausreichen.
 
-Wenn Sie stattdessen aber die Desktop-Vollversion für Windows oder macOS benötigen, müssen Sie tief in die Tasche greifen. Ein **Microsoft-365-Abonnement** für eine Person kostet für zu Hause 69 Euro im Jahr bzw. 7 Euro im Monat und für Unternehmen sogar 11,70 Euro zzgl. MwSt. pro Benutzer und Monat. Daher lohnt es sich auf jeden Fall, sich mit anderen Anbietern zu beschäftigen und das ein oder andere Tabellenprogramm kostenlos zu testen.
+Wenn Sie stattdessen aber die Desktop-Vollversion für Windows oder macOS benötigen, ist ein kostenpflichtiges **Microsoft-365-Abonnement** nötig. Daher lohnt es sich auf jeden Fall, sich mit anderen Anbietern zu beschäftigen und das ein oder andere Tabellenprogramm kostenlos zu testen.
 
 ## Tabellenkalkulationen, die im Gegensatz zu Excel kostenlos sind
 
@@ -79,7 +80,7 @@ Dem Open-Source-Paradigma folgend fördert Calc auch die **Datenportabilität**:
 
 ### Nachteile von Calc im Vergleich zu Excel
 
-Zur Wahrheit gehört aber auch, dass Calc nur eine **eingeschränkte Makro-Unterstützung** mitbringt und sich nicht flexibel bei der Anbindung externer Datenquellen zeigt. Damit fällt es für viele gewerbliche Nutzer aus. Für Heavy User ist weiterhin die **fehlende Multithreading-Fähigkeit** und das Fehlen von **Power Pivot** ein gewichtiges Argument gegen Calc. Weniger ambitionierten Benutzern wird am ehesten die **reduzierte Auswahl an Diagrammtypen** auffallen. Wasserfall-Charts und Histogramme stehen beispielsweise nicht zur Verfügung.
+Zur Wahrheit gehört aber auch, dass Calc nur eine **eingeschränkte Makro-Unterstützung** mitbringt und sich nicht flexibel bei der Anbindung externer Datenquellen zeigt. Damit fällt es für viele gewerbliche Nutzer aus. Für Heavy User ist zudem das Fehlen von **Power Pivot** ein gewichtiges Argument gegen Calc.
 
 Wenn Sie mit den fortgeschrittenen Funktionen nur wenig arbeiten, werden Sie beim Einstieg bzw. Umstieg auf Calc keine Probleme haben. Die Benutzeroberfläche von Calc ist übersichtlich und die Menüs sind logisch strukturiert. Etwas Anderes ist es bei erfahrenen Excel Usern. Diese werden zu Beginn ihre Arbeitseffizienz abwärts gehen sehen, da sie häufiger nach den gewünschten Funktionen suchen müssen. Dabei ist nicht die weniger modern wirkende Optik der **Benutzeroberfläche** entscheidend, sondern die abweichende Organisation von Funktionen und deren Funktionsweise.
 
@@ -93,7 +94,7 @@ Ein weiteres Hindernis für den Wechsel auf Calc ist die unvollständige Unterst
 
 ![PlanMaker](Screenshot_PlanMaker.jpg)
 
-Wenn Sie eine Tabellenkalkulation suchen, die Sie anders als Excel kostenlos nutzen können, werden Sie mit PlanMaker zunächst enttäuscht: Das jährliche Abonnement für fünf Arbeitsplätze kostet rund 200 Euro, die Lizenz für fünf private Computer desselben Haushalts oder einen geschäftlichen Computer liegt bei 29,90 Euro pro Jahr oder 2,99 Euro pro Monat. Wenn Sie partout nichts ausgeben wollen, finden Sie unter dem Namen **FreeOffice** eine funktionseingeschränkte Version der SoftMaker Office Suite, mit der Sie dauerhaft eine Abwandlung von Excel kostenlos nutzen können.
+Die Vollversion SoftMaker Office ist kostenpflichtig. Unter dem Namen **FreeOffice** gibt es aber eine funktionseingeschränkte Version, die für private und geschäftliche Zwecke dauerhaft kostenlos ist.
 
 ### Gleicher Funktionsumfang wie Excel
 
@@ -141,13 +142,13 @@ Man tut Zoho Sheet aber Unrecht, wenn man ihm komplett die Individualität abspr
 
 Eine Stärke von Zoho Sheet, die es insbesondere für Umsteiger von Excel empfehlenswert macht, ist seine **Makro-Unterstützung**, die auch eine solche für Visual Basic for Applications (VBA) beinhaltet. Die leistungsfähige Scripting Engine von Google Sheets benötigt für Makros Google Apps Skripte, die auf JavaScript basieren. Für Excel Benutzer, die bisher in VBA entwickelten, bedeutet das eine massive Umgewöhnung bzw. das Erlernen einer neuen Programmiersprache.
 
-Das Rennen zwischen Zoho Sheet und Google Sheets ist ein enges und die Frage nach der überlegenen Tabellenkalkulation lässt sich nicht ohne den Kontext der konkreten Anwendung beantworten. Gerade bei der **Datenvisualisierung** bietet Zoho Sheet weniger Optionen als Google Sheets. Auch wird das Zeichnen von Zoho nicht unterstützt. Für einige Benutzer ist eventuell auch die **Limitierung auf 65.000 Zeilen und 256 Spalten** eine maßgebliche Einschränkung. Ein gutes Tabellenprogramm ist Zoho Sheet in jedem Fall für all die Umsteiger, die ein Excel Sheet ohne Makro nicht als echtes Excel Spreadsheet betrachten.
+Das Rennen zwischen Zoho Sheet und Google Sheets ist ein enges und die Frage nach der überlegenen Tabellenkalkulation lässt sich nicht ohne den Kontext der konkreten Anwendung beantworten. Gerade bei der **Datenvisualisierung** bietet Zoho Sheet weniger Optionen als Google Sheets. Auch wird das Zeichnen von Zoho nicht unterstützt. Für einige Benutzer ist eventuell auch die **Grenze von 10 Millionen Zellen pro Tabellendokument** eine Einschränkung. Ein gutes Tabellenprogramm ist Zoho Sheet in jedem Fall für all die Umsteiger, die ein Excel Sheet ohne Makro nicht als echtes Excel Spreadsheet betrachten.
 
 ## Ethercalc
 
 ### Die Open-Source-Tabellenkalkulation für einfache Zusammenarbeit
 
-Das weniger bekannte **Ethercalc** ist eine simple, webbasierte Spreadsheet-Anwendung, die von einer kleinen Community entwickelt wird. Da es eine Open Source Software ist, können Sie sich Ethercalc als Ersatz für Excel **kostenlos** herunterladen und es uneingeschränkt nutzen. Die Entwickler stellen Pakete für alle wichtigen Serverplattformen inkl. eines Docker Images zur Verfügung. [Hier](https://ethercalc.net) können Sie die Anwendung ohne Benutzeranmeldung testen und nutzen.
+Das weniger bekannte **Ethercalc** ist eine simple, webbasierte Spreadsheet-Anwendung, die von einer kleinen Community entwickelt wird. Da es eine Open Source Software ist, können Sie sich Ethercalc als Ersatz für Excel **kostenlos** herunterladen und es uneingeschränkt nutzen. Die Entwickler stellen Pakete für alle wichtigen Serverplattformen inkl. eines Docker Images zur Verfügung.
 
 ### Geringer Funktionsumfang
 
@@ -173,7 +174,7 @@ Einfachauswahlfelder sind den Drop-down-Listen, die Sie in Excel via Datenvalidi
 
 ### Tabellenkalkulation mit der Power von No-Code-Datenbanken und App-Buildern
 
-Eine weitere Funktion von SeaTable, die in keiner der anderen Anwendungen zur Verfügung steht, sind **Verknüpfungen**. Mit Verknüpfungen lassen sich Datensätze miteinander in Beziehung setzen und Abhängigkeiten sowie Zugehörigkeiten abbilden (nicht zu verwechseln mit Zellverweisen in Excel). Dies geht sowohl innerhalb einer Tabelle als auch [über alle Tabellen in einer Datenbank hinweg]({{< relref "posts/relationale-datenbank" >}}). Über dazugehörige **Analysefunktionen** lassen sich die verknüpften Daten in der Browser-basierten Tabellenkalkulation spielend einfach grafisch und tabellarisch auswerten. SeaTable bringt Funktionalitäten mit, die man sonst nur aus Datenbanken kennt, und ist die optimale Lösung, um Spreadsheets wie in Excel kostenlos nutzen zu können.
+Eine weitere Funktion von SeaTable, die keine der anderen Tabellenkalkulationen in diesem Vergleich bietet, sind **Verknüpfungen**. Mit Verknüpfungen lassen sich Datensätze miteinander in Beziehung setzen und Abhängigkeiten sowie Zugehörigkeiten abbilden (nicht zu verwechseln mit Zellverweisen in Excel). Dies geht sowohl innerhalb einer Tabelle als auch [über alle Tabellen in einer Datenbank hinweg]({{< relref "posts/relationale-datenbank" >}}). Über dazugehörige **Analysefunktionen** lassen sich die verknüpften Daten in der Browser-basierten Tabellenkalkulation spielend einfach grafisch und tabellarisch auswerten. SeaTable bringt Funktionalitäten mit, die man sonst nur aus Datenbanken kennt, und ist die optimale Lösung, um Spreadsheets wie in Excel kostenlos nutzen zu können.
 
 SeaTable Einsteiger werden sich zunächst daran gewöhnen müssen, vor der Datenerfassung die Spaltentypen zu definieren und tabellenübergreifend in einer **Datenbank-Logik** zu denken. Die **intuitive Benutzeroberfläche** macht diese Herausforderung jedoch überschaubar. Die Migration von Excel wird mit [Importfunktionen für CSV- und XLSX-Dateien]({{< relref "help/startseite/import-von-daten/import-von-excel-dateien-in-seatable" >}}) erleichtert. Aufgrund der von SeaTable verwendeten Datenformate können beim Import aber Informationsverluste entstehen.
 
@@ -185,15 +186,15 @@ Natürlich verfügt SeaTable auch über die klassischen Funktionen einer Tabelle
 
 SeaTables [Plugins]({{< relref "help/base-editor/plugins/alle-plugins-in-der-uebersicht" >}}) bieten erweiterte Visualisierungsoptionen für nicht-numerische Datentypen: Im Karten-Plugin lassen sich Adress- und Geopositionsdaten auf einer Karte darstellen und die Galerie-Ansicht zeigt die in einer Tabelle abgelegten Bilddaten übersichtlich in Alben an. In einer Tabelle erfasste Termindaten lassen sich in der Kalender- oder in der Zeitleisten-Ansicht anzeigen und die Kanban-Ansicht stellt Workflows mit verschiedenen Phasen dar, wie man es sonst nur aus [Projektmanagement]({{< relref "pages/landing-pages/industry-solutions/project-management" >}})\-Anwendungen kennt.
 
-Zudem können Sie mit SeaTable ohne Programmierkenntnisse eigene Apps erstellen. Eine App besteht aus Seiten, die Sie im integrierten [No-Code-App-Builder]({{< relref "help/app-builder/app-verwaltung/universelle-app" >}}) mithilfe verschiedener Seitentypen zusammenstellen können. Eine App greift dabei auf die Daten in SeaTable zu und stellt diese für die Benutzer optimal dar. Der Vorteil: Über das App-Design lässt sich präzise steuern, welche Daten ein Benutzer sieht, wie die Daten visualisiert werden und wie er mit den Daten interagieren kann. Dadurch lassen sich Workflows akkurat abbilden.
+Zudem können Sie mit SeaTable ohne Programmierkenntnisse eigene Apps erstellen. Eine App besteht aus Seiten, die Sie im integrierten [No-Code App Builder]({{< relref "pages/landing-pages/use-cases/no-code-app-builder" >}}) mithilfe verschiedener Seitentypen zusammenstellen können. Eine App greift dabei auf die Daten in SeaTable zu und stellt diese für die Benutzer optimal dar. Der Vorteil: Über das App-Design lässt sich präzise steuern, welche Daten ein Benutzer sieht, wie die Daten visualisiert werden und wie er mit den Daten interagieren kann. Dadurch lassen sich Workflows akkurat abbilden.
 
 ### In der Cloud oder auf eigenen Servern
 
-Als flexible Allzweckwaffe macht SeaTable auch beim Thema **Betriebsart** keine Kompromisse. SeaTable lässt sich komfortabel in der [Cloud]({{< relref "pages/product/seatable-cloud" >}}) oder als [selbstgehostete Lösung]({{< relref "pages/product/seatable-server" >}}) verwenden. Anders als die anderen webbasierten Excel Konkurrenten gibt es SeaTable also auch als Software für den eigenen Server. Auf diese Weise bietet sich SeaTable für all diejenigen an, die mit strikten Datenschutzanforderungen konfrontiert sind.
+Als flexible Allzweckwaffe macht SeaTable auch beim Thema **Betriebsart** keine Kompromisse. SeaTable lässt sich komfortabel in der [Cloud]({{< relref "pages/product/seatable-cloud" >}}) oder als [selbstgehostete Lösung]({{< relref "pages/product/seatable-server" >}}) verwenden. Anders als Google Sheets und Zoho Sheet gibt es SeaTable also auch als Software für den eigenen Server. Auf diese Weise bietet sich SeaTable für all diejenigen an, die mit strikten Datenschutzanforderungen konfrontiert sind.
 
 Das [Free Abonnement]({{< relref "pages/prices" >}}) ist dauerhaft kostenlos und für den privaten Gebrauch ausreichend. Die kostenpflichtigen Versionen Plus und Enterprise bieten erweiterte Funktionen für den Unternehmenseinsatz wie z. B. benutzerdefinierte Freigaben, Automationen und Customizing. Die [Dedicated Cloud]({{< relref "pages/product/seatable-dedicated" >}}) verfügt zudem über eine zentrale Benutzer-Authentifizierung und Objektspeicher-Unterstützung.
 
-Einen ähnlichen Weg wie Google Sheets – für Entwickler angenehm konventionell – geht SeaTable bei den Erweiterungen. Per API und SDK lassen sich Erweiterungen wie Automatisierungen, Integrationen und Funktionsergänzungen mit überschaubarem Aufwand entwickeln. Angesichts des jungen Alters der Lösung wird es spannend sein zu sehen, welche Neuerungen in Zukunft dazukommen werden.
+Einen ähnlichen Weg wie Google Sheets – für Entwickler angenehm konventionell – geht SeaTable bei den Erweiterungen. Per API und SDK lassen sich Erweiterungen wie Automatisierungen, Integrationen und Funktionsergänzungen mit überschaubarem Aufwand entwickeln.
 
 ## Nutzen Sie Tabellenkalkulationen, die im Vergleich zu Excel kostenlos sind
 
@@ -201,6 +202,6 @@ Wenn Sie eine leistungsfähige Tabellenkalkulation haben möchten, müssen Sie n
 
 Die bekannten Tabellenprogramme in diesem Vergleich sind Excel funktional ähnlich und bieten eine ähnliche Benutzererfahrung. Die Cloud-Lösungen sind ausgewachsene Excel Konkurrenten, die das Gros der Excel Funktionen abbilden und darüber hinaus mit Kollaborationsfunktionen punkten.
 
-Aus der Masse sticht SeaTable durch die erweiterten Datenformate, die Datenbank-Funktionen und den App-Builder heraus. Als einzige Anwendung in diesem Vergleich ist SeaTable gleichermaßen als Cloud- und als selbstgehostete Anwendung verfügbar. Die Entscheidung zwischen Datenhoheit und Komfort kann so jeder Nutzer frei treffen.
+Aus der Masse sticht SeaTable durch die erweiterten Datenformate, die Datenbank-Funktionen und den App-Builder heraus. Wie Ethercalc ist SeaTable sowohl in der Cloud als auch auf dem eigenen Server nutzbar, bietet dabei aber deutlich mehr Funktionen. Die Entscheidung zwischen Datenhoheit und Komfort kann so jeder Nutzer frei treffen.
 
 [Jetzt kostenlos registrieren und SeaTable ausprobieren]({{< relref "pages/registration" >}})

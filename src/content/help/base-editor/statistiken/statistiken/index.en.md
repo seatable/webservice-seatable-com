@@ -13,15 +13,15 @@ seo:
     description: 'Create charts, dashboards, and pivots in SeaTable. Analyze, filter and group data—discover all analytics features in the statistics module.'
 ---
 
-Thanks to the **filter, sorting and grouping** evaluation tools, simple analyses can be carried out with just a few clicks. SeaTable also knows various **operations for data processing**, which you can use to calculate cumulative values or create ranked lists, for example. For detailed evaluations with pivot tables, diagrams and graphical representations, SeaTable offers the **statistics module**.
+Thanks to the **filter, sorting and grouping** evaluation tools, simple analyses can be carried out with just a few clicks. SeaTable also offers various **operations for data processing**, which you can use to calculate cumulative values or create ranked lists, for example. For detailed evaluations with pivot tables, charts and graphical representations, SeaTable offers the **statistics module**.
 
 In this article you will learn how to create statistical analyses and appealing graphics with SeaTable.
 
 ## Filter, sort and group
 
-With [filters, groupings and sortings]({{< relref "help/base-editor/ansichten/was-ist-eine-ansicht" >}}) to access them later.
+With [filters, groupings and sortings]({{< relref "help/base-editor/ansichten/gruppierung-sortierung-und-filter" >}}), you can bring order to your data in no time and prepare it for your various use cases. By combining these simple analysis tools, which you can find centrally in every table view, even large amounts of data become structured and manageable. You can save different [views]({{< relref "help/base-editor/ansichten/was-ist-eine-ansicht" >}}) to access them later.
 
-At the [statusrow]({{< relref "help/base-editor/ansichten/die-status-zeile-und-ihre-funktionen" >}}) you can read the **number of rows** in a view and certain **column values**. You can choose between the sum, the average, the median, the maximum or the minimum of all values in a column. You can also determine these column values for individual groupings.
+In the [status row]({{< relref "help/base-editor/ansichten/die-status-zeile-und-ihre-funktionen" >}}), you can read the **number of rows** in a view and certain **column values**. You can choose between the sum, the average, the median, the maximum or the minimum of all values in a column. You can also determine these column values for individual groupings.
 
 ## Data processing operations
 
@@ -31,9 +31,9 @@ You can perform various **operations** using the [data processing function]({{< 
 
 For more extensive data evaluations, SeaTable offers you various statistics. As with the views, you can of course save your statistical evaluations in order to access them at any time in the future.
 
-With the [statistics module]({{< relref "help/base-editor/statistiken/statistiken" >}}), you can visualize data in **diagrams** or evaluate it in detail using **pivot tables**. You can create and save any number of such evaluations in each base.
+With the [statistics module]({{< relref "help/base-editor/statistiken/anleitung-zum-statistik-modul" >}}), you can visualize data in **charts** or evaluate it in detail using **pivot tables**. You can create and save any number of such evaluations in each base.
 
-Charts and pivot tables are managed on the dashboard of the statistics module. All charts and pivot tables created are saved there and are available for retrieval at any time. All existing statistics are **automatically updated** when you change data in the table. So you never have to think about updating the statistics - SeaTable does it for you!
+Charts and pivot tables are managed on the dashboard of the statistics module. All charts and pivot tables created are saved there and are available for retrieval at any time. All existing statistics are **automatically updated** when you change data in the table. So you never have to think about updating the statistics – SeaTable does it for you!
 
 ![Various statistics in the module](images/Statistiken.png)
 
@@ -43,6 +43,6 @@ The statistics module supports a variety of **chart types**, for example:
 
 - Bar and column charts (for displaying frequency distributions)
 - Line charts (for the representation of a value over time)
-- Pie charts (for simple visualisation of proportions)
+- Pie charts (for simple visualization of proportions)
 
-Use the [instructions for the statistics module]({{< relref "help/base-editor/statistiken/statistiken" >}}) to create **a new diagram** step by step. Due to the simplicity of some chart types, the setting options there are limited compared to the other types.
+Use the [instructions for the statistics module]({{< relref "help/base-editor/statistiken/anleitung-zum-statistik-modul" >}}) to create **a new chart** step by step. Due to the simplicity of some chart types, the setting options there are limited compared to the other types.

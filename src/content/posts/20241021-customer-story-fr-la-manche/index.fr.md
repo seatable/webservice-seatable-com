@@ -1,10 +1,11 @@
 ---
-title: 'Modernisation des processus publics - Les objectifs du Conseil départemental de la Manche'
+title: 'Conseil départemental de la Manche : des tableaux Excel à SeaTable sur son propre serveur'
 description: "Le Conseil départemental de la Manche s'est fixé comme objectif d'optimiser la gestion et la modernisation des processus de données de sa collectivité. Afin de répondre aux exigences croissantes, la Direction des systèmes d'information et de la modernisation (DSIM) a travaillé à la mise en place de solutions plus efficaces pour la gestion des données. Les feuilles de calcul Excel constituaient jusqu'à présent un outil central, mais les contraintes croissantes en matière de centralisation et de gestion des droits d'accès ont rendu nécessaire une nouvelle solution"
 seo:
-    title: 'Customer Story Modernisation des processus publics | SeaTable'
-    description: 'Découvrez comment SeaTable a modernisé et automatisé les processus publics du Conseil Départemental de la Manche en France.'
+    title: 'Département de la Manche : gestion des données avec SeaTable'
+    description: "Comment la DSI du Conseil départemental de la Manche a remplacé ses tableaux Excel par SeaTable sur son propre serveur : inventaire informatique, pilotage de projets, droits."
 date: 2024-10-21
+lastmod: 2026-12-10
 categories:
     - 'customer-story'
 tags:
@@ -16,6 +17,14 @@ url: '/fr/la-manche-modernise-processus-publics/'
 aliases:
     - '/fr/customer-story-fr-la-manche/'
 ---
+
+{{< info-box headline="En bref" >}}
+- **Organisation :** Conseil départemental de la Manche, direction des systèmes d'information et de la modernisation (DSIM)
+- **Avant :** des tableaux Excel, difficiles à centraliser et à protéger par des droits d'accès
+- **Usages :** inventaire des serveurs et des infrastructures, pilotage de projets, rapports
+- **Exploitation :** d'abord un environnement de test, puis un serveur de production propre au département, avec SeaTable Enterprise
+- **Résultat :** des données centralisées, des droits finement gradués et des rapports plus clairs
+{{< /info-box >}}
 
 ## Les défis de la gestion des données sensibles
 
@@ -52,6 +61,12 @@ De plus, l'échange de bonnes pratiques avec d'autres communautés utilisant ég
 L'introduction de SeaTable a permis au Conseil départemental de la Manche de moderniser de manière décisive ses processus de gestion des données. Grâce à une gestion centralisée, une meilleure collaboration et une sécurité accrue des données, SeaTable est devenu un outil indispensable pour la collectivité. Une préparation minutieuse, une mise en œuvre progressive et une implication active des utilisateurs ont permis à la transformation de se dérouler en douceur.
 
 ![Amélioration de la coopération entre les autorités publiques](jason-goodman-Oalh2MojUuk-unsplash.jpg)
+
+## Pour aller plus loin
+
+- [SeaTable pour l'administration numérique]({{< relref "pages/landing-pages/industry-solutions/public-service" >}}) : modèles, sécurité et options d'exploitation
+- [SeaTable Server]({{< relref "pages/product/seatable-server" >}}) : exploiter SeaTable dans votre propre centre de données
+- [Outils numériques de l'État pour les collectivités]({{< relref "posts/staatliche-tools-kommunen-frankreich" >}}) : ce que couvrent Grist, Démarche numérique et la Suite territoriale
 
 ## Révolutionner la gestion des données avec SeaTable
 

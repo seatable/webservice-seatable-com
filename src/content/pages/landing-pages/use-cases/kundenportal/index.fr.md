@@ -65,24 +65,36 @@ sections:
         headline: 'Lecture seule, sans compte'
         text: 'Si le client doit seulement consulter l''état d''avancement, un lien externe vers une vue filtrée ou une app publique avec mot de passe suffit. Le client n''a pas besoin de compte, mais ne peut rien modifier ni commenter. Toute personne qui connaît le lien voit les mêmes données.'
 
-    - name: content-21
+    - name: content-25
       weight: 4
       title: 'Comment configurer un portail client'
       text: 'Avec l''exemple « une app par client » – en six étapes.'
       items:
       - headline: '1. Vos projets dans une base'
         text: 'Créez vos projets dans une table, avec une colonne pour le client, par exemple sous forme de lien vers une table de clients. Ou commencez avec le modèle Plan de projet.'
+        image: /images/landing-page-kundenportal-01.png
+        image_alt: 'Liens vers une table de clients dans une base SeaTable' 
       - headline: '2. Créer une app'
         text: 'Ajoutez une app à la base et choisissez les pages que le client doit voir : par exemple Kanban pour le statut, Chronologie pour les échéances et un formulaire pour les demandes.'
+        image: /images/landing-page-kundenportal-02.png
+        image_alt: 'Créer facilement une application SeaTable' 
       - headline: '3. Filtrer sur le client'
         text: 'Définissez sur chaque page un filtre prédéfini sur le client et masquez les colonnes internes. Dans les paramètres de l''app, désactivez la liste des collaborateurs et les commentaires de la base si vos clients ne doivent pas les voir.'
+        image: /images/landing-page-kundenportal-03.png
+        image_alt: 'Personnaliser les filtres d’une application client en toute flexibilité' 
       - headline: '4. Vérifier l''aperçu'
         text: 'Ouvrez l''aperçu de l''app et vérifiez ce que voit le client : uniquement ses projets, aucune colonne interne.'
+        image: /images/landing-page-kundenportal-04.png
+        image_alt: 'Aperçu d’une application de gestion de projets pour les clients dans SeaTable'
       - headline: '5. Inviter le client'
         text: 'Dans la gestion des utilisateurs et des rôles, créez un lien d''invitation avec rôle, mot de passe et date d''expiration, puis envoyez-le au client.'
+        image: /images/landing-page-kundenportal-05.png
+        image_alt: 'Paramètres détaillés pour la gestion des utilisateurs et des rôles' 
       - headline: '6. Copier pour d''autres clients'
         text: 'Copiez l''app pour le client suivant et modifiez uniquement le filtre.'
-
+        image: /images/landing-page-kundenportal-06.png
+        image_alt: 'Plusieurs applications basées sur une seule base SeaTable'
+        
     - name: banner-2
       weight: 5
       title: 'Votre premier portail client en quelques minutes – avec SeaTable'
