@@ -5,31 +5,33 @@ color: '#069214'
 categories:
     - 'product-features'
 date: 2022-02-03
-lastmod: '2025-07-22'
+lastmod: '2026-12-14'
 author: 'cdb'
 url: '/fr/comparatif-editions'
 aliases:
     - /fr/editionsvergleich
 seo:
     title: "SeaTable : comparaison entre les éditions Developer et Enterprise"
-    description: "SeaTable propose deux éditions No-Code : Enterprise et Developer. Découvrez en détail les fonctionnalités et les cas d'usage de la plateforme."
+    description: "SeaTable Server existe en deux éditions : Enterprise (gratuite jusqu'à 3 utilisateurs) et Developer (sans licence, limitée). Licences, limites et fonctions comparées."
 ---
 
-[SeaTable Server]({{< relref "pages/product/seatable-server" >}}) est SeaTable pour votre propre serveur. En installant SeaTable sur votre propre infrastructure, vous avez un contrôle total sur l'emplacement de vos données et sur les personnes qui y ont accès. SeaTable est donc également recommandé pour les cas d'utilisation dans lesquels vous ne souhaitez pas confier vos données à l'extérieur. Vous pouvez également utiliser SeaTable Server uniquement sur votre réseau local, sans possibilité d'accès via Internet.
+[SeaTable Server]({{< relref "pages/product/seatable-server" >}}) est SeaTable pour votre propre serveur. En installant SeaTable sur votre propre infrastructure, vous avez un contrôle total sur l'emplacement de vos données et sur les personnes qui y ont accès.
+
+**En bref :** l'**édition Enterprise** offre toutes les fonctions et est sous licence propriétaire ; elle est gratuite jusqu'à 3 utilisateurs avec une licence valable deux ans, renouvelable à tout moment. L'**édition Developer** ne nécessite pas de licence, mais elle est limitée à 200 connexions simultanées et ne comprend pas les fonctions Enterprise (droits avancés, App Builder, SSO, rôles). SeaTable n'est pas un logiciel open source : certains composants sont publiés sous licence libre, le cœur (dtable-server) est propriétaire. Ni l'une ni l'autre édition ne peut être utilisée pour proposer SeaTable en SaaS. Source : [manuel d'administration, éditions](https://admin.seatable.com/introduction/editions/) (mars 2026). SeaTable est donc également recommandé pour les cas d'utilisation dans lesquels vous ne souhaitez pas confier vos données à l'extérieur. Vous pouvez également utiliser SeaTable Server uniquement sur votre réseau local, sans possibilité d'accès via Internet.
 
 ## Comparaison rapide : SeaTable Developer Edition vs Enterprise Edition
 
 ### SeaTable Enterprise Edition
 
-L'édition SeaTable Enterprise (SeaTable EE) est la solution [No-Code]({{< relref "posts/20250307-low-code" >}}) idéale pour les équipes et les organisations de toutes tailles qui recherchent une base de données No-Code puissante et ne veulent pas renoncer à la pleine [souveraineté des données]({{< relref "posts/digitale-souveraenitaet" >}}). Avec des autorisations de partage avancées, des automatisations, un App Builder intégré et un backend Big Data, les utilisateurs peuvent également mettre en œuvre des cas d'utilisation exigeants. Les fonctionnalités Enterprise telles que l'authentification externe (AD/LDAP, SAML), la gestion des autorisations basée sur les rôles, l'analyse anti-malware et le journal d'audit raviront les administrateurs.
+L'édition SeaTable Enterprise (SeaTable EE) est la solution [no-code]({{< relref "posts/20250307-low-code" >}}) idéale pour les équipes et les organisations de toutes tailles qui recherchent une base de données no-code puissante et ne veulent pas renoncer à la pleine [souveraineté des données]({{< relref "posts/digitale-souveraenitaet" >}}). Avec des autorisations de partage avancées, des automatisations, un App Builder intégré et un backend Big Data, les utilisateurs peuvent également mettre en œuvre des cas d'utilisation exigeants. Les fonctionnalités Enterprise telles que l'authentification externe (AD/LDAP, SAML), la gestion des autorisations basée sur les rôles, l'analyse anti-malware et le journal d'audit raviront les administrateurs.
 
-Vous pouvez obtenir gratuitement une licence SeaTable EE pour un maximum de trois utilisateurs. Pour plus d'utilisateurs, une [licence payante]({{< relref "pages/prices" >}}) est nécessaire. Grâce à [Docker Compose](https://admin.seatable.com), l'installation s'effectue en quelques minutes.
+Vous pouvez obtenir gratuitement une licence SeaTable EE pour un maximum de trois utilisateurs ; elle est valable deux ans et peut être renouvelée à tout moment. Pour plus d'utilisateurs, une [licence payante]({{< relref "pages/prices" >}}) est nécessaire. Grâce à [Docker Compose](https://admin.seatable.com), l'installation s'effectue en quelques minutes.
 
 ### SeaTable Developer Edition
 
 L'édition SeaTable Developer (SeaTable DE) s'adresse aux développeurs qui souhaitent utiliser SeaTable comme une base de données flexible et pour qui les fonctionnalités du frontend sont d'importance secondaire. Dans ces cas d'utilisation, SeaTable DE se distingue par la prise en charge de nombreux types de données, une puissante [REST API](https://api.seatable.com/) et des applications pour les plateformes d'automatisation connues telles que Zapier, Make et n8n.
 
-SeaTable DE ne nécessite aucune licence payante. Vous trouverez les instructions d'installation [ici](https://admin.seatable.com/installation/basic-setup/).
+SeaTable DE ne nécessite pas de licence. Elle est limitée à 200 connexions simultanées au dtable-server et ne doit pas être utilisée pour proposer un service SaaS ; l'usage interne et les projets pour des clients (un serveur par client) sont autorisés. Vous trouverez les instructions d'installation [ici](https://admin.seatable.com/installation/basic-setup/).
 
 ## Comparaison fonctionnelle
 
@@ -40,7 +42,7 @@ SeaTable DE ne nécessite aucune licence payante. Vous trouverez les instruction
 | Méthode d'installation                       | Docker                                                                                                     | Docker                                                              |
 | Images Docker                                | [Docker Hub](https://hub.docker.com/r/seatable/seatable-developer)                                         | [Docker Hub](https://hub.docker.com/r/seatable/seatable-enterprise) |
 | **Licence**                                  |                                                                                                            |                                                                     |
-| Type de licence                              | [hybride (open source et propriétaire)](https://admin.seatable.com/introduction/dtable-server-license/)    | [propriétaire]({{< relref "pages/legal/terms-of-service" >}})       |
+| Type de licence                              | [composants sous licence libre (Apache 2.0, AGPLv3), cœur dtable-server propriétaire](https://admin.seatable.com/introduction/editions/) | [propriétaire]({{< relref "pages/legal/terms-of-service" >}})       |
 | Modèle de prix de la licence                 | gratuit                                                                                                    | basé sur l'utilisateur                                              |
 | **Limites**                                  |                                                                                                            |                                                                     |
 | Bases illimitées                             | {{< icon icon="circle-check" class="text-seatable-orange" >}}                                              | {{< icon icon="circle-check" class="text-seatable-orange" >}}       |
@@ -48,6 +50,8 @@ SeaTable DE ne nécessite aucune licence payante. Vous trouverez les instruction
 | Lignes illimitées                            | {{< icon icon="circle-check" class="text-seatable-orange" >}} (mais pas de backend d'archives)             | {{< icon icon="circle-check" class="text-seatable-orange" >}}       |
 | Stockage illimité                            | {{< icon icon="circle-check" class="text-seatable-orange" >}}                                              | {{< icon icon="circle-check" class="text-seatable-orange" >}}       |
 | Utilisateurs illimités                       | {{< icon icon="circle-check" class="text-seatable-orange" >}}                                              | {{< icon icon="circle-check" class="text-seatable-orange" >}} (licence requise) |
+| Connexions simultanées (dtable-server)       | 200 | illimitées |
+| Utilisation pour un service SaaS             | {{< icon "circle-xmark" >}} | {{< icon "circle-xmark" >}} |
 | Versionnement (snapshots)                    | {{< icon icon="circle-check" class="text-seatable-orange" >}}                                              | {{< icon icon="circle-check" class="text-seatable-orange" >}}       |
 | **Saisie et traitement des données**         |                                                                                                            |                                                                     |
 | 26 types de colonnes                         | {{< icon icon="circle-check" class="text-seatable-orange" >}}                                              | {{< icon icon="circle-check" class="text-seatable-orange" >}}       |
@@ -79,7 +83,7 @@ SeaTable DE ne nécessite aucune licence payante. Vous trouverez les instruction
 | Autorisations de colonne                     | {{< icon "circle-xmark" >}}                                                                                | {{< icon icon="circle-check" class="text-seatable-orange" >}}       |
 | Verrouillage de lignes                       | {{< icon "circle-xmark" >}}                                                                                | {{< icon icon="circle-check" class="text-seatable-orange" >}}       |
 | **Création d'applications**                  |                                                                                                            |                                                                     |
-| App Builder universel                        | {{< icon "circle-xmark" >}}                                                                                | {{< icon icon="circle-check" class="text-seatable-orange" >}}       |
+| App Builder no-code                          | {{< icon "circle-xmark" >}}                                                                                | {{< icon icon="circle-check" class="text-seatable-orange" >}}       |
 | App Builder de requête de données            | {{< icon "circle-xmark" >}}                                                                                | {{< icon icon="circle-check" class="text-seatable-orange" >}}       |
 | **Plugins et extensions**                    |                                                                                                            |                                                                     |
 | Cartes                                       | {{< icon icon="circle-check" class="text-seatable-orange" >}}                                              | {{< icon icon="circle-check" class="text-seatable-orange" >}}       |
