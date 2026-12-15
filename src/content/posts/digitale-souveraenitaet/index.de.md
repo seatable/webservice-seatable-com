@@ -6,6 +6,7 @@ seo:
     description: 'Erfahren Sie, wie Sie Ihre digitale Souveränität stärken, die Datenhoheit behalten und gefährliche Abhängigkeiten reduzieren.'
 url: '/de/digitale-souveraenitaet'
 date: 2025-10-30
+lastmod: 2026-12-15
 author: 'fhe'
 categories:
     - 'best-practice'
@@ -135,15 +136,44 @@ Bei On-Premises-Lösungen betreiben Sie Ihre IT-Systeme **auf eigenen Servern od
 
 ![Eigene Server-Infrastruktur für digitale Souveränität](server-infrastruktur.jpg)
 
+## Von US-Software zu einem europäischen Tool wechseln: Was Sie prüfen sollten
+
+Ein europäischer Firmenname oder ein Rechenzentrum in Frankfurt reicht allein nicht aus. Prüfen Sie vor dem Wechsel diese Punkte:
+
+| Prüfpunkt | Worauf Sie achten | Warum |
+|---|---|---|
+| **Sitz und Eigentümer des Anbieters** | Vertragspartner mit Sitz in der EU, keine Muttergesellschaft und keine Niederlassung in den USA | Der Cloud Act erfasst Anbieter, die der US-Gerichtsbarkeit unterliegen, auch für Daten, die in Europa liegen |
+| **Speicherort und Unterauftragnehmer** | Rechenzentren in der EU, Liste aller Unterauftragsverarbeiter (Hosting, E-Mail, Support, KI) | Ein US-Dienst in der Kette kann die Daten wieder in Reichweite von US-Behörden bringen |
+| **Vertrag** | Auftragsverarbeitungsvertrag nach Art. 28 DSGVO mit festgelegtem Verarbeitungsort | Pflicht, sobald personenbezogene Daten verarbeitet werden |
+| **KI-Funktionen** | Wo läuft das KI-Modell? Gehen Daten an OpenAI, Google oder andere US-Anbieter? | KI-Funktionen sind oft der Teil, über den Daten unbemerkt die EU verlassen |
+| **Export und Rückweg** | Export aller Daten in offenen Formaten (CSV, Excel) und über eine API | Seit dem 12. September 2025 regelt der EU Data Act den Wechsel zwischen Cloud-Diensten; ab dem 12. Januar 2027 dürfen Anbieter dafür keine Wechselentgelte mehr verlangen |
+| **Selbst betreiben** | Gibt es eine Version für eigene Server oder einen Hoster Ihrer Wahl? | Für besonders schützenswerte Daten oder als Ausweg, falls sich beim Anbieter etwas ändert |
+| **Nachweise** | ISO-27001-zertifizierte Rechenzentren, externer Penetrationstest, branchenspezifische Anforderungen | Belegt, dass Sicherheit nicht nur behauptet wird |
+
+## Welche europäische Software gibt es für Daten und Projekte?
+
+Für die meisten US-Tools gibt es Alternativen aus Europa. Eine Auswahl nach Einsatzzweck (Stand Dezember 2026):
+
+| Einsatzzweck | Statt | Alternativen aus Europa |
+|---|---|---|
+| Dateien, Office, Zusammenarbeit | Microsoft 365, Google Workspace | Nextcloud (Deutschland), OnlyOffice (Lettland), LibreOffice (Open Source) |
+| Projekt- und Aufgabenmanagement | Asana, monday.com, Jira | OpenProject, Stackfield, awork, MeisterTask (alle Deutschland) |
+| Datenbanken und Listen statt geteilter Excel-Listen | Airtable, Smartsheet | Baserow (Niederlande), Ninox (Deutschland), SeaTable (Firmensitz Mainz, Cloud in Deutschland) |
+| Cloud-Infrastruktur | AWS, Microsoft Azure, Google Cloud | IONOS, STACKIT (Deutschland), OVHcloud, Scaleway (Frankreich), Exoscale (Schweiz) |
+
+Welches Tool passt, hängt davon ab, was Sie ersetzen: Für Dokumente und Dateien brauchen Sie eine Office-Suite, für Aufgaben und Termine ein Projekttool. Wenn Ihre Teams vor allem mit geteilten Excel-Listen arbeiten, ist eine Datenbank mit Tabellenoberfläche meist der passende Ersatz.
+
 ## Mit SeaTable digitale Souveränität erlangen
 
 Die No-Code-Plattform SeaTable ermöglicht es Ihnen, ohne Programmierkenntnisse eigene Datenbanken, Anwendungen und **KI-unterstützende automatisierte Prozesse** zu erstellen. Dabei haben Sie die freie Wahl, wie viel digitale Souveränität Sie haben möchten:
 
-*   Mit [SeaTable Cloud]({{< relref "pages/product/seatable-cloud" >}}) profitieren Sie von der Skalierbarkeit und dem Komfort unserer Cloud. Sie benötigen keine eigene Infrastruktur und sind sofort startklar. Alle Daten sind DSGVO-konform in deutschen Rechenzentren gespeichert.
+*   Mit [SeaTable Cloud]({{< relref "pages/product/seatable-cloud" >}}) profitieren Sie von der Skalierbarkeit und dem Komfort unserer Cloud. Sie benötigen keine eigene Infrastruktur und sind sofort startklar. Alle Daten sind DSGVO-konform bei Exoscale in Rechenzentren in Frankfurt und München gespeichert. Die KI-Funktionen nutzen standardmäßig ein KI-Modell, das ebenfalls bei Exoscale läuft.
     
 *   Bei [SeaTable Dedicated]({{< relref "pages/product/seatable-dedicated" >}}) betreiben wir eine souveräne Cloud für Sie auf dedizierten Servern in sicheren deutschen Rechenzentren. Sie bestimmen die Konfiguration Ihres Systems, benötigen aber keine eigene Infrastruktur.
     
 *   Für [SeaTable Server]({{< relref "pages/product/seatable-server" >}}) benötigen Sie Ihre eigene Infrastruktur. Mit einer On-Premises-Installation haben Sie die volle Datenhoheit und Kontrolle und können Ihr System komplett nach Ihren Bedürfnissen ausrichten.
+
+In allen Varianten [exportieren Sie Ihre Daten]({{< relref "help/startseite/import-von-daten/datenimport-und-export" >}}) jederzeit als Excel-Datei oder greifen über die [API]({{< relref "help/integrationen/seatable-api/einfuehrung-in-die-nutzung-der-seatable-api" >}}) darauf zu.
 
 
 {{< newsletter title="Bleiben Sie informiert" subtitle="" submit="Jetzt abonnieren" >}}
@@ -178,3 +208,18 @@ Datenresidenz ist der Fachbegriff für den Speicherort, wo sich die Daten befind
 {{< faq "In welchen Bereichen ist digitale Souveränität besonders wichtig?" >}}
 Digitale Souveränität ist unerlässlich in Bereichen, die zur kritischen Infrastruktur zählen oder mit besonders schützenswerten Daten arbeiten. Dazu zählen die öffentliche Verwaltung, die Finanzbranche, die Rüstungsindustrie und das Gesundheitswesen.
 {{< /faq >}}
+
+{{< faq "Gilt der Cloud Act auch für europäische Anbieter?" >}}
+Der Cloud Act betrifft Anbieter, die der US-Gerichtsbarkeit unterliegen, etwa US-Unternehmen und ihre Tochtergesellschaften in Europa. Ob ein europäisches Unternehmen mit Niederlassung oder Geschäft in den USA erfasst ist, hängt vom Einzelfall ab. Ein Anbieter mit Sitz in der EU und ohne Verbindung in die USA fällt in der Regel nicht darunter. Prüfen Sie deshalb Eigentümer, Niederlassungen und Unterauftragnehmer.
+{{< /faq >}}
+
+{{< faq "Was sollte ich prüfen, bevor ich von US-Software zu einem europäischen Tool wechsle?" >}}
+Sitz und Eigentümer des Anbieters, Speicherort und Unterauftragnehmer, den Auftragsverarbeitungsvertrag, wohin Daten bei KI-Funktionen gehen, ob Sie Ihre Daten vollständig exportieren können und ob sich die Software auch selbst betreiben lässt.
+{{< /faq >}}
+
+## Quellen
+
+Abgerufen am 15. Dezember 2026.
+
+-   Verordnung (EU) 2023/2854 (Data Act), Kapitel VI zum Wechsel zwischen Datenverarbeitungsdiensten: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
+-   CLOUD Act, Wikipedia: https://de.wikipedia.org/wiki/CLOUD_Act
