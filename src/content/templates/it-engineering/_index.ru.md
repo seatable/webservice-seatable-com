@@ -1,5 +1,5 @@
 ---
-title: 'Pазработка программного обеспечения'
+title: 'Разработка программного обеспечения'
 url: '/ru/shablon/it-razrabotka-programmnogo-obespecheniya'
 aliases:
     - '/ru/шаблоны/разработка-программного-обеспечения'
