@@ -1,0 +1,24 @@
+{{- /*
+    WebSite schema for the home pages (all languages).
+    Google uses it to determine the site name shown above search results.
+    url is always the root domain, also on /de/, /fr/, ... because the site name
+    applies to the whole domain. No SearchAction: Google no longer shows the
+    sitelinks search box (since November 2024).
+    */
+-}}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://seatable.com/#website",
+  "name": "SeaTable",
+  "alternateName": ["SeaTable GmbH", "seatable.com"],
+  "url": "https://seatable.com/",
+  "inLanguage": {{ $langs := slice }}{{ range site.Languages }}{{ $langs = $langs | append .Lang }}{{ end }}{{ $langs | jsonify | safeJS }},
+  "publisher": {
+    "@type": "Organization",
+    "name": "SeaTable",
+    "url": "https://seatable.com/"
+  }
+}
+</script>

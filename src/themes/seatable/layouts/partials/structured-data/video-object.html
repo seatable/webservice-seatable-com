@@ -1,0 +1,48 @@
+{{- /*
+    VideoObject schema for an embedded YouTube video.
+
+    Input:  dict "id" (YouTube video ID) and optionally "page" (to avoid
+    duplicates when the same video is embedded twice on one page).
+    Data:   src/data/videos.yaml, keyed by video ID.
+
+    Output only when the video has an entry with name and uploadDate: Google
+    requires name, thumbnailUrl and uploadDate, an incomplete VideoObject would
+    show up as an error in Search Console. Without an entry nothing is output.
+
+    name and description may be a plain string or a map per language
+    (de, en, fr, es, pt, ru); missing languages fall back to "en".
+    */
+-}}
+{{- $id := .id -}}
+{{- $v := index site.Data.videos $id -}}
+{{- $output := and $v $v.name $v.uploadDate -}}
+
+{{- /* Only once per page */ -}}
+{{- with .page -}}
+    {{- $seen := .Store.Get "videoObjects" | default slice -}}
+    {{- if in $seen $id -}}
+        {{- $output = false -}}
+    {{- else -}}
+        {{- .Store.Set "videoObjects" ($seen | append $id) -}}
+    {{- end -}}
+{{- end -}}
+
+{{- if $output -}}
+    {{- $lang := site.Language.Lang -}}
+    {{- $name := $v.name -}}
+    {{- if reflect.IsMap $name }}{{ $name = index $name $lang | default (index $name "en") }}{{ end -}}
+    {{- $description := $v.description | default "" -}}
+    {{- if reflect.IsMap $description }}{{ $description = index $description $lang | default (index $description "en") }}{{ end -}}
+    {{- $data := dict
+        "@context" "https://schema.org"
+        "@type" "VideoObject"
+        "name" $name
+        "thumbnailUrl" (slice (printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" $id))
+        "uploadDate" $v.uploadDate
+        "embedUrl" (printf "https://www.youtube.com/embed/%s" $id)
+        "url" (printf "https://www.youtube.com/watch?v=%s" $id)
+    -}}
+    {{- with $description }}{{ $data = merge $data (dict "description" .) }}{{ end -}}
+    {{- with $v.duration }}{{ $data = merge $data (dict "duration" .) }}{{ end -}}
+    <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+{{- end -}}

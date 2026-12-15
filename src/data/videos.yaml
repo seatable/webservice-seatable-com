@@ -1,0 +1,255 @@
+# Embedded YouTube videos, keyed by video ID.
+# Used by partials/structured-data/video-object.html for the VideoObject schema.
+# A video is only marked up when it has name and uploadDate (required by Google).
+#
+# name / description: plain text, or a map per language (de, en, ...; fallback en).
+# uploadDate: ISO 8601, as shown on YouTube.  duration: ISO 8601, e.g. PT4M9S.
+# Prefilled from the public YouTube data on 2026-12-15; descriptions are the
+# first paragraph of the YouTube description. Please check and adjust.
+# A new video needs an entry here, otherwise it gets no structured data.
+
+nLXLACzVhAQ:  # 2 Seiten
+    name: 'Arbeitszeiterfassung mit der Universal App von SeaTable'
+    description: 'Arbeitszeiterfassung kann nervig und kostspielig sein. Mit der neuen Vorlage "Arbeitszeiterfassung" von SeaTable können Sie dieses leidige Thema inklusive Urlaubsanträge und Krankheitstage in wenigen Minuten für Sie und Ihr gesamtes Team erledigen.'
+    uploadDate: '2023-04-25T04:00:30-07:00'
+    duration: 'PT32M48S'
+
+6tYXP1e6wBI:  # 12 Seiten
+    name: 'Build a Custom CRM in SeaTable in Under 10 Minutes! 🚀'
+    description: 'Are you ready to take control of your customer data like never before? In this video, I’ll show SeaTable beginners how to build a custom CRM in less than 10 minutes. With SeaTable, the flexibility and customization options are unparalleled, allowing you to tailor your CRM to meet your exact needs.'
+    uploadDate: '2024-06-07T05:26:58-07:00'
+    duration: 'PT13M1S'
+
+HUIJ8k2zlgY:  # 11 Seiten
+    name: 'Team Administration in SeaTable: A Quick Guide'
+    description: 'In this video, we’ll give you an overview of the key features of SeaTable team administration. Learn how, as an administrator, you can invite new members, assign roles and permissions, organize groups, and optimize team settings.'
+    uploadDate: '2026-02-04T07:47:47-08:00'
+    duration: 'PT2M37S'
+
+5T4pWJgfOgc:  # 6 Seiten
+    name: 'Sprich mit deinen SeaTable Daten – KI-Agenten machen es möglich'
+    description: 'SeaTable wird immer smarter! Nach den KI-Automationen in Version 6.0 kommt jetzt der nächste große Schritt: KI-Agenten.'
+    uploadDate: '2026-03-05T09:43:03-08:00'
+    duration: 'PT11M59S'
+
+AMEY5z0nRig:  # 5 Seiten
+    name: 'SeaTable Automation Editor'
+    description: 'Check out our drag-and-drop automation editor in SeaTable. In this short video, we''ll show you how to manage your automations even more easily, clearly, and conveniently.'
+    uploadDate: '2026-04-16T01:56:15-07:00'
+    duration: 'PT1M50S'
+
+32Vq2R0fzQs:  # 10 Seiten
+    name: 'Airtable-Migration zu SeaTable'
+    description: 'Sie möchten von Airtable zu SeaTable wechseln, wissen jedoch nicht, wie Sie Ihre Daten sicher und vollständig exportieren? In diesem Video zeigen wir Ihnen, wie die Migration mit unserer nativen Airtable-Migration-Funktion im Handumdrehen gelingt!'
+    uploadDate: '2026-06-10T08:13:17-07:00'
+    duration: 'PT3M25S'
+
+8jj8VtYdgFQ:  # 2 Seiten
+    name: 'Airtable migration to SeaTable'
+    description: 'Want to switch from Airtable to SeaTable but not sure how to export your data safely and completely? In this video, we’ll show you how to migrate in no time using our native Airtable migration feature!'
+    uploadDate: '2026-06-10T13:09:42-07:00'
+    duration: 'PT3M25S'
+
+HXn2sDwRau0:  # 5 Seiten
+    name: 'Ansichten in SeaTable erstellen und verwalten'
+    description: 'In diesem Tutorial zeigen wir Ihnen, wie Sie in SeaTable individuelle Ansichten erstellen. Sie lernen, wie Sie Filter, Sortierungen und Gruppierungen nutzen, um immer den perfekten Blick auf Ihre Daten zu haben – und ob Änderungen sich nur auf Ihre Ansicht oder die gesamte Tabelle auswirken.'
+    uploadDate: '2026-06-30T23:46:57-07:00'
+    duration: 'PT5M37S'
+
+fGmBMJKu9NY:  # 1 Seiten
+    name: 'Creating and Managing Views in SeaTable'
+    description: 'In this tutorial, we''ll show you how to create custom views in SeaTable. Learn how to use filters, sorts, and groupings to always get the perfect view of your data.'
+    uploadDate: '2026-07-01T01:02:19-07:00'
+    duration: 'PT5M37S'
+
+Qu0fuxvrdsY:  # 5 Seiten
+    name: 'Tabellenbeziehungen-Plugin in SeaTable einrichten und nutzen'
+    description: 'In diesem Video zeigen wir Ihnen Schritt für Schritt, wie Sie das Table Relationship Plugin in SeaTable einrichten und nutzen. Erfahren Sie, wie Sie komplexe Tabellenbeziehungen und relationale Datenstrukturen übersichtlich visualisieren, um den perfekten Überblick über Ihre Daten zu behalten.'
+    uploadDate: '2026-07-27T06:00:20-07:00'
+    duration: 'PT5M9S'
+
+xkqOHFbHS7k:  # 5 Seiten
+    name: 'SeaTable Datendeduplizierungs-Plugin'
+    description: 'In diesem Video zeigen wir Ihnen Schritt für Schritt, wie Sie das Datendeduplizierungs-Plugin in SeaTable einrichten und nutzen. Erfahren Sie, wie Sie doppelte Einträge in Ihren Basesganz einfach erkennen und mit einem Klick bereinigen.'
+    uploadDate: '2026-07-27T06:54:13-07:00'
+    duration: 'PT1M45S'
+
+VSDUxLiFxjc:  # 1 Seiten
+    name: 'SeaTable Data Deduplication Plugin'
+    description: 'In this video, we’ll walk you through, step by step, how to set up and use the Data Deduplication Plugin in SeaTable. Learn how to easily identify duplicate entries in your bases and clean them up with a single click.'
+    uploadDate: '2026-07-28T00:28:43-07:00'
+    duration: 'PT1M46S'
+
+pZXZlIzzhFQ:  # 1 Seiten
+    name: 'SeaTable Table Relationships Plugin'
+    description: 'In this video, we’ll show you step by step how to set up and use the Table Relationships plugin in SeaTable. Learn how to clearly visualize complex table relationships and relational data structures to maintain a perfect overview of your data.'
+    uploadDate: '2026-07-30T15:36:55-07:00'
+    duration: 'PT5M9S'
+
+173mYvEaJuk:  # 5 Seiten
+    name: 'Die Dateiverwaltung in einer SeaTable-Base'
+    description: 'In diesem Video zeigen wir Ihnen Schritt für Schritt, wie Sie die Dateiverwaltung einer Base in SeaTable nutzen. Erfahren Sie, wie Sie Dateien per Drag & Drop hochladen, Ordner erstellen, Dokumente verschieben und herunterladen sowie gelöschte Dateien wiederherstellen.'
+    uploadDate: '2026-07-30T16:44:48-07:00'
+    duration: 'PT4M9S'
+
+8BuAuqKgYtQ:  # 1 Seiten
+    name: 'File management in a SeaTable base'
+    description: 'In this video, we’ll show you step by step how to use the file management features of a Base in SeaTable. Learn how to upload files via drag-and-drop, create folders, rename documents, move them, download them, and easily restore deleted files.'
+    uploadDate: '2026-07-30T17:20:14-07:00'
+    duration: 'PT4M9S'
+
+dN5arPRpgeg:  # 5 Seiten
+    name: 'SeaTable Zellen einfärben mit bedingten Formatierungen'
+    description: 'In diesem Video zeigen wir Ihnen Schritt für Schritt, wie Sie in SeaTable Zellen einfärben. Erfahren Sie, wie Sie mit der bedingten Formatierung wichtige Daten wie Status oder Fristen automatisch farblich hervorheben, um immer den Überblick zu behalten.'
+    uploadDate: '2026-08-27T23:49:44-07:00'
+    duration: 'PT3M2S'
+
+zZrjsQphZaA:  # 1 Seiten
+    name: 'Coloring Cells in SeaTable with Conditional Formatting'
+    description: 'In this video, we’ll show you step by step how to highlight cells in SeaTable. Learn how to use conditional formatting to automatically highlight important data—such as status or deadlines—so you can always keep track of everything.'
+    uploadDate: '2026-08-27T23:56:00-07:00'
+    duration: 'PT3M1S'
+
+Mz2p1VrGPqA:  # 5 Seiten
+    name: 'SeaTable Gemeinsame Datensätze: Daten zwischen Bases synchronisieren'
+    description: 'In diesem Video zeigen wir Ihnen Schritt für Schritt, wie Sie gemeinsame Datensätze in SeaTable erstellen, in andere Bases importieren und automatisch synchronisieren.'
+    uploadDate: '2026-08-31T01:12:13-07:00'
+    duration: 'PT3M35S'
+
+'_gV2nAlui9I':  # 1 Seiten
+    name: 'Common datasets in SeaTable: synchronize across bases'
+    description: 'In this video, we’ll show you step by step how to create shared datasets in SeaTable, import them into other bases, and sync them automatically.'
+    uploadDate: '2026-08-31T03:44:04-07:00'
+    duration: 'PT3M24S'
+
+DxCTzO4UkyM:  # 1 Seiten
+    name: 'SeaTable Automationen-Editor'
+    description: 'Entdecken Sie unseren Drag-and-Drop-Automatisierungseditor in SeaTable. In diesem kurzen Video zeigen wir Ihnen, wie Sie Ihre Automatisierungen noch einfacher, übersichtlicher und bequemer verwalten können.'
+    uploadDate: '2026-08-31T04:24:23-07:00'
+    duration: 'PT1M34S'
+
+bKZSnqLmpEc:  # 1 Seiten
+    name: 'SeaTable Kanban-Ansicht: So nutzen Sie das Kanban Board für Ihre Aufgaben'
+    description: 'In diesem Video zeigen wir Ihnen Schritt für Schritt, wie Sie die Kanban-Ansicht in SeaTable einrichten und nutzen. Erfahren Sie, wie Sie Ihre Aufgaben und Projekte visuell strukturieren und per Drag-and-Drop effizient verwalten.'
+    uploadDate: '2026-09-14T04:57:24-07:00'
+    duration: 'PT3M37S'
+
+C19DWHZzTbg:  # 5 Seiten
+    name: 'SeaTable Kanban View: How to Use the Kanban Board for Your Tasks'
+    description: 'In this video, we’ll show you step by step how to set up and use the Kanban view in SeaTable. Learn how to visually organize your tasks and projects and manage them efficiently using drag-and-drop.'
+    uploadDate: '2026-09-14T05:10:30-07:00'
+    duration: 'PT3M37S'
+
+3O-futjotgU:  # 1 Seiten
+    name: 'SeaTable KI-Chat-Plugin'
+    description: 'In diesem Video zeigen wir Ihnen Schritt für Schritt, wie Sie das KI-Chat-Plugin in SeaTable einrichten und nutzen. Erfahren Sie, wie Sie Ihre Tabellendaten mit einfachen Textbefehlen analysieren, zusammenfassen und in Sekundenschnelle wertvolle Insights erhalten.'
+    uploadDate: '2026-09-14T07:22:52-07:00'
+    duration: 'PT5M8S'
+
+lihaPreD4J4:  # 5 Seiten
+    name: 'SeaTable AI Chat Plugin'
+    description: 'In this video, we’ll walk you through, step by step, how to set up and use the AI Chat plugin in SeaTable. Learn how to analyze and summarize your spreadsheet data with simple text commands and gain valuable insights in seconds.'
+    uploadDate: '2026-09-14T07:38:53-07:00'
+    duration: 'PT4M58S'
+
+kk5FtrG56Jo:  # 10 Seiten
+    name: 'AI powered automations in SeaTable'
+    description: 'In this video, we’ll show you the powerful AI features in SeaTable. Learn how to use artificial intelligence directly in your Base to generate and summarize text or categorize data.'
+    uploadDate: '2026-09-16T15:00:27-07:00'
+    duration: 'PT11M56S'
+
+nA3BWvAanl8:  # 2 Seiten
+    name: 'KI-Automationen in SeaTable'
+    description: 'In diesem Video zeigen wir Ihnen die leistungsstarken KI-Funktionen von SeaTable. Erfahren Sie, wie Sie künstliche Intelligenz direkt in Ihrer Datenbank nutzen können, um Texte zu generieren und zusammenzufassen oder Daten zu kategorisieren.'
+    uploadDate: '2026-09-17T08:00:30-07:00'
+    duration: 'PT15M25S'
+
+UuGRB0NZ-1E:  # 1 Seiten
+    name: 'Teamverwaltung in SeaTable: Eine Kurzanleitung'
+    description: 'In diesem Video geben wir Ihnen einen Überblick über die wichtigsten Funktionen der SeaTable-Teamverwaltung. Erfahren Sie, wie Sie als Administrator neue Mitglieder einladen, Rollen und Berechtigungen zuweisen, Gruppen organisieren und die Teameinstellungen optimieren können.'
+    uploadDate: '2026-09-17T08:11:40-07:00'
+    duration: 'PT3M49S'
+
+5AcQzZiwCx0:  # 5 Seiten
+    name: 'Integrate an email account into SeaTable'
+    description: 'In this video, we’ll show you step by step how to set up and use an email account in a SeaTable base. Learn how to connect your SMTP account or a third-party provider to send emails directly from your base or via automation.'
+    uploadDate: '2026-09-21T01:41:14-07:00'
+    duration: 'PT2M9S'
+
+p_jyn7y7uXk:  # 5 Seiten
+    name: 'Integrate a Gmail Account into SeaTable'
+    description: 'In this video, we''ll show you step by step how to set up your Gmail account in SeaTable using SMTP. Learn how to create a Google app password and configure the third-party account in your Base so you can send emails directly from SeaTable.'
+    uploadDate: '2026-09-21T01:55:21-07:00'
+    duration: 'PT2M9S'
+
+WoM2-QUHEdY:  # 1 Seiten
+    name: 'Gmail-Konto in Seatable integrieren'
+    description: 'n diesem Video zeigen wir dir Schritt für Schritt, wie du dein Gmail-Konto per SMTP in SeaTable einrichtest. Erfahre, wie du ein Google-App-Passwort erstellst und das Drittanbieter-Konto in deiner Base konfigurierst, um E-Mails direkt aus SeaTable zu versenden.'
+    uploadDate: '2026-09-21T06:37:18-07:00'
+    duration: 'PT2M9S'
+
+7KOWB54vx34:  # 1 Seiten
+    name: 'E-Mail-Konto in SeaTable einrichten: E-Mails direkt aus der Base senden'
+    description: 'In diesem Video zeigen wir Ihnen Schritt für Schritt, wie Sie ein E-Mail-Konto in einer SeaTable Base einrichten und nutzten. Erfahren Sie, wie Sie Ihre SMTP-Konto oder Drittanbieter anbinden, um E-Mails direkt aus Ihrer Base oder per Automation zu versenden.'
+    uploadDate: '2026-09-21T08:00:02-07:00'
+    duration: 'PT2M32S'
+
+58M2tBEKkbA:  # 1 Seiten
+    name: 'SeaTable-Termine mit Google Kalender synchronisieren'
+    description: 'In diesem Video zeigen wir Ihnen Schritt für Schritt, wie Sie Termine aus SeaTable automatisch mit Ihrem Google Kalender synchronisieren. Erfahren Sie, wie Sie die Integration einrichten, Felder korrekt verknüpfen und Ihre Terminplanung mühelos automatisieren.'
+    uploadDate: '2026-10-02T07:26:47-07:00'
+    duration: 'PT7M2S'
+
+wKp95ludstQ:  # 5 Seiten
+    name: 'Synchronize SeaTable Events with Google Calendar'
+    description: 'In this video, we’ll show you step by step how to automatically synchronize events from SeaTable with your Google Calendar. Learn how to set up your integration, link fields correctly, and effortlessly automate your event scheduling.'
+    uploadDate: '2026-10-02T07:34:15-07:00'
+    duration: 'PT6M50S'
+
+SbGzg9jOZ9A:  # 1 Seiten
+    name: 'Wie Sie ein Organigramm in SeaTable erstellen: Das Org Chart Plugin'
+    description: '​In diesem Video zeigen wir Ihnen Schritt für Schritt, wie Sie das Organigramm-Plugin in SeaTable einrichten und nutzen. Erfahren Sie, wie Sie komplexe Team- und Personalstrukturen sowie hierarchische Daten übersichtlich visualisieren, um den perfekten Überblick über deine Organisation zu behalten.'
+    uploadDate: '2026-10-29T07:24:23-07:00'
+    duration: 'PT4M33S'
+
+OD71y5CJ7vo:  # 5 Seiten
+    name: 'How to Create an Organizational Chart in SeaTable: The Org Chart Plugin'
+    description: 'In this video, we’ll show you step by step how to set up and use the Organizational Chart plugin in SeaTable. Learn how to clearly visualize complex team and personnel structures as well as hierarchical data to maintain a perfect overview of your organization.'
+    uploadDate: '2026-10-29T07:37:04-07:00'
+    duration: 'PT3M58S'
+
+OuFqUciTiB4:  # 1 Seiten
+    name: 'Wie Sie Daten in SeaTable hierarchisch darstellen: Die Baum-Ansicht'
+    description: 'In diesem Video zeigen wir Ihnen Schritt für Schritt, wie Sie die Baum-Ansicht in SeaTable einrichten und nutzten. Erfahren Sie, wie Sie komplexe Hierarchien, Eltern-Kind-Beziehungen und verschachtelte Daten übersichtlich als Baumstruktur visualisieren, um einen perfekten Überblick zu behalten.'
+    uploadDate: '2026-11-02T00:39:55-08:00'
+    duration: 'PT4M12S'
+
+DV1BCXDH8nM:  # 5 Seiten
+    name: 'How to Display Data Hierarchically in SeaTable: The Tree View'
+    description: 'In this video, we’ll show you step by step how to set up and use the tree view in SeaTable. Learn how to clearly visualize complex hierarchies, parent-child relationships, and nested data as a tree structure to maintain a perfect overview.'
+    uploadDate: '2026-11-02T00:49:35-08:00'
+    duration: 'PT4M7S'
+
+mkS-npmDccc:  # 1 Seiten
+    name: 'Skripte in SeaTable erstellen & ausführen: Der Leitfaden für JavaScript & Python'
+    description: '​In diesem Video zeigen wir Ihnen Schritt für Schritt, wie Sie Skripte in SeaTable anlegen, verwalten und ausführen. Erfahren Sie, wann Sie JavaScript und wann besser Python-Skripte nutzen, wie Sie sie über Schaltflächen oder Automationen auslösen und das Ausführungslog zur Fehlerbehebung nutzen.'
+    uploadDate: '2026-11-12T08:02:40-08:00'
+    duration: 'PT6M59S'
+
+QvDfqtGeTlo:  # 5 Seiten
+    name: 'Creating & Running Scripts in SeaTable: The Guide to JavaScript & Python'
+    description: '​In this video, we’ll show you step by step how to create, manage, and run scripts in SeaTable. Learn when to use JavaScript and when it’s better to use Python scripts, how to trigger them using buttons or automations, and how to use the execution log for troubleshooting.'
+    uploadDate: '2026-11-12T08:19:54-08:00'
+    duration: 'PT6M4S'
+
+pPdRwUx_Io8:  # 5 Seiten
+    name: 'HTML Pages in SeaTable Apps: Designing Custom Pages'
+    description: 'In this video, we''ll show you step by step how to create and use HTML pages in SeaTable apps. Learn how to integrate custom content pages, help sections, or formatted layouts directly into your app to make your user interface even more flexible.'
+    uploadDate: '2026-11-19T07:52:14-08:00'
+    duration: 'PT5M59S'
+
+yRe7N06quIE:  # 1 Seiten
+    name: 'HTML-Seiten in SeaTable Apps: Individuelle Seite gestalten'
+    description: 'In diesem Video zeigen wir dir Schritt für Schritt, wie du HTML-Seiten in SeaTable Apps erstellst und nutzt. Erfahre, wie du individuelle Inhaltsseiten, Hilfebereiche oder formatierte Layouts direkt in deine App integrierst, um deine Benutzeroberfläche noch flexibler zu gestalten.'
+    uploadDate: '2026-11-19T07:57:19-08:00'
+    duration: 'PT6M31S'
