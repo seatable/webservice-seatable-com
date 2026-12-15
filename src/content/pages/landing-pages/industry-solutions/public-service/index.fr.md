@@ -5,7 +5,7 @@ seo:
     title: "Administration numérique pour autorités et communes"
     description: "Une gestion efficace grâce à l'IA et au no-code : SeaTable offre aux autorités publiques des solutions flexibles et conformes au RGPD dans le cloud ou sur site."
 date: '2025-04-03'
-lastmod: '2026-12-10'
+lastmod: '2026-12-15'
 url: '/fr/gouvernement-numerique'
 aliases:
     - '/fr/digitale-verwaltung/'
@@ -234,6 +234,9 @@ sections:
 
           - q: 'Pouvons-nous remplacer les listes Excel de notre administration par SeaTable ?'
             a: 'Oui, c''est l''usage le plus fréquent de SeaTable dans l''administration. Les fichiers Excel et CSV existants peuvent être importés et les listes deviennent des tables reliées. Chacun ne voit et ne modifie que ce qu''il est autorisé à voir, et les nouvelles entrées arrivent via des formulaires plutôt que par des fichiers envoyés par e-mail. L''autorité française [Hcéres]({{< relref "posts/20241021-customer-story-hceres" >}}) a suivi cette voie. Plus d''informations sur notre page [SeaTable comme alternative à Excel]({{< relref "pages/landing-pages/alternatives/excel-alternative" >}}).'
+
+          - q: 'Quels outils souverains une collectivité peut-elle utiliser à la place d''Airtable ou des tableurs partagés ?'
+            a: 'Pour des tableaux partagés simples, l''État propose Grist aux agents publics dans La Suite numérique. Baserow et NocoDB sont des logiciels libres que l''on peut héberger soi-même. SeaTable convient lorsque vous avez besoin d''applications métier avec formulaires, droits par rôle et automatisations, dans le cloud en Allemagne ou sur vos propres serveurs : le [Conseil départemental de la Manche]({{< relref "posts/20241021-customer-story-fr-la-manche" >}}) l''utilise sur son propre serveur, le [Hcéres]({{< relref "posts/20241021-customer-story-hceres" >}}) y a remplacé ses tableaux Excel. Notre guide [outils numériques de l''État pour les collectivités]({{< relref "posts/staatliche-tools-kommunen-frankreich" >}}) compare ces options.'
 
           - q: 'Nous utilisons déjà Grist ou Démarche numérique. SeaTable est-il complémentaire ?'
             a: 'Oui. Démarche numérique reste l''outil adapté pour les dossiers que les usagers déposent en ligne, Grist pour les tableaux partagés. SeaTable complète ces outils lorsque vous avez besoin d''applications de saisie par rôle, d''automatisations ou de portails dans un seul outil. Notre guide [outils numériques de l''État pour les collectivités]({{< relref "posts/staatliche-tools-kommunen-frankreich" >}}) et notre [comparatif Grist et SeaTable]({{< relref "pages/landing-pages/compare/grist-seatable" >}}) détaillent les différences.'

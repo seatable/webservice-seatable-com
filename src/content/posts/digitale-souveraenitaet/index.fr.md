@@ -6,6 +6,7 @@ seo:
     description: 'Découvrez comment renforcer votre souveraineté numérique, conserver la maîtrise de vos données et réduire les dépendances dangereuses.'
 url: '/fr/souverainete-numerique'
 date: 2025-10-30
+lastmod: 2026-12-15
 author: 'fhe'
 categories:
     - 'best-practice'
@@ -135,15 +136,50 @@ Avec les solutions sur site, vous exploitez vos systèmes informatiques **sur vo
 
 ![Une infrastructure de serveurs dédiée pour la souveraineté numérique](server-infrastruktur.jpg)
 
+## Passer d'un logiciel américain à un outil européen : ce qu'il faut vérifier
+
+Un nom d'éditeur européen ou un centre de données à Paris ne suffit pas. Avant de changer d'outil, vérifiez ces points :
+
+| Point à vérifier | Ce qu'il faut regarder | Pourquoi |
+|---|---|---|
+| **Siège et actionnaires de l'éditeur** | Cocontractant établi dans l'UE, sans maison mère ni filiale aux États-Unis | Le Cloud Act s'applique aux fournisseurs soumis à la juridiction américaine, y compris pour des données stockées en Europe |
+| **Lieu d'hébergement et sous-traitants** | Centres de données dans l'UE, liste de tous les sous-traitants (hébergement, e-mail, support, IA) | Un service américain dans la chaîne peut remettre les données à portée des autorités américaines |
+| **Contrat** | Accord de sous-traitance selon l'article 28 du RGPD, avec le lieu de traitement | Obligatoire dès que des données personnelles sont traitées |
+| **Fonctions d'IA** | Où tourne le modèle d'IA ? Des données partent-elles chez OpenAI, Google ou d'autres fournisseurs américains ? | Les fonctions d'IA sont souvent la partie par laquelle les données quittent l'UE sans qu'on le remarque |
+| **Export et réversibilité** | Export de toutes les données dans des formats ouverts (CSV, Excel) et via une API | Depuis le 12 septembre 2025, le règlement européen sur les données (Data Act) encadre le changement de fournisseur cloud ; à partir du 12 janvier 2027, les frais de changement sont interdits |
+| **Auto-hébergement** | Existe-t-il une version pour vos propres serveurs ou l'hébergeur de votre choix ? | Pour les données sensibles, ou comme porte de sortie si l'éditeur change de cap |
+| **Preuves de sécurité** | Centres de données certifiés ISO 27001, test d'intrusion externe, qualifications sectorielles (SecNumCloud, HDS pour la santé) | Pour vérifier que la sécurité n'est pas seulement affichée |
+
+### Pour les administrations et les collectivités
+
+Les administrations de l'État qui hébergent dans le cloud des données d'une sensibilité particulière doivent recourir à une offre qualifiée SecNumCloud ou à leur propre infrastructure : c'est la doctrine « cloud au centre » (circulaire du 31 mai 2023), reprise par l'article 31 de la loi SREN de 2024. Les autres données peuvent être hébergées sur des offres sans cette qualification. Pour les collectivités, ces règles ne s'imposent pas directement, mais elles servent souvent de référence.
+
+L'État met aussi ses propres outils à disposition : La Suite numérique pour les agents, Grist pour les tableaux partagés, Démarche numérique pour les formulaires des usagers. Notre guide [outils numériques de l'État pour les collectivités]({{< relref "posts/staatliche-tools-kommunen-frankreich" >}}) explique à qui ils s'adressent et quand un outil complémentaire est utile.
+
+## Quels logiciels européens pour les données et les projets ?
+
+Pour la plupart des outils américains, il existe des alternatives européennes. Une sélection par usage (décembre 2026) :
+
+| Usage | Au lieu de | Alternatives européennes |
+|---|---|---|
+| Fichiers, bureautique, collaboration | Microsoft 365, Google Workspace | Nextcloud (Allemagne), OnlyOffice (Lettonie), LibreOffice (open source), La Suite numérique (administrations) |
+| Gestion de projets et de tâches | Asana, monday.com, Jira | OpenProject (Allemagne), Wimi, Kantree (France), Stackfield (Allemagne) |
+| Bases de données et listes à la place des tableurs partagés | Airtable, Smartsheet | Baserow (Pays-Bas), TimeTonic (France), SeaTable (siège à Mayence, cloud en Allemagne) ; Grist (open source) dans l'administration |
+| Infrastructure cloud | AWS, Microsoft Azure, Google Cloud | OVHcloud, Scaleway, Outscale (France), IONOS, STACKIT (Allemagne) |
+
+Le bon choix dépend de ce que vous remplacez : pour les documents et les fichiers, il vous faut une suite bureautique ; pour les tâches et les échéances, un outil de gestion de projet. Si vos équipes travaillent surtout avec des fichiers Excel partagés, une base de données avec une interface de tableur est généralement le remplacement le plus adapté.
+
 ## Acquérir une souveraineté numérique avec SeaTable
 
 La plate-forme sans code SeaTable vous permet de créer vos propres bases de données, applications **processus automatisés assistés par l'IA** sans aucune connaissance en programmation. Ce faisant, vous êtes libre de choisir le degré de souveraineté numérique que vous souhaitez avoir :
 
-*   Avec [SeaTable Cloud]({{< relref "pages/product/seatable-cloud" >}}), vous bénéficiez de l'évolutivité et du confort de notre cloud. Vous n'avez pas besoin de votre propre infrastructure et vous êtes prêt à démarrer immédiatement. Toutes les données sont stockées dans des centres de données allemands, conformément au RGPD.
+*   Avec [SeaTable Cloud]({{< relref "pages/product/seatable-cloud" >}}), vous bénéficiez de l'évolutivité et du confort de notre cloud. Vous n'avez pas besoin de votre propre infrastructure et vous êtes prêt à démarrer immédiatement. Toutes les données sont stockées conformément au RGPD chez Exoscale, dans des centres de données à Francfort et Munich. Les fonctions d'IA utilisent par défaut un modèle d'IA hébergé lui aussi chez Exoscale.
     
 *   Avec [SeaTable Dedicated]({{< relref "pages/product/seatable-dedicated" >}}), nous exploitons pour vous un cloud souverain sur des serveurs dédiés dans des centres de données allemands sécurisés. Vous décidez de la configuration de votre système, mais vous n'avez pas besoin de votre propre infrastructure.
     
 *   Pour [SeaTable Server]({{< relref "pages/product/seatable-server" >}}), vous avez besoin de votre propre infrastructure. Avec une installation sur site, vous disposez d'une souveraineté et d'un contrôle complets sur les données et pouvez configurer votre système entièrement selon vos besoins.
+
+Dans toutes les variantes, vous [exportez vos données]({{< relref "help/startseite/import-von-daten/datenimport-und-export" >}}) à tout moment dans un fichier Excel ou y accédez via l'[API]({{< relref "help/integrationen/seatable-api/einfuehrung-in-die-nutzung-der-seatable-api" >}}). SeaTable n'est pas qualifié SecNumCloud ; si vos données l'exigent, exploitez SeaTable Server sur votre propre infrastructure ou chez un hébergeur qualifié. Le [Conseil départemental de la Manche]({{< relref "posts/20241021-customer-story-fr-la-manche" >}}) utilise SeaTable sur son propre serveur, le [Hcéres]({{< relref "posts/20241021-customer-story-hceres" >}}) a remplacé ses tableaux Excel par SeaTable.
 
 
 {{< newsletter title="Restez informé" subtitle="" submit="S'abonner maintenant" >}}
@@ -178,3 +214,24 @@ La résidence des données est le terme technique désignant l'endroit où se tr
 {{< faq "Dans quels domaines la souveraineté numérique est-elle particulièrement importante ?" >}}
 La souveraineté numérique est indispensable dans les secteurs qui font partie de l'infrastructure critique ou qui traitent des données sensibles. Il s'agit notamment de l'administration publique, du secteur financier, de l'industrie de la défense et du secteur de la santé.
 {{< /faq >}}
+
+{{< faq "Le Cloud Act s'applique-t-il aussi aux éditeurs européens ?" >}}
+Le Cloud Act concerne les fournisseurs soumis à la juridiction américaine, par exemple les entreprises américaines et leurs filiales en Europe. Pour une entreprise européenne ayant une filiale ou une activité aux États-Unis, cela dépend du cas. Un éditeur établi dans l'UE sans lien avec les États-Unis n'est en règle générale pas concerné. Vérifiez donc les actionnaires, les filiales et les sous-traitants.
+{{< /faq >}}
+
+{{< faq "Que faut-il vérifier avant de passer d'un logiciel américain à un outil européen ?" >}}
+Le siège et les actionnaires de l'éditeur, le lieu d'hébergement et les sous-traitants, l'accord de sous-traitance RGPD, la destination des données lors de l'utilisation de l'IA, la possibilité d'exporter toutes vos données et celle d'héberger le logiciel vous-même. Pour les administrations s'ajoute, selon la sensibilité des données, la qualification SecNumCloud de l'hébergement.
+{{< /faq >}}
+
+{{< faq "Quels outils souverains une collectivité peut-elle utiliser à la place d'Airtable ou des tableurs partagés ?" >}}
+Pour des tableaux partagés, Grist est proposé aux agents publics par l'État dans La Suite numérique. Baserow et NocoDB sont des logiciels libres que l'on peut héberger soi-même. SeaTable convient lorsque la collectivité a besoin d'applications métier avec formulaires, droits par rôle et automatisations, dans le cloud en Allemagne ou sur ses propres serveurs, comme le Conseil départemental de la Manche.
+{{< /faq >}}
+
+## Sources
+
+Consultées le 15 décembre 2026.
+
+-   Règlement (UE) 2023/2854 (Data Act), chapitre VI sur le changement de service de traitement de données : https://eur-lex.europa.eu/eli/reg/2023/2854/oj
+-   CLOUD Act, Wikipédia : https://fr.wikipedia.org/wiki/CLOUD_Act
+-   Circulaire n° 6404/SG du 31 mai 2023 relative à la doctrine « cloud au centre » : https://www.legifrance.gouv.fr/circulaire/id/45446
+-   Loi n° 2024-449 du 21 mai 2024 (SREN), article 31 : https://www.legifrance.gouv.fr/eli/loi/2024/5/21/2024-449/jo/texte

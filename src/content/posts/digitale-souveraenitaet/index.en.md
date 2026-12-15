@@ -6,6 +6,7 @@ seo:
     description: 'Find out how you can strengthen your digital sovereignty, retain data sovereignty and reduce dangerous dependencies.'
 url: '/digital-sovereignty'
 date: 2025-10-30
+lastmod: 2026-12-15
 author: 'fhe'
 categories:
     - 'best-practice'
@@ -135,15 +136,44 @@ With on-premises solutions, you operate your IT systems **on your own servers or
 
 ![Own server infrastructure for digital sovereignty](server-infrastruktur.jpg)
 
+## Switching from US software to a European tool: what to check
+
+A European company name or a data center in Frankfurt is not enough on its own. Check these points before you switch:
+
+| What to check | What to look for | Why it matters |
+|---|---|---|
+| **Vendor headquarters and ownership** | Contracting party based in the EU, no US parent company and no US subsidiary | The Cloud Act covers providers subject to US jurisdiction, even for data stored in Europe |
+| **Storage location and subprocessors** | Data centers in the EU, a list of all subprocessors (hosting, email, support, AI) | A single US service in the chain can bring the data back within reach of US authorities |
+| **Contract** | Data processing agreement under Art. 28 GDPR that specifies where data is processed | Required as soon as personal data is processed |
+| **AI features** | Where does the AI model run? Is data sent to OpenAI, Google or other US providers? | AI features are often where data leaves the EU without anyone noticing |
+| **Export and exit** | Export of all data in open formats (CSV, Excel) and via an API | Since 12 September 2025, the EU Data Act governs switching between cloud services; from 12 January 2027, providers may no longer charge switching fees |
+| **Self-hosting** | Is there a version for your own servers or a hosting provider of your choice? | For particularly sensitive data, or as a way out if something changes at the vendor |
+| **Certifications and evidence** | ISO 27001 certified data centers, external penetration test, sector-specific requirements | Shows that security is proven, not just claimed |
+
+## Which European software is there for data and projects?
+
+There are European alternatives to most US tools. A selection by use case (status December 2026):
+
+| Use case | Instead of | European alternatives |
+|---|---|---|
+| Files, office, collaboration | Microsoft 365, Google Workspace | Nextcloud (Germany), OnlyOffice (Latvia), LibreOffice (open source) |
+| Project and task management | Asana, monday.com, Jira | OpenProject, Stackfield, awork, MeisterTask (all Germany) |
+| Databases and lists instead of shared spreadsheets | Airtable, Smartsheet | Baserow (Netherlands), Ninox (Germany), SeaTable (headquarters in Mainz, cloud in Germany) |
+| Cloud infrastructure | AWS, Microsoft Azure, Google Cloud | IONOS, STACKIT (Germany), OVHcloud, Scaleway (France), Exoscale (Switzerland) |
+
+The right tool depends on what you are replacing: for documents and files you need an office suite, for tasks and deadlines a project management tool. If your teams mainly work with shared Excel spreadsheets, a database with a spreadsheet interface is usually the best replacement.
+
 ## Achieve digital sovereignty with SeaTable
 
 The SeaTable no-code platform allows you to create your own databases, applications and **AI-supported automated processes** without any programming knowledge. You are free to choose how much digital sovereignty you want to have:
 
-*   With [SeaTable Cloud]({{< relref "pages/product/seatable-cloud" >}}), you benefit from the scalability and convenience of our cloud. You don't need your own infrastructure and are ready to go straight away. All data is stored in GDPR-compliant German data centers.
+*   With [SeaTable Cloud]({{< relref "pages/product/seatable-cloud" >}}), you benefit from the scalability and convenience of our cloud. You don't need your own infrastructure and are ready to go straight away. All data is stored in compliance with the GDPR at Exoscale, in data centers in Frankfurt and Munich. By default, the AI features use an AI model that is also hosted at Exoscale.
     
 *   With [SeaTable Dedicated]({{< relref "pages/product/seatable-dedicated" >}}) we operate a sovereign cloud for you on dedicated servers in secure German data centers. You determine the configuration of your system, but do not need your own infrastructure.
     
 *   For [SeaTable Server]({{< relref "pages/product/seatable-server" >}}) you need your own infrastructure. With an on-premises installation, you have full data sovereignty and control and can configure your system entirely according to your needs.
+
+With every option, you can [export your data]({{< relref "help/startseite/import-von-daten/datenimport-und-export" >}}) as an Excel file at any time or access it via the [API]({{< relref "help/integrationen/seatable-api/einfuehrung-in-die-nutzung-der-seatable-api" >}}).
 
 
 {{< newsletter title="Stay informed" subtitle="" submit="Subscribe now" >}}
@@ -178,3 +208,18 @@ Data residency is the technical term for the location where the data is stored. 
 {{< faq "In which areas is digital sovereignty particularly important?" >}}
 Digital sovereignty is essential in areas that belong to the critical infrastructure or work with data that is particularly worthy of protection. These include public administration, the financial sector, the defense industry and healthcare.
 {{< /faq >}}
+
+{{< faq "Does the Cloud Act also apply to European vendors?" >}}
+The Cloud Act applies to providers subject to US jurisdiction, such as US companies and their subsidiaries in Europe. Whether a European company with a subsidiary or business in the USA is covered depends on the individual case. A vendor based in the EU with no ties to the USA is generally not covered. That is why you should check ownership, subsidiaries and subprocessors.
+{{< /faq >}}
+
+{{< faq "What should I check before switching from US software to a European tool?" >}}
+The vendor's headquarters and ownership, the storage location and subprocessors, the GDPR data processing agreement, where data goes when you use AI features, whether you can export all your data and whether you can also host the software yourself.
+{{< /faq >}}
+
+## Sources
+
+Retrieved on 15 December 2026.
+
+-   Regulation (EU) 2023/2854 (Data Act), Chapter VI on switching between data processing services: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
+-   CLOUD Act, Wikipedia: https://en.wikipedia.org/wiki/CLOUD_Act

@@ -5,7 +5,7 @@ seo:
     title: 'Alternative à Airtable : conforme au RGPD, cloud et sur site | SeaTable'
     description: 'SeaTable est l''alternative à Airtable venue d''Allemagne : serveurs à Francfort et à Munich, import de vos bases Airtable, également disponible en auto-hébergement. Commencez gratuitement.'
 date: '2025-05-02'
-lastmod: '2026-12-08'
+lastmod: '2026-12-15'
 sitemap:
     priority: 0.9
 url: '/fr/alternative-airtable/'
@@ -421,6 +421,9 @@ sections:
 
           - q: 'Airtable est-il disponible en auto-hébergement ?'
             a: 'Non. Airtable est uniquement disponible en tant que service cloud. Avec SeaTable Server et [SeaTable Dedicated]({{< relref "pages/product/seatable-dedicated" >}}), en revanche, vous pouvez décider dès aujourd''hui sur quelle infrastructure vos données sont stockées.'
+
+          - q: 'Quels outils souverains une collectivité peut-elle utiliser à la place d''Airtable ou des tableurs partagés ?'
+            a: 'Pour des tableaux partagés simples, l''État propose Grist aux agents publics dans La Suite numérique. Baserow et NocoDB sont des logiciels libres que l''on peut héberger soi-même. SeaTable convient lorsque vous avez besoin d''applications métier avec formulaires, droits par rôle et automatisations, dans le cloud en Allemagne ou sur vos propres serveurs : le [Conseil départemental de la Manche]({{< relref "posts/20241021-customer-story-fr-la-manche" >}}) l''utilise sur son propre serveur, le [Hcéres]({{< relref "posts/20241021-customer-story-hceres" >}}) y a remplacé ses tableaux Excel. Notre guide [outils numériques de l''État pour les collectivités]({{< relref "posts/staatliche-tools-kommunen-frankreich" >}}) compare ces options.'
 
           - q: Quelqu'un pourrait-il se charger de l'installation du serveur SeaTable à ma place ?
             a: Nous nous ferons un plaisir de prendre en charge l'installation de votre système SeaTable. N'hésitez pas à nous contacter ; nous serons ravis de vous établir un devis.

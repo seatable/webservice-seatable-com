@@ -6,6 +6,7 @@ seo:
     description: 'Descubra como pode reforçar a sua soberania digital, manter a soberania dos dados e reduzir as dependências perigosas.'
 url: '/pt/soberania-digital'
 date: 2025-10-30
+lastmod: 2026-12-15
 author: 'fhe'
 categories:
     - 'best-practice'
@@ -84,7 +85,7 @@ A procura de soluções europeias em conformidade com o RGPD mostra claramente c
 
 O **Regulamento Geral sobre a Proteção de Dados (RGPD)**, que entrou em vigor em 2018, é um marco para a soberania dos dados na UE. A nível individual, dá-lhe o direito de saber quem está a utilizar os seus dados, para que fins e como são armazenados. Por outro lado, as empresas devem, naturalmente, assegurar a **proteção dos dados pessoais** (por exemplo, dos trabalhadores ou dos clientes).  
   
-Em contraste com isto está o [Cloud Act](https://de.wikipedia.org/wiki/CLOUD_Act) – uma lei dos EUA de 2018 que permite que as autoridades dos EUA **tomem dados** em plataformas de empresas de tecnologia dos EUA, mesmo que estejam armazenados fora dos EUA. Os grandes fornecedores, como a Microsoft, a Google e a Amazon, são particularmente afectados. Se utiliza serviços de computação em nuvem dos EUA, deve, portanto, estar ciente de que as autoridades dos EUA têm acesso aos dados, mesmo que estes estejam fisicamente localizados na Europa. É precisamente aqui que se torna evidente a ligação entre a dependência digital e a soberania dos dados.  
+Em contraste com isto está o [Cloud Act](https://en.wikipedia.org/wiki/CLOUD_Act) – uma lei dos EUA de 2018 que permite que as autoridades dos EUA **tomem dados** em plataformas de empresas de tecnologia dos EUA, mesmo que estejam armazenados fora dos EUA. Os grandes fornecedores, como a Microsoft, a Google e a Amazon, são particularmente afectados. Se utiliza serviços de computação em nuvem dos EUA, deve, portanto, estar ciente de que as autoridades dos EUA têm acesso aos dados, mesmo que estes estejam fisicamente localizados na Europa. É precisamente aqui que se torna evidente a ligação entre a dependência digital e a soberania dos dados.  
 
 {{< warning headline="Residência dos dados vs. soberania dos dados" text="A residência dos dados refere-se ao local onde os dados são armazenados. Este facto é decisivo para a jurisdição a que os dados estão sujeitos. No entanto, a residência dos dados não diz nada sobre quem pode aceder aos dados e a quem pertence o suporte de armazenamento. O facto de os dados estarem armazenados na sua jurisdição não significa que tenha controlo sobre os dados." />}}
 
@@ -135,15 +136,44 @@ Com as soluções no local, opera os seus sistemas de TI **nos seus próprios se
 
 ![Infraestrutura de servidor própria para a soberania digital](server-infrastruktur.jpg)
 
+## Mudar de software norte-americano para uma ferramenta europeia: o que deve verificar
+
+Um nome de empresa europeu ou um centro de dados em Frankfurt não bastam por si só. Antes de mudar, verifique estes pontos:
+
+| O que verificar | Em que deve reparar | Porquê |
+|---|---|---|
+| **Sede e proprietários do fornecedor** | Parte contratante sediada na UE, sem empresa-mãe nem filial nos EUA | O Cloud Act abrange os fornecedores sujeitos à jurisdição dos EUA, também para dados armazenados na Europa |
+| **Local de armazenamento e subcontratantes** | Centros de dados na UE, lista de todos os subcontratantes (alojamento, e-mail, suporte, IA) | Um único serviço norte-americano na cadeia pode voltar a colocar os dados ao alcance das autoridades dos EUA |
+| **Contrato** | Acordo de subcontratação nos termos do art. 28.º do RGPD, com o local de tratamento definido | Obrigatório assim que são tratados dados pessoais |
+| **Funções de IA** | Onde é executado o modelo de IA? São enviados dados para a OpenAI, a Google ou outros fornecedores norte-americanos? | As funções de IA são muitas vezes o ponto por onde os dados saem da UE sem que ninguém repare |
+| **Exportação e saída** | Exportação de todos os dados em formatos abertos (CSV, Excel) e através de uma API | Desde 12 de setembro de 2025, o Regulamento dos Dados da UE (Data Act) regula a mudança entre serviços de nuvem; a partir de 12 de janeiro de 2027, os fornecedores deixam de poder cobrar encargos pela mudança |
+| **Alojamento próprio** | Existe uma versão para os seus próprios servidores ou para um fornecedor de alojamento à sua escolha? | Para dados especialmente sensíveis ou como saída caso algo mude no fornecedor |
+| **Certificações e provas** | Centros de dados com certificação ISO 27001, teste de intrusão externo, requisitos específicos do setor | Mostra que a segurança é comprovada e não apenas afirmada |
+
+## Que software europeu existe para dados e projetos?
+
+Para a maioria das ferramentas norte-americanas existem alternativas europeias. Uma seleção por finalidade (dezembro de 2026):
+
+| Finalidade | Em vez de | Alternativas europeias |
+|---|---|---|
+| Ficheiros, escritório, colaboração | Microsoft 365, Google Workspace | Nextcloud (Alemanha), OnlyOffice (Letónia), LibreOffice (código aberto) |
+| Gestão de projetos e tarefas | Asana, monday.com, Jira | OpenProject, Stackfield, awork, MeisterTask (todas da Alemanha) |
+| Bases de dados e listas em vez de folhas de cálculo partilhadas | Airtable, Smartsheet | Baserow (Países Baixos), Ninox (Alemanha), SeaTable (sede em Mainz, nuvem na Alemanha) |
+| Infraestrutura de nuvem | AWS, Microsoft Azure, Google Cloud | IONOS, STACKIT (Alemanha), OVHcloud, Scaleway (França), Exoscale (Suíça) |
+
+A ferramenta certa depende do que pretende substituir: para documentos e ficheiros precisa de uma suite de escritório; para tarefas e prazos, de uma ferramenta de gestão de projetos. Se as suas equipas trabalham sobretudo com folhas de Excel partilhadas, uma base de dados com interface de folha de cálculo é normalmente a substituição mais adequada.
+
 ## Alcance a soberania digital com o SeaTable
 
 A plataforma sem código SeaTable permite-lhe criar as suas próprias bases de dados, aplicações e **processos automatizados com suporte de IA** sem qualquer conhecimento de programação. É livre de escolher o grau de soberania digital que pretende ter:
 
-*   Com [SeaTable Cloud]({{< relref "pages/product/seatable-cloud" >}}), beneficia da escalabilidade e conveniência da nossa nuvem. Não necessita da sua própria infraestrutura e está pronto a funcionar de imediato. Todos os dados são armazenados em centros de dados alemães em conformidade com o RGPD.
+*   Com [SeaTable Cloud]({{< relref "pages/product/seatable-cloud" >}}), beneficia da escalabilidade e conveniência da nossa nuvem. Não necessita da sua própria infraestrutura e está pronto a funcionar de imediato. Todos os dados são armazenados em conformidade com o RGPD na Exoscale, em centros de dados em Frankfurt e Munique. Por predefinição, as funções de IA utilizam um modelo de IA também alojado na Exoscale.
     
 *   Com [SeaTable Dedicated]({{< relref "pages/product/seatable-dedicated" >}}), operamos uma nuvem soberana para si em servidores dedicados em centros de dados alemães seguros. Determina a configuração do seu sistema, mas não necessita da sua própria infraestrutura.
     
 *   Para [SeaTable Server]({{< relref "pages/product/seatable-server" >}}), necessita da sua própria infraestrutura. Com uma instalação no local, tem total soberania e controlo dos dados e pode personalizar completamente o seu sistema de acordo com as suas necessidades.
+
+Em todas as variantes, pode [exportar os seus dados]({{< relref "help/startseite/import-von-daten/datenimport-und-export" >}}) a qualquer momento como ficheiro Excel ou aceder-lhes através da [API]({{< relref "help/integrationen/seatable-api/einfuehrung-in-die-nutzung-der-seatable-api" >}}).
 
 
 {{< newsletter title="Mantenha-se informado" subtitle="" submit="Subscreva agora" >}}
@@ -178,3 +208,18 @@ A residência dos dados é o termo técnico que designa o local onde os dados s�
 {{< faq "Em que domínios é que a soberania digital é particularmente importante?" >}}
 A soberania digital é essencial em áreas que fazem parte das infra-estruturas críticas ou que trabalham com dados que merecem uma proteção especial. Estas incluem a administração pública, o sector financeiro, a indústria da defesa e os cuidados de saúde.
 {{< /faq >}}
+
+{{< faq "O Cloud Act também se aplica a fornecedores europeus?" >}}
+O Cloud Act abrange fornecedores sujeitos à jurisdição dos EUA, por exemplo empresas norte-americanas e as suas filiais na Europa. Se uma empresa europeia com filial ou atividade nos EUA está abrangida depende de cada caso. Um fornecedor sediado na UE e sem ligação aos EUA, em regra, não está abrangido. Por isso, verifique os proprietários, as filiais e os subcontratantes.
+{{< /faq >}}
+
+{{< faq "O que devo verificar antes de mudar de software norte-americano para uma ferramenta europeia?" >}}
+A sede e os proprietários do fornecedor, o local de armazenamento e os subcontratantes, o acordo de subcontratação nos termos do RGPD, para onde vão os dados quando utiliza funções de IA, se consegue exportar todos os seus dados e se o software também pode ser alojado nos seus próprios servidores.
+{{< /faq >}}
+
+## Fontes
+
+Consultadas a 15 de dezembro de 2026.
+
+-   Regulamento (UE) 2023/2854 (Regulamento dos Dados), capítulo VI sobre a mudança entre serviços de tratamento de dados: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
+-   CLOUD Act, Wikipedia (em inglês): https://en.wikipedia.org/wiki/CLOUD_Act
