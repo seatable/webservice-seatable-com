@@ -186,7 +186,7 @@ sections:
         - curved
       title: "SeaTable's built-in AI instead of HubSpot Breeze"
       subtitle: "Powerful AI features"
-      description: 'At HubSpot, AI features consume credits, and the volume depends on the plan (from 5,000 credits per month on Starter to 15,000 on Enterprise, according to the pricing page in December 2026). With SeaTable, you can use the [native AI integration]({{< relref "posts/ai-in-seatable" >}}) **even on the free plan**: the AI chat answers questions about your data in natural language, and the [AI-powered automations]({{< relref "posts/ai-powered-automations" >}}) offer predefined AI actions for intelligent data processing. In SeaTable Cloud, the AI model is hosted by Exoscale in Germany; with SeaTable Server, you can connect any model through an OpenAI-compatible API.'
+      description: 'At HubSpot, AI features consume credits, and the volume depends on the plan (from 5,000 credits per month on Starter to 15,000 on Enterprise, according to the pricing page in December 2026). With SeaTable, you can use the [native AI integration]({{< relref "posts/ai-in-seatable" >}}) **even on the free plan**: the AI chat answers questions about your data in natural language, and the [AI-powered automations]({{< relref "posts/ai-powered-automations" >}}) offer predefined AI actions for intelligent data processing. In SeaTable Cloud, the AI model is hosted by Exoscale in Germany.'
       image: /images/landing-page-hubspot-alternative-05.png
       image_alt: "SeaTable's built-in AI features for intelligent data processing"    
        
