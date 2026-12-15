@@ -8,7 +8,8 @@
 */ -}}
 {{- $org := dict "@type" "Organization" "@id" "https://seatable.com/#organization" "name" "SeaTable" "url" site.BaseURL -}}
 {{- $website := dict "@id" "https://seatable.com/#website" -}}
-{{- $software := dict "@type" "SoftwareApplication" "@id" "https://seatable.com/#software" "name" "SeaTable" -}}
+{{- /* Reference without @type: a typed SoftwareApplication here would again be an invalid "Software App" item for Google (no rating) */ -}}
+{{- $software := dict "@id" "https://seatable.com/#software" "name" "SeaTable" -}}
 {{- $description := .Params.seo.description | default .Description -}}
 {{- $schema := dict -}}
 
