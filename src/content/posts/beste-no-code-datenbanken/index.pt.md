@@ -2,7 +2,7 @@
 title: 'O melhor software de base de dados no-code em 2026: 7 bases de dados em comparação'
 description: 'Que base de dados no-code é a mais indicada para a sua equipa? Comparamos o SeaTable, o Airtable, o Baserow, o NocoDB, o Grist, o SmartSuite, o Notion e três plataformas de apps quanto a plano gratuito, custos para 10 e 25 utilizadores, alojamento e self-hosting.'
 date: 2026-12-01
-lastmod: '2026-12-01'
+lastmod: '2026-12-15'
 author: 'cdb'
 url: '/pt/melhor-software-base-dados-no-code'
 color: '#82dbed'
@@ -294,6 +294,14 @@ Comece com um plano gratuito generoso para que toda a equipa possa trabalhar nel
 Para listas simples dentro de documentos, sim. Se trabalha com dados empresariais estruturados, muitas tabelas ligadas, automatizações e permissões, uma base de dados no-code dedicada é a melhor escolha. Saiba mais na nossa página [SeaTable como alternativa ao Notion]({{< relref "pages/landing-pages/alternatives/notion-alternative" >}}).
 {{< /faq >}}
 
+{{< faq "Quando deve passar do Google Sheets ou do Excel para uma base de dados?" >}}
+Quando várias tabelas estão relacionadas e passa o tempo a cruzar ou copiar dados entre elas, quando várias pessoas mantêm registos ao mesmo tempo e nem todas devem poder alterar tudo, quando os dados chegam através de formulários ou quando os processos devem avançar automaticamente. O volume raramente é o motivo: desde setembro de 2026, o Google Sheets permite até 20 milhões de células por ficheiro. Uma base de dados no-code como o SeaTable, o Airtable ou o Baserow parece uma folha de cálculo, mas liga registos, verifica tipos de dados e define quem pode editar o quê. Os ficheiros Excel e CSV existentes são importados diretamente.
+{{< /faq >}}
+
+{{< faq "Quais são as alternativas ao Microsoft Access?" >}}
+Depende de como usa o Access. Como base de dados de secretária num computador: LibreOffice Base (gratuito) ou Claris FileMaker. Como base de dados partilhada no browser para uma equipa: bases de dados no-code como o SeaTable, o Airtable, o Baserow ou o Ninox. Se quiser continuar com a Microsoft, construa com o Power Apps sobre o Dataverse. Aplicações Access com muito código VBA não passam tal e qual para nenhuma destas ferramentas. Para o SeaTable, exporte as tabelas do Access em CSV e importe-as; os passos estão no nosso [guia de importação a partir do Access]({{< relref "help/startseite/import-von-daten/daten-import-aus-microsoft-access-in-seatable" >}}).
+{{< /faq >}}
+
 {{< faq "Que base de dados no-code se pode alojar por conta própria?" >}}
 O SeaTable, o Baserow, o NocoDB e o Grist. O Airtable, o SmartSuite, o Notion, o Knack, o Caspio e o Quickbase funcionam apenas na cloud do fornecedor. Para uma comparação detalhada das opções de self-hosting, consulte [Baserow vs. NocoDB vs. SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}).
 {{< /faq >}}
@@ -329,9 +337,11 @@ Verificámos todas as informações sobre outros fornecedores nos seus sites ofi
 - Knack: [preços](https://www.knack.com/pricing/)
 - Caspio: [preços](https://www.caspio.com/pricing/)
 - Quickbase: [preços](https://www.quickbase.com/plans-and-pricing)
+- Google Sheets: [limite de células](https://workspaceupdates.googleblog.com/2026/09/doubled-cell-limits-in-google-sheets-now-generally-available.html) (Google Workspace Updates, 10 de setembro de 2026)
 
 ## Registo de alterações
 
 Verificamos regularmente os preços, limites e funcionalidades e registamos aqui as alterações.
 
 - **1 de dezembro de 2026:** Primeira versão. Todos os preços e limites verificados nos sites dos fornecedores.
+- **15 de dezembro de 2026:** Acrescentadas perguntas sobre a passagem do Google Sheets ou do Excel para uma base de dados e sobre alternativas ao Microsoft Access.
