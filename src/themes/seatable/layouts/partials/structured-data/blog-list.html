@@ -8,6 +8,7 @@
   "inLanguage": {{ .Language.Lang }},
   "publisher": {
     "@type": "Organization",
+    "@id": "https://seatable.com/#organization",
     "name": "SeaTable",
     "url": {{ .Site.BaseURL | plainify }}
   },
@@ -35,6 +36,7 @@
       "datePublished": "{{ $p.Date.Format "2006-01-02T15:04:05Z07:00" | safeJS }}",
       "author": {
         "@type": "Organization",
+        "@id": "https://seatable.com/#organization",
         "name": "SeaTable",
         "url": {{ $.Site.BaseURL | plainify }}
       }

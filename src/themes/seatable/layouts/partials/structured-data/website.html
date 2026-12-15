@@ -17,6 +17,7 @@
   "inLanguage": {{ $langs := slice }}{{ range site.Languages }}{{ $langs = $langs | append .Lang }}{{ end }}{{ $langs | jsonify | safeJS }},
   "publisher": {
     "@type": "Organization",
+    "@id": "https://seatable.com/#organization",
     "name": "SeaTable",
     "url": "https://seatable.com/"
   }

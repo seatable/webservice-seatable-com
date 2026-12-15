@@ -18,6 +18,7 @@
         "description": "{{ .Params.seo.description | safeJS }}",
     {{- end }}
     "audience": { "@type": "BusinessAudience", "audienceType": "Companies, public administration and other organizations" },
+    "publisher": { "@type": "Organization", "@id": "https://seatable.com/#organization", "name": "SeaTable", "url": {{ .Site.BaseURL | plainify }} },
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
     "offers": [
