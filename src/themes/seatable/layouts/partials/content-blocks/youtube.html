@@ -44,6 +44,7 @@
                         allowfullscreen></iframe>
                 </div>
             </div>
+            {{ partial "structured-data/video-object.html" (dict "id" .videoId) }}
         {{ end }}
     </section>
 </section>

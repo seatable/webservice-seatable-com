@@ -82,6 +82,7 @@
     <!-- structured data -->
     {{- if .IsHome }}
         {{ partial "structured-data/organization.html" . }}
+        {{ partial "structured-data/website.html" . }}
     {{- end }}
 
     {{- if eq .Section "posts" }}
