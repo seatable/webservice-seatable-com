@@ -29,6 +29,7 @@
       {{ with .sameAs }}"sameAs": {{ . | jsonify | safeJS }},{{ end }}
       "worksFor": {
         "@type": "Organization",
+        "@id": "https://seatable.com/#organization",
         "name": "SeaTable",
         "url": {{ site.BaseURL | plainify }}
       }
@@ -36,12 +37,14 @@
     {{- else }}
     "author": {
       "@type": "Organization",
+      "@id": "https://seatable.com/#organization",
       "name": "SeaTable",
       "url": {{ .Site.BaseURL | plainify }}
     },
     {{- end }}
     "publisher": {
       "@type": "Organization",
+      "@id": "https://seatable.com/#organization",
       "name": "SeaTable",
       "url": {{ .Site.BaseURL | plainify }},
       "logo": {

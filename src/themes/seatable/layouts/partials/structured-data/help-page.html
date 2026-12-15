@@ -41,11 +41,13 @@
             "inLanguage": "{{ .Language.Lang | safeJS }}",
             "author": {
                 "@type": "Organization",
+                "@id": "https://seatable.com/#organization",
                 "name": "SeaTable",
                 "url": {{ .Site.BaseURL | plainify }}
             },
             "publisher": {
                 "@type": "Organization",
+                "@id": "https://seatable.com/#organization",
                 "name": "SeaTable",
                 "url": {{ .Site.BaseURL | plainify }},
                 "logo": {
