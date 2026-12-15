@@ -119,6 +119,9 @@
 
     {{- if and (eq .Section "help") (ne .Type "help-start") }}
         {{ partial "structured-data/help-page.html" . }}
+        {{- if and .IsSection .File (strings.Contains .File.Dir "online-courses") }}
+            {{ partial "structured-data/course.html" . }}
+        {{- end }}
     {{- end }}
 
     {{- if .HasShortcode "faq" }}
