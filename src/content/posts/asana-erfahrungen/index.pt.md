@@ -98,7 +98,7 @@ Já esta lista demonstra que, na versão gratuita, faltam funcionalidades essenc
 
 É praticamente impossível fazer uma avaliação significativa do Asana baseando-se apenas nas experiências práticas de utilizadores reais, uma vez que, dependendo da área de aplicação, a ferramenta é avaliada de forma muito diferente. Para traçar um quadro realista, **submetemos o próprio Asana a um teste**, na perspetiva dos cinco principais grupos de utilizadores: gestão de projetos, marketing, RH, operações e TI. Fica assim claro que a Asana se destaca onde as tarefas estão claramente estruturadas, os processos são repetíveis e as equipas não são demasiado grandes. Quanto mais complexos se tornam os requisitos — seja na gestão de dados, na automatização ou na proteção de dados —, mais evidentes se tornam as limitações da plataforma.
 
-![Um colaborador num quadro branco a partilhar experiências com a Asana na gestão de projetos](asana_gestão_de_projetos_03.png)
+![Um colaborador num quadro branco a partilhar experiências com a Asana na gestão de projetos](asana_projektmanagement_03.png)
 
 ### Asana para a gestão de projetos
 
@@ -130,7 +130,7 @@ No entanto, no nosso teste ao Asana, revelou-se também uma **fraqueza estrutura
 
 Para as equipas de TI, o Asana é adequado para a **coordenação de projetos**, incidentes e pedidos internos. [Os pedidos de ticket]({{< relref "posts/20250521-ticketing-system" >}}) podem ser registadas de forma estruturada através de formulários, os processos recorrentes, como implementações ou manutenções, podem ser padronizados como modelos e, através de integrações com o GitHub, o Jira ou o Zendesk, o Asana pode ser incorporado nos fluxos de trabalho de TI existentes. No entanto, o Asana **não substitui uma ferramenta de desenvolvimento dedicada**. Além disso, a **ausência de limites de WIP** no quadro Kanban constitui uma lacuna significativa para equipas de TI que trabalham de forma tradicional. Além disso, em ambientes críticos em termos de segurança, o **risco de transferência de dados** continua a ser relevante: sem o plano Enterprise, os dados são armazenados em servidores nos EUA, o que poderá constituir um critério de exclusão para muitos departamentos de TI com elevados requisitos de proteção de dados.
 
-![Os custos do Asana, que aumentam rapidamente, devem ser bem calculados antecipadamente](asana_preços_03.png)
+![Os custos do Asana, que aumentam rapidamente, devem ser bem calculados antecipadamente](asana_preise_03.png)
 
 ## Preços da Asana em pormenor: quanto custa realmente a ferramenta para as equipas?
 
