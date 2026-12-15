@@ -5,7 +5,7 @@ seo:
     title: "Outil de gestion de projet flexible & évolutif | SeaTable"
     description: "SeaTable – l'outil de gestion de projet flexible : planifiez vos projets en tableau, Kanban, calendrier ou chronologie, commentez en équipe, automatisez. Gratuit jusqu'à 25 utilisateurs, hébergé en Allemagne (UE)."
 date: '2025-04-03'
-lastmod: '2026-12-04'
+lastmod: '2026-12-15'
 url: '/fr/outils-gestion-de-projet'
 aliases:
     - '/fr/projektmanagement/'
@@ -208,6 +208,12 @@ sections:
             a: "Cela dépend de vos besoins. La formule Free comprend, pour jusqu'à 25 utilisateurs, toutes les vues, les commentaires, les notifications, le générateur d'applications et 100 automatisations par mois et par utilisateur. La formule Plus ajoute les vues privées, le partage de vues, les droits d'accès pour les tables, les vues et les colonnes, le verrouillage de lignes et davantage d'automatisations. La formule Enterprise offre en plus les autorisations de pages dans les applications, l'espace de stockage Big Data et des limites encore plus élevées. Vous trouverez les détails sur la [page des tarifs]({{< relref \"pages/prices\" >}})."
           - q: Comment puis-je transférer mes données vers SeaTable ?
             a: "SeaTable offre de nombreuses possibilités d'importation qui facilitent la migration de vos données et la transition depuis vos anciens outils de gestion de projet. Téléchargez vos données existantes et votre nouveau système de gestion de projet sera opérationnel en un rien de temps. Grâce à l'interface utilisateur graphique intuitive, vous vous y retrouverez rapidement."
+          - q: "Quel outil de gestion de projet permet de créer ses propres champs, vues et automatisations, comme une base de données ?"
+            a: "Les outils construits sur une base de données, comme SeaTable, Airtable ou Baserow, partent de tables que vous structurez vous-même : chaque colonne a son type (date, personne, statut, nombre, fichier, lien vers une autre table), et les mêmes données s'affichent en tableau, Kanban, calendrier, chronologie ou galerie. Les [automatisations]({{< relref \"help/base-editor/automationen/anlegen-einer-automation\" >}}) réagissent à une nouvelle ligne ou à une modification et envoient par exemple une notification. ClickUp et monday.com proposent aussi des champs personnalisés, mais restent organisés autour des tâches. Une base de données convient lorsque vos projets dépendent d'autres données, comme des clients, des budgets ou du matériel."
+
+          - q: "Comment suivre un portefeuille de projets (PMO) sans logiciel lourd ?"
+            a: "Pour quelques dizaines de projets, une base partagée suffit souvent : une table des projets avec statut, priorité, budget et responsable, reliée aux objectifs et aux tâches, et des vues filtrées par équipe ou par statut. Le modèle [Portefeuille de projets]({{< relref \"templates/projects/project-portfolio\" >}}) contient cette structure. Les logiciels PPM comme Planisware ou Sciforma restent plus adaptés pour la gestion des capacités sur des centaines de projets ou des processus de validation formels."
+
           - q: SeaTable constitue-t-il une alternative à Monday, Jira ou Asana ?
             a: "Oui, en particulier pour les équipes qui veulent structurer librement les données de leurs projets. Les trois outils proposent des formules gratuites, mais avec des limites strictes (octobre 2026) : monday.com Free pour 2 places sans chronologie, Gantt ni calendrier ; Asana Personal pour 2 utilisateurs sans chronologie ni Gantt ; Jira Free pour jusqu'à 10 utilisateurs avec tableau et chronologie. SeaTable Free offre toutes les vues à jusqu'à 25 utilisateurs. Vous pouvez en outre exploiter SeaTable gratuitement sur votre propre serveur."
           - q: Quand un autre outil de gestion de projet est-il plus adapté ?
