@@ -1,5 +1,6 @@
 ---
 title: 'SeaTable 5.2: Advanced filters in the base and a new plugin'
+description: 'SeaTable 5.2 brings filter groups with AND/OR, cross-column conditional formatting, App Builder improvements, a new whiteboard plugin and API changes.'
 date: 2025-02-25
 lastmod: '2025-02-25'
 author: 'rdb'

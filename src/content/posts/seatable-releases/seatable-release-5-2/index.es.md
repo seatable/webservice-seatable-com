@@ -1,5 +1,6 @@
 ---
 title: 'SeaTable 5.2: filtros avanzados en la base y un nuevo plugin'
+description: 'SeaTable 5.2 trae grupos de filtros con Y/O, formato condicional entre columnas, mejoras en el App Builder, un nuevo plugin de pizarra y cambios en la API.'
 date: 2025-02-25
 lastmod: '2025-02-25'
 author: 'rdb'

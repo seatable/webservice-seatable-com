@@ -1,5 +1,6 @@
 ---
 title: 'Propriedade: 4 modelos úteis para inquilinos e senhorios'
+description: 'Quatro modelos gratuitos do SeaTable para o setor imobiliário: gerir imóveis, coordenar zeladores, organizar a procura de casa e planear a mudança.'
 date: 2022-04-17
 lastmod: '2023-11-06'
 author: 'cdb'

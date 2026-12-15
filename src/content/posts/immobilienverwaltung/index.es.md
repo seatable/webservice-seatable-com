@@ -1,5 +1,6 @@
 ---
 title: 'Propiedad: 4 plantillas útiles para inquilinos y propietarios'
+description: 'Cuatro plantillas gratuitas de SeaTable para el sector inmobiliario: gestionar inmuebles, coordinar conserjes, buscar piso y planificar la mudanza.'
 date: 2022-04-17
 lastmod: '2023-11-06'
 author: 'cdb'

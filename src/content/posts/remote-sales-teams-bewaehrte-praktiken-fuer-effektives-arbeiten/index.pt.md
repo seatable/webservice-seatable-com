@@ -1,5 +1,6 @@
 ---
 title: 'Equipas de vendas à distância: melhores práticas para um trabalho eficaz'
+description: 'Como as equipas de vendas à distância trabalham com eficácia: objetivos claros, ferramentas certas, KPI mensuráveis, automatização e uma equipa unida.'
 date: 2023-06-06
 lastmod: '2023-06-28'
 author: 'nsc2'

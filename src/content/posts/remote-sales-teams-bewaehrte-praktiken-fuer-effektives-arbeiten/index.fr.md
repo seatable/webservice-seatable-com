@@ -1,5 +1,6 @@
 ---
 title: 'Équipes de vente à distance : les bonnes pratiques pour un travail efficace'
+description: 'Comment les équipes de vente à distance travaillent efficacement : objectifs clairs, bons outils, KPI mesurables, automatisation et un esprit d''équipe fort.'
 date: 2023-06-06
 lastmod: '2023-06-28'
 author: 'nsc2'

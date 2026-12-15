@@ -1,5 +1,6 @@
 ---
 title: 'Remote sales teams: Best practices for effective working'
+description: 'How remote sales teams work effectively: with clear goals, the right tools, measurable KPIs, automation and a strong team spirit.'
 date: 2023-06-06
 lastmod: '2023-06-28'
 coverImage: 'windows-MYomVPpR5FU-unsplash-scaled.jpg'

@@ -1,6 +1,6 @@
 ---
 title: 'Remote Sales Teams: Bewährte Praktiken für effektives Arbeiten'
-description: ''
+description: 'So arbeiten Remote-Sales-Teams effektiv: mit klaren Zielen, passenden Tools, messbaren KPIs, Automatisierung und einem starken Teamgefüge.'
 date: 2023-06-06
 lastmod: '2023-06-28'
 author: 'nsc2'
