@@ -1,10 +1,20 @@
+{{- /*
+  SoftwareApplication for SeaTable with its plans. Only on the pricing and
+  functions pages, where software and plans are the content of the page.
+  Not on templates and landing pages: they are about a template or a topic,
+  and without aggregateRating/review Google treats the item as invalid.
+  Do not add ratings from Capterra/OMR here: Google's review snippet
+  guidelines forbid marking up ratings aggregated from other websites.
+*/ -}}
 <script type="application/ld+json">
 {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
+    "@id": "https://seatable.com/#software",
     "name": "{{ .Site.Title }}",
-    {{- if or (eq .TranslationKey "/pages/functions") (strings.HasPrefix .TranslationKey "/pages/landing-pages") (strings.HasPrefix .TranslationKey "/templates") }}
-        {{/* Include description for the functions page, landing pages and template pages */}}
+    "url": {{ .Site.Home.Permalink | plainify }},
+    {{- if eq .TranslationKey "/pages/functions" }}
+        {{/* Include description for the functions page */}}
         "description": "{{ .Params.seo.description | safeJS }}",
     {{- end }}
     "audience": { "@type": "BusinessAudience", "audienceType": "Companies, public administration and other organizations" },

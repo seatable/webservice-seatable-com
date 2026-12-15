@@ -93,7 +93,7 @@
         {{ end }}
     {{- end }}
 
-    {{- if or (eq .TranslationKey "/pages/prices") (eq .TranslationKey "/pages/functions") (strings.HasPrefix .TranslationKey "/pages/landing-pages") (strings.HasPrefix .TranslationKey "/templates") }}
+    {{- if or (eq .TranslationKey "/pages/prices") (eq .TranslationKey "/pages/functions") }}
         {{ partial "structured-data/pricing.html" . }}
     {{- end }}
 
