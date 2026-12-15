@@ -182,49 +182,40 @@ sections:
       xshow: '!showCloud'
       title: Perguntas Frequentes
       items:
-          - q: O que é um usuário?
-            a: "Um usuário refere-se a uma conta de usuário (ativa) em uma instância do SeaTable Server. Uma conta de usuário (ativa) permite a autenticação e o login no sistema.
-            Um login e, portanto, uma conta de usuário, é necessário para as seguintes ações:<br>
-            – Criação, edição e exclusão de bases, aplicativos e formulários web<br>
-            – Inserção, edição e exclusão de dados em bases e aplicativos<br><br>
-            Nenhum login e, portanto, nenhuma conta de usuário é necessário para estas ações:<br>
-            – Uso de aplicativos públicos<br>
-            – Acesso a bases/visualizações através de links externos<br>
-            – Envio de formulários web públicos"
-          - q: O que é um usuário inativo?
-            a: Um usuário inativo refere-se a uma conta de usuário que foi definida como inativa e que não permite login no sistema. Usuários inativos não contam para a licença e a licença também não limita o número de usuários inativos. O status de atividade de um usuário pode ser alterado a qualquer momento por um administrador do sistema.
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
-          - q:
-            a:
+          - q: 'O que é um utilizador?'
+            a: 'Um utilizador corresponde a uma conta de utilizador (ativa) numa instância do SeaTable Server. Uma conta de utilizador (ativa) permite a autenticação e o início de sessão no sistema.<br><br>O início de sessão e, portanto, uma conta de utilizador são necessários para as seguintes ações:<br>– Criação, edição e eliminação de bases, aplicações e formulários web<br>– Introdução, edição e eliminação de dados em bases e aplicações<br><br>Não é necessário iniciar sessão nem ter uma conta de utilizador para estas ações:<br>– Utilização de aplicações públicas<br>– Acesso a bases/vistas através de ligações externas<br>– Envio de formulários web públicos'
+          - q: 'O que é um utilizador inativo?'
+            a: 'Um utilizador inativo corresponde a uma conta de utilizador que foi definida como inativa e que não permite iniciar sessão no sistema. Os utilizadores inativos não contam para a licença e a licença também não limita o número de utilizadores inativos. O estado de atividade de um utilizador pode ser alterado a qualquer momento por um administrador do sistema.'
+          - q: 'Que métodos de pagamento posso utilizar?'
+            a: 'Pode pagar com cartão de crédito, Apple Pay e Google Pay. Uma licença para 50 utilizadores ou mais também pode ser paga por transferência bancária.'
+          - q: 'Posso adquirir uma licença do SeaTable Server sem renovação automática?'
+            a: 'Se pretender uma licença do SeaTable Server sem renovação automática, adquira uma licença com renovação automática e desative a renovação imediatamente após a compra no [SeaTable Server Subscription Management Portal](https://licenses.seatable.com/p/login/5kA4j61uU641eqY000).'
+          - q: 'Como posso cancelar a renovação automática da licença do SeaTable Server?'
+            a: 'Pode desativar a renovação automática a qualquer momento no [SeaTable Server Subscription Management Portal](https://licenses.seatable.com/p/login/5kA4j61uU641eqY000).'
+          - q: 'Como posso alterar o endereço de faturação?'
+            a: 'Pode alterar o endereço de faturação a qualquer momento no [SeaTable Server Subscription Management Portal](https://licenses.seatable.com/p/login/5kA4j61uU641eqY000).<br><br>Não é possível alterar uma fatura depois de emitida.'
+          - q: 'Posso alterar o tamanho de uma licença do SeaTable Server em curso?'
+            a: 'Uma licença do SeaTable Server para 50 utilizadores ou mais pode ser aumentada a qualquer momento. Contacte sales@seatable.com e indique a chave de licença e o número de utilizadores pretendido. O preço dos utilizadores adicionais é calculado proporcionalmente ao período restante.<br><br>Uma licença do SeaTable Server para 10 ou 25 utilizadores não pode ser aumentada durante a vigência. Se precisar de mais utilizadores, terá de adquirir uma nova licença.<br><br>Não é possível combinar várias licenças. Uma instância do SeaTable Server só pode estar associada a uma licença.'
+          - q: 'Posso combinar várias licenças do SeaTable Server?'
+            a: 'Não é possível combinar várias licenças do SeaTable Server. Numa instância do SeaTable Server está sempre ativada apenas uma licença.'
+          - q: 'Como funciona a renovação automática?'
+            a: 'Cerca de 30 dias antes de a sua licença do SeaTable Server expirar, recebe um e-mail sobre a renovação. O e-mail indica quando a renovação será efetuada e que método de pagamento será utilizado. Contém também uma ligação para o [SeaTable Server Subscription Management Portal](https://licenses.seatable.com/p/login/5kA4j61uU641eqY000), onde pode alterar o endereço de faturação e o método de pagamento. Após a renovação, recebe a fatura e os documentos da licença por e-mail. Para ativar a licença renovada, **carregue o ficheiro de licença na sua instância do SeaTable Server.**'
+          - q: 'Posso indicar um número de encomenda ou um centro de custos ao comprar uma licença?'
+            a: 'Se precisar de uma referência na fatura, contacte [a nossa equipa comercial]({{< relref "pages/contact" >}}). Indique no pedido: número de utilizadores, endereço de faturação, número de IVA, e-mail de contacto e, se aplicável, e-mail de faturação. Receberá uma proposta por e-mail. Ao confirmar a proposta, indique-nos a referência, que passará a constar da fatura.'
+          - q: 'Organismos públicos ou organizações sem fins lucrativos recebem desconto?'
+            a: 'Organismos públicos e organizações sem fins lucrativos recebem desconto nas licenças do SeaTable Server. Contacte [a nossa equipa comercial]({{< relref "pages/contact" >}}).<br><br>Nas licenças do SeaTable Server para 10 e 25 utilizadores não é concedido desconto.'
+          - q: 'Para que períodos posso adquirir uma licença do SeaTable Server?'
+            a: 'A duração mínima de uma licença de software do SeaTable Server é de 1 ano. Também pode adquirir licenças de 2 e 3 anos e poupar 5% ou 10%, respetivamente.<br><br>O valor da licença é faturado e pago no início do período de licença, para toda a duração.<br><br>Para licenças mais longas, contacte [a nossa equipa comercial]({{< relref "pages/contact" >}}) e indique a duração e o número de utilizadores pretendidos. Receberá uma proposta por e-mail.'
+          - q: 'Como ativo a licença do SeaTable Server?'
+            a: 'A licença não é ativada automaticamente: tem de ser o próprio a ativá-la! Inicie sessão na sua instância do SeaTable Server como utilizador com direitos de administrador e abra a administração do sistema clicando no seu avatar, no canto superior direito da página inicial. Na área de informações da administração do sistema pode carregar o ficheiro de licença. O período da licença é apresentado de imediato nessa área.<br><br>Se a interface web da sua instância do SeaTable Server já não estiver acessível, tem de guardar o ficheiro de licença no sistema de ficheiros do servidor. Mais informações no [SeaTable Admin Manual](https://admin.seatable.com).'
+          - q: 'Que direitos me confere a licença de software do SeaTable Server?'
+            a: 'Uma licença de software do SeaTable autoriza o licenciado a utilizar o SeaTable Server. Os direitos de utilização e outros direitos concedidos pela licença constam do [EULA do SeaTable Server Enterprise Edition]({{< relref "pages/legal/eula" >}}).'
+          - q: 'Uma licença é transmissível?'
+            a: 'O [EULA do SeaTable Server Enterprise Edition]({{< relref "pages/legal/eula" >}}) exclui a transmissão dos direitos de utilização. Não pode vender nem ceder uma licença.'
+          - q: 'Posso adquirir uma licença do SeaTable Server através de um revendedor?'
+            a: 'As licenças do SeaTable Server só podem ser adquiridas diretamente à SeaTable GmbH.'
+          - q: 'Quais são os requisitos mínimos para utilizar o SeaTable Server?'
+            a: 'Consulte o [SeaTable Admin Manual](https://admin.seatable.com) para todas as questões técnicas.'
 
     - name: faq
       weight: 20
@@ -260,9 +251,6 @@ sections:
 
           - q: 'Como altero o endereço de cobrança?'
             a: 'Atualize a qualquer momento no [gerenciamento de time](https://account.seatable.com/).<br><br>Faturas emitidas não podem ser alteradas.'
-
-          - q: 'E sobre privacidade e segurança?'
-            a: 'São nossa prioridade máxima. Seus dados são processados exclusivamente em data centers alemães com monitoramento contínuo. Mais detalhes em [Privacidade]({{< relref "pages/legal/data-privacy" >}}) e [Segurança]({{< relref "pages/legal/security" >}}).'
 
           - q: 'Como excluo minha conta?'
             a: 'O administrador pode excluir usuários ou times inteiros pelo [gerenciamento](https://account.seatable.com). Se for o único usuário, você é o administrador.<br><br>Lamentamos sua saída. [Compartilhe seus motivos]({{< relref "pages/contact" >}}).<br><br>Os [Termos de Serviço]({{< relref "pages/legal/terms-of-service" >}}) detalham o tratamento de dados após exclusão.'
