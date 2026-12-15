@@ -105,6 +105,10 @@
         {{ partial "structured-data/templates-breadcrumb-list.html" . }}
     {{- end }}
 
+    {{- if strings.HasPrefix .TranslationKey "/templates" }}
+        {{ partial "structured-data/templates.html" . }}
+    {{- end }}
+
     {{- if eq .TranslationKey "/pages/product/seatable-cloud" }}
         {{ partial "structured-data/seatable-cloud.html" . }}
     {{- end }}

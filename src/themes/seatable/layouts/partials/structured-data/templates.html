@@ -1,0 +1,80 @@
+{{- /*
+  Structured data for the template gallery, its category pages and the template pages.
+  - Gallery (/templates):        CollectionPage, ItemList of the template categories
+  - Category (/templates/<cat>):  CollectionPage, ItemList of the templates in it
+  - Template page:                WebPage, the template itself as CreativeWork (mainEntity)
+  Google has no rich result for templates; the markup tells search engines and AI assistants
+  that the page offers a free SeaTable template. Breadcrumbs: templates-breadcrumb-list.html.
+*/ -}}
+{{- $org := dict "@type" "Organization" "@id" "https://seatable.com/#organization" "name" "SeaTable" "url" site.BaseURL -}}
+{{- $website := dict "@id" "https://seatable.com/#website" -}}
+{{- $software := dict "@type" "SoftwareApplication" "@id" "https://seatable.com/#software" "name" "SeaTable" -}}
+{{- $description := .Params.seo.description | default .Description -}}
+{{- $schema := dict -}}
+
+{{- if .IsSection -}}
+    {{- $items := slice -}}
+    {{- if eq .Path "/templates" -}}
+        {{- range $i, $p := .Sections -}}
+            {{- $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "name" $p.Title "url" $p.Permalink) -}}
+        {{- end -}}
+    {{- else -}}
+        {{- range $i, $p := .RegularPagesRecursive -}}
+            {{- $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "name" $p.Title "url" $p.Permalink) -}}
+        {{- end -}}
+    {{- end -}}
+    {{- $schema = dict
+        "@context" "https://schema.org"
+        "@type" "CollectionPage"
+        "@id" .Permalink
+        "url" .Permalink
+        "name" .Title
+        "inLanguage" .Language.Lang
+        "isPartOf" $website
+        "publisher" $org
+        "mainEntity" (dict "@type" "ItemList" "numberOfItems" (len $items) "itemListElement" $items)
+    -}}
+{{- else -}}
+    {{- $template := dict
+        "@type" "CreativeWork"
+        "@id" (printf "%s#template" .Permalink)
+        "name" .Title
+        "inLanguage" .Language.Lang
+        "isAccessibleForFree" true
+        "publisher" $org
+        "about" $software
+    -}}
+    {{- with .Params.description }}{{ $template = merge $template (dict "description" .) }}{{ end -}}
+    {{- with .Resources.GetMatch "feature.*" }}{{ $template = merge $template (dict "image" .Permalink) }}{{ end -}}
+    {{- if not .Date.IsZero }}{{ $template = merge $template (dict "datePublished" (.Date.Format "2006-01-02")) }}{{ end -}}
+    {{- if not .Lastmod.IsZero }}{{ $template = merge $template (dict "dateModified" (.Lastmod.Format "2006-01-02")) }}{{ end -}}
+    {{- /* Link of the "use template" button: older pages have the token in the front matter
+           (layout templates/single.html), newer ones in a hero block with link_to_template */ -}}
+    {{- $token := .Params.template -}}
+    {{- if not $token -}}
+        {{- range .Params.sections -}}
+            {{- if and .template (where (.buttons | default slice) "link_to_template" true) -}}
+                {{- $token = .template -}}
+                {{- break -}}
+            {{- end -}}
+        {{- end -}}
+    {{- end -}}
+    {{- with $token -}}
+        {{- $template = merge $template (dict "potentialAction" (dict "@type" "UseAction" "target" (printf "https://cloud.seatable.io/copy-template/?template_link_token=%s" .))) -}}
+    {{- end -}}
+    {{- $schema = dict
+        "@context" "https://schema.org"
+        "@type" "WebPage"
+        "@id" .Permalink
+        "url" .Permalink
+        "name" (.Params.seo.title | default .Title)
+        "inLanguage" .Language.Lang
+        "isPartOf" $website
+        "publisher" $org
+        "mainEntity" $template
+    -}}
+{{- end -}}
+{{- with $description }}{{ $schema = merge $schema (dict "description" .) }}{{ end -}}
+<script type="application/ld+json">
+{{ $schema | jsonify | safeJS }}
+</script>
