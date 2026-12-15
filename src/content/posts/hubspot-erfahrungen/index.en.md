@@ -111,7 +111,7 @@ However, these high costs may not be necessary at the outset, as HubSpot also of
 
 The free plan includes **a basic CRM, simple email marketing options, forms, and a limited dashboard** without complex analytics. Automations, custom reporting, AI features, and pipelines are not included and become available only after upgrading to a paid plan. While it is possible to use HubSpot for free, the free version is essentially **suitable only for testing or very simple processes**.
 
-![HubSpot training at an SME](hubspot_experiences_03.png)
+![HubSpot training at an SME](hubspot_erfahrungen_03.png)
 
 ## HubSpot Breeze: What’s the Experience with HubSpot’s AI?
 
