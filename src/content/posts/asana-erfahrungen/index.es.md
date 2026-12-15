@@ -130,7 +130,7 @@ Sin embargo, en nuestra prueba de Asana también se puso de manifiesto una **def
 
 Para los equipos de TI, Asana resulta muy adecuada para la **coordinación de proyectos**, incidencias y consultas internas. Las [solicitudes de tickets]({{< relref "posts/20250521-ticketing-system" >}}) pueden registrarse de forma estructurada mediante formularios, los procesos recurrentes, como las implementaciones o el mantenimiento, pueden estandarizarse mediante plantillas, y, gracias a las integraciones con GitHub, Jira o Zendesk, Asana puede integrarse en los flujos de trabajo de TI existentes. Sin embargo, Asana **no sustituye a ninguna herramienta de desarrollo especializada**. Asimismo, la **ausencia de límites de trabajo en curso (WIP)** en el tablero Kanban supone una carencia notable para los equipos de TI que trabajan de forma tradicional. Para entornos críticos en materia de seguridad, el **riesgo de transferencia de datos** sigue siendo relevante: sin el plan Enterprise, los datos se almacenan en servidores de EE. UU., lo que probablemente constituya un criterio de exclusión para muchos departamentos de TI con elevados requisitos de protección de datos.
 
-![Los costes de Asana, que aumentan rápidamente, deben calcularse bien de antemano](asana_precios_03.png)
+![Los costes de Asana, que aumentan rápidamente, deben calcularse bien de antemano](asana_preise_03.png)
 
 ## Los precios de Asana en detalle: ¿cuánto cuesta realmente la herramienta para equipos?
 
