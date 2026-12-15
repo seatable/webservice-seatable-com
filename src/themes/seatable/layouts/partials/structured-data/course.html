@@ -1,0 +1,45 @@
+{{- /*
+  Course schema for an online course section (content/help/online-courses/<key>/_index.*.md).
+  Course data (workload, prerequisites) comes from data/courses.yaml; a course that is not
+  listed there gets no schema. Lessons are the course's pages, in menu order.
+  Google shows no rich results for courses anymore (since 2025); the markup helps search
+  engines and AI assistants to recognize the courses as free online courses by SeaTable.
+*/ -}}
+{{- $key := path.Base .File.Dir -}}
+{{- with index site.Data.courses $key -}}
+{{- $course := . -}}
+{{- $lessons := $.RegularPages.ByWeight -}}
+{{- $description := $.Params.seo.description -}}
+{{- if not $description -}}
+    {{- with index $lessons 0 }}{{ $description = .Params.seo.description }}{{ end -}}
+{{- end -}}
+{{- $sections := slice -}}
+{{- range $lessons -}}
+    {{- $sections = $sections | append (dict "@type" "Syllabus" "name" .LinkTitle "url" .Permalink) -}}
+{{- end -}}
+{{- $prerequisites := slice -}}
+{{- range $course.prerequisites -}}
+    {{- with site.GetPage (printf "/help/online-courses/%s" .) -}}
+        {{- $prerequisites = $prerequisites | append (dict "@type" "Course" "@id" (printf "%s#course" .Permalink) "name" .Title "url" .Permalink) -}}
+    {{- end -}}
+{{- end -}}
+{{- $schema := dict
+    "@context" "https://schema.org"
+    "@type" "Course"
+    "@id" (printf "%s#course" $.Permalink)
+    "name" $.Title
+    "url" $.Permalink
+    "inLanguage" $.Language.Lang
+    "provider" (dict "@type" "Organization" "@id" "https://seatable.com/#organization" "name" "SeaTable" "url" site.BaseURL)
+    "isAccessibleForFree" true
+    "offers" (slice (dict "@type" "Offer" "category" "Free" "price" 0 "priceCurrency" "EUR"))
+    "hasCourseInstance" (slice (dict "@type" "CourseInstance" "courseMode" "Online" "courseWorkload" $course.workload))
+    "timeRequired" $course.workload
+-}}
+{{- with $description }}{{ $schema = merge $schema (dict "description" .) }}{{ end -}}
+{{- with $sections }}{{ $schema = merge $schema (dict "syllabusSections" .) }}{{ end -}}
+{{- with $prerequisites }}{{ $schema = merge $schema (dict "coursePrerequisites" .) }}{{ end -}}
+<script type="application/ld+json">
+{{ $schema | jsonify | safeJS }}
+</script>
+{{- end -}}

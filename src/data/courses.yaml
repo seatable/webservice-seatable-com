@@ -1,0 +1,14 @@
+# Online courses in the help center, for the Course schema (partials/structured-data/course.html).
+# Key = folder name under content/help/online-courses/. Only courses listed here get a Course schema.
+#   workload:      time needed, ISO 8601 duration (PT1H = 1 hour, PT1H30M = 1.5 hours), as stated in the course facts
+#   prerequisites: keys of courses that should be done first
+# online-kurs-4 is missing on purpose: it is not released yet (unlisted, English only). Add it on release.
+online-kurs-1:
+    workload: "PT1H"
+    prerequisites: []
+online-kurs-2:
+    workload: "PT1H"
+    prerequisites: ["online-kurs-1"]
+online-kurs-3:
+    workload: "PT1H30M"
+    prerequisites: ["online-kurs-1", "online-kurs-2"]
