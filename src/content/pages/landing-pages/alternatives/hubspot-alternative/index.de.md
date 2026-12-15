@@ -186,7 +186,7 @@ sections:
         - curved
       title: "Die integrierte KI von SeaTable statt HubSpot Breeze"
       subtitle: "Leistungsstarke KI-Funktionen"
-      description: 'Bei HubSpot verbrauchen KI-Funktionen Credits, deren Umfang vom Tarif abhängt (laut Preisseite im Dezember 2026 von 5.000 Credits pro Monat im Starter- bis 15.000 im Enterprise-Tarif). Mit SeaTable nutzen Sie **bereits im Free-Abo** die [native KI-Integration]({{< relref "posts/ai-in-seatable" >}}): Der KI-Chat beantwortet Fragen zu Ihren Daten in natürlicher Sprache, und die [KI-gestützten Automatisierungen]({{< relref "posts/ai-powered-automations" >}}) bieten vordefinierte KI-Aktionen für intelligente Datenverarbeitung. In der SeaTable Cloud läuft das KI-Modell bei Exoscale in Deutschland; mit SeaTable Server binden Sie ein Modell Ihrer Wahl über eine OpenAI-kompatible API an.'
+      description: 'Bei HubSpot verbrauchen KI-Funktionen Credits, deren Umfang vom Tarif abhängt (laut Preisseite im Dezember 2026 von 5.000 Credits pro Monat im Starter- bis 15.000 im Enterprise-Tarif). Mit SeaTable nutzen Sie **bereits im Free-Abo** die [native KI-Integration]({{< relref "posts/ai-in-seatable" >}}): Der KI-Chat beantwortet Fragen zu Ihren Daten in natürlicher Sprache, und die [KI-gestützten Automatisierungen]({{< relref "posts/ai-powered-automations" >}}) bieten vordefinierte KI-Aktionen für intelligente Datenverarbeitung. In der SeaTable Cloud läuft das KI-Modell bei Exoscale in Deutschland.'
       image: /images/landing-page-hubspot-alternative-05.png
       image_alt: 'Integrierte KI-Funktionen von SeaTable für intelligente Datenverarbeitung'
        

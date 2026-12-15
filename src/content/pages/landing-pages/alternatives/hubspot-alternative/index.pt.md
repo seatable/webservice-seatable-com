@@ -155,7 +155,7 @@ sections:
         - curved
       title: "A IA integrada do SeaTable em vez do HubSpot Breeze"
       subtitle: "Funcionalidades de IA avançadas"
-      description: 'Na HubSpot, as funcionalidades de IA consomem créditos cujo volume depende do plano (de 5000 créditos por mês no Starter a 15 000 no Enterprise, segundo a página de preços de dezembro de 2026). Com o SeaTable, pode utilizar a [integração nativa de IA]({{< relref "posts/ai-in-seatable" >}}) **já na subscrição gratuita**: o chat de IA responde às suas perguntas sobre os seus dados em linguagem natural e as [automatizações baseadas em IA]({{< relref "posts/ai-powered-automations" >}}) oferecem ações de IA predefinidas para o processamento inteligente de dados. No SeaTable Cloud, o modelo de IA está alojado na Exoscale, na Alemanha; com o SeaTable Server, pode ligar o modelo que preferir através de uma API compatível com OpenAI.'
+      description: 'Na HubSpot, as funcionalidades de IA consomem créditos cujo volume depende do plano (de 5000 créditos por mês no Starter a 15 000 no Enterprise, segundo a página de preços de dezembro de 2026). Com o SeaTable, pode utilizar a [integração nativa de IA]({{< relref "posts/ai-in-seatable" >}}) **já na subscrição gratuita**: o chat de IA responde às suas perguntas sobre os seus dados em linguagem natural e as [automatizações baseadas em IA]({{< relref "posts/ai-powered-automations" >}}) oferecem ações de IA predefinidas para o processamento inteligente de dados. No SeaTable Cloud, o modelo de IA está alojado na Exoscale, na Alemanha.'
       image: /images/landing-page-hubspot-alternative-05.png
       image_alt: 'Funcionalidades de IA integradas no SeaTable para o processamento inteligente de dados'
        
