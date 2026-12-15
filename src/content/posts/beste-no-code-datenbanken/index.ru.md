@@ -2,7 +2,7 @@
 title: 'Лучшие No-Code базы данных в 2026 году: 7 решений в сравнении'
 description: 'Какая No-Code база данных подходит вашей команде? Мы сравниваем SeaTable, Airtable, Baserow, NocoDB, Grist, SmartSuite, Notion и три платформы для приложений по бесплатному тарифу, стоимости для 10 и 25 пользователей, хостингу и самостоятельному хостингу.'
 date: 2026-12-01
-lastmod: '2026-12-01'
+lastmod: '2026-12-15'
 author: 'cdb'
 url: '/ru/luchshie-no-code-bazy-dannyh'
 color: '#82dbed'
@@ -294,6 +294,14 @@ No-Code база данных с табличным интерфейсом: SeaT
 Для простых списков внутри документов – да. Если вы работаете со структурированными бизнес-данными, множеством связанных таблиц, автоматизациями и правами доступа, лучше выбрать специализированную No-Code базу данных. Подробнее на нашей странице [SeaTable как альтернатива Notion]({{< relref "pages/landing-pages/alternatives/notion-alternative" >}}).
 {{< /faq >}}
 
+{{< faq "Когда стоит перейти с Google Sheets или Excel на базу данных?" >}}
+Когда несколько таблиц связаны между собой и вам постоянно приходится сверять или копировать данные, когда несколько человек одновременно ведут записи и не каждый должен иметь право менять всё, когда данные поступают через формы или когда процессы должны выполняться автоматически. Объём данных редко бывает причиной: с сентября 2026 года Google Sheets допускает до 20 миллионов ячеек в одном файле. No-Code база данных, например SeaTable, Airtable или Baserow, выглядит как таблица, но связывает записи, проверяет типы данных и определяет, кто что может редактировать. Существующие файлы Excel и CSV импортируются напрямую.
+{{< /faq >}}
+
+{{< faq "Какие есть альтернативы Microsoft Access?" >}}
+Это зависит от того, как вы используете Access. Как настольная база данных на одном компьютере: LibreOffice Base (бесплатно) или Claris FileMaker. Как общая база данных в браузере для команды: No-Code базы данных, например SeaTable, Airtable, Baserow или Ninox. Если вы хотите остаться в экосистеме Microsoft, используйте Power Apps на Dataverse. Приложения Access с большим объёмом кода VBA нельзя перенести один к одному ни в один из этих инструментов. Для SeaTable экспортируйте таблицы Access в CSV и импортируйте их; шаги описаны в нашем [руководстве по импорту из Access]({{< relref "help/startseite/import-von-daten/daten-import-aus-microsoft-access-in-seatable" >}}).
+{{< /faq >}}
+
 {{< faq "Какую No-Code базу данных можно развернуть на собственных серверах?" >}}
 SeaTable, Baserow, NocoDB и Grist. Airtable, SmartSuite, Notion, Knack, Caspio и Quickbase работают только в облаке поставщика. Подробное сравнение вариантов для самостоятельного хостинга – в статье [Baserow vs. NocoDB vs. SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}).
 {{< /faq >}}
@@ -329,9 +337,11 @@ No-Code база данных хранит структурированные з
 - Knack: [цены](https://www.knack.com/pricing/)
 - Caspio: [цены](https://www.caspio.com/pricing/)
 - Quickbase: [цены](https://www.quickbase.com/plans-and-pricing)
+- Google Sheets: [лимит ячеек](https://workspaceupdates.googleblog.com/2026/09/doubled-cell-limits-in-google-sheets-now-generally-available.html) (Google Workspace Updates, 10 сентября 2026 г.)
 
 ## Журнал изменений
 
 Мы регулярно проверяем цены, ограничения и функции и фиксируем изменения здесь.
 
 - **1 декабря 2026 г.:** Первая версия. Все цены и ограничения проверены на сайтах поставщиков.
+- **15 декабря 2026 г.:** Добавлены вопросы о переходе с Google Sheets или Excel на базу данных и об альтернативах Microsoft Access.
