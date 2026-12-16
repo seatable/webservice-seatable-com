@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/es/ayuda/javascript-agregar-filas'
+seo:
+    title: 'JavaScript: agregar filas automáticamente en SeaTable'
+    description: 'Añada automáticamente entradas recurrentes a su base de SeaTable con este script de JavaScript, con control de duplicados y gestión de fechas.'
 ---
 
 Este script agrega automáticamente entradas de gastos en una tabla. Verifica si ya existe una entrada para el mes actual antes de crear una nueva.

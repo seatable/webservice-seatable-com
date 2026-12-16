@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/fr/aide/javascript-valeurs-cumulees'
+seo:
+    title: 'JavaScript : calculer des valeurs cumulées dans SeaTable'
+    description: 'Calculez des valeurs cumulées sur plusieurs lignes dans SeaTable avec ce script JavaScript, pour les vues groupées comme non groupées.'
 ---
 
 Ce script calcule des totaux cumulés sur les lignes d'une table. Il supporte les vues groupées et non groupées.

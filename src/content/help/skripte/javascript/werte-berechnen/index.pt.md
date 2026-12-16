@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/pt/ajuda/javascript-valores-acumulados'
+seo:
+    title: 'JavaScript: calcular valores acumulados no SeaTable'
+    description: 'Calcule valores acumulados ao longo das linhas no SeaTable com este script JavaScript. Funciona em vistas agrupadas e não agrupadas.'
 ---
 
 Este script calcula totais acumulados nas linhas de uma tabela. Suporta vistas agrupadas e não agrupadas.

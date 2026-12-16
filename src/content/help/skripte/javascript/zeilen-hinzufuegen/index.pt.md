@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/pt/ajuda/javascript-adicionar-linhas'
+seo:
+    title: 'JavaScript: adicionar linhas automaticamente no SeaTable'
+    description: 'Adicione automaticamente entradas recorrentes à sua base do SeaTable com este script JavaScript, com verificação de duplicados e tratamento de datas.'
 ---
 
 Este script adiciona automaticamente entradas de despesas numa tabela. Verifica se já existe uma entrada para o mês atual antes de criar uma nova.

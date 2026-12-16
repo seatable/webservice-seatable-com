@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/ru/pomoshch/python-konvertatsiya-heic-png'
+seo:
+    title: 'Python: конвертация изображений HEIC в PNG в SeaTable'
+    description: 'Автоматически конвертируйте изображения HEIC в формат PNG и сохраняйте их в SeaTable с помощью этого скрипта Python.'
 ---
 
 Этот скрипт конвертирует файлы изображений HEIC (часто используемые устройствами Apple) в формат PNG.

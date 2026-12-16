@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/es/ayuda/python-sincronizar-mysql'
+seo:
+    title: 'Python: sincronizar datos de MySQL con SeaTable'
+    description: 'Sincronice datos de una base de datos MySQL con SeaTable mediante este script de Python. Compara los registros y solo añade las entradas nuevas.'
 ---
 
 Este script sincroniza datos de una base de datos MySQL a una tabla de SeaTable. Compara registros existentes por nombre y solo agrega entradas que aún no existen en SeaTable.

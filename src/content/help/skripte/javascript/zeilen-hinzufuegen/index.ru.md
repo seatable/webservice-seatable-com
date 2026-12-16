@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/ru/pomoshch/javascript-dobavlenie-strok'
+seo:
+    title: 'JavaScript: автоматическое добавление строк в SeaTable'
+    description: 'Автоматически добавляйте повторяющиеся записи в базу SeaTable с помощью этого скрипта JavaScript — с проверкой дубликатов и обработкой дат.'
 ---
 
 Этот скрипт автоматически добавляет записи расходов в таблицу. Проверяет, существует ли запись за текущий месяц, прежде чем создавать новую.

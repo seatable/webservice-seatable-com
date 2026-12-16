@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/fr/aide/javascript-statistiques-presence'
+seo:
+    title: 'JavaScript : calculer les statistiques de présence dans SeaTable'
+    description: 'Traitez les pointages et générez des statistiques quotidiennes d''arrivée et de départ par employé avec ce script JavaScript pour SeaTable.'
 ---
 
 Ce script traite les enregistrements de temps et génère des statistiques de présence quotidiennes avec les heures d'arrivée et de départ par employé.

@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/ru/pomoshch/javascript-nakoplennye-znacheniya'
+seo:
+    title: 'JavaScript: вычисление накопленных значений в SeaTable'
+    description: 'Вычисляйте накопленные значения по строкам в SeaTable с помощью этого скрипта JavaScript. Работает в сгруппированных и несгруппированных представлениях.'
 ---
 
 Этот скрипт вычисляет накопленные итоги по строкам таблицы. Поддерживает группированные и негруппированные представления.
