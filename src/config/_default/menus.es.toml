@@ -633,136 +633,240 @@ pageRef = "pages/prices"
 weight = 600
 
 # -- Footer Menu --
-# The footer menu is displayed at the bottom of the page, just before
-# the copyright notice. Configure as per the main menu above.
+# Link columns in the footer (partials/footer.html). The column with
+# params.auto = "compare" lists all pages with footer_compare: true automatically.
 
 [[footer]]
-name = "Productos"
-weight = 10
+identifier = "footer-platform"
+name = "Plataforma"
+weight = 100
 
 [[footer]]
-name = "Nube SeaTable"
-parent = "Productos"
+name = "SeaTable Cloud"
+parent = "footer-platform"
 pageRef = "pages/product/seatable-cloud"
-weight = 11
+weight = 101
 
 [[footer]]
 name = "SeaTable Dedicated"
-parent = "Productos"
+parent = "footer-platform"
 pageRef = "pages/product/seatable-dedicated"
-weight = 12
+weight = 102
 
 [[footer]]
 name = "SeaTable Server"
-parent = "Productos"
+parent = "footer-platform"
 pageRef = "pages/product/seatable-server"
-weight = 13
+weight = 103
 
 [[footer]]
-name = "Support"
-parent = "Productos"
-pageRef = "pages/support"
-weight = 14
+name = "Funciones"
+parent = "footer-platform"
+pageRef = "pages/functions"
+weight = 104
 
 [[footer]]
-name = "Apoyo a"
-weight = 20
-
-[[footer]]
-name = "Guía rápida"
-parent = "Apoyo a"
-pageRef = "pages/quick-guide"
-weight = 21
-
-[[footer]]
-name = "Área de ayuda"
-parent = "Apoyo a"
-pageRef = "help"
-weight = 22
-
-[[footer]]
-name = "Plantillas"
-parent = "Apoyo a"
-pageRef = "templates"
-weight = 23
+name = "Funciones de IA"
+parent = "footer-platform"
+pageRef = "pages/landing-pages/ai-overview"
+weight = 105
 
 [[footer]]
 name = "Integraciones"
-parent = "Apoyo a"
+parent = "footer-platform"
 pageRef = "pages/integrations"
-weight = 24
+weight = 106
+
+[[footer]]
+name = "Precios"
+parent = "footer-platform"
+pageRef = "pages/prices"
+weight = 107
+
+[[footer]]
+identifier = "footer-alternatives"
+name = "Alternativas"
+weight = 200
+
+[[footer]]
+name = "Alternativa a Airtable"
+parent = "footer-alternatives"
+pageRef = "pages/landing-pages/alternatives/airtable-alternative"
+weight = 201
+
+[[footer]]
+name = "Alternativa a Notion"
+parent = "footer-alternatives"
+pageRef = "pages/landing-pages/alternatives/notion-alternative"
+weight = 202
+
+[[footer]]
+name = "Alternativa a Excel"
+parent = "footer-alternatives"
+pageRef = "pages/landing-pages/alternatives/excel-alternative"
+weight = 203
+
+[[footer]]
+name = "Alternativa a Asana"
+parent = "footer-alternatives"
+pageRef = "pages/landing-pages/alternatives/asana-alternative"
+weight = 204
+
+[[footer]]
+name = "Alternativa a MS Lists"
+parent = "footer-alternatives"
+pageRef = "pages/landing-pages/alternatives/ms-list-alternative"
+weight = 205
+
+[[footer]]
+name = "Alternativa a HubSpot"
+parent = "footer-alternatives"
+pageRef = "pages/landing-pages/alternatives/hubspot-alternative"
+weight = 206
+
+[[footer]]
+name = "Alternativa a Personio"
+parent = "footer-alternatives"
+pageRef = "pages/landing-pages/alternatives/personio-alternative"
+weight = 207
+
+[[footer]]
+name = "Todas las alternativas"
+parent = "footer-alternatives"
+pageRef = "pages/landing-pages/alternatives-overview"
+weight = 208
+
+[[footer]]
+identifier = "footer-compare"
+name = "Comparativas"
+weight = 300
+[footer.params]
+auto = "compare"
+
+[[footer]]
+identifier = "footer-help"
+name = "Ayuda y formación"
+weight = 400
+
+[[footer]]
+name = "Primeros pasos"
+parent = "footer-help"
+pageRef = "pages/quick-guide"
+weight = 401
+
+[[footer]]
+name = "Plantillas"
+parent = "footer-help"
+pageRef = "templates"
+weight = 402
+
+[[footer]]
+name = "Centro de ayuda"
+parent = "footer-help"
+pageRef = "help"
+weight = 403
+
+[[footer]]
+name = "Cursos en línea"
+parent = "footer-help"
+pageRef = "help/online-courses"
+weight = 404
+
+[[footer]]
+name = "Documentación API"
+parent = "footer-help"
+url = "https://api.seatable.com"
+weight = 405
 
 [[footer]]
 name = "Foro"
-parent = "Apoyo a"
+parent = "footer-help"
 url = "https://forum.seatable.com"
-weight = 25
+weight = 406
 
 [[footer]]
-name = "API para desarrolladores"
-parent = "Apoyo a"
-url = "https://api.seatable.com"
-weight = 26
+name = "Soporte"
+parent = "footer-help"
+pageRef = "pages/support"
+weight = 407
 
 [[footer]]
-name = "Estado"
-parent = "Apoyo a"
+name = "Estado del sistema"
+parent = "footer-help"
 url = "https://status.seatable.com"
-weight = 27
+weight = 408
 
 [[footer]]
-name = "La empresa"
-weight = 30
+identifier = "footer-company"
+name = "Empresa"
+weight = 500
 
 [[footer]]
-name = "Quiénes somos"
-parent = "La empresa"
+name = "Sobre nosotros"
+parent = "footer-company"
 pageRef = "pages/about"
-weight = 31
-
-[[footer]]
-name = "Empleo"
-parent = "La empresa"
-pageRef = "pages/jobs"
-weight = 32
-
-[[footer]]
-name = "Prensa"
-parent = "La empresa"
-pageRef = "pages/press"
-weight = 33
-
-[[footer]]
-name = "Contacte con"
-parent = "La empresa"
-pageRef = "pages/contact"
-weight = 34
+weight = 501
 
 [[footer]]
 name = "Blog"
-parent = "La empresa"
+parent = "footer-company"
 pageRef = "posts"
-weight = 35
+weight = 502
+
+[[footer]]
+name = "Casos de éxito"
+parent = "footer-company"
+pageRef = "categories/customer-story"
+weight = 503
+
+[[footer]]
+name = "Notas de la versión"
+parent = "footer-company"
+pageRef = "pages/changelog"
+weight = 504
+
+[[footer]]
+name = "Prensa"
+parent = "footer-company"
+pageRef = "pages/press"
+weight = 505
+
+[[footer]]
+name = "Empleo"
+parent = "footer-company"
+pageRef = "pages/jobs"
+weight = 506
+
+[[footer]]
+name = "Contacto"
+parent = "footer-company"
+pageRef = "pages/contact"
+weight = 507
 
 # -- Legal Disclaimer --
-# The last line of the page with links to the legal pages.
+# Bottom bar of the footer with links to the legal pages.
 
 [[legal]]
-name = "Pie de imprenta"
+name = "Aviso legal"
 pageRef = "pages/legal/imprint"
 weight = 10
 
 [[legal]]
+name = "Protección de datos"
+pageRef = "pages/legal/data-privacy"
+weight = 20
+
+[[legal]]
 name = "Legal"
 pageRef = "pages/legal/overview"
-weight = 20
+weight = 40
 
 [[legal]]
 name = "Seguridad"
 pageRef = "pages/legal/security"
-weight = 30
+weight = 50
 
 [[legal]]
 name = "Mapa del sitio"
 pageRef = "pages/sitemap"
-weight = 40
+weight = 60

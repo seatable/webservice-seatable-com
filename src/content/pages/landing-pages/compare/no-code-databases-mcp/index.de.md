@@ -6,6 +6,9 @@ lastmod: 2026-12-09
 author: 'cdb'
 type: 'compare'
 url: '/de/beste-no-code-datenbanken-mcp'
+footer_compare: true
+footer_title: 'No-Code-Datenbanken mit MCP'
+footer_weight: 3
 seo:
     title: 'Die 7 besten No-Code-Datenbanken mit MCP-Server (2026)'
     description: 'Sieben No-Code-Datenbanken mit MCP-Server im Vergleich: gehostete Endpunkte, Schreibzugriff, Strukturänderungen, Zugriffsrechte, Serverstandort und Self-Hosting. Mit Quellen.'
