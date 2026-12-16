@@ -23,8 +23,34 @@
 }}
 {{ $elements = $elements | append $currentPage }}
 
+{{- /* Category pages (sections) are link lists, not articles: CollectionPage with an
+       ItemList of the entries the page shows (same order as layouts/help/list.html) */}}
+{{- $collection := dict -}}
+{{- if .IsSection -}}
+    {{- $items := slice -}}
+    {{- range $i, $p := .Pages -}}
+        {{- $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "name" $p.Title "url" $p.Permalink) -}}
+    {{- end -}}
+    {{- $collection = dict
+        "@context" "https://schema.org"
+        "@type" "CollectionPage"
+        "@id" .Permalink
+        "url" .Permalink
+        "name" .Title
+        "inLanguage" .Language.Lang
+        "isPartOf" (dict "@id" "https://seatable.com/#website")
+        "publisher" (dict "@type" "Organization" "@id" "https://seatable.com/#organization" "name" "SeaTable" "url" site.BaseURL)
+        "mainEntity" (dict "@type" "ItemList" "numberOfItems" (len $items) "itemListElement" $items)
+    -}}
+    {{- with .Params.seo.description | default .Description }}{{ $collection = merge $collection (dict "description" .) }}{{ end -}}
+    {{- if not .Lastmod.IsZero }}{{ $collection = merge $collection (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) }}{{ end -}}
+{{- end }}
+
 <script type="application/ld+json">
     [
+        {{- if .IsSection }}
+        {{ $collection | jsonify (dict "indent" "    ") | safeJS }},
+        {{- else }}
         {
             "@context": "https://schema.org",
             "@type": "TechArticle",
@@ -56,6 +82,7 @@
                 }
             }
         },
+        {{- end }}
         {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
