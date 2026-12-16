@@ -3,9 +3,9 @@ title: 'SeaTable als Alternative zu Airtable, Excel, Asana & Co.'
 description: ''
 seo:
     title: 'SeaTable als Alternative zu Airtable, Excel, Asana & Co.'
-    description: 'SeaTable als Alternative zu Airtable, Excel, Asana, Personio, Microsoft Lists, Google Sheets, HubSpot und Notion: DSGVO-konform, auch selbst hostbar.'
+    description: 'SeaTable als Alternative zu Airtable, Baserow, Excel, Asana, Personio, Microsoft Lists, Google Sheets, HubSpot und Notion: DSGVO-konform, auch selbst hostbar.'
 date: '2026-11-24'
-lastmod: '2026-11-24'
+lastmod: '2026-12-16'
 url: '/de/alternativen'
 
 sections:
@@ -13,7 +13,7 @@ sections:
       weight: 1
       classes:
           - bg-[#ece5e2]
-      title: 'Die Alternative zu Airtable, Excel, Asana & Co. – ohne Code und DSGVO-konform'
+      title: 'Die Alternative zu Airtable, Excel, Asana & Co. – No-Code und DSGVO-konform'
       subtitle: 'Ein System statt vieler Einzeltools'
       text: 'Viele Teams stoßen mit Tabellen, Listen oder Spezialtools irgendwann an Grenzen: Daten liegen verstreut, Lizenzen werden teuer, und Server stehen oft in den USA. SeaTable bündelt Datenbank, Automationen, Apps und KI in einem System – DSGVO-konform in deutschen Rechenzentren oder auf Ihrem eigenen Server. Hier finden Sie alle Tools, für die SeaTable eine Alternative ist, und den passenden Einstieg für Ihren Wechsel.'
 
@@ -21,7 +21,7 @@ sections:
       weight: 2
       title: 'Alternativen auf einen Blick'
       subtitle: 'Das Wichtigste in Kürze'
-      text: 'SeaTable ist eine [KI No-Code-Plattform]({{< relref "/" >}}), die sich wie eine Tabelle bedienen lässt und darunter wie eine relationale Datenbank arbeitet. Teams nutzen SeaTable als Alternative zu Datenbank- und Tabellentools wie **Airtable**, **Excel** und **Google Sheets**, zu Projekt- und Listentools wie **Asana**, **Microsoft Lists** und **Notion** sowie zu Fachsoftware wie **Personio** und **HubSpot**. SeaTable Cloud läuft in deutschen Rechenzentren, SeaTable Server auf Ihrer eigenen Infrastruktur.'
+      text: 'SeaTable ist eine [KI No-Code-Plattform]({{< relref "/" >}}), die sich wie eine Tabelle bedienen lässt und darunter wie eine relationale Datenbank arbeitet. Teams nutzen SeaTable als Alternative zu Datenbank- und Tabellentools wie **Airtable**, **Baserow**, **Excel** und **Google Sheets**, zu Projekt- und Listentools wie **Asana**, **Microsoft Lists** und **Notion** sowie zu Fachsoftware wie **Personio** und **HubSpot**. SeaTable Cloud läuft in deutschen Rechenzentren, SeaTable Server auf Ihrer eigenen Infrastruktur.'
       items:
           - headline: Airtable
             text: 'Dieselbe Datenbankpower mit fairen Preisen, Servern in Deutschland und einfachem Import Ihrer Airtable-Bases.'
@@ -29,6 +29,9 @@ sections:
           - headline: Excel
             text: 'Die Datenbank, die sich wie eine Tabelle anfühlt – verknüpfte Tabellen statt SVERWEIS.'
             link: pages/landing-pages/alternatives/excel-alternative
+          - headline: Baserow
+            text: 'Sofort starten ohne IT-Projekt: alle Ansichten und KI schon kostenlos, später auch selbst gehostet.'
+            link: pages/landing-pages/alternatives/baserow-alternative
           - headline: Asana
             text: 'Projekt- und Aufgabenmanagement mit flexiblen Workflows und KI-Automationen.'
             link: pages/landing-pages/alternatives/asana-alternative
@@ -69,7 +72,7 @@ sections:
       weight: 4
       title: 'Wenn Tabellen und Datenbanken an Grenzen stoßen'
       subtitle: 'Datenbank- und Tabellentools'
-      description: 'Ob Airtable, Excel oder Google Sheets: Sobald mehrere Personen dieselben Daten pflegen, braucht es feste Strukturen, Rechte und Verknüpfungen. SeaTable bietet all das mit der gewohnten Tabellenoberfläche.'
+      description: 'Ob Airtable, Baserow, Excel oder Google Sheets: Sobald mehrere Personen dieselben Daten pflegen, braucht es feste Strukturen, Rechte und Verknüpfungen. SeaTable bietet all das mit der gewohnten Tabellenoberfläche.'
       classes:
           - bg-gray-100
           - curved
@@ -78,6 +81,8 @@ sections:
             text: 'Fairer Preis, mehr Funktionen von Anfang an und Server in Deutschland. Airtable-Bases lassen sich importieren.'
           - headline: Excel
             text: 'Feste Spaltentypen, verknüpfte Tabellen und gemeinsames Arbeiten in Echtzeit statt Dateiversionen.'
+          - headline: Baserow
+            text: 'Fachbereiche bauen ihre Lösungen selbst, ohne dass eine IT die Plattform betreiben muss.'
           - headline: Google Sheets
             text: 'Mehr Struktur und Automationen, wenn Datenmengen wachsen.'
       image: '/images/landing-page-alternativen-01.png'
@@ -159,7 +164,7 @@ sections:
       title: Häufige Fragen zu Alternativen
       items:
           - q: Für welche Tools ist SeaTable eine Alternative?
-            a: SeaTable ist eine Alternative zu Datenbank- und Tabellentools wie Airtable, Excel und Google Sheets, zu Projekt- und Listentools wie Asana, Microsoft Lists und Notion sowie zu Fachsoftware wie Personio für HR und HubSpot für CRM. Grundlage ist eine No-Code-Datenbank, die sich wie eine Tabelle bedienen lässt.
+            a: SeaTable ist eine Alternative zu Datenbank- und Tabellentools wie Airtable, Baserow, Excel und Google Sheets, zu Projekt- und Listentools wie Asana, Microsoft Lists und Notion sowie zu Fachsoftware wie Personio für HR und HubSpot für CRM. Grundlage ist eine No-Code-Datenbank, die sich wie eine Tabelle bedienen lässt.
           - q: Was unterscheidet SeaTable von den anderen Tools?
             a: SeaTable verbindet relationale Datenbank, Automationen, App Builder und KI in einem System. SeaTable Cloud läuft in Rechenzentren in Deutschland, und mit SeaTable Server können Sie SeaTable auch auf Ihrer eigenen Infrastruktur betreiben.
           - q: Ist SeaTable DSGVO-konform?

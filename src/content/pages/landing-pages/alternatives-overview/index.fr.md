@@ -3,9 +3,9 @@ title: 'SeaTable, l''alternative à Airtable, Excel, Asana et autres'
 description: ''
 seo:
     title: 'SeaTable, l''alternative à Airtable, Excel, Asana et autres'
-    description: 'SeaTable, alternative à Airtable, Excel, Asana, Personio, Microsoft Lists, Google Sheets, HubSpot et Notion : conforme au RGPD et auto-hébergeable.'
+    description: 'SeaTable, alternative à Airtable, Baserow, Excel, Asana, Personio, Microsoft Lists, Google Sheets, HubSpot et Notion : conforme au RGPD et auto-hébergeable.'
 date: '2026-11-24'
-lastmod: '2026-11-24'
+lastmod: '2026-12-16'
 url: '/fr/alternatives'
 
 sections:
@@ -13,7 +13,7 @@ sections:
       weight: 1
       classes:
           - bg-[#ece5e2]
-      title: 'L''alternative à Airtable, Excel et Asana – sans code et conforme au RGPD'
+      title: 'L''alternative à Airtable, Excel et Asana – no-code et conforme au RGPD'
       subtitle: 'Un seul système au lieu de nombreux outils isolés'
       text: 'Tôt ou tard, beaucoup d''équipes atteignent les limites des tableurs, des listes ou des outils spécialisés : données dispersées, licences coûteuses et serveurs souvent aux États-Unis. SeaTable réunit base de données, automatisations, applications et IA dans un seul système, conforme au RGPD, en Allemagne ou sur votre propre serveur. Découvrez ici tous les outils auxquels SeaTable offre une alternative.'
 
@@ -21,7 +21,7 @@ sections:
       weight: 2
       title: 'Toutes les alternatives en un coup d''œil'
       subtitle: 'L''essentiel en bref'
-      text: 'SeaTable est une [plateforme no-code avec IA]({{< relref "/" >}}) qui s''utilise comme un tableur et fonctionne en arrière-plan comme une base de données relationnelle. Les équipes utilisent SeaTable comme alternative aux outils de base de données et aux tableurs comme **Airtable**, **Excel** et **Google Sheets**, aux outils de projets et de listes comme **Asana**, **Microsoft Lists** et **Notion**, ainsi qu''aux logiciels spécialisés comme **Personio** et **HubSpot**. SeaTable Cloud fonctionne dans des centres de données allemands, SeaTable Server sur votre propre infrastructure.'
+      text: 'SeaTable est une [plateforme IA no-code]({{< relref "/" >}}) qui s''utilise comme un tableur et fonctionne en arrière-plan comme une base de données relationnelle. Les équipes utilisent SeaTable comme alternative aux outils de base de données et aux tableurs comme **Airtable**, **Baserow**, **Excel** et **Google Sheets**, aux outils de projets et de listes comme **Asana**, **Microsoft Lists** et **Notion**, ainsi qu''aux logiciels spécialisés comme **Personio** et **HubSpot**. SeaTable Cloud fonctionne dans des centres de données allemands, SeaTable Server sur votre propre infrastructure.'
       items:
           - headline: Airtable
             text: 'La même puissance de base de données avec des prix équitables, des serveurs en Allemagne et une importation simple de vos bases Airtable.'
@@ -29,6 +29,9 @@ sections:
           - headline: Excel
             text: 'La base de données qui ressemble à un tableur : des tables liées au lieu de RECHERCHEV.'
             link: pages/landing-pages/alternatives/excel-alternative
+          - headline: Baserow
+            text: 'Démarrer tout de suite sans projet IT, avec toutes les vues et l''IA dès l''offre gratuite, et plus tard aussi en auto-hébergement.'
+            link: pages/landing-pages/alternatives/baserow-alternative
           - headline: Asana
             text: 'Gestion de projets et de tâches avec des workflows flexibles et des automatisations IA.'
             link: pages/landing-pages/alternatives/asana-alternative
@@ -69,13 +72,15 @@ sections:
       weight: 4
       title: 'Quand les tableurs et les bases de données atteignent leurs limites'
       subtitle: 'Outils de base de données et tableurs'
-      description: 'Qu''il s''agisse d''Airtable, d''Excel ou de Google Sheets : dès que plusieurs personnes gèrent les mêmes données, il faut des structures fixes, des droits et des liens. SeaTable offre tout cela avec l''interface de tableur habituelle.'
+      description: 'Qu''il s''agisse d''Airtable, de Baserow, d''Excel ou de Google Sheets : dès que plusieurs personnes gèrent les mêmes données, il faut des structures fixes, des droits et des liens. SeaTable offre tout cela avec l''interface de tableur habituelle.'
       classes:
           - bg-gray-100
           - curved
       items:
           - headline: Airtable
             text: 'Un prix équitable, plus de fonctionnalités dès le départ et des serveurs en Allemagne. Les bases Airtable peuvent être importées.'
+          - headline: Baserow
+            text: 'Prêt à l''emploi dans le cloud, sans service informatique pour l''exploiter, et auto-hébergeable si besoin.'
           - headline: Excel
             text: 'Types de colonnes fixes, tables liées et travail collaboratif en temps réel au lieu de versions de fichiers.'
           - headline: Google Sheets
@@ -159,7 +164,7 @@ sections:
       title: Questions fréquentes sur les alternatives
       items:
           - q: Pour quels outils SeaTable est-il une alternative ?
-            a: SeaTable est une alternative aux outils de base de données et aux tableurs comme Airtable, Excel et Google Sheets, aux outils de projets et de listes comme Asana, Microsoft Lists et Notion, ainsi qu'aux logiciels spécialisés comme Personio pour les RH et HubSpot pour le CRM. Il repose sur une base de données no-code qui s'utilise comme un tableur.
+            a: SeaTable est une alternative aux outils de base de données et aux tableurs comme Airtable, Baserow, Excel et Google Sheets, aux outils de projets et de listes comme Asana, Microsoft Lists et Notion, ainsi qu'aux logiciels spécialisés comme Personio pour les RH et HubSpot pour le CRM. Il repose sur une base de données no-code qui s'utilise comme un tableur.
           - q: Qu'est-ce qui distingue SeaTable des autres outils ?
             a: SeaTable réunit base de données relationnelle, automatisations, créateur d'applications et IA dans un seul système. SeaTable Cloud fonctionne dans des centres de données en Allemagne et, avec SeaTable Server, vous pouvez aussi exploiter SeaTable sur votre propre infrastructure.
           - q: SeaTable est-il conforme au RGPD ?

@@ -3,9 +3,9 @@ title: 'SeaTable как альтернатива Airtable, Excel, Asana и др�
 description: ''
 seo:
     title: 'SeaTable как альтернатива Airtable, Excel, Asana и другим'
-    description: 'SeaTable как альтернатива Airtable, Excel, Asana, Personio, Microsoft Lists, Google Sheets, HubSpot и Notion: соответствие GDPR и self-hosting.'
+    description: 'SeaTable как альтернатива Airtable, Baserow, Excel, Asana, Personio, Microsoft Lists, Google Sheets, HubSpot и Notion: соответствие GDPR и self-hosting.'
 date: '2026-11-24'
-lastmod: '2026-11-24'
+lastmod: '2026-12-16'
 url: '/ru/alternativy'
 
 sections:
@@ -13,7 +13,7 @@ sections:
       weight: 1
       classes:
           - bg-[#ece5e2]
-      title: 'Альтернатива Airtable, Excel, Asana и другим – без кода и в соответствии с GDPR'
+      title: 'Альтернатива Airtable, Excel, Asana и другим – no-code и в соответствии с GDPR'
       subtitle: 'Одна система вместо множества отдельных инструментов'
       text: 'Рано или поздно многие команды упираются в ограничения таблиц, списков или специализированных инструментов: данные разбросаны, лицензии дорожают, а серверы часто находятся в США. SeaTable объединяет базу данных, автоматизации, приложения и ИИ в одной системе – в соответствии с GDPR в немецких центрах обработки данных или на вашем собственном сервере. Здесь вы найдёте все инструменты, альтернативой которым является SeaTable.'
 
@@ -21,7 +21,7 @@ sections:
       weight: 2
       title: 'Все альтернативы в одном обзоре'
       subtitle: 'Главное вкратце'
-      text: 'SeaTable – это [no-code платформа с ИИ]({{< relref "/" >}}), которая работает как таблица, а внутри устроена как реляционная база данных. Команды используют SeaTable как альтернативу инструментам для баз данных и таблиц, таким как **Airtable**, **Excel** и **Google Sheets**, инструментам для проектов и списков, таким как **Asana**, **Microsoft Lists** и **Notion**, а также специализированному ПО, такому как **Personio** и **HubSpot**. SeaTable Cloud работает в немецких центрах обработки данных, SeaTable Server – на вашей собственной инфраструктуре.'
+      text: 'SeaTable – это [ИИ no-code платформа]({{< relref "/" >}}), которая работает как таблица, а внутри устроена как реляционная база данных. Команды используют SeaTable как альтернативу инструментам для баз данных и таблиц, таким как **Airtable**, **Baserow**, **Excel** и **Google Sheets**, инструментам для проектов и списков, таким как **Asana**, **Microsoft Lists** и **Notion**, а также специализированному ПО, такому как **Personio** и **HubSpot**. SeaTable Cloud работает в немецких центрах обработки данных, SeaTable Server – на вашей собственной инфраструктуре.'
       items:
           - headline: Airtable
             text: 'Та же мощь базы данных по честным ценам, серверы в Германии и простой импорт ваших баз из Airtable.'
@@ -29,6 +29,9 @@ sections:
           - headline: Excel
             text: 'База данных, которая ощущается как таблица: связанные таблицы вместо ВПР.'
             link: pages/landing-pages/alternatives/excel-alternative
+          - headline: Baserow
+            text: 'Сразу начать работу без IT-проекта: все представления и ИИ уже в бесплатном тарифе, позже – и на собственных серверах.'
+            link: pages/landing-pages/alternatives/baserow-alternative
           - headline: Asana
             text: 'Управление проектами и задачами с гибкими процессами и ИИ-автоматизациями.'
             link: pages/landing-pages/alternatives/asana-alternative
@@ -69,13 +72,15 @@ sections:
       weight: 4
       title: 'Когда таблицы и базы данных достигают своих пределов'
       subtitle: 'Инструменты для баз данных и таблиц'
-      description: 'Airtable, Excel или Google Sheets: как только несколько человек работают с одними и теми же данными, нужны чёткие структуры, права доступа и связи. SeaTable предлагает всё это в привычном табличном интерфейсе.'
+      description: 'Airtable, Baserow, Excel или Google Sheets: как только несколько человек работают с одними и теми же данными, нужны чёткие структуры, права доступа и связи. SeaTable предлагает всё это в привычном табличном интерфейсе.'
       classes:
           - bg-gray-100
           - curved
       items:
           - headline: Airtable
             text: 'Честная цена, больше функций с самого начала и серверы в Германии. Базы из Airtable можно импортировать.'
+          - headline: Baserow
+            text: 'Без IT-проекта: команды начинают в облаке и при необходимости позже переходят на собственные серверы.'
           - headline: Excel
             text: 'Фиксированные типы столбцов, связанные таблицы и совместная работа в реальном времени вместо версий файлов.'
           - headline: Google Sheets
@@ -159,7 +164,7 @@ sections:
       title: Часто задаваемые вопросы об альтернативах
       items:
           - q: Альтернативой каким инструментам является SeaTable?
-            a: SeaTable – это альтернатива инструментам для баз данных и таблиц, таким как Airtable, Excel и Google Sheets, инструментам для проектов и списков, таким как Asana, Microsoft Lists и Notion, а также специализированному ПО, такому как Personio для HR и HubSpot для CRM. В основе лежит no-code база данных, которая работает как таблица.
+            a: SeaTable – это альтернатива инструментам для баз данных и таблиц, таким как Airtable, Baserow, Excel и Google Sheets, инструментам для проектов и списков, таким как Asana, Microsoft Lists и Notion, а также специализированному ПО, такому как Personio для HR и HubSpot для CRM. В основе лежит no-code база данных, которая работает как таблица.
           - q: Чем SeaTable отличается от других инструментов?
             a: SeaTable объединяет реляционную базу данных, автоматизации, конструктор приложений и ИИ в одной системе. SeaTable Cloud работает в центрах обработки данных в Германии, а с SeaTable Server вы можете использовать SeaTable на собственной инфраструктуре.
           - q: Соответствует ли SeaTable требованиям GDPR?
