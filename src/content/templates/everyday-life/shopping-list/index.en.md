@@ -3,6 +3,8 @@ title: 'Shopping List'
 description: 'Plan and share your shopping list digitally, sort products by category and keep every errand clearly in view.'
 date: '2024-08-24'
 url: '/template/shopping-list'
+aliases:
+    - '/template/emergency-stock-planner'
 category: 'everyday-life'
 functions:
 seo:

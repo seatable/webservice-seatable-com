@@ -5,6 +5,8 @@ date: '2024-08-24'
 url: '/fr/modele/liste-achats'
 aliases:
     - '/fr/modele/shopping-list/'
+    - '/fr/modele/gestion-stocks-urgence'
+    - '/fr/modele/emergency-stock-planner'
 category: 'everyday-life'
 functions:
 seo:
