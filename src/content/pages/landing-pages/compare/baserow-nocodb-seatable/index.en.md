@@ -40,7 +40,7 @@ We checked the information on Baserow and NocoDB on their pricing and documentat
 
 ## Summary
 
-- **NocoDB** is the right choice if you want to make an existing SQL database usable for business users and you have a technical team.
+- **NocoDB** is the right choice if you want to make an existing SQL database usable for business users and you have a technical team. Why business users without a development team often switch to SeaTable is explained on our page [SeaTable as a NocoDB alternative]({{< relref "pages/landing-pages/alternatives/nocodb-alternative" >}}).
 - **Baserow** fits if a true open-source license (MIT) is a must and you want to extend the software yourself.
 - **SeaTable** is the choice for business departments that want to build databases, apps and automations without programming skills, with Python and JavaScript directly in the base. The provider is based in Germany, and the cloud runs there as well.
 - **Grist** fits if you want to calculate with spreadsheet-style formulas and need access permissions down to individual rows and cells, free of charge in the open-source version.
