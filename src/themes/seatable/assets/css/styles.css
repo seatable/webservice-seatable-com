@@ -1909,3 +1909,208 @@ html:has(.snav) {
         transition: none !important;
     }
 }
+
+/* ---------- Footer (.sfoot*, partials/footer.html) ---------- */
+.sfoot {
+    background: #f8f4f2;
+    padding-top: 56px;
+    padding-bottom: 48px;
+    color: #25221e;
+}
+.sfoot-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.sfoot-brand {
+    margin-bottom: 24px;
+}
+.sfoot-h {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #021940;
+}
+.sfoot-toggle {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 0;
+    font: inherit;
+    color: inherit;
+    text-align: left;
+}
+.sfoot-chev {
+    width: 10px;
+    height: 10px;
+    margin-right: 4px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.2s;
+}
+.sfoot-toggle[aria-expanded='true'] .sfoot-chev {
+    transform: rotate(-135deg);
+}
+.sfoot-col {
+    border-top: 1px solid #0219401f;
+}
+.sfoot-col:last-child {
+    border-bottom: 1px solid #0219401f;
+}
+.sfoot-list {
+    display: none;
+    margin: 0;
+    padding: 0 0 12px;
+    list-style: none;
+}
+.sfoot-list.is-open {
+    display: block;
+}
+.sfoot li {
+    margin: 0 0 2px;
+    color: inherit;
+}
+.sfoot-list a {
+    display: inline-block;
+    margin-left: -8px;
+    padding: 8px;
+    border-radius: 8px;
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    line-height: 1.3;
+    color: #25221e;
+}
+.sfoot-list a:hover {
+    background: #25221e12;
+}
+.sfoot-ext svg {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-left: 4px;
+    vertical-align: 1px;
+    opacity: 0.55;
+}
+.sfoot-bar {
+    background: #ece5e2;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+.sfoot-bar-in {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+.sfoot-legal {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+.sfoot-legal li {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: #737373;
+}
+.sfoot-legal li:first-child {
+    flex-basis: 100%;
+}
+.sfoot-legal a {
+    color: inherit;
+}
+.sfoot-legal a:hover {
+    color: #25221e;
+}
+.sfoot-social {
+    order: -1;
+    display: flex;
+    gap: 8px;
+    color: #737373;
+}
+.sfoot-social a {
+    display: inline-flex;
+    padding: 10px;
+    border-radius: 8px;
+    color: inherit;
+}
+.sfoot-social a:hover {
+    color: #25221e;
+    background: #25221e0d;
+}
+.sfoot-social svg {
+    width: 22px;
+    height: 22px;
+}
+@media (min-width: 768px) {
+    .sfoot-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 40px 32px;
+    }
+    .sfoot-brand {
+        grid-column: 1 / -1;
+        margin-bottom: 0;
+    }
+    .sfoot-col,
+    .sfoot-col:last-child {
+        border: 0;
+    }
+    .sfoot-toggle {
+        padding: 0 0 12px;
+        pointer-events: none;
+        cursor: default;
+    }
+    .sfoot-chev {
+        display: none;
+    }
+    .sfoot-list,
+    .sfoot-list.is-open {
+        display: block;
+        padding: 0;
+    }
+    .sfoot-list a {
+        padding: 3px 8px;
+        font-size: 15px;
+    }
+    .sfoot-bar-in {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 12px 32px;
+    }
+    .sfoot-legal {
+        justify-content: flex-start;
+        gap: 4px 22px;
+        text-align: left;
+    }
+    .sfoot-legal li:first-child {
+        flex-basis: auto;
+    }
+    .sfoot-social {
+        order: 0;
+        gap: 6px;
+    }
+    .sfoot-social a {
+        padding: 8px;
+    }
+}
+@media (min-width: 1280px) {
+    .sfoot-grid {
+        grid-template-columns: minmax(180px, 1fr) repeat(5, minmax(0, 1fr));
+    }
+    .sfoot-brand {
+        grid-column: auto;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .sfoot-chev {
+        transition: none;
+    }
+}

@@ -5,6 +5,9 @@ date: 2026-12-10
 author: 'cdb'
 type: 'compare'
 url: '/es/grist-vs-seatable'
+footer_compare: true
+footer_title: 'Grist vs. SeaTable'
+footer_weight: 2
 seo:
     title: 'Grist vs. SeaTable: comparativa 2026'
     description: 'Grist y SeaTable comparados: código abierto, precios, automatizaciones, App Builder, IA, permisos, alojamiento y migración. Qué herramienta elegir en cada caso.'

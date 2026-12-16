@@ -1,79 +1,64 @@
-<div class="padding-x bg-[#f8f4f2] pb-16 pt-8 print:hidden">
-    <div class="max-container mt-8 w-full">
-        <div class="flex flex-wrap justify-between gap-2">
-            <div class="w-full lg:w-1/3">
-                <a href="{{ "/" | relLangURL }}"><img src="/images/seatable-logo.svg" alt="Logo" width="130" height="29" /></a>
-                <p class="my-8 w-full text-lg leading-normal lg:max-w-60">{{ .Site.Language.Params.FooterPhrase }}</p>
-            </div>
-
-            {{/* Footer menu */}}
-            {{ if .Site.Menus.footer }}
-                <div class="flex flex-wrap justify-between gap-12">
-                    {{ range .Site.Menus.footer }}
-                        <div class="">
-                            <p class="mb-8 font-poppins text-xl font-bold text-seatable-blue">{{ .Name }}</p>
-                            {{ if .HasChildren }}
-                                <nav>
-                                    <ul>
-                                        {{ range .Children }}
-                                            <li class="mb-4">
-                                                <a href="{{ .URL }}" class="relative right-4 rounded-lg px-4 py-2 font-poppins text-base hover:bg-[#25221e12]">{{ .Name }}</a>
-                                            </li>
-                                        {{ end }}
-                                    </ul>
-                                </nav>
-                            {{ end }}
-                        </div>
-                    {{ end }}
-
-
-                    <div class="flex flex-col gap-3 text-3xl text-gray-600">
-                        <a href="https://www.linkedin.com/company/seatable/posts/" class="relative top-[-4px] rounded-lg p-1 hover:bg-[#25221e12]" aria-label="SeaTable on LinkedIn"
-                            >{{ partial "icon.html" "linkedin" }}</a
-                        >
-                        <a href="https://medium.com/@seatable" class="relative top-[-4px] rounded-lg p-1 hover:bg-[#25221e12]" aria-label="SeaTable on Medium"
-                            >{{ partial "icon.html" "medium" }}</a
-                        >
-                        <a href="https://www.instagram.com/seatable_com/" class="relative top-[-4px] rounded-lg p-1 hover:bg-[#25221e12]" aria-label="SeaTable on Instagram"
-                            >{{ partial "icon.html" "instagram" }}</a
-                        >
-                        <a href="https://x.com/SeaTableCom" class="relative top-[-4px] rounded-lg p-1 hover:bg-[#25221e12]" aria-label="SeaTable on X"
-                            >{{ partial "icon.html" "x-twitter" }}</a
-                        >
-                        <a href="https://www.reddit.com/r/SeaTable/" class="relative top-[-4px] rounded-lg p-1 hover:bg-[#25221e12]" aria-label="SeaTable on Reddit"
-                            >{{ partial "icon.html" "reddit" }}</a
-                        >
-                        <a href="https://github.com/seatable" class="relative top-[-4px] rounded-lg p-1 hover:bg-[#25221e12]" aria-label="SeaTable on GitHub"
-                            >{{ partial "icon.html" "github" }}</a
-                        >
-                        <a href="https://www.youtube.com/seatable" class="relative top-[-4px] rounded-lg p-1 hover:bg-[#25221e12]" aria-label="SeaTable on YouTube"
-                            >{{ partial "icon.html" "youtube" }}</a
-                        >
-                    </div>
-                </div>
-            {{ end }}
+{{/*
+    Footer: logo + link columns from the "footer" menu, bottom bar with the "legal" menu and social icons.
+    A footer column with params.auto = "compare" lists all pages with footer_compare: true
+    (link text: footer_title, order: footer_weight).
+    Mobile (< 768px): columns collapse into an accordion. Styles: .sfoot* in assets/css/styles.css.
+*/}}
+<div class="sfoot padding-x print:hidden">
+    <div class="max-container sfoot-grid">
+        <div class="sfoot-brand">
+            <a href="{{ "/" | relLangURL }}"><img src="/images/seatable-logo.svg" alt="SeaTable" width="130" height="29" /></a>
         </div>
+
+        {{ range .Site.Menus.footer }}
+            <div class="sfoot-col" x-data="{ open: false }">
+                <p class="sfoot-h">
+                    <button type="button" class="sfoot-toggle" @click="open = !open" :aria-expanded="open.toString()" aria-expanded="false">
+                        {{ .Name }}<span class="sfoot-chev" aria-hidden="true"></span>
+                    </button>
+                </p>
+                <nav aria-label="{{ .Name }}">
+                    <ul class="sfoot-list" :class="{ 'is-open': open }">
+                        {{ if eq .Params.auto "compare" }}
+                            {{ range sort (where site.RegularPages "Params.footer_compare" true) "Params.footer_weight" }}
+                                <li><a href="{{ .RelPermalink }}">{{ .Params.footer_title | default .LinkTitle }}</a></li>
+                            {{ end }}
+                        {{ else }}
+                            {{ range .Children }}
+                                {{ $external := hasPrefix .URL "http" }}
+                                <li>
+                                    <a href="{{ .URL }}" {{ if $external }}target="_blank" rel="noopener"{{ end }}
+                                        >{{ .Name }}{{ if $external }}<span class="sfoot-ext">{{ with resources.Get "icons/arrow-up-right-from-square.svg" }}{{ .Content | safeHTML }}{{ end }}</span>{{ end }}</a
+                                    >
+                                </li>
+                            {{ end }}
+                        {{ end }}
+                    </ul>
+                </nav>
+            </div>
+        {{ end }}
     </div>
 </div>
 
-<div id="site-footer" class="padding-x w-full bg-[#ece5e2] print:hidden">
-    <div class="max-container mx-auto">
-        {{/* Legal disclaimer menu */}}
+<div id="site-footer" class="sfoot-bar padding-x print:hidden">
+    <div class="max-container sfoot-bar-in">
         {{ if .Site.Menus.legal }}
-            <nav class="text-base font-medium text-neutral-500 dark:text-neutral-400">
-                <ul class="flex list-none flex-wrap gap-2 py-4 md:flex-row">
+            <nav aria-label="Legal">
+                <ul class="sfoot-legal">
+                    <li>© {{ now.Year }} SeaTable GmbH</li>
                     {{ range .Site.Menus.legal }}
-                        <li class="mb-1 sm:mb-0">
-                            <a
-                                class="relative right-4 items-center rounded-lg px-4 py-2 text-center font-poppins text-sm hover:bg-[#25221e12]"
-                                href="{{ .URL }}"
-                                title="{{ .Title }}">
-                                {{ .Name | markdownify }}
-                            </a>
-                        </li>
+                        <li><a href="{{ .URL }}">{{ .Name }}</a></li>
                     {{ end }}
                 </ul>
             </nav>
         {{ end }}
+        <div class="sfoot-social">
+            <a href="https://www.linkedin.com/company/seatable/posts/" aria-label="SeaTable on LinkedIn">{{ with resources.Get "icons/linkedin.svg" }}{{ .Content | safeHTML }}{{ end }}</a>
+            <a href="https://medium.com/@seatable" aria-label="SeaTable on Medium">{{ with resources.Get "icons/medium.svg" }}{{ .Content | safeHTML }}{{ end }}</a>
+            <a href="https://x.com/SeaTableCom" aria-label="SeaTable on X">{{ with resources.Get "icons/x-twitter.svg" }}{{ .Content | safeHTML }}{{ end }}</a>
+            <a href="https://www.reddit.com/r/SeaTable/" aria-label="SeaTable on Reddit">{{ with resources.Get "icons/reddit.svg" }}{{ .Content | safeHTML }}{{ end }}</a>
+            <a href="https://github.com/seatable" aria-label="SeaTable on GitHub">{{ with resources.Get "icons/github.svg" }}{{ .Content | safeHTML }}{{ end }}</a>
+            <a href="https://www.youtube.com/seatable" aria-label="SeaTable on YouTube">{{ with resources.Get "icons/youtube.svg" }}{{ .Content | safeHTML }}{{ end }}</a>
+        </div>
     </div>
 </div>

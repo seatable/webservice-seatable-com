@@ -6,6 +6,9 @@ lastmod: 2026-12-09
 author: 'cdb'
 type: 'compare'
 url: '/ru/luchshie-no-code-bazy-dannyh-mcp'
+footer_compare: true
+footer_title: 'No-code базы данных с MCP'
+footer_weight: 3
 seo:
     title: '7 лучших No-Code баз данных с MCP-сервером (2026)'
     description: 'Семь No-Code баз данных с MCP-сервером в сравнении: размещенные эндпоинты, запись, изменение структуры, управление доступом, расположение серверов и самостоятельный хостинг. Со ссылками на источники.'

@@ -6,6 +6,9 @@ lastmod: 2026-12-09
 author: 'cdb'
 type: 'compare'
 url: '/best-no-code-databases-mcp'
+footer_compare: true
+footer_title: 'No-code databases with MCP'
+footer_weight: 3
 seo:
     title: 'The 7 Best No-Code Databases with an MCP Server (2026)'
     description: 'Seven no-code databases with an MCP server compared: hosted endpoints, write access, structure changes, access control, server location and self-hosting. With sources.'

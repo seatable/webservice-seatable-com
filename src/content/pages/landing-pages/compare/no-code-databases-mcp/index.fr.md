@@ -6,6 +6,9 @@ lastmod: 2026-12-11
 author: 'cdb'
 type: 'compare'
 url: '/fr/meilleures-bases-de-donnees-no-code-mcp'
+footer_compare: true
+footer_title: 'Bases de données no-code avec MCP'
+footer_weight: 3
 seo:
     title: "Les 7 meilleures bases de données no-code avec serveur MCP (2026)"
     description: "Sept bases de données no-code avec serveur MCP comparées : endpoints hébergés, accès en écriture, modifications de structure, contrôle d'accès, emplacement du serveur et auto-hébergement. Avec sources."

@@ -6,6 +6,9 @@ lastmod: 2026-12-08
 author: 'cdb'
 type: 'compare'
 url: '/baserow-vs-nocodb-vs-seatable'
+footer_compare: true
+footer_title: 'Baserow vs. NocoDB'
+footer_weight: 1
 seo:
     title: 'Baserow vs. NocoDB vs. SeaTable – Comparison 2026'
     description: 'Baserow, NocoDB and SeaTable compared: license, self-hosting, hosting location, pricing, app builder, automations, scripts and AI. With sources.'
