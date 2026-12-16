@@ -5,6 +5,8 @@ date: '2024-08-24'
 url: '/ru/shablon/spiska-pokupok'
 aliases:
     - '/ru/шаблон/shopping-list'
+    - '/ru/shablon/avariynykh-zapasov'
+    - '/ru/шаблон/emergency-stock-planner'
 category: 'everyday-life'
 functions:
 seo:

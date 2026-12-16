@@ -5,6 +5,8 @@ date: '2024-08-24'
 url: '/es/plantilla/lista-compras'
 aliases:
     - '/es/plantilla/shopping-list/'
+    - '/es/plantilla/gestion-provisiones'
+    - '/es/plantilla/emergency-stock-planner'
 category: 'everyday-life'
 functions:
 seo:

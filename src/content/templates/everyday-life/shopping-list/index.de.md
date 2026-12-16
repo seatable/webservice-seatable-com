@@ -5,6 +5,8 @@ date: '2024-08-24'
 url: '/de/vorlage/einkaufsliste'
 aliases:
     - '/de/vorlage/shopping-list/'
+    - '/de/vorlage/vorratshaltung'
+    - '/de/vorlage/emergency-stock-planner'
 category: 'everyday-life'
 functions:
 seo:
