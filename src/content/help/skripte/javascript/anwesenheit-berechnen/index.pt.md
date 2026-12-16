@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/pt/ajuda/javascript-estatisticas-presenca'
+seo:
+    title: 'JavaScript: calcular estatísticas de presença no SeaTable'
+    description: 'Processe os registos de ponto e gere estatísticas diárias de entrada e saída por colaborador com este script JavaScript para o SeaTable.'
 ---
 
 Este script processa registos de tempo e gera estatísticas diárias de presença com horários de entrada e saída por funcionário.

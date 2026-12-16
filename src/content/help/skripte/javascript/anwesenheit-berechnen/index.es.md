@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/es/ayuda/javascript-estadisticas-asistencia'
+seo:
+    title: 'JavaScript: calcular estadísticas de asistencia en SeaTable'
+    description: 'Procese los fichajes y genere estadísticas diarias de entrada y salida por empleado con este script de JavaScript para SeaTable.'
 ---
 
 Este script procesa registros de tiempo y genera estadísticas diarias de asistencia con tiempos de entrada y salida por empleado.

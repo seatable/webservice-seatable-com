@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/fr/aide/python-fusionner-pdf'
+seo:
+    title: 'Python : fusionner des fichiers PDF dans SeaTable'
+    description: 'Fusionnez plusieurs fichiers PDF d''une ligne SeaTable en un seul document grâce à ce script Python.'
 ---
 
 Ce script fusionne plusieurs fichiers PDF stockés dans une colonne de fichiers en un seul document PDF et enregistre le résultat dans la ligne.

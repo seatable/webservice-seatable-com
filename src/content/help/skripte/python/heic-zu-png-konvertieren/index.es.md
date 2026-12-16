@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/es/ayuda/python-convertir-heic-png'
+seo:
+    title: 'Python: convertir imágenes HEIC a PNG en SeaTable'
+    description: 'Convierta automáticamente imágenes HEIC al formato PNG y guárdelas en SeaTable con este script de Python.'
 ---
 
 Este script convierte archivos de imagen HEIC (comúnmente utilizados por dispositivos Apple) al formato PNG.

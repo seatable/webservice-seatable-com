@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/ru/pomoshch/python-obedinenie-pdf'
+seo:
+    title: 'Python: объединение PDF-файлов в SeaTable'
+    description: 'Объедините несколько PDF-файлов из строки SeaTable в один документ с помощью этого скрипта Python.'
 ---
 
 Этот скрипт объединяет несколько PDF-файлов из столбца файлов в один PDF-документ и сохраняет результат обратно в строку.

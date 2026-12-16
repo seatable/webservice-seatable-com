@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/ru/pomoshch/javascript-statistika-poseshchaemosti'
+seo:
+    title: 'JavaScript: расчёт статистики посещаемости в SeaTable'
+    description: 'Обрабатывайте отметки времени и получайте ежедневную статистику прихода и ухода по сотрудникам с помощью скрипта JavaScript для SeaTable.'
 ---
 
 Этот скрипт обрабатывает записи о рабочем времени и формирует ежедневную статистику посещаемости с временем прихода и ухода по каждому сотруднику.

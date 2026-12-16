@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/ru/pomoshch/python-sinkhronizatsiya-mysql'
+seo:
+    title: 'Python: синхронизация данных MySQL с SeaTable'
+    description: 'Синхронизируйте данные из базы MySQL с SeaTable с помощью этого скрипта Python. Он сравнивает записи и добавляет только новые.'
 ---
 
 Этот скрипт синхронизирует данные из базы данных MySQL в таблицу SeaTable. Сравнивает существующие записи по имени и добавляет только те, которых ещё нет в SeaTable.

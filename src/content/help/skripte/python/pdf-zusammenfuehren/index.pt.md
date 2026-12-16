@@ -6,6 +6,9 @@ categories:
     - 'javascript-python'
 author: 'cdb'
 url: '/pt/ajuda/python-fundir-pdf'
+seo:
+    title: 'Python: fundir ficheiros PDF no SeaTable'
+    description: 'Funda vários ficheiros PDF de uma linha do SeaTable num único documento com este script Python.'
 ---
 
 Este script funde vários ficheiros PDF armazenados numa coluna de ficheiros num único documento PDF e guarda o resultado de volta na linha.
