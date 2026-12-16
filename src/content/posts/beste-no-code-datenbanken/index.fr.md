@@ -134,6 +134,8 @@ Baserow est une base de données no-code de la société Baserow B.V., basée à
 
 **Conclusion :** Le meilleur choix si l'open source est indispensable.
 
+Voir aussi : [SeaTable, l'alternative à Baserow]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}).
+
 ## 4. NocoDB – une interface de tableur sur votre base de données SQL
 
 NocoDB place une interface semblable à celle d'un tableur au-dessus d'une base de données SQL. L'éditeur est NocoDB Inc., basé aux États-Unis.
@@ -152,6 +154,8 @@ NocoDB place une interface semblable à celle d'un tableur au-dessus d'une base 
 **Prix :** Free, Plus 12 $, Business 24 $, Scale 45 $ par utilisateur et par mois en paiement annuel.
 
 **Conclusion :** Un bon choix pour les développeurs qui auto-hébergent ou exploitent déjà une base de données.
+
+Voir aussi : [SeaTable, l'alternative à NocoDB]({{< relref "pages/landing-pages/alternatives/nocodb-alternative" >}}).
 
 ## 5. Grist – des formules de tableur avec des règles de base de données
 

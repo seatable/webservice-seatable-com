@@ -112,6 +112,8 @@ Baserow es una base de datos no-code de Baserow B.V., con sede en Ámsterdam. Su
 
 **Conclusión:** La mejor opción si necesita a la vez una licencia de código abierto y una nube europea.
 
+Véase también: [SeaTable como alternativa a Baserow]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}).
+
 ## 3. NocoDB: la interfaz para bases de datos existentes
 
 NocoDB coloca una interfaz de hoja de cálculo sobre una base de datos SQL como PostgreSQL o MySQL. El proveedor es NocoDB Inc., con sede en EE. UU.
@@ -131,6 +133,8 @@ NocoDB coloca una interfaz de hoja de cálculo sobre una base de datos SQL como 
 **Precio:** Free, Plus 12 $, Business 24 $, Scale 45 $ por usuario y mes con pago anual.
 
 **Conclusión:** Una buena opción para equipos técnicos que ya tienen una base de datos SQL.
+
+Véase también: [SeaTable como alternativa a NocoDB]({{< relref "pages/landing-pages/alternatives/nocodb-alternative" >}}).
 
 ## 4. Teable: una interfaz tipo Airtable sobre PostgreSQL
 

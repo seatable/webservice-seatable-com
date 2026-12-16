@@ -116,6 +116,8 @@ Baserow es una base de datos no-code de Baserow B.V., con sede en Ámsterdam. El
 
 **Conclusión:** La opción más sólida si una licencia de código abierto real es imprescindible.
 
+Véase también: [SeaTable como alternativa a Baserow]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}).
+
 ## 3. NocoDB: la interfaz para bases de datos existentes
 
 NocoDB coloca una interfaz similar a la de Airtable sobre una base de datos SQL. El proveedor es NocoDB Inc., con sede en EE. UU.
@@ -137,6 +139,8 @@ NocoDB coloca una interfaz similar a la de Airtable sobre una base de datos SQL.
 **Precio:** Free, Plus 12 $, Business 24 $, Scale 45 $ por usuario y mes con pago anual. En Plus y Business se paga como máximo por 9 usuarios ([precios](https://nocodb.com/pricing)).
 
 **Conclusión:** Muy buena opción para equipos técnicos que autoalojan. Para la versión en la nube nos falta información sobre protección de datos.
+
+Véase también: [SeaTable como alternativa a NocoDB]({{< relref "pages/landing-pages/alternatives/nocodb-alternative" >}}).
 
 ## 4. Grist: tablas con fórmulas en Python
 

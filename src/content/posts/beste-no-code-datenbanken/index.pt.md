@@ -134,6 +134,8 @@ O Baserow é uma base de dados no-code da Baserow B.V., sediada em Amesterdão. 
 
 **Conclusão:** A escolha mais forte se open source for obrigatório.
 
+Veja também: [SeaTable como alternativa ao Baserow]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}).
+
 ## 4. NocoDB – uma interface de folha de cálculo sobre a sua base de dados SQL
 
 O NocoDB coloca uma interface semelhante a uma folha de cálculo sobre uma base de dados SQL. O fornecedor é a NocoDB Inc., sediada nos EUA.
@@ -152,6 +154,8 @@ O NocoDB coloca uma interface semelhante a uma folha de cálculo sobre uma base 
 **Preço:** Free, Plus 12 $, Business 24 $, Scale 45 $ por utilizador e por mês com pagamento anual.
 
 **Conclusão:** Forte para programadores que alojam por conta própria ou que já operam uma base de dados.
+
+Veja também: [SeaTable como alternativa ao NocoDB]({{< relref "pages/landing-pages/alternatives/nocodb-alternative" >}}).
 
 ## 5. Grist – fórmulas de folha de cálculo com regras de base de dados
 

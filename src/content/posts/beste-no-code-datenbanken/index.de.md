@@ -134,6 +134,8 @@ Baserow ist eine No-Code-Datenbank der Baserow B.V. mit Sitz in Amsterdam. Fast 
 
 **Fazit:** Die stärkste Wahl, wenn Open Source Pflicht ist.
 
+Siehe auch: [SeaTable als Baserow-Alternative]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}).
+
 ## 4. NocoDB – eine Tabellenoberfläche auf Ihrer SQL-Datenbank
 
 NocoDB legt eine Oberfläche wie in einer Tabellenkalkulation über eine SQL-Datenbank. Anbieter ist NocoDB Inc. mit Sitz in den USA.
@@ -152,6 +154,8 @@ NocoDB legt eine Oberfläche wie in einer Tabellenkalkulation über eine SQL-Dat
 **Preis:** Free, Plus 12 $, Business 24 $, Scale 45 $ pro Nutzer und Monat bei jährlicher Zahlung.
 
 **Fazit:** Stark für Entwickler, die selbst hosten oder schon eine Datenbank betreiben.
+
+Siehe auch: [SeaTable als NocoDB-Alternative]({{< relref "pages/landing-pages/alternatives/nocodb-alternative" >}}).
 
 ## 5. Grist – Tabellenformeln mit Datenbankregeln
 

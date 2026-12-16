@@ -87,7 +87,7 @@ sections:
           - headline: Baserow
             text: 'Business teams build their own solutions without IT having to run the platform.'
           - headline: NocoDB
-            text: 'Database power without SQL, with cloud hosting in Europe and a migration script for the move.'
+            text: 'Database power for the whole team, cloud hosting in Europe and a migration script for the move.'
           - headline: Google Sheets
             text: 'More structure and automations as data volumes grow.'
       image: '/images/landing-page-alternativen-01.png'

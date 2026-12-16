@@ -31,28 +31,28 @@ sections:
       text:
       items:
       - icon: bullseye
-        headline: Sin saber SQL
-        text: "SeaTable se maneja como una hoja de cálculo y funciona por debajo como una base de datos relacional. No necesita conocimientos de bases de datos ni de SQL."
+        headline: Para todo el equipo
+        text: "SeaTable se usa como una hoja de cálculo y por debajo trabaja como una base de datos relacional. Así, los usuarios de negocio construyen sus propias soluciones."
 
       - icon: people-group
-        headline: Empiece gratis
-        text: "El plan gratuito incluye 25 usuarios, 10.000 filas y 2 GB de almacenamiento. Así, todo el equipo puede participar antes de necesitar presupuesto."
+        headline: 25 usuarios gratis
+        text: "El plan gratuito abarca 25 usuarios y 10.000 filas. En el plan gratuito de NocoDB, 3 personas pueden editar datos."
 
       - icon: location-dot
         headline: Datos en Europa
-        text: "SeaTable Cloud funciona en los centros de datos de Exoscale en Fráncfort y Múnich. Su socio contractual es SeaTable GmbH, con sede en Maguncia (Alemania)."
+        text: "SeaTable Cloud se aloja en centros de datos de Exoscale en Fráncfort y Múnich. Su socio contractual es SeaTable GmbH, con sede en Maguncia (Alemania)."
 
       - icon: layer-group
-        headline: Apps no-code
-        text: "El App Builder forma parte de todos los planes. Cree formularios, listas y portales para sus compañeros o para personas externas, también en el plan gratuito."
+        headline: Apps para todos
+        text: "Con el App Builder crea formularios, listas y portales para compañeros o personas externas, en cualquier plan."
 
       - icon: robot
-        headline: IA incluida
-        text: "Automatizaciones con IA, chat de IA con sus datos, App Builder con IA y MCP para agentes como ChatGPT o Claude. Por defecto con nuestro propio modelo SeaTable AI, sin necesidad de clave de API."
+        headline: IA desde Europa
+        text: "Las automatizaciones con IA, el chat de IA y el App Builder con IA funcionan por defecto con SeaTable AI en centros de datos europeos, sin clave de API propia."
 
       - icon: docker
-        headline: Autoalojable
-        text: "Cuando su equipo de TI se involucre, sus bases pasan a SeaTable Server en su propio centro de datos, sin cambiar de herramienta."
+        headline: Nube o servidor
+        text: "Empiece en la nube y, cuando lo necesite, pase a SeaTable Server en su propio centro de datos."
 
     - name: price-table
       weight: 3
@@ -97,67 +97,56 @@ sections:
       classes:
         - curved
         - bg-white
-      title: Pensada para los usuarios de negocio
-      subtitle: Potencia de base de datos sin conocimientos de bases de datos
-      description: 'RR. HH., ventas, compras u oficina de proyectos: con la [plataforma de IA no-code SeaTable]({{< relref "/" >}}), las personas que conocen el proceso crean la solución por sí mismas. Configuran tablas, vínculos y formularios con unos pocos clics, sin SQL y sin equipo de desarrollo.'
+      title: Hecha para los usuarios de negocio
+      subtitle: Potencia de base de datos para todo el equipo
+      description: 'RR. HH., ventas, compras u oficina de proyectos: en la [plataforma de IA no-code SeaTable]({{< relref "/" >}}), los equipos configuran tablas, vínculos y formularios con unos pocos clics. Quien domina SQL puede, además, consultar los datos directamente con el [complemento de consulta SQL]({{< relref "help/base-editor/plugins/anleitung-zum-sql-abfrage-plugin" >}}).'
       items:
-        - text: "**Plantillas** para procesos habituales que puede adaptar al instante"
         - text: "**Tablas vinculadas** con lookups, rollups y fórmulas"
-        - text: "**Formularios y apps** para compañeros, candidatos o proveedores"
-        - text: "**Importación desde Excel y CSV**, para que sus listas actuales sigan vivas"
-        - text: "**Centro de ayuda, cursos online y foro** para dar los primeros pasos"
+        - text: "**26 tipos de columna**, desde fecha y selección hasta archivo e imagen"
+        - text: "**API, webhooks e integraciones** con n8n, Make o Zapier"
+        - text: "**Almacenamiento big data** para volúmenes de datos muy grandes, desde Enterprise"
+        - text: "**Importación desde Excel y CSV** y un script de migración para el cambio"
       image: /images/landing-page-no-code-app-builder-03.png
-      image_alt: 'Formulario en el App Builder de SeaTable con registros vinculados y selección de empleados'
+      image_alt: 'Formulario en el App Builder de SeaTable con registros vinculados y selección de colaboradores'
 
     - name: content-25
       weight: 5
-      title: 'Lo que SeaTable ya incluye en el plan gratuito'
-      subtitle: Sin recargo y sin programar
+      title: 'Más posibilidades en todos los planes'
+      subtitle: Lo que los equipos usan en SeaTable desde el principio
       items:
-      - headline: "Apps no-code sin coste"
-        text: 'El plan gratuito de NocoDB incluye una sola interfaz; para más, necesita el plan Plus. En SeaTable, usted crea apps con páginas de tabla, formulario, calendario, Kanban o mapa **sin coste alguno**.'
+      - headline: "Apps desde el primer día"
+        text: 'El plan gratuito de NocoDB incluye una sola interfaz; para más hace falta el plan Plus. En SeaTable crea apps con páginas de tabla, formulario, calendario, Kanban o mapa **ya en el plan gratuito**.'
         image: /images/landing-page-no-code-app-builder-02.png
         image_alt: 'Tipos de página en el App Builder de SeaTable: tabla, formulario, galería, calendario, Kanban, línea de tiempo, mapa'
 
-      - headline: "Automatizaciones y scripts en todos los planes"
-        text: 'Las automatizaciones se encargan del trabajo rutinario: enviar recordatorios, generar PDF, actualizar estados. Si eso no basta, escriba [scripts en Python o JavaScript]({{< relref "help/skripte" >}}) **directamente en la base**, en todos los planes. En NocoDB, JavaScript solo está disponible desde el plan Plus.'
+      - headline: "Python y JavaScript para perfiles técnicos"
+        text: 'Donde las automatizaciones no llegan, los compañeros con conocimientos técnicos añaden [scripts en Python o JavaScript]({{< relref "help/skripte" >}}) **directamente en la base**, en todos los planes. Los usos típicos son importaciones, cálculos e interfaces. En NocoDB, JavaScript solo está disponible desde el plan Plus.'
         image: /images/landing-page-notion-alternative-06.png
-        image_alt: 'Automatización en SeaTable con programación horaria, generación de PDF y notificación'
+        image_alt: 'Automatización de SeaTable con ejecución programada, creación de PDF y aviso'
 
-      - headline: "Los permisos que un departamento realmente necesita"
-        text: '¿Quién puede ver, editar o eliminar filas? En SeaTable lo define **por tabla, vista y columna**, ya desde el plan Plus. Así puede compartir una base con otros departamentos sin exponer columnas con datos sensibles.'
+      - headline: "Permisos hasta la columna"
+        text: 'NocoDB ofrece permisos por campo desde Plus y permisos por fila solo desde Scale. En SeaTable usted decide **desde el plan Plus** quién puede ver o modificar tablas, vistas y columnas concretas, y bloquea las filas terminadas frente a cambios.'
         image: /images/Software-Development_Permission-sets.png
-        image_alt: 'Configurar permisos de filas en SeaTable'
-
-    - name: content-12
-      weight: 6
-      classes:
-        - curved
-        - bg-white
-      title: IA que trabaja junto a su equipo
-      subtitle: IA en SeaTable
-      description: 'SeaTable incorpora IA en cuatro áreas, sin que necesite su propia cuenta de IA ni una clave de API. Por defecto funciona con SeaTable AI, un modelo de pesos abiertos (open weights) alojado en Europa, en los centros de datos alemanes de nuestro socio de infraestructura Exoscale. Sus datos no se utilizan para entrenar modelos. Encontrará todos los detalles en nuestra [visión general de las funciones de IA]({{< relref "pages/landing-pages/ai-overview" >}}).'
-      items:
-        - text: "**Automatizaciones con IA:** resumir textos, clasificar registros, extraer datos de textos y archivos, leer imágenes con OCR, automáticamente con cada nuevo registro"
-        - text: "**Chat de IA:** hacer preguntas a su propia base en lenguaje natural, crear, editar y vincular registros, con confirmación antes de cada cambio (en SeaTable Cloud y Dedicated)"
-        - text: "**App Builder con IA:** crear páginas para su app a partir de una descripción y perfeccionarlas conversando"
-        - text: "**Servidor MCP:** conectar agentes de IA como ChatGPT, Claude o Cursor con sus bases, con permisos definidos por token de API"
-        - text: "**Créditos de IA en todos los planes**, también en el gratuito, por usuario y mes"
-      image: /images/landing-page-ki-01.png
-      image_alt: 'Acciones de IA en una automatización de SeaTable: resumir, clasificar, extraer, OCR y prompts propios'
+        image_alt: 'Permisos para añadir, editar y eliminar filas en SeaTable'
 
     - name: "content-5"
-      weight: 7
+      weight: 6
       items:
-      - title: Sus datos permanecen en Europa
+      - title: Sus datos se quedan en Europa
         subtitle: Alojamiento en la nube con una ubicación clara
-        text: 'La nube de NocoDB funciona en AWS en EE. UU. y no permite elegir otra ubicación. SeaTable Cloud, en cambio, funciona en centros de datos de Fráncfort y Múnich, y el modelo de IA también. Su socio contractual tiene su sede en la UE y el **contrato de encargo del tratamiento se formaliza online**. Si necesita aún más control, puede operar SeaTable en sus propios servidores.'
+        text: 'La nube de NocoDB funciona en AWS en EE. UU. y no permite elegir otra ubicación. SeaTable Cloud, en cambio, funciona en centros de datos de Fráncfort y Múnich. Su socio contractual tiene su sede en la UE y el **contrato de encargo del tratamiento se formaliza online**.'
+      - title: IA con modelo propio en Europa
+        subtitle: IA en SeaTable
+        text: 'Automatizaciones con IA, chat de IA, App Builder con IA y un servidor MCP para agentes como ChatGPT o Claude: por defecto, SeaTable utiliza para ello su propio modelo SeaTable AI, alojado en centros de datos europeos, **sin clave de API y sin entrenar con sus datos**. Todas las funciones se recogen en la [visión general de las funciones de IA]({{< relref "pages/landing-pages/ai-overview" >}}).'
+      - title: De NocoDB a SeaTable
+        subtitle: Un caso práctico
+        text: 'Cloudvox automatiza procesos para empresas de Austria y Rumanía. Tras Airtable y NocoDB, cuya API no cumplía sus requisitos, el fundador Cristian Livadaru se pasó a SeaTable. Lo decisivo fueron el manejo, SQL para consultas por API, webhooks y scripts, la integración con n8n y la operación en sus propios servidores: "SeaTable + Docker = amor instantáneo". Más información en la [historia de cliente de Cloudvox]({{< relref "posts/20250321-customer-story-cloudvox-srl" >}}).'
 
     - name: 'content-8'
-      weight: 8
-      title: Empiece con SeaTable como alternativa a NocoDB
-      subtitle: Plantillas para su departamento
-      description: 'Más de 100 plantillas gratuitas para RR. HH., marketing, proyectos, ventas y muchas otras áreas le ahorran empezar desde cero. Además, dispone de [cursos online]({{< relref "help/online-courses" >}}), vídeos de YouTube y numerosos [artículos de ayuda]({{< relref "help" >}}).'
+      weight: 7
+      title: Plantillas para el cambio
+      subtitle: Empiece ya en lugar de reconstruir
+      description: 'Además del script de migración, más de 100 plantillas gratuitas facilitan el inicio, desde las solicitudes de vacaciones hasta la gestión de flotas. Encontrará guías paso a paso en el [centro de ayuda]({{< relref "help" >}}).'
       items:
           - text: Gestión de vacaciones
             image: /images/landingpage_arbeitszeiterfassung_template_urlaubsplaner.png
@@ -173,8 +162,8 @@ sections:
             link: "templates"
 
     - name: banner-2
-      weight: 9
-      title: "Cree su primera solución hoy mismo"
+      weight: 8
+      title: "Empiece con todo su equipo"
       text:
       buttons:
           - label: Empiece gratis ahora
@@ -182,26 +171,26 @@ sections:
             id: es-nocodb-registration-2
 
     - name: 'content-3'
-      weight: 10
-      title: Primero en la nube, más adelante en sus propios servidores
-      subtitle: Una herramienta para cada etapa
-      description: 'Su departamento empieza en la nube. Cuando su equipo de TI quiera asumir la operación, usted transfiere sus bases como [archivo DTABLE]({{< relref "help/startseite/import-von-daten/dtable-dateiformat" >}}) a otro sistema SeaTable.'
+      weight: 9
+      title: Datos en Europa o en sus propios servidores
+      subtitle: Usted elige dónde funciona
+      description: 'Nube, sistema propio o servidor propio: con SeaTable, usted decide dónde se guardan sus datos.'
       items:
           - headline: SeaTable Cloud
-            text: Para departamentos que quieren empezar de inmediato sin infraestructura de TI propia. Alojado en Europa, en los centros de datos de Exoscale en Fráncfort y Múnich.
+            text: Centros de datos en Fráncfort y Múnich. Nosotros nos ocupamos de la operación, las actualizaciones y las copias de seguridad.
             image: /images/seatable_cloud_v1.png
-            image_alt: 'SeaTable Cloud como alternativa a NocoDB con alojamiento en Europa'
+            image_alt: 'SeaTable Cloud con centros de datos en Fráncfort y Múnich'
           - headline: SeaTable Server
-            text: Para organizaciones con equipo de TI propio que operan SeaTable por sí mismas con Docker. La Enterprise Edition es gratuita para hasta 3 usuarios.
+            text: Con Docker en su propia infraestructura, con inicio de sesión también mediante LDAP u OAuth. Hasta 3 usuarios, la Enterprise Edition no tiene coste.
             image: /images/seatable_server_v1.png
-            image_alt: 'Operar SeaTable Server en sus propios servidores'
+            image_alt: 'SeaTable Server con Docker en su propia infraestructura'
           - headline: SeaTable Dedicated
-            text: Un sistema exclusivo para su organización, operado por nosotros. La sencillez de la nube con la separación de un servidor propio.
+            text: Un sistema solo para su organización, operado y mantenido por nosotros.
             image: /images/seatable_dedicated_v1.png
-            image_alt: 'SeaTable Dedicated como entorno exclusivo para su organización'
+            image_alt: 'SeaTable Dedicated como sistema independiente para una organización'
 
     - name: "content-21"
-      weight: 11
+      weight: 10
       title: Cómo cambiar de NocoDB a SeaTable
       subtitle: Migración con vínculos y fórmulas
       items:
@@ -215,7 +204,7 @@ sections:
         text: "Invite a sus compañeros, asigne permisos y comparta vistas o apps."
 
     - name: banner-2
-      weight: 12
+      weight: 11
       title: Cámbiese ahora a la alternativa a NocoDB para departamentos
       buttons:
         - label: Empiece gratis
@@ -230,26 +219,20 @@ sections:
             a: "Cuando ya opera una base de datos PostgreSQL o MySQL y un equipo técnico quiere colocar una interfaz de hoja de cálculo directamente sobre ella. Eso solo lo hace NocoDB. Autoalojada, la versión Community es gratuita sin límite de usuarios y se puede operar en Kubernetes con un Helm chart. En la nube, NocoDB factura como máximo 9 usuarios en los planes Plus y Business, lo que puede resultar más económico para equipos grandes. SeaTable encaja mejor cuando los usuarios de negocio deben crear sus propias soluciones sin desarrolladores."
 
           - q: "¿Es NocoDB de código abierto?"
-            a: "No en sentido estricto. NocoDB está bajo la Sustainable Use License, una licencia fair-code. Esta permite el uso para fines empresariales internos y el uso personal, pero restringe la redistribución comercial."
+            a: "No en sentido estricto. NocoDB está bajo la Sustainable Use License, una licencia fair-code. Esta permite el uso para fines empresariales internos y el uso personal, pero restringe la redistribución comercial. Tampoco SeaTable es de código abierto: está bajo una licencia propietaria y, en la versión autoalojada, la Enterprise Edition es gratuita para hasta 3 usuarios."
 
-          - q: "¿Necesito un departamento de TI para usar SeaTable?"
-            a: "No. SeaTable Cloud funciona en el navegador, sin instalación. Nosotros nos encargamos de la operación, las actualizaciones y las copias de seguridad. Solo necesita un equipo de TI si más adelante quiere operar SeaTable en sus propios servidores."
-
-          - q: "¿Qué funciones de IA ofrece SeaTable?"
-            a: "SeaTable ofrece automatizaciones con IA (resumir, clasificar, extraer, OCR y prompts propios), un chat de IA para preguntas y cambios en sus datos, el App Builder con IA para crear páginas de apps a partir de una descripción y un servidor MCP para agentes de IA como ChatGPT, Claude o Cursor. Por defecto, SeaTable Cloud utiliza su propio modelo SeaTable AI, alojado en Europa, sin clave de API y sin entrenar con sus datos. Todos los planes incluyen créditos de IA por usuario y mes."
+          - q: "¿Puedo trabajar con SQL en SeaTable?"
+            a: 'Sí. Con el [complemento de consulta SQL]({{< relref "help/base-editor/plugins/anleitung-zum-sql-abfrage-plugin" >}}) consulta datos mediante SELECT, también en el almacenamiento big data, y a través de la API también puede realizar consultas SQL. Conectar como fuente de datos una base de datos SQL externa ya existente, como hace NocoDB, no es posible en SeaTable.'
 
           - q: "¿Cómo migro mis datos de NocoDB a SeaTable?"
             a: 'Con nuestro [script de migración]({{< relref "help/startseite/import-von-daten/migration-von-nocodb-bases-zu-seatable" >}}), que se ejecuta directamente en el editor de scripts de SeaTable. Transfiere tablas, columnas, filas, vínculos, lookups, rollups y fórmulas. El script todavía está en fase beta, por lo que le recomendamos comprobar el resultado con el script de comparación incluido.'
 
           - q: "¿Cuánto cuesta SeaTable en comparación con NocoDB?"
-            a: "El plan gratuito de SeaTable incluye 25 usuarios, 10.000 filas y 2 GB de almacenamiento; el de NocoDB, 3 editores y 1.000 registros. Los planes de pago en la nube cuestan en SeaTable 7 € (Plus) o 14 € (Enterprise) por usuario y mes, y en NocoDB 12 $ (Plus) o 24 $ (Business), en ambos casos con facturación anual. NocoDB factura como máximo 9 usuarios en estos planes. Además, SeaTable factura por equipo y NocoDB por workspace."
+            a: "El plan gratuito de SeaTable incluye 25 usuarios, 10.000 filas y 2 GB de almacenamiento; el de NocoDB, 3 editores y 1.000 registros. En la nube, los planes de pago cuestan 7 € (Plus) o 14 € (Enterprise) por usuario y mes en SeaTable, y 12 $ (Plus) o 24 $ (Business) en NocoDB, en ambos casos con facturación anual. NocoDB factura como máximo 9 usuarios en estos planes; SeaTable factura por equipo y NocoDB por workspace."
 
-          - q: "¿Cumple SeaTable el RGPD?"
-            a: "Sí. SeaTable GmbH tiene su sede en Maguncia (Alemania). SeaTable Cloud funciona en Exoscale, en centros de datos de Fráncfort y Múnich, y el modelo de IA también. El contrato de encargo del tratamiento conforme al art. 28 del RGPD se puede formalizar online."
+          - q: "¿Dónde se guardan mis datos con SeaTable y con NocoDB?"
+            a: "La nube de NocoDB funciona en AWS en EE. UU., sin posibilidad de elegir la ubicación. SeaTable Cloud funciona en Exoscale en Fráncfort y Múnich, igual que el modelo de IA SeaTable AI. Usted formaliza online el contrato de encargo del tratamiento según el art. 28 del RGPD. Ambas herramientas pueden operarse también en servidores propios."
 
-          - q: "¿Es SeaTable de código abierto?"
-            a: "No. SeaTable está bajo una licencia propietaria. Autoalojada, la Enterprise Edition es gratuita para hasta 3 usuarios."
-
-          - q: "¿Quién utiliza SeaTable?"
-            a: "Entre sus usuarios se encuentran las Fuerzas Armadas alemanas (Bundeswehr), la Universidad Humboldt de Berlín y la Sociedad Max Planck, además de numerosos departamentos en empresas y administraciones públicas."
+          - q: "¿Alguien ha cambiado ya de NocoDB a SeaTable?"
+            a: 'Sí, por ejemplo Cloudvox, con actividad en Austria y Rumanía. La empresa usó primero Airtable, después NocoDB, y finalmente se pasó a SeaTable, entre otras cosas por la API, los webhooks y scripts y la posibilidad de operarlo en sus propios servidores. Más información en la [historia de cliente de Cloudvox]({{< relref "posts/20250321-customer-story-cloudvox-srl" >}}).'
 ---

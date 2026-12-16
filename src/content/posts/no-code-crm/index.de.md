@@ -66,6 +66,8 @@ Notion eignet sich für kleine Teams, die ein leichtes CRM in ihrem Wiki möchte
 
 Baserow ist eine Airtable-ähnliche No-Code-Datenbank mit Hosting in Europa, die sich auch auf eigenen Servern betreiben lässt. Der Gratis-Tarif in der Cloud ist auf 3.000 Zeilen pro Workspace begrenzt.
 
+Siehe auch: [SeaTable als Baserow-Alternative]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}).
+
 ### SeaTable
 
 SeaTable ist eine [No-Code-Datenbank mit KI]({{< relref "/" >}}), die aussieht wie eine Tabellenkalkulation. Für ein CRM haben Sie verknüpfte Tabellen, Kanban-, Kalender- und Zeitleistenansichten, Webformulare, Automatisierungen, Python-Skripte, [KI-Automationen]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) und einen [No-Code App Builder]({{< relref "pages/landing-pages/use-cases/no-code-app-builder" >}}), mit dem Sie Oberflächen für Ihren Vertrieb bauen, ohne separates Frontend-Tool.

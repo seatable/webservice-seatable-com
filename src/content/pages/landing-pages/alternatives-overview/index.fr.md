@@ -85,7 +85,7 @@ sections:
           - headline: Baserow
             text: 'Prêt à l''emploi dans le cloud, sans service informatique pour l''exploiter, et auto-hébergeable si besoin.'
           - headline: NocoDB
-            text: 'La puissance d''une base de données sans SQL, un hébergement cloud en Europe et une migration par script.'
+            text: 'La puissance d''une base de données pour toute l''équipe, un hébergement cloud en Europe et une migration par script.'
           - headline: Excel
             text: 'Types de colonnes fixes, tables liées et travail collaboratif en temps réel au lieu de versions de fichiers.'
           - headline: Google Sheets
