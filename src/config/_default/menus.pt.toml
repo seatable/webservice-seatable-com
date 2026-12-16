@@ -731,10 +731,16 @@ pageRef = "pages/landing-pages/alternatives/personio-alternative"
 weight = 207
 
 [[footer]]
+name = "Alternativa ao Baserow"
+parent = "footer-alternatives"
+pageRef = "pages/landing-pages/alternatives/baserow-alternative"
+weight = 208
+
+[[footer]]
 name = "Todas as alternativas"
 parent = "footer-alternatives"
 pageRef = "pages/landing-pages/alternatives-overview"
-weight = 208
+weight = 209
 
 [[footer]]
 identifier = "footer-compare"

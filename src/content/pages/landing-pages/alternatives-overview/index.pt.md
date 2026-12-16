@@ -3,9 +3,9 @@ title: 'SeaTable como alternativa ao Airtable, Excel, Asana e outros'
 description: ''
 seo:
     title: 'SeaTable como alternativa ao Airtable, Excel, Asana e outros'
-    description: 'O SeaTable como alternativa ao Airtable, Excel, Asana, Personio, Microsoft Lists, Google Sheets, HubSpot e Notion: conforme o RGPD e auto-hospedável.'
+    description: 'O SeaTable como alternativa ao Airtable, Baserow, Excel, Asana, Personio, Microsoft Lists, Google Sheets, HubSpot e Notion: conforme o RGPD e auto-hospedável.'
 date: '2026-11-24'
-lastmod: '2026-11-24'
+lastmod: '2026-12-16'
 url: '/pt/alternativas'
 
 sections:
@@ -13,7 +13,7 @@ sections:
       weight: 1
       classes:
           - bg-[#ece5e2]
-      title: 'A alternativa ao Airtable, Excel, Asana e outros – sem código e conforme o RGPD'
+      title: 'A alternativa ao Airtable, Excel, Asana e outros – no-code e conforme o RGPD'
       subtitle: 'Um só sistema em vez de muitas ferramentas isoladas'
       text: 'Muitas equipas acabam por chegar ao limite com folhas de cálculo, listas ou ferramentas especializadas: dados dispersos, licenças caras e servidores muitas vezes nos EUA. O SeaTable reúne base de dados, automações, apps e IA num só sistema, conforme o RGPD, em centros de dados alemães ou no seu próprio servidor. Aqui encontra todas as ferramentas para as quais o SeaTable é uma alternativa.'
 
@@ -21,7 +21,7 @@ sections:
       weight: 2
       title: 'Todas as alternativas em resumo'
       subtitle: 'O essencial em poucas palavras'
-      text: 'O SeaTable é uma [plataforma no-code com IA]({{< relref "/" >}}) que se utiliza como uma folha de cálculo e funciona, por baixo, como uma base de dados relacional. As equipas utilizam o SeaTable como alternativa a ferramentas de bases de dados e folhas de cálculo como o **Airtable**, o **Excel** e o **Google Sheets**, a ferramentas de projetos e listas como o **Asana**, o **Microsoft Lists** e o **Notion**, e a software especializado como o **Personio** e o **HubSpot**. O SeaTable Cloud funciona em centros de dados alemães e o SeaTable Server na sua própria infraestrutura.'
+      text: 'O SeaTable é uma [plataforma de IA no-code]({{< relref "/" >}}) que se utiliza como uma folha de cálculo e funciona, por baixo, como uma base de dados relacional. As equipas utilizam o SeaTable como alternativa a ferramentas de bases de dados e folhas de cálculo como o **Airtable**, o **Baserow**, o **Excel** e o **Google Sheets**, a ferramentas de projetos e listas como o **Asana**, o **Microsoft Lists** e o **Notion**, e a software especializado como o **Personio** e o **HubSpot**. O SeaTable Cloud funciona em centros de dados alemães e o SeaTable Server na sua própria infraestrutura.'
       items:
           - headline: Airtable
             text: 'A mesma potência de base de dados com preços justos, servidores na Alemanha e importação simples das suas bases do Airtable.'
@@ -29,6 +29,9 @@ sections:
           - headline: Excel
             text: 'A base de dados que parece uma folha de cálculo: tabelas ligadas em vez de PROCV.'
             link: pages/landing-pages/alternatives/excel-alternative
+          - headline: Baserow
+            text: 'Comece já, sem projeto de IT: todas as vistas e a IA já no plano gratuito e, mais tarde, também auto-hospedável.'
+            link: pages/landing-pages/alternatives/baserow-alternative
           - headline: Asana
             text: 'Gestão de projetos e tarefas com fluxos de trabalho flexíveis e automações de IA.'
             link: pages/landing-pages/alternatives/asana-alternative
@@ -69,13 +72,15 @@ sections:
       weight: 4
       title: 'Quando as folhas de cálculo e as bases de dados chegam ao limite'
       subtitle: 'Ferramentas de bases de dados e folhas de cálculo'
-      description: 'Seja Airtable, Excel ou Google Sheets: assim que várias pessoas mantêm os mesmos dados, são necessárias estruturas fixas, permissões e ligações. O SeaTable oferece tudo isto com a habitual interface de folha de cálculo.'
+      description: 'Seja Airtable, Baserow, Excel ou Google Sheets: assim que várias pessoas mantêm os mesmos dados, são necessárias estruturas fixas, permissões e ligações. O SeaTable oferece tudo isto com a habitual interface de folha de cálculo.'
       classes:
           - bg-gray-100
           - curved
       items:
           - headline: Airtable
             text: 'Preço justo, mais funções desde o início e servidores na Alemanha. As bases do Airtable podem ser importadas.'
+          - headline: Baserow
+            text: 'Comece de imediato na cloud, sem IT própria, e passe mais tarde para os seus próprios servidores, se quiser.'
           - headline: Excel
             text: 'Tipos de coluna fixos, tabelas ligadas e trabalho conjunto em tempo real em vez de versões de ficheiros.'
           - headline: Google Sheets
@@ -159,7 +164,7 @@ sections:
       title: Perguntas frequentes sobre alternativas
       items:
           - q: Para que ferramentas é o SeaTable uma alternativa?
-            a: O SeaTable é uma alternativa a ferramentas de bases de dados e folhas de cálculo como o Airtable, o Excel e o Google Sheets, a ferramentas de projetos e listas como o Asana, o Microsoft Lists e o Notion, e a software especializado como o Personio para RH e o HubSpot para CRM. A base é uma base de dados no-code que se utiliza como uma folha de cálculo.
+            a: O SeaTable é uma alternativa a ferramentas de bases de dados e folhas de cálculo como o Airtable, o Baserow, o Excel e o Google Sheets, a ferramentas de projetos e listas como o Asana, o Microsoft Lists e o Notion, e a software especializado como o Personio para RH e o HubSpot para CRM. A base é uma base de dados no-code que se utiliza como uma folha de cálculo.
           - q: O que distingue o SeaTable das outras ferramentas?
             a: O SeaTable combina base de dados relacional, automações, criador de apps e IA num só sistema. O SeaTable Cloud funciona em centros de dados na Alemanha e, com o SeaTable Server, também pode utilizar o SeaTable na sua própria infraestrutura.
           - q: O SeaTable está em conformidade com o RGPD?

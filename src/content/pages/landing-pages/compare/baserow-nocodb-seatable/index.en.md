@@ -79,7 +79,7 @@ With Baserow and NocoDB, a subscription always applies to a single workspace. An
 
 **SeaTable** is a no-code database from SeaTable GmbH, based in Mainz, Germany. Bases, tables and views work as in Airtable, plus an app builder, automations and scripts in Python and JavaScript. The cloud runs in Germany. Self-hosted, the Enterprise Edition is free for up to 3 users. Users include the German Armed Forces (Bundeswehr), Humboldt University of Berlin and the Max Planck Society.
 
-**Baserow** comes from Baserow B.V., based in Amsterdam. The core is licensed under MIT and can be self-hosted without limits. Advanced features such as roles, more views and AI are available on paid plans. Baserow is aimed at teams that want open source and also extend the software themselves.
+**Baserow** comes from Baserow B.V., based in Amsterdam. The core is licensed under MIT and can be self-hosted without limits. Advanced features such as roles, more views and AI are available on paid plans. Baserow is aimed at teams that want open source and also extend the software themselves. Why business teams without their own IT often switch to SeaTable is explained on our page [SeaTable as a Baserow alternative]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}).
 
 **NocoDB** comes from NocoDB Inc., based in the USA. Its approach differs from the other two: NocoDB puts a spreadsheet interface on top of an existing database such as PostgreSQL or MySQL. That makes it strong for developer teams. The license is not an open-source license in the strict sense, but the Sustainable Use License.
 

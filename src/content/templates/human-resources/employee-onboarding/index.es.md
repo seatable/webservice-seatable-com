@@ -1,8 +1,8 @@
 ---
-title: 'Onboarding-de-empleados'
+title: 'Onboarding de empleados'
 description: 'Utiliza nuestra plantilla para organizar checklists y procesos al incorporar nuevos empleados de manera estructurada.'
 date: '2024-08-24'
-lastmod: '2026-11-27'
+lastmod: '2026-12-16'
 url: '/es/plantilla/plantilla-plan-onboarding-empleados'
 aliases:
     - /es/plantilla/employee-onboarding/
