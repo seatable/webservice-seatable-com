@@ -3,7 +3,7 @@ title: 'SeaTable como alternativa a Airtable, Excel, Asana y otros'
 description: ''
 seo:
     title: 'SeaTable como alternativa a Airtable, Excel, Asana y otros'
-    description: 'SeaTable como alternativa a Airtable, Baserow, Excel, Asana, Personio, Microsoft Lists, Google Sheets, HubSpot y Notion: conforme al RGPD y autoalojable.'
+    description: 'SeaTable como alternativa a Airtable, Baserow, NocoDB, Excel, Asana, Personio, Microsoft Lists, Google Sheets, HubSpot y Notion: conforme al RGPD y autoalojable.'
 date: '2026-11-24'
 lastmod: '2026-12-16'
 url: '/es/alternativas'
@@ -21,7 +21,7 @@ sections:
       weight: 2
       title: 'Todas las alternativas de un vistazo'
       subtitle: 'Lo esencial en resumen'
-      text: 'SeaTable es una [plataforma de IA no-code]({{< relref "/" >}}) que se maneja como una hoja de cálculo y funciona por debajo como una base de datos relacional. Los equipos utilizan SeaTable como alternativa a herramientas de bases de datos y hojas de cálculo como **Airtable**, **Baserow**, **Excel** y **Google Sheets**, a herramientas de proyectos y listas como **Asana**, **Microsoft Lists** y **Notion**, y a software especializado como **Personio** y **HubSpot**. SeaTable Cloud funciona en centros de datos alemanes; SeaTable Server, en su propia infraestructura.'
+      text: 'SeaTable es una [plataforma de IA no-code]({{< relref "/" >}}) que se maneja como una hoja de cálculo y funciona por debajo como una base de datos relacional. Los equipos utilizan SeaTable como alternativa a herramientas de bases de datos y hojas de cálculo como **Airtable**, **Baserow**, **NocoDB**, **Excel** y **Google Sheets**, a herramientas de proyectos y listas como **Asana**, **Microsoft Lists** y **Notion**, y a software especializado como **Personio** y **HubSpot**. SeaTable Cloud funciona en centros de datos alemanes; SeaTable Server, en su propia infraestructura.'
       items:
           - headline: Airtable
             text: 'La misma potencia de base de datos con precios justos, servidores en Alemania e importación sencilla de sus bases de Airtable.'
@@ -32,6 +32,9 @@ sections:
           - headline: Baserow
             text: 'Empiece al instante sin proyecto de TI, con todas las vistas e IA ya en el plan gratuito y, más adelante, también autoalojado.'
             link: pages/landing-pages/alternatives/baserow-alternative
+          - headline: NocoDB
+            text: 'Pensada para usuarios de negocio en lugar de desarrolladores, con apps, automatizaciones e IA ya en el plan gratuito y datos en Europa.'
+            link: pages/landing-pages/alternatives/nocodb-alternative
           - headline: Asana
             text: 'Gestión de proyectos y tareas con flujos de trabajo flexibles y automatizaciones de IA.'
             link: pages/landing-pages/alternatives/asana-alternative
@@ -72,7 +75,7 @@ sections:
       weight: 4
       title: 'Cuando las hojas de cálculo y las bases de datos llegan a su límite'
       subtitle: 'Herramientas de bases de datos y hojas de cálculo'
-      description: 'Ya sea Airtable, Baserow, Excel o Google Sheets: en cuanto varias personas mantienen los mismos datos, hacen falta estructuras fijas, permisos y vínculos. SeaTable ofrece todo esto con la interfaz de hoja de cálculo de siempre.'
+      description: 'Ya sea Airtable, Baserow, NocoDB, Excel o Google Sheets: en cuanto varias personas mantienen los mismos datos, hacen falta estructuras fijas, permisos y vínculos. SeaTable ofrece todo esto con la interfaz de hoja de cálculo de siempre.'
       classes:
           - bg-gray-100
           - curved
@@ -81,6 +84,8 @@ sections:
             text: 'Precio justo, más funciones desde el principio y servidores en Alemania. Las bases de Airtable se pueden importar.'
           - headline: Baserow
             text: 'Listo para usar sin equipo de TI propio, con todas las vistas e IA incluso en el plan gratuito.'
+          - headline: NocoDB
+            text: 'Potencia de base de datos sin SQL, alojamiento en la nube en Europa y migración con un script.'
           - headline: Excel
             text: 'Tipos de columna fijos, tablas vinculadas y trabajo conjunto en tiempo real en lugar de versiones de archivos.'
           - headline: Google Sheets
@@ -164,7 +169,7 @@ sections:
       title: Preguntas frecuentes sobre alternativas
       items:
           - q: ¿Para qué herramientas es SeaTable una alternativa?
-            a: SeaTable es una alternativa a herramientas de bases de datos y hojas de cálculo como Airtable, Baserow, Excel y Google Sheets, a herramientas de proyectos y listas como Asana, Microsoft Lists y Notion, y a software especializado como Personio para RR. HH. y HubSpot para CRM. La base es una base de datos no-code que se maneja como una hoja de cálculo.
+            a: SeaTable es una alternativa a herramientas de bases de datos y hojas de cálculo como Airtable, Baserow, NocoDB, Excel y Google Sheets, a herramientas de proyectos y listas como Asana, Microsoft Lists y Notion, y a software especializado como Personio para RR. HH. y HubSpot para CRM. La base es una base de datos no-code que se maneja como una hoja de cálculo.
           - q: ¿Qué diferencia a SeaTable de las demás herramientas?
             a: SeaTable combina base de datos relacional, automatizaciones, creador de apps e IA en un solo sistema. SeaTable Cloud funciona en centros de datos en Alemania y, con SeaTable Server, también puede utilizar SeaTable en su propia infraestructura.
           - q: ¿SeaTable cumple el RGPD?

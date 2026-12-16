@@ -713,34 +713,28 @@ pageRef = "pages/landing-pages/alternatives/asana-alternative"
 weight = 204
 
 [[footer]]
-name = "Alternativa a MS Lists"
-parent = "footer-alternatives"
-pageRef = "pages/landing-pages/alternatives/ms-list-alternative"
-weight = 205
-
-[[footer]]
-name = "Alternativa a HubSpot"
-parent = "footer-alternatives"
-pageRef = "pages/landing-pages/alternatives/hubspot-alternative"
-weight = 206
-
-[[footer]]
 name = "Alternativa a Personio"
 parent = "footer-alternatives"
 pageRef = "pages/landing-pages/alternatives/personio-alternative"
-weight = 207
+weight = 205
 
 [[footer]]
 name = "Alternativa a Baserow"
 parent = "footer-alternatives"
 pageRef = "pages/landing-pages/alternatives/baserow-alternative"
-weight = 208
+weight = 206
+
+[[footer]]
+name = "Alternativa a NocoDB"
+parent = "footer-alternatives"
+pageRef = "pages/landing-pages/alternatives/nocodb-alternative"
+weight = 207
 
 [[footer]]
 name = "Todas las alternativas"
 parent = "footer-alternatives"
 pageRef = "pages/landing-pages/alternatives-overview"
-weight = 209
+weight = 208
 
 [[footer]]
 identifier = "footer-compare"

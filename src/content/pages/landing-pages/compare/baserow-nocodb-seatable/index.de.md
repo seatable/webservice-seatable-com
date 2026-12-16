@@ -40,7 +40,7 @@ Die Angaben zu Baserow und NocoDB haben wir am 5. Oktober 2026 auf deren Preis- 
 
 ## Kurzfazit
 
-- **NocoDB** ist die richtige Wahl, wenn Sie eine bestehende SQL-Datenbank für Fachanwender bedienbar machen wollen und ein technisches Team haben.
+- **NocoDB** ist die richtige Wahl, wenn Sie eine bestehende SQL-Datenbank für Fachanwender bedienbar machen wollen und ein technisches Team haben. Warum Fachanwender ohne Entwicklerteam oft zu SeaTable wechseln, zeigt unsere Seite [SeaTable als NocoDB-Alternative]({{< relref "pages/landing-pages/alternatives/nocodb-alternative" >}}).
 - **Baserow** passt, wenn eine echte Open-Source-Lizenz (MIT) Pflicht ist und Sie die Software selbst erweitern wollen.
 - **SeaTable** ist die Wahl für Fachabteilungen, die ohne Programmierkenntnisse Datenbanken, Apps und Automationen bauen wollen, mit Python und JavaScript direkt in der Base. Der Anbieter sitzt in Deutschland, die Cloud läuft dort ebenfalls.
 - **Grist** passt, wenn Sie mit Formeln wie in einer Tabellenkalkulation rechnen und Zugriffsrechte bis auf einzelne Zeilen und Zellen brauchen, und das kostenlos in der Open-Source-Version.
