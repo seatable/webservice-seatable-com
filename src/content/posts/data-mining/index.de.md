@@ -14,7 +14,6 @@ tags:
 color: '#6dbe48'
 register:
    show: true
-draft: true
 ---
 
 ## Die Revolution der Datenanalyse: Vom Datengrab zum AI Data Mining
@@ -108,7 +107,7 @@ Die Assoziationsanalyse liefert **statistische Korrelationen**. Sie beweist nich
 
 ### Regressionsanalyse
 
-Mit diesem statistischen Verfahren können Sie **kausale Beziehungen zwischen Variablen modellieren**. Die Werte der abhängigen Variablen lassen sich demnach durch die Veränderung der unabhängigen Variablen (Prädiktor- und Kontrollvariablen) vorhersagen. Mit dem Regressionskoeffizienten können Sie zudem die Vorhersagekraft einer Variablen messen.
+Mit diesem statistischen Verfahren können Sie **statistische Beziehungen zwischen Variablen modellieren**. Die Werte der abhängigen Variablen lassen sich demnach durch die Veränderung der unabhängigen Variablen (Prädiktor- und Kontrollvariablen) vorhersagen. Mit dem Regressionskoeffizienten können Sie zudem die Vorhersagekraft einer Variablen messen.
 
 ### Zusammenfassung
 
@@ -196,7 +195,7 @@ Bei KI-gestützten Analysen und Datenflüssen zu Drittanbieter-Tools kommen weit
 
 ## SeaTable – die sichere KI No-Code-Lösung für die Datenanalyse
 
-Die KI No-Code-Lösung SeaTable verbindet die Leistungsfähigkeit [relationaler Datenbanken]({{< relref "posts/relationale-datenbank" >}}) mit KI-Funktionen, Automatisierung, App-Erstellung und Visualisierung. Dank des No-Code-Ansatzes können Sie große Datenmengen selbst analysieren und eigene Fragen schneller beanworten. Beispielsweise können Sie mit dem integrierten [KI-Chat-Plugin]({{< relref "help/ai/ai-chat/introduction" >}}) in natürlicher Sprache Ihre Datenbanken auswerten oder mit den [automatisierten KI-Aktionen]({{< relref "help/ai/ai-automations/introduction" >}}) **Summarize, OCR, Extract, Classify und Custom Prompts** regelbasierte Analyseprozesse aufsetzen.  
+Die KI No-Code-Lösung SeaTable verbindet die Leistungsfähigkeit [relationaler Datenbanken]({{< relref "posts/relationale-datenbank" >}}) mit KI-Funktionen, Automatisierung, App-Erstellung und Visualisierung. Dank des No-Code-Ansatzes können Sie große Datenmengen selbst analysieren und eigene Fragen schneller beantworten. Beispielsweise können Sie mit dem integrierten [KI-Chat-Plugin]({{< relref "help/ai/ai-chat/introduction" >}}) in natürlicher Sprache Ihre Datenbanken auswerten oder mit den [automatisierten KI-Aktionen]({{< relref "help/ai/ai-automations/introduction" >}}) **Summarize, OCR, Extract, Classify und Custom Prompts** regelbasierte Analyseprozesse aufsetzen.  
   
 Die Vorteile von SeaTable kompakt zusammengefasst:
 
