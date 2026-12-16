@@ -85,7 +85,7 @@ sections:
           - headline: Baserow
             text: 'Listo para usar sin equipo de TI propio, con todas las vistas e IA incluso en el plan gratuito.'
           - headline: NocoDB
-            text: 'Potencia de base de datos sin SQL, alojamiento en la nube en Europa y migración con un script.'
+            text: 'Potencia de base de datos para todo el equipo, alojamiento en la nube en Europa y migración con un script.'
           - headline: Excel
             text: 'Tipos de columna fijos, tablas vinculadas y trabajo conjunto en tiempo real en lugar de versiones de archivos.'
           - headline: Google Sheets

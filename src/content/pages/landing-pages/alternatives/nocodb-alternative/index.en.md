@@ -31,28 +31,28 @@ sections:
       text:
       items:
       - icon: bullseye
-        headline: For business users
-        text: "SeaTable works like a spreadsheet on the surface and like a relational database underneath. No database skills or SQL needed."
+        headline: For the whole team
+        text: "SeaTable works like a spreadsheet on the surface and like a relational database underneath. That way, business users build their own solutions."
 
       - icon: people-group
-        headline: Free to start
-        text: "The free plan includes 25 users, 10,000 rows and 2 GB of storage. Your whole team can join in before anyone has to ask for a budget."
+        headline: 25 users free
+        text: "The free plan includes 25 users and 10,000 rows. On NocoDB's free plan, 3 people can edit data."
 
       - icon: location-dot
         headline: Data in Europe
         text: "SeaTable Cloud runs at Exoscale data centers in Frankfurt and Munich. Your contractual partner is SeaTable GmbH, based in Mainz, Germany."
 
       - icon: layer-group
-        headline: No-code apps
-        text: "The app builder is part of every plan. Build forms, lists and portals for colleagues or external partners, even on the free plan."
+        headline: Apps for everyone
+        text: "With the app builder, you build forms, lists and portals for colleagues or external partners, on every plan."
 
       - icon: robot
-        headline: AI included
-        text: "AI automations, AI chat with your data, the AI app builder and MCP for agents like ChatGPT or Claude. By default with our own model SeaTable AI, no API key needed."
+        headline: AI from Europe
+        text: "AI automations, AI chat and the AI app builder run on SeaTable AI in European data centers by default, without your own API key."
 
       - icon: docker
-        headline: Self-hostable
-        text: "When your IT gets involved, your bases move to SeaTable Server in your own data center, without switching tools."
+        headline: Cloud or server
+        text: "Start in the cloud and move to SeaTable Server in your own data center whenever you need to."
 
     - name: price-table
       weight: 3
@@ -98,66 +98,55 @@ sections:
         - curved
         - bg-white
       title: Made for business users
-      subtitle: Database power without database skills
-      description: 'HR, sales, procurement or a project office: with the [AI no-code platform SeaTable]({{< relref "/" >}}), the people who know the process build the solution themselves. They set up tables, links and forms in a few clicks, without SQL and without a development team.'
+      subtitle: Database power for the whole team
+      description: 'HR, sales, procurement or a project office: in the [AI no-code platform SeaTable]({{< relref "/" >}}), teams set up tables, links and forms with a few clicks. Anyone who knows SQL can also query data directly with the [SQL query plugin]({{< relref "help/base-editor/plugins/anleitung-zum-sql-abfrage-plugin" >}}).'
       items:
-        - text: "**Templates** for common processes that you adapt right away"
         - text: "**Linked tables** with lookups, rollups and formulas"
-        - text: "**Forms and apps** for colleagues, applicants or suppliers"
-        - text: "**Import from Excel and CSV**, so your existing lists live on"
-        - text: "**Help center, online courses and forum** for your first steps"
+        - text: "**26 column types**, from date and single select to file and image"
+        - text: "**API, webhooks and integrations** with n8n, Make or Zapier"
+        - text: "**Big data storage** for very large data volumes from Enterprise"
+        - text: "**Import from Excel and CSV** and a migration script for the move"
       image: /images/landing-page-no-code-app-builder-03.png
       image_alt: 'Form in the SeaTable app builder with linked records and a collaborator picker'
 
     - name: content-25
       weight: 5
-      title: 'What SeaTable includes on the free plan'
-      subtitle: No surcharge, no programming
+      title: 'More possibilities on every plan'
+      subtitle: What teams use in SeaTable right away
       items:
-      - headline: "No-code apps at no cost"
+      - headline: "Apps from day one"
         text: 'NocoDB''s free plan includes a single interface; more require the Plus plan. In SeaTable you build apps with table, form, calendar, Kanban or map pages **at no cost**.'
         image: /images/landing-page-no-code-app-builder-02.png
         image_alt: 'Page types in the SeaTable app builder: table, form, gallery, calendar, Kanban, timeline, map'
 
-      - headline: "Automations and scripts on every plan"
-        text: 'Automations take care of routine work: sending reminders, creating PDFs, updating statuses. When that is not enough, you write [scripts in Python or JavaScript]({{< relref "help/skripte" >}}) **directly in the base**, on every plan. With NocoDB, JavaScript starts with the Plus plan.'
+      - headline: "Python and JavaScript for power users"
+        text: 'Where automations are not enough, tech-savvy colleagues add [scripts in Python or JavaScript]({{< relref "help/skripte" >}}) **directly in the base**, on every plan. Typical uses are imports, calculations and interfaces. With NocoDB, JavaScript starts with the Plus plan.'
         image: /images/landing-page-notion-alternative-06.png
         image_alt: 'Automation in SeaTable with a schedule, PDF creation and a notification'
 
-      - headline: "Permissions a business team really needs"
-        text: 'Who may view, edit or delete rows? In SeaTable you set this **per table, view and column**, starting with the Plus plan. That way you can share a base with other departments without exposing sensitive columns.'
+      - headline: "Permissions down to the column"
+        text: 'NocoDB offers field permissions from Plus and row permissions only from Scale. In SeaTable you decide **from the Plus plan** who may view or edit tables, views and individual columns, and you lock finished rows against changes.'
         image: /images/Software-Development_Permission-sets.png
-        image_alt: 'Setting row permissions in SeaTable'
-
-    - name: content-12
-      weight: 6
-      classes:
-        - curved
-        - bg-white
-      title: AI that works alongside your team
-      subtitle: AI in SeaTable
-      description: 'SeaTable brings AI in four places, without your own AI account or API key. By default, it runs on SeaTable AI, an open-weights model hosted in Europe at the German data centers of our infrastructure partner Exoscale. Your data is not used for training. For all the details, see our [overview of AI features]({{< relref "pages/landing-pages/ai-overview" >}}).'
-      items:
-        - text: "**AI automations:** summarize text, classify records, extract details from text and files, read images with OCR, automatically for every new record"
-        - text: "**AI chat:** ask your own base questions in natural language, create, edit and link records, with a confirmation before every change (in SeaTable Cloud and Dedicated)"
-        - text: "**AI app builder:** create pages for your app from a description and refine them in conversation"
-        - text: "**MCP server:** connect AI agents like ChatGPT, Claude or Cursor to your bases, with permissions set per API token"
-        - text: "**AI credits on every plan**, including the free one, per user per month"
-      image: /images/landing-page-ki-01.png
-      image_alt: 'AI actions in a SeaTable automation: summarize, classify, extract, OCR and custom prompts'
+        image_alt: 'Permissions for adding, editing and deleting rows in SeaTable'
 
     - name: "content-5"
-      weight: 7
+      weight: 6
       items:
       - title: Your data stays in Europe
         subtitle: Cloud hosting with a clear location
-        text: 'NocoDB''s cloud runs on AWS in the USA, and you cannot choose another location. SeaTable Cloud runs in data centers in Frankfurt and Munich, and so does the AI model. Your contractual partner is based in the EU, and you **conclude the data processing agreement online**. If you need even more control, you run SeaTable on your own servers.'
+        text: 'NocoDB''s cloud runs on AWS in the USA, and you cannot choose another location. SeaTable Cloud runs in data centers in Frankfurt and Munich. Your contractual partner is based in the EU, and you **conclude the data processing agreement online**.'
+      - title: AI with its own model in Europe
+        subtitle: AI in SeaTable
+        text: 'AI automations, AI chat, the AI app builder and an MCP server for agents like ChatGPT or Claude: by default, SeaTable uses its own model SeaTable AI, hosted in European data centers, **with no API key and no training on your data**. See all features in our [overview of AI features]({{< relref "pages/landing-pages/ai-overview" >}}).'
+      - title: From NocoDB to SeaTable
+        subtitle: In practice
+        text: 'Cloudvox automates workflows for companies in Austria and Romania. After Airtable and NocoDB, whose API did not meet his requirements, founder Cristian Livadaru switched to SeaTable. The deciding factors were the interface, SQL for API queries, webhooks and scripts, the n8n integration and running it on his own servers. Read more in the [Cloudvox customer story]({{< relref "posts/20250321-customer-story-cloudvox-srl" >}}).'
 
     - name: 'content-8'
-      weight: 8
-      title: Get started with SeaTable as your NocoDB alternative
-      subtitle: Templates for your team
-      description: 'More than 100 free templates for HR, marketing, projects, sales and many other areas save you from starting with a blank page. On top of that, there are [online courses]({{< relref "help/online-courses" >}}), YouTube videos and plenty of [help articles]({{< relref "help" >}}).'
+      weight: 7
+      title: Templates for the switch
+      subtitle: Get going instead of rebuilding
+      description: 'Alongside the migration script, more than 100 free templates make it easy to start, from leave requests to fleet management. You will find step-by-step guides in the [help center]({{< relref "help" >}}).'
       items:
           - text: Vacation Management
             image: /images/landingpage_arbeitszeiterfassung_template_urlaubsplaner.png
@@ -173,8 +162,8 @@ sections:
             link: "templates"
 
     - name: banner-2
-      weight: 9
-      title: "Build your first solution today"
+      weight: 8
+      title: "Get started with your whole team"
       text:
       buttons:
           - label: Get started for free
@@ -182,26 +171,26 @@ sections:
             id: en-nocodb-registration-2
 
     - name: 'content-3'
-      weight: 10
-      title: Start in the cloud, move to your own servers later
-      subtitle: One tool for every stage
-      description: 'Your team starts in the cloud. When your IT wants to take over operations, you transfer your bases as a [DTABLE file]({{< relref "help/startseite/import-von-daten/dtable-dateiformat" >}}) to another SeaTable system.'
+      weight: 9
+      title: Data in Europe or on your own servers
+      subtitle: You choose where it runs
+      description: 'Cloud, your own system or your own server: with SeaTable, you decide where your data is stored.'
       items:
           - headline: SeaTable Cloud
-            text: For teams that want to start right away without their own IT infrastructure. Hosted in Europe at Exoscale data centers in Frankfurt and Munich.
+            text: Data centers in Frankfurt and Munich. We take care of operations, updates and backups.
             image: /images/seatable_cloud_v1.png
-            image_alt: 'SeaTable Cloud as a NocoDB alternative hosted in Europe'
+            image_alt: 'SeaTable Cloud with data centers in Frankfurt and Munich'
           - headline: SeaTable Server
-            text: For organizations with their own IT that run SeaTable themselves with Docker. The Enterprise Edition is free for up to 3 users.
+            text: Runs with Docker on your own infrastructure, with sign-in via LDAP or OAuth. The Enterprise Edition is free for up to 3 users.
             image: /images/seatable_server_v1.png
-            image_alt: 'Running SeaTable Server on your own servers'
+            image_alt: 'SeaTable Server running with Docker on your own infrastructure'
           - headline: SeaTable Dedicated
-            text: A system for your organization only, operated by us. The simplicity of the cloud with the separation of your own server.
+            text: A system for your organization only, operated and maintained by us.
             image: /images/seatable_dedicated_v1.png
-            image_alt: 'SeaTable Dedicated as a separate environment for your organization'
+            image_alt: 'SeaTable Dedicated as a separate system for one organization'
 
     - name: "content-21"
-      weight: 11
+      weight: 10
       title: How to switch from NocoDB to SeaTable
       subtitle: Move over with links and formulas
       items:
@@ -215,7 +204,7 @@ sections:
         text: "Invite your colleagues, assign permissions and share views or apps."
 
     - name: banner-2
-      weight: 12
+      weight: 11
       title: Switch now to the NocoDB alternative for business teams
       buttons:
         - label: Start for free
@@ -230,13 +219,10 @@ sections:
             a: "When you already run a PostgreSQL or MySQL database and a technical team wants to put a spreadsheet interface directly on top of it. Only NocoDB can do that. Self-hosted, the Community version is free without a user limit and runs on Kubernetes with a Helm chart. In the cloud, NocoDB bills at most 9 users on the Plus and Business plans, which can be cheaper for large teams. SeaTable is the better fit when business users without developers should build their own solutions."
 
           - q: "Is NocoDB open source?"
-            a: "Not in the strict sense. NocoDB is under the Sustainable Use License, a fair-code license. It allows use for internal business purposes and personal use but restricts commercial redistribution."
+            a: "Not in the strict sense. NocoDB is under the Sustainable Use License, a fair-code license. It allows use for internal business purposes and personal use but restricts commercial redistribution. SeaTable is not open source either: it is under a proprietary license, and self-hosted, the Enterprise Edition is free for up to 3 users."
 
-          - q: "Do I need an IT department for SeaTable?"
-            a: "No. SeaTable Cloud runs in the browser without installation. We take care of operations, updates and backups. You only need IT if you want to run SeaTable on your own servers later."
-
-          - q: "What AI features does SeaTable offer?"
-            a: "SeaTable offers AI automations (summarize, classify, extract, OCR and custom prompts), an AI chat for questions about and changes to your data, the AI app builder for app pages from a description, and an MCP server for AI agents such as ChatGPT, Claude or Cursor. By default, SeaTable Cloud uses its own model SeaTable AI, hosted in Europe, with no API key and no training on your data. Every plan includes AI credits per user per month."
+          - q: "Can I work with SQL in SeaTable?"
+            a: 'Yes. With the [SQL query plugin]({{< relref "help/base-editor/plugins/anleitung-zum-sql-abfrage-plugin" >}}) you query data with SELECT, including big data storage, and SQL queries are also possible via the API. Connecting an existing external SQL database as a data source, as NocoDB does, is not possible in SeaTable.'
 
           - q: "How do I migrate my data from NocoDB to SeaTable?"
             a: 'With our [migration script]({{< relref "help/startseite/import-von-daten/migration-von-nocodb-bases-zu-seatable" >}}), which you run directly in the SeaTable script editor. It transfers tables, columns, rows, links, lookups, rollups and formulas. The script is still in beta, so check the result with the included comparison script.'
@@ -244,12 +230,9 @@ sections:
           - q: "How much does SeaTable cost compared to NocoDB?"
             a: "SeaTable's free plan includes 25 users, 10,000 rows and 2 GB of storage; NocoDB's includes 3 editors and 1,000 records. Paid cloud plans cost €7 (Plus) or €14 (Enterprise) per user per month at SeaTable and $12 (Plus) or $24 (Business) at NocoDB, billed annually. NocoDB bills at most 9 users on these plans; SeaTable bills per team, NocoDB per workspace."
 
-          - q: "Is SeaTable GDPR-compliant?"
-            a: "Yes. SeaTable GmbH is based in Mainz, Germany. SeaTable Cloud runs at Exoscale in data centers in Frankfurt and Munich, and so does the AI model. You can conclude the data processing agreement under Art. 28 GDPR online."
+          - q: "Where is my data stored with SeaTable and with NocoDB?"
+            a: "NocoDB's cloud runs on AWS in the USA, with no choice of location. SeaTable Cloud runs at Exoscale in Frankfurt and Munich, and so does the AI model SeaTable AI. You can conclude the data processing agreement under Art. 28 GDPR online. Both tools can also run on your own servers."
 
-          - q: "Is SeaTable open source?"
-            a: "No. SeaTable is under a proprietary license. Self-hosted, the Enterprise Edition is free for up to 3 users."
-
-          - q: "Who uses SeaTable?"
-            a: "Users include the German Armed Forces (Bundeswehr), Humboldt University of Berlin and the Max Planck Society, as well as many business teams in companies and public administrations."
+          - q: "Has anyone switched from NocoDB to SeaTable?"
+            a: 'Yes, for example Cloudvox from Austria and Romania. The company first used Airtable, then NocoDB, and finally switched to SeaTable, among other things because of the API, webhooks and scripts, and the option to run it on its own servers. Read more in the [Cloudvox customer story]({{< relref "posts/20250321-customer-story-cloudvox-srl" >}}).'
 ---

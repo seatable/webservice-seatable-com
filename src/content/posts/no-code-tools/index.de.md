@@ -91,6 +91,8 @@ Baserow ist eine Open-Source-No-Code-Datenbank, mit der sich Tabellen, Relatione
 | **Datenschutz**            | hoch (Self-Hosting möglich)                                        | 
 | **Skalierbarkeit**         | hoch (kein Row-Limit)                                              | 
 | **Kosten**                 | kostenlose Grundversion, erweiterte Funktionen ab 10 US-Dollar     | 
+
+Siehe auch: [SeaTable als Baserow-Alternative]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}).
  
 ### Airtable
 
@@ -153,6 +155,8 @@ NocoDB ermöglicht es, bestehende SQL-Datenbanken in eine No-Code-Oberfläche ä
 | **Kosten**                 | kostenlose Basisversion, erweiterte Funktionen ab 12 US-Dollar     | 
 
 Baserow, NocoDB und SeaTable im direkten Vergleich: [Baserow vs. NocoDB vs. SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}).
+
+Siehe auch: [SeaTable als NocoDB-Alternative]({{< relref "pages/landing-pages/alternatives/nocodb-alternative" >}}).
 
 ### n8n
 

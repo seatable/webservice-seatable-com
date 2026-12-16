@@ -91,6 +91,8 @@ Baserow — это база данных с открытым исходным к
 | **защита данных**            | высокая (возможен самостоятельный хостинг)                                        | 
 | **масштабируемость**         | высокий (без ограничения по количеству строк)                                              | 
 | **расходы**                 | бесплатная базовая версия, расширенные функции от 10 долларов США    | 
+
+См. также: [SeaTable как альтернатива Baserow]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}).
  
 ### Airtable
 
@@ -153,6 +155,8 @@ NocoDB позволяет переносить существующие базы
 | **расходы**                 | бесплатная базовая версия, расширенные функции от 12 долларов США    | 
 
 Baserow, NocoDB и SeaTable в прямом сравнении: [Baserow vs. NocoDB vs. SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}).
+
+См. также: [SeaTable как альтернатива NocoDB]({{< relref "pages/landing-pages/alternatives/nocodb-alternative" >}}).
 
 ### n8n
 

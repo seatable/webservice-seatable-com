@@ -111,6 +111,8 @@ Baserow ist eine No-Code-Datenbank der Baserow B.V. aus Amsterdam. Der Kern steh
 
 **Fazit:** Die beste Wahl, wenn eine Open-Source-Lizenz und eine Cloud in Europa beide Pflicht sind.
 
+Siehe auch: [SeaTable als Baserow-Alternative]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}).
+
 ## 3. NocoDB – die Oberfläche für bestehende Datenbanken
 
 NocoDB legt eine Oberfläche wie bei einer Tabellenkalkulation über eine SQL-Datenbank wie PostgreSQL oder MySQL. Anbieter ist die NocoDB Inc. mit Sitz in den USA.
@@ -130,6 +132,8 @@ NocoDB legt eine Oberfläche wie bei einer Tabellenkalkulation über eine SQL-Da
 **Preis:** Free, Plus 12 $, Business 24 $, Scale 45 $ pro Nutzer und Monat bei jährlicher Zahlung.
 
 **Fazit:** Eine gute Wahl für technische Teams, die schon eine SQL-Datenbank haben.
+
+Siehe auch: [SeaTable als NocoDB-Alternative]({{< relref "pages/landing-pages/alternatives/nocodb-alternative" >}}).
 
 ## 4. Teable – eine Oberfläche wie Airtable auf PostgreSQL
 

@@ -134,6 +134,8 @@ Baserow is a no-code database from Baserow B.V., based in Amsterdam. Almost all 
 
 **Verdict:** The strongest choice if open source is a must.
 
+See also: [SeaTable as a Baserow alternative]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}).
+
 ## 4. NocoDB – a spreadsheet interface on your SQL database
 
 NocoDB puts a spreadsheet-like interface on top of a SQL database. The vendor is NocoDB Inc., based in the US.
@@ -152,6 +154,8 @@ NocoDB puts a spreadsheet-like interface on top of a SQL database. The vendor is
 **Price:** Free, Plus $12, Business $24, Scale $45 per seat per month with annual billing.
 
 **Verdict:** Strong for developers who self-host or already run a database.
+
+See also: [SeaTable as a NocoDB alternative]({{< relref "pages/landing-pages/alternatives/nocodb-alternative" >}}).
 
 ## 5. Grist – spreadsheet formulas with database rules
 

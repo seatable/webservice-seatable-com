@@ -66,6 +66,8 @@ Notion suits small teams that want a lightweight CRM inside their workspace: dat
 
 Baserow is an Airtable-like no-code database hosted in Europe that can also be self-hosted. The cloud free plan is limited to 3,000 rows per workspace.
 
+See also: [SeaTable as a Baserow alternative]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}).
+
 ### SeaTable
 
 SeaTable is a [no-code database with AI]({{< relref "/" >}}) that looks like a spreadsheet. For a CRM, you get linked tables, Kanban, calendar and timeline views, web forms, automations, Python scripts, [AI automations]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) and a [no-code app builder]({{< relref "pages/landing-pages/use-cases/no-code-app-builder" >}}) to build interfaces for your sales team, without a separate front-end tool.
