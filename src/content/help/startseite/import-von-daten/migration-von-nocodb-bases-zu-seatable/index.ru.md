@@ -15,6 +15,8 @@ seo:
 
 Хотите перенести свои базы NocoDB в SeaTable? С помощью скрипта миграции, представленного в этой статье, вы можете перенести базу NocoDB в SeaTable **вместе со ссылками** прямо из редактора скриптов SeaTable. Базовые знания Python полезны, но не обязательны.
 
+Чем SeaTable и NocoDB отличаются в повседневной работе, читайте на нашей странице [SeaTable как альтернатива NocoDB]({{< relref "pages/landing-pages/alternatives/nocodb-alternative" >}}) и в [сравнении Baserow, NocoDB и SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}).
+
 ## Как перенести базу из NocoDB в SeaTable с помощью скрипта
 
 Скрипт миграции считывает вашу базу NocoDB через API NocoDB и заново создаёт её таблицы, колонки, строки, ссылки, lookup, rollup и формулы в базе SeaTable. Затем второй скрипт сравнивает NocoDB и SeaTable, чтобы вы могли убедиться, что по пути ничего не потерялось.

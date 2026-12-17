@@ -5,6 +5,7 @@ seo:
     title: 'Alternativa ao Baserow: comece hoje, sem projeto de IT'
     description: 'O SeaTable como alternativa ao Baserow: as equipas criam bases de dados, apps e automatizações sozinhas. Gratuito para 25 utilizadores e, se necessário, auto-hospedável.'
 date: '2026-12-16'
+lastmod: '2026-12-17'
 url: '/pt/alternativa-ao-baserow'
 
 sections:
@@ -209,16 +210,16 @@ sections:
     - name: "content-21"
       weight: 11
       title: Como mudar do Baserow para o SeaTable
-      subtitle: Mudança em poucos passos
+      subtitle: Por script, com ligações incluídas
       items:
-      - headline: Crie uma conta
-        text: "Registe-se com o seu endereço de e-mail e comece de imediato, sem cartão de crédito."
-      - headline: Exporte as suas tabelas
-        text: "Exporte as suas tabelas do Baserow como ficheiros CSV."
-      - headline: Importe para o SeaTable
-        text: "Importe os ficheiros para uma nova base com a importação de CSV ou Excel. Depois, volte a configurar ligações, fórmulas e automatizações no SeaTable."
-      - headline: Convide a sua equipa
-        text: "Convide os seus colegas, atribua permissões e partilhe vistas ou apps."
+      - headline: Crie um token
+        text: 'Crie no Baserow um token de base de dados com permissão de leitura. O script apenas lê os seus dados e não altera nada no Baserow.'
+      - headline: Execute uma simulação
+        text: 'Cole o nosso [script de migração]({{< relref "help/startseite/import-von-daten/migration-von-baserow-bases-zu-seatable" >}}) numa nova base do SeaTable e execute-o primeiro em modo de simulação. O registo mostra antecipadamente que tabelas, colunas e ligações serão criadas.'
+      - headline: Execute a migração
+        text: 'Em seguida, o script transfere as linhas, as ligações, os lookups, os rollups, as fórmulas e, se pretender, os ficheiros. Um script de comparação verifica o resultado. O script ainda está em versão beta.'
+      - headline: Configure as vistas
+        text: 'Depois, crie no SeaTable as vistas, os formulários e as automatizações e convide a sua equipa.'
 
     - name: banner-2
       weight: 12
@@ -251,7 +252,7 @@ sections:
             a: "Não. O SeaTable está sob uma licença proprietária. Em self-hosting, a Enterprise Edition é gratuita até 3 utilizadores. Se uma licença open source for obrigatória para si, o Baserow é a melhor opção."
 
           - q: "Como migro os meus dados do Baserow para o SeaTable?"
-            a: 'Exporte as suas tabelas do Baserow como CSV e importe-as para o SeaTable. A [lista de formatos de importação suportados]({{< relref "help/startseite/import-von-daten/welche-import-formate-unterstuetzt-seatable" >}}) mostra o que o SeaTable consegue ler. Depois, volte a configurar no SeaTable as ligações entre tabelas, as fórmulas e as automatizações.'
+            a: 'A forma mais simples é o nosso [script de migração]({{< relref "help/startseite/import-von-daten/migration-von-baserow-bases-zu-seatable" >}}): cole-o numa nova base do SeaTable, introduza um token de base de dados do Baserow e teste primeiro a mudança em modo de simulação. São transferidas tabelas, linhas, ligações, lookups, rollups, fórmulas e ficheiros, sem alterar nada no Baserow. Depois, volta a criar as vistas, os formulários e as automatizações. O script ainda está em versão beta.'
 
           - q: "O SeaTable está em conformidade com o RGPD?"
             a: "Sim. A SeaTable GmbH está sediada em Mainz, na Alemanha. O SeaTable Cloud funciona na Exoscale, em centros de dados em Frankfurt e Munique, tal como o modelo de IA. Pode celebrar online o acordo de tratamento de dados nos termos do artigo 28.º do RGPD."

@@ -5,6 +5,7 @@ seo:
     title: 'Baserow Alternative: Start Today, No IT Project Needed'
     description: 'SeaTable as a Baserow alternative: business teams build databases, apps and automations themselves. Free for 25 users, self-hosted when your IT is ready.'
 date: '2026-12-16'
+lastmod: '2026-12-17'
 url: '/baserow-alternative'
 
 sections:
@@ -209,16 +210,16 @@ sections:
     - name: "content-21"
       weight: 11
       title: How to switch from Baserow to SeaTable
-      subtitle: Moved over in a few steps
+      subtitle: By script, links included
       items:
-      - headline: Create an account
-        text: "Sign up with your email address and get started right away, no credit card required."
-      - headline: Export your tables
-        text: "Export your Baserow tables as CSV files."
-      - headline: Import into SeaTable
-        text: "Import the files into a new base using the CSV or Excel import. Then set up links, formulas and automations again in SeaTable."
-      - headline: Invite your team
-        text: "Invite your colleagues, assign permissions and share views or apps."
+      - headline: Create a database token
+        text: 'Create a database token with read access in Baserow. The script only reads your data and never changes anything in Baserow.'
+      - headline: Run a simulation
+        text: 'Paste our [migration script]({{< relref "help/startseite/import-von-daten/migration-von-baserow-bases-zu-seatable" >}}) into a new SeaTable base and run it in simulation mode first. The log shows in advance which tables, columns and links will be created.'
+      - headline: Run the migration
+        text: 'The script then transfers rows, links, lookups, rollups, formulas and, if you like, files. A comparison script checks the result. The script is still in beta.'
+      - headline: Set up your views
+        text: 'Afterwards, create views, forms and automations in SeaTable. Then invite your team.'
 
     - name: banner-2
       weight: 12
@@ -251,7 +252,7 @@ sections:
             a: "No. SeaTable is under a proprietary license. Self-hosted, the Enterprise Edition is free for up to 3 users. If an open-source license is a must for you, Baserow is the better fit."
 
           - q: "How do I migrate my data from Baserow to SeaTable?"
-            a: 'Export your tables from Baserow as CSV and import them into SeaTable. The [list of supported import formats]({{< relref "help/startseite/import-von-daten/welche-import-formate-unterstuetzt-seatable" >}}) shows what SeaTable can read. Afterwards, set up links between tables, formulas and automations again in SeaTable.'
+            a: 'The easiest way is our [migration script]({{< relref "help/startseite/import-von-daten/migration-von-baserow-bases-zu-seatable" >}}): paste it into a new SeaTable base, enter a Baserow database token and test the move in simulation mode first. It transfers tables, rows, links, lookups, rollups, formulas and files, while Baserow itself stays unchanged. Afterwards, you set up views, forms and automations again. The script is still in beta.'
 
           - q: "Is SeaTable GDPR-compliant?"
             a: "Yes. SeaTable GmbH is based in Mainz, Germany. SeaTable Cloud runs at Exoscale in data centers in Frankfurt and Munich, and so does the AI model. You can conclude the data processing agreement under Art. 28 GDPR online."
