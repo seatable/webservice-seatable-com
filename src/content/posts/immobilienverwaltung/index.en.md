@@ -2,7 +2,7 @@
 title: 'Real estate: 4 useful templates for tenants and landlords'
 description: 'Four free SeaTable templates for real estate: manage properties, coordinate janitorial work, organize your apartment search and plan your next move.'
 date: 2022-04-17
-lastmod: '2023-11-06'
+lastmod: '2026-12-17'
 coverImage: 'seatable-immobilien-vorlagen.jpg'
 author: 'cdb'
 url: '/property-management'
@@ -23,7 +23,7 @@ We take care of your organization - regardless of whether you want to manage you
 
 SeaTable is as flexible as a Swiss army knife and can help you with a wide range of challenges. In the following article, we present four new templates from the real estate sector. Two are aimed at companies or private individuals who rent out or manage properties; the other two are aimed at tenants and people looking for accommodation:
 
-- SeaTable is the flexible software for any real estate management
+- Organize units, tenants and rent with the [property management template]({{< relref "templates/real-estate/property-management" >}})
 - Plan and coordinate the activities of your janitors
 - Structure your next flat search
 - Plan your next move and stay on top of things
@@ -32,7 +32,7 @@ You will find these four templates in [the Real estate templates section]({{< re
 
 Copy the templates, adapt them to your needs or use the table structures and contents as inspiration when building and developing your own applications.
 
-## Manage all your properties clearly in one software
+## Manage units, tenants and rent in one database
 
 ![Real estate management with SeaTable](seatable-property-management.png)
 
@@ -40,7 +40,7 @@ Property management with SeaTable
 
 Even today, properties and all associated information such as tenants, repair orders, invoices, incoming payments, etc. are often still managed using Excel spreadsheets. Save yourself this tedious task and get started with SeaTable today.
 
-In our [template for managing your properties]({{< relref "templates/real-estate/property-management" >}}), you can record all information centrally in a database. Record data, photos and floor plans of your properties, remind defaulting tenants by e-mail if no money has been received, and document all maintenance work and repairs in a clear table.
+In our [property management template]({{< relref "templates/real-estate/property-management" >}}) you record all information centrally in a database. Note the address, size and amenities of your units, log monthly rent payments per tenant and unit, and track maintenance and repairs with priority and the person responsible in a clear table. An automation can also notify you when an urgent maintenance case comes in.
 
 ## Keep your properties in order and coordinate janitor services
 

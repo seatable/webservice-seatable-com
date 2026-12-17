@@ -2,7 +2,7 @@
 title: 'Immobilien: 4 nützliche Vorlagen für Mieter und Vermieter'
 description: 'Wir kümmern uns um Ihre Organisation – ganz egal, ob Sie Ihre Immobilien übersichtlich verwalten möchten, auf der Suche nach einer Wohnung sind oder bereits den nächsten Umzug planen. SeaTable bietet mit seinen vier Vorlagen im Bereich Immobilien alles, was Sie brauchen.'
 date: 2022-04-17
-lastmod: '2023-11-06'
+lastmod: '2026-12-17'
 author: 'cdb'
 url: '/de/immobilienverwaltung'
 seo:
@@ -20,7 +20,7 @@ Wir kümmern uns um Ihre Organisation – ganz egal, ob Sie Ihre Immobilien übe
 
 SeaTable ist so flexibel wie ein Schweizer Taschenmesser und kann Ihnen bei unterschiedlichsten Herausforderungen helfen. Im folgenden Artikel stellen wir Ihnen vier neue Vorlagen aus dem Bereich Immobilien vor. Zwei richten sich an Unternehmen oder Privatpersonen, die Immobilien vermieten oder verwalten; die beiden anderen richten sich an Mieter und Wohnungssuchende:
 
-- SeaTable ist die flexible Software für jede Immobilienverwaltung
+- Organisieren Sie Objekte, Mieter und Mieten mit der [Immobilienverwaltung Vorlage]({{< relref "templates/real-estate/property-management" >}})
 - Planen und koordinieren Sie die Tätigkeiten Ihrer Hausmeister
 - Strukturieren Sie Ihre nächste Wohnungssuche
 - Planen Sie Ihren nächsten Umzug und behalten Sie die Übersicht
@@ -29,7 +29,7 @@ Sie finden diese vier Vorlagen im [Vorlagen-Bereich Immobilien]({{< relref "temp
 
 Kopieren Sie sich die Vorlagen, passen Sie diese an Ihre Bedürfnisse an oder nutzen Sie die Tabellenstrukturen und -inhalte als Inspiration, wenn Sie Ihre eigenen Anwendungen bauen und entwickeln.
 
-## Verwalten Sie alle Ihre Immobilien übersichtlich in einer Software
+## Objekte, Mieter und Mieten in einer Datenbank verwalten
 
 ![Immobilien-Verwaltung mit SeaTable](seatable-property-management.png)
 
@@ -37,7 +37,7 @@ Immobilienverwaltung mit SeaTable
 
 Auch heute werden Immobilien und alle dazugehörigen Informationen wie Mieter, Reparaturaufträge, Rechnungen, Zahlungseingänge etc. häufig noch mit Excel-Tabellen verwaltet. Ersparen Sie sich dieses mühsame Unterfangen und starten Sie noch heute mit SeaTable.
 
-In unserem [Template zur Verwaltung Ihrer Immobilien]({{< relref "templates/real-estate/property-management" >}}) können Sie alle Informationen zentral in einer Datenbank erfassen. Erfassen Sie Daten, Fotos und Grundrisse Ihrer Immobilien, erinnern Sie säumige Mieter per E-Mail, wenn kein Geldeingang vorliegt, und dokumentieren Sie alle Instandsetzungsarbeiten und Reparaturen in einer übersichtlichen Tabelle.
+In unserer [Vorlage für die Immobilienverwaltung]({{< relref "templates/real-estate/property-management" >}}) erfassen Sie alle Informationen zentral in einer Datenbank. Halten Sie Adresse, Größe und Ausstattung Ihrer Objekte fest, dokumentieren Sie die monatlichen Mietzahlungen je Mieter und Objekt und erfassen Sie Wartungen und Reparaturen mit Priorität und Verantwortlichen in einer übersichtlichen Tabelle. Mit einer Automation lassen Sie sich zusätzlich benachrichtigen, wenn ein dringender Wartungsfall eingeht.
 
 ## Halten Sie Ihre Immobilien in Ordnung und koordinieren Sie Hausmeisterdienste
 

@@ -2,7 +2,7 @@
 title: 'Immobilier : 4 modèles utiles pour les locataires et les bailleurs'
 description: 'Quatre modèles SeaTable gratuits pour l''immobilier : gérer vos biens, coordonner les gardiens, organiser votre recherche de logement et votre déménagement.'
 date: 2022-04-17
-lastmod: '2023-11-06'
+lastmod: '2026-12-17'
 author: 'cdb'
 url: '/fr/gestion-immeuble'
 aliases:
@@ -22,7 +22,7 @@ Nous nous occupons de votre organisation, que vous souhaitiez gérer vos biens i
 
 SeaTable est aussi flexible qu'un couteau suisse et peut vous aider à relever les défis les plus divers. Dans l'article suivant, nous vous présentons quatre nouveaux modèles dans le domaine de l'immobilier. Deux d'entre eux s'adressent aux entreprises ou aux particuliers qui louent ou gèrent des biens immobiliers ; les deux autres sont destinés aux locataires et aux personnes à la recherche d'un logement :
 
-- SeaTable est le logiciel flexible pour toute gestion immobilière
+- Organisez biens, locataires et loyers avec le [modèle de gestion locative]({{< relref "templates/real-estate/property-management" >}})
 - Planifier et coordonner les activités de vos concierges
 - Structurez votre prochaine recherche de logement
 - Planifiez votre prochain déménagement et gardez une vue d'ensemble
@@ -31,7 +31,7 @@ Vous trouverez ces quatre modèles dans la [section Modèles de l'immobilier]({{
 
 Copiez les modèles, adaptez-les à vos besoins ou utilisez les structures et le contenu des tableaux comme source d'inspiration lorsque vous construisez et développez vos propres applications.
 
-## Gérez tous vos biens immobiliers de manière claire dans un seul logiciel
+## Biens, locataires et loyers réunis dans une base de données
 
 ![Gestion des biens immobiliers avec SeaTable](seatable-property-management.png)
 
@@ -39,7 +39,7 @@ Gestion des biens immobiliers avec SeaTable
 
 Aujourd'hui encore, les biens immobiliers et toutes les informations qui s'y rapportent, comme les locataires, les ordres de réparation, les factures, les paiements reçus, etc. sont souvent gérés à l'aide de feuilles de calcul Excel. Épargnez-vous cette tâche fastidieuse et commencez dès aujourd'hui avec SeaTable.
 
-Notre [modèle de gestion immobilière]({{< relref "templates/real-estate/property-management" >}}) vous permet de centraliser toutes les informations dans une base de données. Saisissez les données, les photos et les plans de vos biens immobiliers, rappelez aux locataires en retard par e-mail s'il n'y a pas de rentrée d'argent et documentez tous les travaux d'entretien et de réparation dans un tableau clair.
+Notre [modèle de gestion locative]({{< relref "templates/real-estate/property-management" >}}) centralise toutes les informations dans une base de données. Notez l’adresse, la surface et les équipements de vos biens, enregistrez chaque mois les loyers payés par locataire et par logement, et suivez entretien et réparations avec priorité et responsable dans un tableau clair. Une automatisation peut aussi vous avertir dès qu’une intervention urgente est créée.
 
 ## Maintenez vos biens immobiliers en ordre et coordonnez les services de conciergerie
 

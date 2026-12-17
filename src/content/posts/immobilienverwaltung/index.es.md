@@ -2,7 +2,7 @@
 title: 'Propiedad: 4 plantillas útiles para inquilinos y propietarios'
 description: 'Cuatro plantillas gratuitas de SeaTable para el sector inmobiliario: gestionar inmuebles, coordinar conserjes, buscar piso y planificar la mudanza.'
 date: 2022-04-17
-lastmod: '2023-11-06'
+lastmod: '2026-12-17'
 author: 'cdb'
 url: '/es/gestion-inmobiliaria'
 aliases:
@@ -22,7 +22,7 @@ Nos ocupamos de su organización, tanto si desea gestionar claramente sus propie
 
 SeaTable es tan flexible como una navaja suiza y puede ayudarle con una amplia gama de retos. En el siguiente artículo presentamos cuatro nuevas plantillas del sector inmobiliario. Dos están dirigidas a empresas o particulares que alquilan o gestionan inmuebles; las otras dos, a inquilinos y personas que buscan alojamiento:
 
-- SeaTable es el software flexible para cualquier gestión inmobiliaria
+- Organice inmuebles, inquilinos y rentas con la [plantilla de gestión de alquileres]({{< relref "templates/real-estate/property-management" >}})
 - Planificar y coordinar las actividades de sus cuidadores
 - Estructure su próxima búsqueda de piso
 - Planifique su próximo movimiento y manténgase al día
@@ -31,7 +31,7 @@ Encontrará estas cuatro plantillas en [la sección Plantillas inmobiliarias]({{
 
 Copie las plantillas, personalícelas según sus necesidades o utilice las estructuras y el contenido de las tablas como inspiración para crear y desarrollar sus propias aplicaciones.
 
-## Gestione todas sus propiedades con claridad en un solo software
+## Inmuebles, inquilinos y rentas en una base de datos
 
 ![Gestión de la propiedad con SeaTable](seatable-property-management.png)
 
@@ -39,7 +39,7 @@ Gestión de la propiedad con SeaTable
 
 Incluso hoy en día, las propiedades y toda la información asociada, como inquilinos, órdenes de reparación, facturas, cobros, etc., a menudo se siguen gestionando mediante hojas de cálculo de Excel. Ahórrese esta tediosa tarea y empiece a utilizar SeaTable hoy mismo.
 
-En nuestra [plantilla para la gestión de sus]({{< relref "templates/real-estate/property-management" >}}) propiedades, podrá registrar toda la información de forma centralizada en una base de datos. Registre datos, fotos y planos de sus propiedades, recuerde por correo electrónico a los inquilinos morosos si no han recibido dinero y documente todos los trabajos de mantenimiento y reparaciones en una tabla claramente organizada.
+En nuestra [plantilla de gestión de alquileres]({{< relref "templates/real-estate/property-management" >}}) registra toda la información de forma centralizada en una base de datos. Anote la dirección, la superficie y el equipamiento de sus inmuebles, registre cada mes las rentas pagadas por inquilino e inmueble y controle el mantenimiento y las reparaciones con prioridad y responsable en una tabla clara. Una automatización puede avisarle además cuando entra una incidencia urgente.
 
 ## Mantenga sus propiedades en orden y coordine los servicios de conserjería
 
