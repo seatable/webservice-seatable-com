@@ -14,6 +14,10 @@ error:
 article:
     table_of_contents: 'Índice'
     zoom_hint: 'Clique para ampliar'
+    code_copy: 'Copiar o script'
+    code_copied: 'Script copiado'
+    code_download: 'Transferir'
+    code_show: 'Mostrar o código ({{ .Lines }} linhas)'
     written_by: 'Por'
     about_author: 'Sobre o autor'
     author_profile: 'Perfil'

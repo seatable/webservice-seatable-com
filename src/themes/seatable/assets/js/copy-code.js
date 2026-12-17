@@ -4,6 +4,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     document.querySelectorAll('.highlight').forEach(function (block) {
         if (!block.querySelector('pre')) return;
+        if (block.closest('[data-code-file]')) return; // has its own button
 
         block.style.position = 'relative';
 
@@ -22,5 +23,20 @@ document.addEventListener('DOMContentLoaded', function () {
         });
 
         block.appendChild(button);
+    });
+
+    // Shortcode code-file: copy a script without having to expand it
+    document.querySelectorAll('[data-code-file]').forEach(function (box) {
+        var button = box.querySelector('[data-copy-code]');
+        var label = button.textContent;
+
+        button.addEventListener('click', function () {
+            navigator.clipboard.writeText(box.querySelector('pre').textContent).then(function () {
+                button.textContent = button.dataset.labelCopied;
+                setTimeout(function () {
+                    button.textContent = label;
+                }, 2000);
+            });
+        });
     });
 });

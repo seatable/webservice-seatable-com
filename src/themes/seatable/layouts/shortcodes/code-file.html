@@ -1,0 +1,38 @@
+{{- /*
+     Long script stored as a file in the page bundle: it can be copied or downloaded without being displayed, the code
+     itself is collapsed. One file is shared by all language versions of the page.
+
+       {{< code-file file="my_script.py" >}}                   (optional: lang="python", default)
+*/ -}}
+{{- $file := .Get "file" -}}
+{{- $lang := .Get "lang" | default "python" -}}
+{{- $resource := .Page.Resources.GetMatch $file -}}
+{{- if not $resource -}}
+    {{- errorf "code-file: %q not found in the page bundle (%s)" $file .Position -}}
+{{- else -}}
+{{- $code := strings.TrimRight "\n" $resource.Content -}}
+{{- $lines := len (split $code "\n") -}}
+<div class="code-file mb-10 mt-8 rounded-md border border-gray-200 bg-gray-50 px-5 py-4 shadow-sm" data-code-file>
+    <div class="flex flex-wrap items-center gap-3">
+        <strong class="mr-auto break-all font-robotoMono text-sm text-gray-800">{{ path.Base $file }}</strong>
+        <a
+            href="{{ $resource.RelPermalink }}"
+            download
+            class="rounded-lg border border-seatable-orange bg-white px-4 py-2 font-poppins text-sm font-bold !text-seatable-orange no-underline transition hover:bg-seatable-orange hover:!text-white"
+            >{{ i18n "article.code_download" }}</a
+        >
+        <button
+            type="button"
+            data-copy-code
+            data-label-copied="{{ i18n "article.code_copied" }}"
+            aria-live="polite"
+            class="rounded-lg border border-seatable-orange bg-seatable-orange px-4 py-2 font-poppins text-sm font-bold text-white transition hover:opacity-90">
+            {{- i18n "article.code_copy" -}}
+        </button>
+    </div>
+    <details class="mt-3">
+        <summary class="cursor-pointer text-sm text-gray-600">{{ i18n "article.code_show" (dict "Lines" $lines) }}</summary>
+        {{ transform.Highlight $code $lang }}
+    </details>
+</div>
+{{- end -}}

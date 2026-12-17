@@ -14,6 +14,10 @@ error:
 article:
     table_of_contents: 'Table of Contents'
     zoom_hint: 'Click to enlarge'
+    code_copy: 'Copy script'
+    code_copied: 'Script copied'
+    code_download: 'Download'
+    code_show: 'Show the code ({{ .Lines }} lines)'
     written_by: 'By'
     about_author: 'About the author'
     author_profile: 'Profile'

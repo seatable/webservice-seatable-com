@@ -14,6 +14,10 @@ error:
 article:
     table_of_contents: 'Inhaltsverzeichnis'
     zoom_hint: 'Zum Vergrößern klicken'
+    code_copy: 'Skript kopieren'
+    code_copied: 'Skript kopiert'
+    code_download: 'Herunterladen'
+    code_show: 'Code anzeigen ({{ .Lines }} Zeilen)'
     written_by: 'Von'
     about_author: 'Über den Autor'
     author_profile: 'Profil'
