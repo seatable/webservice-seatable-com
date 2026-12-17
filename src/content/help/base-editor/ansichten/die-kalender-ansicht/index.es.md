@@ -31,6 +31,9 @@ Para poder utilizar la vista de calendario de forma sensata, necesita al menos u
 
 {{< /warning >}}
 
+**En este vídeo tutorial, te mostraremos en solo unos minutos cómo crear una vista de calendario en SeaTable (con subtítulos en español).**
+{{< youtube Pvkgw-K7XuQ >}}
+
 ## Para crear una vista de calendario
 
 ![crear una vista de calendario](images/create-calendar-view.jpg)

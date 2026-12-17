@@ -31,6 +31,9 @@ Pour que la vue de calendrier soit utile, vous devez avoir au moins une [colonne
 
 {{< /warning >}}
 
+**Dans cette vidéo tutoriel, nous allons vous montrer en quelques minutes seulement comment créer une vue de calendrier dans SeaTable (avec des sous-titres en français).**
+{{< youtube Pvkgw-K7XuQ >}}
+
 ## Pour créer une vue de calendrier
 
 ![Créer une vue de calendrier](images/create-calendar-view.jpg)
