@@ -33,7 +33,7 @@ sections:
       items:
         - icon: 'check'
           headline: 'New customers in one place'
-          text: 'Record every new customer with contact person, company, phone, email, address and booked package. Sales and customer success can see at a glance who is currently being onboarded and which services were agreed in the signed contract.'
+          text: 'Record new customers with contact person, company, contact details and booked package – or let customers sign up for onboarding themselves via a web form. Their details then appear immediately as a new entry in the customer table.'
         - icon: 'bars'
           headline: 'Manage onboarding phases'
           text: 'Split client onboarding into phases, from the first introduction to completion. Each phase has a description, a planned duration and attached documents, so everyone involved knows at any time what comes next in the onboarding process.'
@@ -41,11 +41,11 @@ sections:
           headline: 'Dedicated contact person'
           text: 'Assign each new customer a responsible account owner from your team. A view groups all ongoing onboardings by owner, so you can spread the workload evenly across your team and reliably plan cover for holidays, sick leave or other absences.'
         - icon: 'pencil'
-          headline: 'Notes and meeting records'
-          text: 'Record the outcomes of kick-offs, training sessions and customer calls right with the customer. No agreements get lost in the handover from sales to customer service, and new team members joining the account are up to speed straight away.'
+          headline: 'Appointments and notes'
+          text: 'Schedule onboarding appointments and record outcomes from kick-offs and training sessions right with the customer. A calendar view shows all appointments colored by stage, and no agreement gets lost in the handover to customer service.'
         - icon: 'bell'
           headline: 'Feedback with one click'
-          text: 'A button sends a personal email with a link to a feedback form after each phase. Name and phase are inserted automatically. You then collect all ratings and comments from your customers in a separate table within the same template.'
+          text: 'A button sends a personal email with a link to the feedback form after each appointment; name and phase are inserted automatically. The answers, with star rating and comment, go straight into the "Evaluation" table of the template.'
         - icon: 'chart-line'
           headline: 'Track customer satisfaction'
           text: 'Customers rate every onboarding phase with one to five stars and a comment. Views by phase and by company show you which training sessions work well and where onboarding new customers still needs some improvement or better documentation.'
@@ -89,11 +89,11 @@ sections:
       subtitle: 'A practical example'
       items:
       - headline: 'Customer table: keep track of all new customers'
-        text: 'The "Customer Onboarding" table lists every new customer with name, company, contact details and booked package. The "Stage" column shows the current stage, and the linked phase brings in the matching description automatically. Three views group customers by package, by phase or by owner. In the "Notes and protocol" field, you document meeting notes with dates, so all agreements remain visible when sales hands over to customer success.'
+        text: 'The "Customer Onboarding" table lists every new customer with company, contact details, booked package and appointment date. The "Stage" column shows the current stage, and the linked phase brings in the matching description automatically. Views group customers by package, phase or owner, and a calendar shows all onboarding appointments colored by stage. Customers can also sign up themselves via a web form. In the "Notes and protocol" field, you record meeting notes so all agreements stay visible at handover.'
         image: '/images/template_page_kunden_onboarding_02.png'
         image_alt: 'Customer Onboarding table in SeaTable with new customers, stage, linked phase, package and notes, grouped by owner'
       - headline: 'How do I define the onboarding phases?'
-        text: 'The "Onboarding Phases" table maps your client onboarding process. In the example, six phases lead from the introduction through training on features, sharing and security to completion. For each phase, you store a description of the content, a planned duration and files such as presentations or guides. Replace the sample phases with your own steps, for example kick-off, setup, training and go-live.'
+        text: 'The "Onboarding Phases" table maps your client onboarding process. In the example, six phases lead from the introduction through training on features, sharing and security to completion. For each phase, you store a description of the content, an estimated duration that helps you schedule appointments, and files such as presentations or guides. Replace the sample phases with your own steps, for example kick-off, setup, training and go-live.'
         image: '/images/template_page_kunden_onboarding_03.png'
         image_alt: 'Onboarding Phases table in SeaTable with six phases, phase description, planned duration and attached files'
       - headline: 'Assign owners and balance the workload'
@@ -101,7 +101,7 @@ sections:
         image: '/images/template_page_kunden_onboarding_04.png'
         image_alt: 'Supervisors table in SeaTable with account owners, linked SeaTable users and the new customers assigned to them'
       - headline: 'Collect and analyze feedback per phase'
-        text: 'With the "Send Feedback Request" button, you send a pre-written email in which the name and current phase are inserted automatically. It contains a link to a web form where the customer rates the phase. The "Evaluation" table collects the ratings of one to five stars along with comments. Views by phase and by company show which steps work well and where you should make improvements.'
+        text: 'With the "Send Feedback Request" button, you send a pre-written email after an appointment, with the name and current phase inserted automatically. Via the included link to the feedback web form, the customer rates the appointment with one to five stars and a comment. The answers land in the "Evaluation" table, linked to the customer and the phase. Views by phase and by company show which steps work well and where you should make improvements.'
         image: '/images/template_page_kunden_onboarding_05.png'
         image_alt: 'Evaluation table in SeaTable with star ratings and customer feedback for each onboarding phase, grouped by phase'
 
@@ -113,9 +113,9 @@ sections:
       title: 'Your Interactive Customer Onboarding App'
       subtitle:
       items:
-      - text: 'You adapt the template to your own process – without any programming skills. Rename columns and phases and add fields for the handover from sales, such as deal value, contract start, go-live date or upselling potential. A [Kanban view]({{< relref "help/base-editor/ansichten/die-kanban-ansicht" >}}) shows new customers as cards per phase that you move on by drag and drop. With the integrated no-code App Builder, you turn it into an onboarding app with dedicated pages for sales, customer success and team leads. Permissions let you decide who can view, comment on or edit customer data.'
+      - text: 'You adapt the template to your own process – without any programming skills. Rename columns and phases and add fields for the handover from sales, such as deal value, contract start, go-live date or upselling potential. The template already includes a [Kanban view]({{< relref "help/base-editor/ansichten/die-kanban-ansicht" >}}) where you move new customers as cards from one onboarding stage to the next by drag and drop. With the integrated no-code App Builder, you turn it into an onboarding app with dedicated pages for sales, customer success and team leads. Permissions let you decide who can view, comment on or edit customer data.'
       image: '/images/template_page_kunden_onboarding_06.png'
-      image_alt: 'Kanban view in SeaTable showing new customers as cards, grouped by onboarding phase from kick-off to go-live'
+      image_alt: 'Kanban view of the customer onboarding template in SeaTable with new customers as cards, grouped by onboarding stage'
 
     - name: "banner-3"
       weight: 15
@@ -160,7 +160,7 @@ sections:
       box-position: [right!]
       items:
       - headline: Excel alternative with linked tables
-        text: 'In Excel, you maintain customers, phases and feedback in separate lists. In SeaTable, the four tables are linked: the phase description appears automatically with the customer, ratings are assigned to the right company, and views filter by phase or owner.'
+        text: 'In Excel, you maintain customers, phases and feedback in separate lists. In SeaTable, the four tables are linked: the phase description appears automatically with the customer, ratings are assigned to the right company, views filter by phase or owner, and calendar and Kanban show appointments and stages at a glance.'
       - headline: A useful addition to your CRM
         text: 'Your CRM remains the system for the sales pipeline and deals, while the template takes over once the contract is signed. Via the REST API, webhooks or integrations such as Zapier, Make and n8n, you create new customers automatically as soon as a deal is won.'
       - headline: GDPR-compliant customer data
@@ -182,7 +182,7 @@ sections:
       - q: "How do you hand over a customer from sales to customer success?"
         a: 'For successful client onboarding in sales, it is crucial that no information gets lost. In the template, the account manager creates the customer with package, contact details and notes and assigns an owner. Customer success sees all agreements immediately; columns such as deal value can be added.'
       - q: "How do I measure the success of client onboarding?"
-        a: 'In the template, customers rate every phase with one to five stars and a comment. Views by phase and company show where onboarding is going well. To measure the Net Promoter Score (NPS), combine the template with our [NPS template]({{< relref "templates/marketing/net-promoter-score-nps-form" >}}).'
+        a: 'In the template, customers rate every appointment with one to five stars and a comment. Views by phase and company show where onboarding is going well. To measure the Net Promoter Score (NPS), combine the template with our [NPS template]({{< relref "templates/marketing/net-promoter-score-nps-form" >}}).'
       - q: "Can I connect customer onboarding to my CRM?"
         a: 'Yes. Via the REST API, webhooks or integrations such as [Zapier]({{< relref "help/integrationen/zapier" >}}), Make and n8n, you transfer won deals from your CRM to the template automatically. The new customer then appears in the table without manual typing, and onboarding can start right away.'
       - q: "Can I adapt the onboarding phases to my product?"

@@ -35,7 +35,7 @@ sections:
       items:
         - icon: 'check'
           headline: 'Neukunden zentral erfassen'
-          text: 'Erfassen Sie jeden Neukunden mit Ansprechpartner, Unternehmen, Telefon, E-Mail, Adresse und gebuchtem Paket. So sehen Vertrieb und Customer Success auf einen Blick, wer gerade im Onboarding ist und welche Leistungen vereinbart wurden.'
+          text: 'Erfassen Sie Neukunden mit Ansprechpartner, Unternehmen, Kontaktdaten und gebuchtem Paket – oder lassen Sie Kunden sich über ein Webformular selbst zum Onboarding anmelden. Ihre Angaben erscheinen dann sofort als neuer Eintrag in der Tabelle.'
         - icon: 'bars'
           headline: 'Onboarding-Phasen steuern'
           text: 'Gliedern Sie das Kunden-Onboarding in Phasen vom ersten Kennenlernen bis zum Abschluss. Jede Phase hat eine Beschreibung, eine geplante Dauer und angehängte Unterlagen, damit alle Beteiligten jederzeit wissen, was als Nächstes ansteht.'
@@ -43,11 +43,11 @@ sections:
           headline: 'Feste Ansprechpartner'
           text: 'Weisen Sie jedem Neukunden einen verantwortlichen Betreuer aus Ihrem Team zu. Eine Ansicht gruppiert alle laufenden Onboardings nach Betreuer, sodass Sie die Arbeitslast im Team gleichmäßig verteilen und Vertretungen planen können.'
         - icon: 'pencil'
-          headline: 'Notizen und Protokolle'
-          text: 'Halten Sie Ergebnisse aus Kick-off, Schulungen und Kundengesprächen direkt beim Kunden fest. Bei der Übergabe vom Vertrieb an den Kundenservice gehen so keine Absprachen verloren, und neue Teammitglieder sind sofort auf dem Stand.'
+          headline: 'Termine und Protokolle'
+          text: 'Planen Sie Onboarding-Termine und halten Sie Ergebnisse aus Kick-off und Schulungen direkt beim Kunden fest. Eine Kalenderansicht zeigt alle Termine farbig nach Stufe, und bei der Übergabe an den Kundenservice geht keine Absprache verloren.'
         - icon: 'bell'
           headline: 'Feedback per Knopfdruck'
-          text: 'Eine Schaltfläche verschickt nach jeder Phase eine persönliche E-Mail mit Link zu einem Feedback-Formular. Name und Phase werden automatisch eingesetzt. Die Bewertungen mit Kommentar sammeln Sie anschließend in einer eigenen Tabelle.'
+          text: 'Eine Schaltfläche verschickt nach jedem Termin eine persönliche E-Mail mit Link zum Feedback-Formular; Name und Phase werden automatisch eingesetzt. Die Antworten landen mit Sternebewertung und Kommentar direkt in der Tabelle "Evaluation".'
         - icon: 'chart-line'
           headline: 'Kundenzufriedenheit messen'
           text: 'Kunden bewerten jede Onboarding-Phase mit ein bis fünf Sternen und einem Kommentar. Ansichten nach Phase und nach Unternehmen zeigen Ihnen, welche Schulung gut ankommt und wo Ihr Onboarding von Neukunden noch nachgebessert werden sollte.'
@@ -91,11 +91,11 @@ sections:
       subtitle: 'Beispiel aus der Praxis'
       items:
       - headline: 'Kundentabelle: alle Neukunden im Blick behalten'
-        text: 'In der Tabelle "Customer Onboarding" steht jeder Neukunde mit Namen, Unternehmen, Kontaktdaten und gebuchtem Paket. Die Spalte "Stage" zeigt die aktuelle Stufe, die verknüpfte Phase liefert die passende Beschreibung automatisch mit. Drei Ansichten gruppieren die Kunden nach Paket, nach Phase oder nach Betreuer. Im Feld "Notes and protocol" dokumentieren Sie Gesprächsnotizen mit Datum, sodass bei der Übergabe vom Vertrieb an Customer Success alle Absprachen sichtbar bleiben.'
+        text: 'In der Tabelle "Customer Onboarding" steht jeder Neukunde mit Unternehmen, Kontaktdaten, gebuchtem Paket und Termin. Die Spalte "Stage" zeigt die aktuelle Stufe, die verknüpfte Phase liefert die passende Beschreibung automatisch mit. Ansichten gruppieren die Kunden nach Paket, Phase oder Betreuer, ein Kalender zeigt alle Onboarding-Termine farbig nach Stufe. Über ein Webformular melden sich Kunden selbst an. Im Feld "Notes and protocol" halten Sie Gesprächsnotizen für die Übergabe fest.'
         image: '/images/template_page_kunden_onboarding_02.png'
         image_alt: 'Tabelle Customer Onboarding in SeaTable mit Neukunden, Stufe, verknüpfter Phase, Paket und Notizen, gruppiert nach Betreuer'
       - headline: 'Wie lege ich die Onboarding-Phasen fest?'
-        text: 'Die Tabelle "Onboarding Phases" bildet Ihren Kunden-Onboarding Prozess ab. Im Beispiel führen sechs Phasen von der Einführung über Schulungen zu Funktionen, Freigaben und Sicherheit bis zum Abschluss. Zu jeder Phase hinterlegen Sie eine Beschreibung mit den Inhalten, eine geplante Dauer und Dateien wie Präsentationen oder Anleitungen. Ersetzen Sie die Beispielphasen durch Ihre eigenen Schritte, etwa Kick-off, Einrichtung, Schulung und Go-live.'
+        text: 'Die Tabelle "Onboarding Phases" bildet Ihren Kunden-Onboarding Prozess ab. Im Beispiel führen sechs Phasen von der Einführung über Schulungen zu Funktionen, Freigaben und Sicherheit bis zum Abschluss. Zu jeder Phase hinterlegen Sie eine Beschreibung mit den Inhalten, eine geschätzte Dauer, die bei der Terminplanung hilft, und Dateien wie Präsentationen oder Anleitungen. Ersetzen Sie die Beispielphasen durch Ihre eigenen Schritte, etwa Kick-off, Einrichtung, Schulung und Go-live.'
         image: '/images/template_page_kunden_onboarding_03.png'
         image_alt: 'Tabelle Onboarding Phases in SeaTable mit sechs Phasen, Phasenbeschreibung, geplanter Dauer und angehängten Dateien'
       - headline: 'Betreuer zuweisen und Arbeitslast verteilen'
@@ -103,7 +103,7 @@ sections:
         image: '/images/template_page_kunden_onboarding_04.png'
         image_alt: 'Tabelle Supervisors in SeaTable mit Betreuern, verknüpften SeaTable-Benutzern und den ihnen zugeordneten Neukunden'
       - headline: 'Feedback je Phase einholen und auswerten'
-        text: 'Mit der Schaltfläche "Send Feedback Request" verschicken Sie eine vorformulierte E-Mail, in die Name und aktuelle Phase automatisch eingesetzt werden. Sie enthält einen Link zu einem Webformular, über das der Kunde die Phase bewertet. In der Tabelle "Evaluation" sammeln Sie die Bewertungen mit ein bis fünf Sternen und Kommentaren. Die Ansichten nach Phase und nach Unternehmen zeigen, welche Schritte gut ankommen und wo Sie nachbessern sollten.'
+        text: 'Mit der Schaltfläche "Send Feedback Request" verschicken Sie nach einem Termin eine vorformulierte E-Mail, in die Name und aktuelle Phase automatisch eingesetzt werden. Über den enthaltenen Link zum Feedback-Webformular bewertet der Kunde den Termin mit ein bis fünf Sternen und einem Kommentar. Die Antworten landen in der Tabelle "Evaluation", verknüpft mit Kunde und Phase. Ansichten nach Phase und nach Unternehmen zeigen, welche Schritte gut ankommen und wo Sie nachbessern sollten.'
         image: '/images/template_page_kunden_onboarding_05.png'
         image_alt: 'Tabelle Evaluation in SeaTable mit Sternebewertung und Kundenfeedback je Onboarding-Phase, gruppiert nach Phase'
 
@@ -115,9 +115,9 @@ sections:
       title: 'Ihre interaktive Customer Onboarding App'
       subtitle:
       items:
-      - text: 'Sie passen die Vorlage an Ihren Prozess an – ganz ohne Programmierkenntnisse. Benennen Sie Spalten und Phasen um und ergänzen Sie Felder für die Übergabe vom Vertrieb, etwa Deal-Wert, Vertragsbeginn, Go-live-Datum oder Upselling-Potenzial. Eine [Kanban-Ansicht]({{< relref "help/base-editor/ansichten/die-kanban-ansicht" >}}) zeigt Neukunden als Karten je Phase, die Sie per Drag-and-drop weiterschieben. Mit dem integrierten No-Code App Builder machen Sie daraus eine Onboarding-App mit eigenen Seiten für Vertrieb, Customer Success und Teamleitung. Über Zugriffsrechte legen Sie fest, wer Kundendaten sehen, kommentieren oder bearbeiten darf.'
+      - text: 'Sie passen die Vorlage an Ihren Prozess an – ganz ohne Programmierkenntnisse. Benennen Sie Spalten und Phasen um und ergänzen Sie Felder für die Übergabe vom Vertrieb, etwa Deal-Wert, Vertragsbeginn, Go-live-Datum oder Upselling-Potenzial. Die Vorlage enthält bereits eine [Kanban-Ansicht]({{< relref "help/base-editor/ansichten/die-kanban-ansicht" >}}), in der Sie Neukunden als Karten je Onboarding-Stufe per Drag-and-drop weiterschieben. Mit dem integrierten No-Code App Builder machen Sie daraus eine Onboarding-App mit eigenen Seiten für Vertrieb, Customer Success und Teamleitung. Über Zugriffsrechte legen Sie fest, wer Kundendaten sehen, kommentieren oder bearbeiten darf.'
       image: '/images/template_page_kunden_onboarding_06.png'
-      image_alt: 'Kanban-Ansicht in SeaTable mit Neukunden als Karten, gruppiert nach Onboarding-Phase von Kick-off bis Go-live'
+      image_alt: 'Kanban-Ansicht der Customer Onboarding Vorlage in SeaTable mit Neukunden als Karten, gruppiert nach Onboarding-Stufe'
 
     - name: "banner-3"
       weight: 15
@@ -162,7 +162,7 @@ sections:
       box-position: [right!]
       items:
       - headline: Excel-Alternative mit Verknüpfungen
-        text: 'In Excel pflegen Sie Kunden, Phasen und Feedback in getrennten Listen. In SeaTable sind die vier Tabellen verknüpft: Die Phasenbeschreibung erscheint automatisch beim Kunden, Bewertungen sind dem richtigen Unternehmen zugeordnet, und Ansichten filtern nach Phase oder Betreuer.'
+        text: 'In Excel pflegen Sie Kunden, Phasen und Feedback in getrennten Listen. In SeaTable sind die vier Tabellen verknüpft: Die Phasenbeschreibung erscheint automatisch beim Kunden, Ansichten filtern nach Phase oder Betreuer, und Kalender sowie Kanban zeigen Termine und Stufen auf einen Blick.'
       - headline: Sinnvolle Ergänzung zu Ihrem CRM
         text: 'Ihr CRM bleibt das System für Verkaufspipeline und Deals, die Vorlage übernimmt ab dem Vertragsabschluss. Über die REST-API, Webhooks oder Integrationen wie Zapier, Make und n8n legen Sie Neukunden automatisch an, sobald ein Deal gewonnen ist.'
       - headline: DSGVO-konforme Kundendaten
@@ -184,7 +184,7 @@ sections:
       - q: "Wie gelingt die Übergabe vom Vertrieb an Customer Success?"
         a: 'Entscheidend für ein gelungenes Kunden-Onboarding im Vertrieb ist, dass keine Information verloren geht. In der Vorlage legt der Account Manager den Kunden mit Paket, Kontaktdaten und Notizen an und weist einen Betreuer zu. Customer Success sieht sofort alle Absprachen; Spalten wie Deal-Wert lassen sich ergänzen.'
       - q: "Wie messe ich den Erfolg des Kunden-Onboardings?"
-        a: 'In der Vorlage bewerten Kunden jede Phase mit ein bis fünf Sternen und einem Kommentar. Ansichten nach Phase und Unternehmen zeigen, wo das Onboarding gut läuft. Für eine Messung per Net Promoter Score (NPS) kombinieren Sie die Vorlage mit unserer [NPS-Vorlage]({{< relref "templates/marketing/net-promoter-score-nps-form" >}}).'
+        a: 'In der Vorlage bewerten Kunden jeden Termin mit ein bis fünf Sternen und einem Kommentar. Ansichten nach Phase und Unternehmen zeigen, wo das Onboarding gut läuft. Für eine Messung per Net Promoter Score (NPS) kombinieren Sie die Vorlage mit unserer [NPS-Vorlage]({{< relref "templates/marketing/net-promoter-score-nps-form" >}}).'
       - q: "Kann ich das Customer Onboarding mit meinem CRM verbinden?"
         a: 'Ja. Über die REST-API, Webhooks oder Integrationen wie [Zapier]({{< relref "help/integrationen/zapier" >}}), Make und n8n übertragen Sie gewonnene Deals automatisch aus Ihrem CRM in die Vorlage. Der Neukunde erscheint dann ohne manuelles Abtippen in der Tabelle, und das Onboarding kann direkt starten.'
       - q: "Kann ich die Onboarding-Phasen an mein Produkt anpassen?"

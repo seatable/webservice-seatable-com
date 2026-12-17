@@ -35,7 +35,7 @@ sections:
       items:
         - icon: 'check'
           headline: 'Clientes en un solo lugar'
-          text: 'Registre a cada nuevo cliente con su interlocutor, empresa, teléfono, correo electrónico, dirección y paquete contratado. Así, ventas y Customer Success ven de un vistazo quién está en proceso de onboarding y qué servicios se acordaron.'
+          text: 'Registre a sus nuevos clientes con interlocutor, empresa, datos de contacto y paquete contratado, o deje que se inscriban ellos mismos en el onboarding mediante un formulario web. Sus datos aparecen al instante en la tabla de clientes.'
         - icon: 'bars'
           headline: 'Fases de onboarding claras'
           text: 'Divida la incorporación de clientes en fases, desde la primera presentación hasta el cierre. Cada fase tiene una descripción, una duración prevista y documentos adjuntos, para que todos los implicados sepan en todo momento cuál es el siguiente paso.'
@@ -43,11 +43,11 @@ sections:
           headline: 'Un interlocutor fijo'
           text: 'Asigne a cada nuevo cliente un responsable de su equipo. Una vista agrupa todos los onboardings en curso por responsable, de modo que puede repartir la carga de trabajo de forma equilibrada y organizar las sustituciones sin complicaciones.'
         - icon: 'pencil'
-          headline: 'Notas y actas de reuniones'
-          text: 'Registre los resultados del kick-off, las formaciones y las conversaciones directamente en la ficha del cliente. En el traspaso de ventas a atención al cliente no se pierde ningún acuerdo, y los nuevos compañeros se ponen al día enseguida.'
+          headline: 'Citas y notas de reuniones'
+          text: 'Planifique las citas de onboarding y registre los resultados del kick-off y las formaciones en la ficha del cliente. Una vista de calendario muestra todas las citas con colores según la etapa, y en el traspaso no se pierde ningún acuerdo.'
         - icon: 'bell'
           headline: 'Feedback con un clic'
-          text: 'Un botón envía tras cada fase un correo personalizado con un enlace a un formulario de feedback. El nombre y la fase se insertan automáticamente. Después recopila las valoraciones con comentarios en una tabla propia de la plantilla.'
+          text: 'Tras cada cita, un botón envía un correo personalizado con un enlace al formulario de feedback; el nombre y la fase se insertan automáticamente. Las respuestas, con valoración por estrellas y comentario, llegan directamente a la tabla "Evaluation".'
         - icon: 'chart-line'
           headline: 'Satisfacción del cliente'
           text: 'Los clientes valoran cada fase del onboarding con entre una y cinco estrellas y un comentario. Las vistas por fase y por empresa le muestran qué formaciones funcionan bien y dónde la incorporación de nuevos clientes todavía puede mejorar.'
@@ -91,11 +91,11 @@ sections:
       subtitle: 'Un ejemplo práctico'
       items:
       - headline: 'Tabla de clientes: todos los nuevos clientes a la vista'
-        text: 'La tabla "Customer Onboarding" recoge a cada nuevo cliente con nombre, empresa, datos de contacto y paquete contratado. La columna "Stage" muestra la etapa actual y la fase vinculada aporta automáticamente la descripción correspondiente. Tres vistas agrupan a los clientes por paquete, por fase o por responsable. En el campo "Notes and protocol" documenta las notas de reuniones con fecha, para que todos los acuerdos sigan visibles en el traspaso de ventas a Customer Success.'
+        text: 'La tabla "Customer Onboarding" recoge a cada nuevo cliente con empresa, datos de contacto, paquete contratado y fecha de la cita. La columna "Stage" muestra la etapa actual y la fase vinculada aporta automáticamente la descripción correspondiente. Las vistas agrupan a los clientes por paquete, fase o responsable, y un calendario muestra todas las citas con colores según la etapa. Los clientes también pueden inscribirse mediante un formulario web. En "Notes and protocol" documenta las notas de cada reunión.'
         image: '/images/template_page_kunden_onboarding_02.png'
         image_alt: 'Tabla Customer Onboarding en SeaTable con nuevos clientes, etapa, fase vinculada, paquete y notas, agrupados por responsable'
       - headline: '¿Cómo defino las fases del onboarding?'
-        text: 'La tabla "Onboarding Phases" refleja su proceso de incorporación de clientes. En el ejemplo, seis fases llevan desde la introducción, pasando por formaciones sobre funciones, uso compartido y seguridad, hasta el cierre. Para cada fase indica una descripción del contenido, una duración prevista y archivos como presentaciones o guías. Sustituya las fases de ejemplo por sus propios pasos, por ejemplo kick-off, configuración, formación y puesta en marcha.'
+        text: 'La tabla "Onboarding Phases" refleja su proceso de incorporación de clientes. En el ejemplo, seis fases llevan desde la introducción, pasando por formaciones sobre funciones, uso compartido y seguridad, hasta el cierre. Para cada fase indica una descripción del contenido, una duración estimada que facilita la planificación de citas, y archivos como presentaciones o guías. Sustituya las fases de ejemplo por sus propios pasos, por ejemplo kick-off, configuración, formación y puesta en marcha.'
         image: '/images/template_page_kunden_onboarding_03.png'
         image_alt: 'Tabla Onboarding Phases en SeaTable con seis fases, descripción de cada fase, duración prevista y archivos adjuntos'
       - headline: 'Asignar responsables y repartir la carga'
@@ -103,7 +103,7 @@ sections:
         image: '/images/template_page_kunden_onboarding_04.png'
         image_alt: 'Tabla Supervisors en SeaTable con responsables, usuarios de SeaTable vinculados y los nuevos clientes asignados a cada uno'
       - headline: 'Recoger y analizar feedback por fase'
-        text: 'Con el botón "Send Feedback Request" envía un correo predefinido en el que el nombre y la fase actual se insertan automáticamente. Incluye un enlace a un formulario web en el que el cliente valora la fase. La tabla "Evaluation" reúne las valoraciones de una a cinco estrellas junto con los comentarios. Las vistas por fase y por empresa muestran qué pasos funcionan bien y dónde conviene mejorar.'
+        text: 'Tras una cita, el botón "Send Feedback Request" envía un correo predefinido en el que el nombre y la fase actual se insertan automáticamente. Mediante el enlace al formulario web, el cliente valora la cita con entre una y cinco estrellas y un comentario. Las respuestas llegan a la tabla "Evaluation", vinculadas al cliente y a la fase. Las vistas por fase y por empresa muestran qué pasos funcionan bien y dónde conviene mejorar.'
         image: '/images/template_page_kunden_onboarding_05.png'
         image_alt: 'Tabla Evaluation en SeaTable con valoraciones por estrellas y feedback de clientes para cada fase, agrupado por fase'
 
@@ -115,9 +115,9 @@ sections:
       title: 'Su app interactiva de onboarding de clientes'
       subtitle:
       items:
-      - text: 'Adapte la plantilla a su proceso sin conocimientos de programación. Cambie el nombre de columnas y fases y añada campos para el traspaso desde ventas, como el valor del negocio, el inicio del contrato, la fecha de puesta en marcha o el potencial de upselling. Una [vista Kanban]({{< relref "help/base-editor/ansichten/die-kanban-ansicht" >}}) muestra a los nuevos clientes como tarjetas por fase, que mueve arrastrando y soltando. Con el app builder no-code integrado, la convierte en una app de onboarding con páginas propias para ventas, Customer Success y dirección del equipo. Los permisos de acceso definen quién puede ver, comentar o editar los datos de clientes.'
+      - text: 'Adapte la plantilla a su proceso sin conocimientos de programación. Cambie el nombre de columnas y fases y añada campos para el traspaso desde ventas, como el valor del negocio, el inicio del contrato, la fecha de puesta en marcha o el potencial de upselling. La plantilla ya incluye una [vista Kanban]({{< relref "help/base-editor/ansichten/die-kanban-ansicht" >}}) en la que mueve a los nuevos clientes, como tarjetas, de una etapa del onboarding a la siguiente arrastrando y soltando. Con el app builder no-code integrado, la convierte en una app de onboarding con páginas propias para ventas, Customer Success y dirección del equipo. Los permisos de acceso definen quién puede ver, comentar o editar los datos de clientes.'
       image: '/images/template_page_kunden_onboarding_06.png'
-      image_alt: 'Vista Kanban en SeaTable con nuevos clientes como tarjetas, agrupados por fase de onboarding desde el kick-off hasta el arranque'
+      image_alt: 'Vista Kanban de la plantilla de onboarding de clientes en SeaTable con nuevos clientes como tarjetas, agrupados por etapa'
 
     - name: "banner-3"
       weight: 15
@@ -162,7 +162,7 @@ sections:
       box-position: [right!]
       items:
       - headline: Alternativa a Excel con vínculos
-        text: 'En Excel gestiona clientes, fases y feedback en listas separadas. En SeaTable, las cuatro tablas están vinculadas: la descripción de la fase aparece automáticamente junto al cliente, las valoraciones se asignan a la empresa correcta y las vistas filtran por fase o responsable.'
+        text: 'En Excel gestiona clientes, fases y feedback en listas separadas. En SeaTable, las cuatro tablas están vinculadas: la descripción de la fase aparece automáticamente junto al cliente, las vistas filtran por fase o responsable, y el calendario y el Kanban muestran citas y etapas de un vistazo.'
       - headline: Un complemento útil para su CRM
         text: 'Su CRM sigue siendo el sistema para el pipeline de ventas y los negocios; la plantilla toma el relevo tras la firma del contrato. Mediante la API REST, webhooks o integraciones como Zapier, Make y n8n, da de alta a los nuevos clientes en cuanto se cierra un negocio.'
       - headline: Datos de clientes conformes al RGPD
@@ -184,7 +184,7 @@ sections:
       - q: "¿Cómo lograr un buen traspaso de ventas a Customer Success?"
         a: 'Para una buena incorporación de clientes en ventas, no debe perderse ninguna información. En la plantilla, el account manager crea al cliente con su paquete, datos de contacto y notas, y le asigna un responsable. Customer Success ve al instante todos los acuerdos; puede añadir columnas como el valor del negocio.'
       - q: "¿Cómo mido el éxito de la incorporación de clientes?"
-        a: 'En la plantilla, los clientes valoran cada fase con entre una y cinco estrellas y un comentario. Las vistas por fase y por empresa muestran dónde funciona bien el onboarding. Para medir el Net Promoter Score (NPS), combine la plantilla con nuestra [plantilla NPS]({{< relref "templates/marketing/net-promoter-score-nps-form" >}}).'
+        a: 'En la plantilla, los clientes valoran cada cita con entre una y cinco estrellas y un comentario. Las vistas por fase y por empresa muestran dónde funciona bien el onboarding. Para medir el Net Promoter Score (NPS), combine la plantilla con nuestra [plantilla NPS]({{< relref "templates/marketing/net-promoter-score-nps-form" >}}).'
       - q: "¿Puedo conectar el onboarding de clientes con mi CRM?"
         a: 'Sí. Mediante la API REST, webhooks o integraciones como [Zapier]({{< relref "help/integrationen/zapier" >}}), Make y n8n, transfiere automáticamente los negocios ganados de su CRM a la plantilla. El nuevo cliente aparece entonces en la tabla sin introducirlo a mano, y el onboarding puede empezar de inmediato.'
       - q: "¿Puedo adaptar las fases del onboarding a mi producto?"
