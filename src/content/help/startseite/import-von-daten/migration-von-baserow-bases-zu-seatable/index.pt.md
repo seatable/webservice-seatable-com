@@ -15,6 +15,8 @@ seo:
 
 Pretende mudar as suas bases de dados Baserow para SeaTable? Com o script de migração apresentado neste artigo, pode transferir uma base de dados Baserow para SeaTable, **ligações incluídas**, diretamente a partir do editor de scripts do SeaTable. Conhecimentos básicos de Python são úteis, mas não indispensáveis.
 
+Para saber em que se distinguem o SeaTable e o Baserow no dia a dia, leia a nossa página [SeaTable como alternativa ao Baserow]({{< relref "pages/landing-pages/alternatives/baserow-alternative" >}}) e a nossa [comparação entre Baserow, NocoDB e SeaTable]({{< relref "pages/landing-pages/compare/baserow-nocodb-seatable" >}}).
+
 ## Como migrar uma base de dados Baserow para SeaTable através de um script
 
 O script de migração lê a sua base de dados Baserow através da API do Baserow e recria as respetivas tabelas, colunas, linhas, ligações, lookups, rollups e fórmulas numa base SeaTable. Em seguida, um segundo script compara o Baserow e o SeaTable para que possa verificar que nada se perdeu pelo caminho.
