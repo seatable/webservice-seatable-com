@@ -270,6 +270,11 @@
     @apply pl-0;
 }
 
+/* Shortcode code-file: long scripts scroll inside their box once expanded */
+.code-file pre {
+    @apply mb-0 mt-3 max-h-[70vh] overflow-auto;
+}
+
 
 /* end post pages */
 

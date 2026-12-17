@@ -14,6 +14,10 @@ error:
 article:
     table_of_contents: 'Table des matières'
     zoom_hint: 'Cliquer pour agrandir'
+    code_copy: 'Copier le script'
+    code_copied: 'Script copié'
+    code_download: 'Télécharger'
+    code_show: 'Afficher le code ({{ .Lines }} lignes)'
     written_by: 'Par'
     about_author: 'À propos de l''auteur'
     author_profile: 'Profil'
