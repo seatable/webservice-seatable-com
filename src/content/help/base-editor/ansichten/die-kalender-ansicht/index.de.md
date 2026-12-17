@@ -28,6 +28,9 @@ Um die Kalender-Ansicht sinnvoll verwenden zu können, benötigen Sie mindestens
 
 {{< /warning >}}
 
+**In diesem How-to-Video zeigen wir Ihnen in nur wenigen Minuten, wie Sie in SeaTable eine Kalender-Ansicht erstellen.**
+{{< youtube QV3g5imCROk >}}
+
 ## So erstellen Sie eine Kalender-Ansicht
 
 ![Eine Kalender-Ansicht anlegen](images/create-calendar-view.jpg)

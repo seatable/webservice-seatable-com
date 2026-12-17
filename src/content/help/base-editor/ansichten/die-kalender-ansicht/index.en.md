@@ -31,6 +31,9 @@ To be able to use the calendar view sensibly, you need at least one [date column
 
 {{< /warning >}}
 
+**In this how-to video, we’ll show you in just a few minutes how to create and import a calendar view in SeaTable.**
+{{< youtube Pvkgw-K7XuQ >}}
+
 ## To create a calendar view
 
 ![Create a calendar view](images/create-calendar-view.jpg)
