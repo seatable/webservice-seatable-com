@@ -186,7 +186,7 @@ sections:
       - q: "Eignet sich diese Vorlage für Multi-Channel-Strategien?"
         a: 'Ja, Sie können alle relevanten Kanäle wie Website, Blog, Newsletter und Social Media in Ihrer Vorlage abbilden, Kanäle verknüpfen und Ihre Multi-Channel-Strategie strukturiert im Redaktionskalender planen.'
       - q: "Kann ich meinen Redaktionsplan mit Social Media Planung kombinieren?"
-        a: 'Ja, Sie können die Vorlage für den Redaktionsplan mit der Social Media Plan Vorlage verbinden und Inhalte direkt Kanälen, Zielgruppen und Kampagnen zuordnen. So entsteht eine durchgängige Content Plan Struktur für Ihr gesamtes Marketing.'
+        a: 'Ja, Sie können die Vorlage für den Redaktionsplan mit der [Social-Media-Plan Vorlage]({{< relref "templates/marketing/social-media-plan" >}}) verbinden und Inhalte direkt Kanälen, Zielgruppen und Kampagnen zuordnen. So entsteht eine durchgängige Content Plan Struktur für Ihr gesamtes Marketing.'
       - q: "Wie viele Nutzer können gleichzeitig mit der Vorlage arbeiten?"
         a: 'Mehrere Nutzer können gleichzeitig auf derselben Base arbeiten, Ideen einreichen, Inhalte planen oder Status aktualisieren. Über Berechtigungen steuern Sie, wer lesen, kommentieren oder bearbeiten darf – ideal für Marketingteams, Agenturen und externe Freelancer.'
       - q: "Kann ich eigene Felder, Ansichten und Workflows in der Vorlage anlegen?"
