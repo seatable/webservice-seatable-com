@@ -2,7 +2,7 @@
 title: 'Propriedade: 4 modelos úteis para inquilinos e senhorios'
 description: 'Quatro modelos gratuitos do SeaTable para o setor imobiliário: gerir imóveis, coordenar zeladores, organizar a procura de casa e planear a mudança.'
 date: 2022-04-17
-lastmod: '2023-11-06'
+lastmod: '2026-12-17'
 author: 'cdb'
 url: '/pt/gestao-imobiliaria'
 aliases:
@@ -22,7 +22,7 @@ Nós tratamos da sua organização - independentemente de querer gerir clarament
 
 O SeaTable é tão flexível como um canivete suíço e pode ajudá-lo numa vasta gama de desafios. No artigo seguinte, apresentamos quatro novos modelos do sector imobiliário. Dois destinam-se a empresas ou particulares que arrendam ou gerem propriedades; os outros dois destinam-se a inquilinos e pessoas à procura de alojamento:
 
-- O SeaTable é o software flexível para qualquer gestão imobiliária
+- Organize imóveis, inquilinos e rendas com o [modelo de gestão de arrendamentos]({{< relref "templates/real-estate/property-management" >}})
 - Planear e coordenar as actividades das pessoas que cuidam de si
 - Estruture a sua próxima pesquisa plana
 - Planeie o seu próximo passo e mantenha-se no topo das coisas
@@ -31,7 +31,7 @@ Encontrará estes quatro modelos na [secção de modelos para o sector imobiliá
 
 Copie os modelos, personalize-os de acordo com as suas necessidades ou utilize as estruturas e conteúdos dos quadros como inspiração para criar e desenvolver as suas próprias aplicações.
 
-## Administre todas as suas propriedades claramente num único software
+## Imóveis, inquilinos e rendas numa base de dados
 
 ![Gestão de propriedades com SeaTable](seatable-property-management.png)
 
@@ -39,7 +39,7 @@ Gestão de propriedades com SeaTable
 
 Ainda hoje, as propriedades e todas as informações associadas, tais como inquilinos, ordens de reparação, facturas, pagamentos recebidos, etc., são muitas vezes geridas através de folhas de cálculo Excel. Poupe-se a este esforço tedioso e comece a utilizar o SeaTable hoje mesmo.
 
-No nosso [modelo para gerir as suas propriedades]({{< relref "templates/real-estate/property-management" >}}), pode registar todas as informações de forma centralizada numa base de dados. Registe dados, fotografias e plantas das suas propriedades, lembre os inquilinos em falta por correio eletrónico se o dinheiro não tiver sido recebido e documente todos os trabalhos de manutenção e reparações numa tabela claramente organizada.
+No nosso [modelo de gestão de arrendamentos]({{< relref "templates/real-estate/property-management" >}}) regista todas as informações de forma centralizada numa base de dados. Registe a morada, a área e o equipamento dos seus imóveis, as rendas pagas todos os meses por inquilino e imóvel, e acompanhe a manutenção e as reparações com prioridade e responsável numa tabela clara. Uma automatização pode ainda avisá-lo quando surge uma avaria urgente.
 
 ## Manter as suas propriedades em ordem e coordenar os serviços de manutenção
 
