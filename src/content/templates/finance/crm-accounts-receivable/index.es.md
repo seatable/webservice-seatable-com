@@ -18,7 +18,7 @@ sections:
     - name: hero-5
       weight: 1
       title: 'CRM de cuentas por cobrar: plantilla gratuita para facturas y cobros'
-      text: 'Con la plantilla gratuita de CRM de cuentas por cobrar de SeaTable gestiona datos de clientes, ofertas, facturas emitidas y cobros en una base de datos online compartida. Es adecuada para empresas de cualquier tamaño, desde autónomos y talleres hasta pymes con su propio departamento financiero. Un botón convierte una oferta aceptada en factura, que usted genera como PDF con el plugin Diseño de página. La contabilidad actualiza el estado de pago, y el color de la fila muestra a todo el equipo qué cliente está en proceso de reclamación. Las estadísticas de facturación, estado de facturas y estado de pago muestran las partidas abiertas y la liquidez de un vistazo.'
+      text: 'Con la plantilla gratuita de CRM de cuentas por cobrar de SeaTable gestiona datos de clientes, ofertas, facturas emitidas y cobros en una base de datos online compartida. Es adecuada para empresas de cualquier tamaño, desde autónomos y talleres hasta pymes con su propio departamento financiero. Un botón convierte una oferta aceptada en factura, que usted genera como PDF con el plugin Diseño de página. La contabilidad actualiza el estado de pago, y el color de la fila muestra a todo el equipo qué cliente está en proceso de reclamación. Una vista agrupada por estado de pago muestra todas las partidas abiertas de un vistazo.'
       classes:
           - bg-white
       template: '9abcb338414a450b8f66'
@@ -44,13 +44,13 @@ sections:
           text: 'La contabilidad fija el estado de pago de cada factura y anota la fecha de cobro. Verde significa pagado; rojo, proceso de reclamación. El color aparece también en clientes y ofertas, para que nadie siga suministrando a clientes bloqueados.'
         - icon: 'bell'
           headline: 'Recordatorio con un clic'
-          text: 'Dos botones envían correos directamente desde la factura: un recordatorio de pago si el cobro no llega o una confirmación del pago recibido. SeaTable inserta automáticamente en el texto el importe de la factura y los datos de pago.'
+          text: 'Dos botones envían correos directamente desde la factura: un recordatorio de pago si el cobro no llega o una confirmación del pago recibido. SeaTable inserta automáticamente en el texto del correo los datos del pago correspondiente.'
         - icon: 'bars'
-          headline: 'Estadísticas y facturación'
-          text: 'Diez estadísticas preparadas muestran el reparto de clientes por empleado, el potencial de ventas, la facturación por producto y mes y el estado de facturas y pagos. Así sabe siempre cuánto se ha cobrado y cuántas facturas siguen pendientes.'
+          headline: 'Calendario, mapa y kanban'
+          text: 'El calendario recoge las citas con clientes y el mapa muestra sus clientes por ubicación, ambos con colores según el potencial de ventas. En el kanban sigue las fases de venta y el estado de pago, para no pasar por alto ninguna factura.'
         - icon: 'lock'
           headline: 'Vistas por departamento'
-          text: 'Cada comercial ve en su vista solo sus propios clientes y ofertas. El departamento financiero tiene una vista con las columnas que necesita, y marketing solo los clientes con consentimiento. Los permisos definen quién puede editar qué.'
+          text: 'Cada comercial ve en su vista solo sus propios clientes, agrupados por prioridad. El departamento financiero tiene una vista con las columnas que necesita, y marketing solo los clientes con consentimiento. Los permisos definen quién puede editar qué.'
 
     - name: "customer-1"
       weight: 4
@@ -79,8 +79,8 @@ sections:
       items:
       - text: '**Autónomos y talleres:** Como plantilla de contabilidad gratuita para autónomos y pequeños negocios, sustituye carpetas de facturas y hojas de Excel. Ve de un vistazo qué cliente todavía tiene que pagar.'
       - text: '**Pymes:** Ya sea en B2B o en B2C, ventas y contabilidad trabajan con los mismos datos de clientes. Las ofertas se convierten en facturas sin volver a teclear nada.'
-      - text: '**Departamento financiero:** Una vista propia reúne número de factura, importe, estado de pago y fecha de cobro. Los recordatorios de pago se envían directamente con un botón.'
-      - text: '**Gerencia y dirección:** Las estadísticas de facturación por mes, producto y estado de pago muestran cómo están el flujo de caja y las facturas pendientes, sin que nadie tenga que preparar un informe.'
+      - text: '**Departamento financiero:** Una vista propia muestra solo las columnas que necesita finanzas. El estado de pago y la fecha de cobro se gestionan en las facturas, y los recordatorios se envían con un botón.'
+      - text: '**Gerencia y dirección:** Las facturas agrupadas por estado de pago y el kanban muestran cuántas facturas siguen pendientes, sin que nadie tenga que preparar un informe.'
       image_position: [left]
       image: '/images/template_page_debitorenbuchhaltung_01.png'
       image_alt: 'CRM de cuentas por cobrar en SeaTable: tabla de clientes con número, empleado y estado de pago marcado en rojo o verde'
@@ -102,10 +102,10 @@ sections:
         text: 'En "Invoices", el botón "Create Invoice" abre el plugin Diseño de página con la factura ya rellenada, que guarda como PDF en la columna "Files". El estado de pago se elige en "Payment Status" mediante selección única, la fecha de cobro se anota en "date of Payment" y "Editor" muestra quién trabajó en ella por última vez. Los botones "Dunning Info" y "Receipt of Payment" envían por correo un recordatorio de pago o una confirmación de cobro. Las vistas agrupan todas las facturas por estado de pago.'
         image: '/images/template_page_debitorenbuchhaltung_04.png'
         image_alt: 'Tabla de facturas en SeaTable con estado de pago, fecha de cobro y botones para recordatorio y confirmación de pago'
-      - headline: 'Estadísticas, calendario, mapa y kanban'
-        text: 'Diez estadísticas muestran el reparto de clientes, el potencial de ventas, la facturación por producto y mes, el estado de las facturas y la facturación por estado de pago. El calendario recoge las citas con clientes y el mapa muestra los clientes por ubicación, ambos con colores según el potencial de ventas. En el kanban sigue las fases de venta y el estado de pago de las facturas. Las reglas de notificación avisan al responsable si cambia el potencial de ventas y a los empleados dos días antes de cada cita.'
+      - headline: 'Calendario, mapa, kanban y notificaciones'
+        text: 'Otras vistas apoyan a ventas y contabilidad. El calendario recoge las citas con clientes y el mapa muestra los clientes por ubicación, ambos con colores según el potencial de ventas. En el kanban sigue las fases de venta y el estado de pago de las facturas. Las reglas de notificación avisan al responsable si cambia el potencial de ventas y a los empleados dos días antes de cada cita.'
         image: '/images/template_page_debitorenbuchhaltung_05.png'
-        image_alt: 'Estadísticas de la plantilla de cuentas por cobrar con facturación mensual, facturación por producto y reparto por estado de pago'
+        image_alt: 'Calendario de la plantilla de cuentas por cobrar en SeaTable con citas de clientes en colores según el potencial de ventas'
 
     - name: "content-6"
       weight: 12
@@ -115,7 +115,7 @@ sections:
       title: 'Su app interactiva para cuentas por cobrar'
       subtitle:
       items:
-      - text: 'Adapte la plantilla de contabilidad a sus procesos sin conocimientos de programación. Añada, por ejemplo, un plazo de pago, calcule el vencimiento con una fórmula a partir de la fecha de factura y el plazo, y filtre las facturas vencidas en una vista propia. Con el app builder no-code integrado convierte su CRM de cuentas por cobrar en una app: el equipo de ventas ve clientes y ofertas, la contabilidad, las partidas abiertas y los cobros, y la dirección, los indicadores clave. Mediante la API REST o plataformas de automatización como Make, n8n y Zapier conecta SeaTable con su tienda online, su proveedor de pagos o su programa de contabilidad.'
+      - text: 'Adapte la plantilla de contabilidad a sus procesos sin conocimientos de programación. Añada, por ejemplo, un plazo de pago, calcule el vencimiento con una fórmula a partir de la fecha de factura y el plazo, y filtre las facturas vencidas en una vista propia. Con el app builder no-code integrado convierte su CRM de cuentas por cobrar en una app: el equipo de ventas ve clientes y ofertas, la contabilidad, las partidas abiertas y los cobros, y la dirección, el estado de todas las facturas pendientes. Mediante la API REST o plataformas de automatización como Make, n8n y Zapier conecta SeaTable con su tienda online, su proveedor de pagos o su programa de contabilidad.'
       image: '/images/template_page_debitorenbuchhaltung_06.png'
       image_alt: 'Plugin Diseño de página en SeaTable con una factura ya rellenada del CRM de cuentas por cobrar, lista para exportar como PDF'
 
@@ -130,7 +130,7 @@ sections:
       weight: 16
       title: 'Control de cuentas por cobrar con IA'
       subtitle: 'Automatización inteligente'
-      description: '¿Puede la IA ayudar en el control de cuentas por cobrar? Sí: las [funciones de IA]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) de SeaTable asumen en el CRM de cuentas por cobrar el trabajo rutinario con clientes, facturas y cobros. Ordenan los mensajes de clientes, extraen datos de textos e imágenes y resumen el estado de cada factura pendiente. Así crea análisis y textos de recordatorio automáticamente, y su equipo se centra en los casos que de verdad requieren atención. Las decisiones siguen en manos de su contabilidad.'
+      description: '¿Puede la IA ayudar en el control de cuentas por cobrar? Sí: las [funciones de IA]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) de SeaTable asumen en el CRM de cuentas por cobrar el trabajo rutinario con clientes, facturas y cobros. Ordenan los mensajes de clientes, extraen datos de textos e imágenes y resumen el estado de cada factura pendiente. Así redacta textos de recordatorio automáticamente, y su equipo se centra en los casos que de verdad requieren atención. Las decisiones siguen en manos de su contabilidad.'
       items:
       - headline: 'Ordenar mensajes de clientes'
         text: 'La función de IA Classify asigna automáticamente las respuestas de los clientes a categorías como promesa de pago, reclamación, solicitud de aplazamiento o duda sobre la factura. Así, la contabilidad ve al instante qué partidas abiertas hay que aclarar y quién se ocupa.'
@@ -162,7 +162,7 @@ sections:
       box-position: [right!]
       items:
       - headline: 'Más que una hoja de Excel'
-        text: 'Las tablas vinculadas trasladan los datos de clientes a ofertas y facturas, los botones generan facturas y correos, y el estado de pago colorea las filas en todas las tablas. Varias personas trabajan a la vez sobre los mismos datos.'
+        text: 'Las tablas vinculadas trasladan los datos de clientes a ofertas y facturas, los botones generan facturas y correos, y el estado de pago colorea las filas de clientes, ofertas y facturas. Varias personas trabajan a la vez sobre los mismos datos.'
       - headline: 'Complementa su contabilidad'
         text: 'Con el CRM de cuentas por cobrar, ventas y contabilidad trabajan en SeaTable, y los asientos siguen en su programa de contabilidad. Mediante la exportación a Excel, la API REST o Make, n8n y Zapier transmite los datos sin registrarlos dos veces.'
       - headline: 'Datos en Europa conforme al RGPD'
@@ -180,9 +180,9 @@ sections:
       - q: "¿Sustituye un CRM de cuentas por cobrar a un software de contabilidad?"
         a: 'No, la plantilla complementa su contabilidad, pero no la sustituye. SeaTable, una base de datos no-code con IA, organiza clientes, facturas, cobros y recordatorios de pago. Los asientos, el cierre anual y los impuestos siguen en su programa de contabilidad o en manos de su asesor fiscal o gestoría.'
       - q: "¿Cómo controlo las facturas pendientes y los pagos de mis clientes?"
-        a: 'En la plantilla de SeaTable, cada factura tiene un estado de pago y una fecha de cobro. Las vistas agrupan las facturas por estado, el color de la fila marca en rojo a los clientes en proceso de reclamación y una estadística muestra la facturación por estado de pago. Así ve las partidas abiertas al instante.'
+        a: 'En la plantilla de SeaTable, cada factura tiene un estado de pago y una fecha de cobro. Las vistas agrupan las facturas por estado, y el color de la fila marca en rojo a los clientes en proceso de reclamación. Así ve las partidas abiertas al instante.'
       - q: "¿Puedo enviar recordatorios de pago por correo directamente desde la tabla?"
-        a: 'Sí, en la tabla "Invoices" de la plantilla, el botón "Dunning Info" envía un recordatorio de pago y "Receipt of Payment" confirma el cobro. Los datos de la factura se insertan automáticamente. Antes configure una cuenta de correo en SeaTable, como explica la [ayuda]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}).'
+        a: 'Sí, en la tabla "Invoices" de la plantilla, el botón "Dunning Info" envía un recordatorio de pago y "Receipt of Payment" confirma el cobro. Los datos del pago se insertan automáticamente. Antes configure una cuenta de correo en SeaTable, como explica la [ayuda]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}).'
       - q: "¿Cómo organizo el control de cuentas por cobrar entre ventas y contabilidad?"
         a: 'SeaTable une ventas y contabilidad en una sola base de datos. El equipo de ventas gestiona clientes y ofertas y solicita facturas con un botón; la contabilidad las emite y actualiza el estado de pago. Las vistas propias y los permisos de acceso determinan quién ve qué columnas.'
       - q: "¿Puede la plantilla gestionar descuentos por pronto pago y pagos parciales?"

@@ -18,7 +18,7 @@ sections:
     - name: hero-5
       weight: 1
       title: 'Gestão de contas a receber: modelo CRM gratuito para faturas e cobranças'
-      text: 'O modelo gratuito do SeaTable para a gestão de contas a receber reúne dados de clientes, propostas, faturas emitidas e pagamentos recebidos num CRM online partilhado. Serve empresas de qualquer dimensão, de empresários em nome individual e oficinas a PME com departamento financeiro próprio. Uma proposta aceite passa a fatura com um botão, e o plugin de design de página gera-a em PDF. A contabilidade atualiza o estado de pagamento, e a cor da linha mostra a toda a equipa que cliente está em processo de cobrança. Estatísticas de volume de negócios, estado das faturas e estado de pagamento mostram valores em aberto e liquidez num relance.'
+      text: 'O modelo gratuito do SeaTable para a gestão de contas a receber reúne dados de clientes, propostas, faturas emitidas e pagamentos recebidos num CRM online partilhado. Serve empresas de qualquer dimensão, de empresários em nome individual e oficinas a PME com departamento financeiro próprio. Uma proposta aceite passa a fatura com um botão, e o plugin de design de página gera-a em PDF. A contabilidade atualiza o estado de pagamento, e a cor da linha mostra a toda a equipa que cliente está em processo de cobrança. Uma vista agrupada por estado de pagamento mostra todos os valores em aberto num relance.'
       classes:
           - bg-white
       template: '9abcb338414a450b8f66'
@@ -44,13 +44,13 @@ sections:
           text: 'A contabilidade define o estado de pagamento de cada fatura e regista a data de recebimento. Verde significa pago, vermelho indica processo de cobrança. A cor aparece também nos clientes e nas propostas, para que ninguém venda a clientes bloqueados.'
         - icon: 'bell'
           headline: 'Lembrete com um clique'
-          text: 'Dois botões enviam e-mails diretamente a partir da fatura: um lembrete de pagamento quando o pagamento não chega ou uma confirmação de recebimento. O SeaTable insere automaticamente no texto o valor da fatura e os dados de pagamento.'
+          text: 'Dois botões enviam e-mails diretamente a partir da fatura: um lembrete de pagamento quando o pagamento não chega ou uma confirmação de recebimento. O SeaTable insere automaticamente no texto do e-mail os dados do pagamento em causa.'
         - icon: 'bars'
-          headline: 'Estatísticas e vendas'
-          text: 'Dez estatísticas preparadas mostram a distribuição de clientes por comercial, o potencial de vendas, o volume de negócios por produto e por mês e o estado das faturas e dos pagamentos. Assim vê sempre quanto já foi pago e quanto está em aberto.'
+          headline: 'Calendário, mapa e kanban'
+          text: 'O calendário lista as reuniões com clientes e o mapa mostra os clientes por localização, ambos com cores conforme o potencial de vendas. No kanban acompanha as fases de venda e o estado de pagamento, para não esquecer nenhuma fatura.'
         - icon: 'lock'
           headline: 'Vistas por departamento'
-          text: 'Cada comercial vê na sua vista apenas os seus clientes e propostas. O departamento financeiro tem uma vista com as colunas de que precisa, e o marketing apenas os clientes com consentimento (opt-in). As permissões de acesso definem quem edita o quê.'
+          text: 'Cada comercial vê na sua vista apenas os seus clientes, agrupados por prioridade. O departamento financeiro tem uma vista com as colunas de que precisa, e o marketing só os clientes com opt-in. As permissões definem quem edita o quê.'
 
     - name: "customer-1"
       weight: 4
@@ -79,8 +79,8 @@ sections:
       items:
       - text: '**Empresários em nome individual e oficinas:** Como modelo de contabilidade gratuito para pequenos negócios, substitui pastas de faturas e o mapa de contas a receber em Excel. Vê num relance que cliente ainda tem de pagar.'
       - text: '**PME:** Seja em B2B ou em B2C, vendas e contabilidade trabalham com os mesmos dados de clientes. As propostas passam a faturas sem ser preciso voltar a escrever nada, e todos veem o mesmo estado de pagamento.'
-      - text: '**Departamento financeiro:** Uma vista própria para o controlo de contas a receber reúne número da fatura, valor, estado de pagamento e data de recebimento. Os lembretes de pagamento são enviados com um botão.'
-      - text: '**Proprietários e gerência:** Estatísticas do volume de negócios por mês, por produto e por estado de pagamento mostram como estão a tesouraria e os valores em aberto, sem que ninguém tenha de preparar um relatório.'
+      - text: '**Departamento financeiro:** Uma vista própria mostra apenas as colunas de que o departamento financeiro precisa. O estado de pagamento e a data de recebimento são geridos nas faturas, e os lembretes seguem com um botão.'
+      - text: '**Proprietários e gerência:** As faturas agrupadas por estado de pagamento e o kanban mostram quantos valores estão em aberto, sem que ninguém tenha de preparar um relatório.'
       image_position: [left]
       image: '/images/template_page_debitorenbuchhaltung_01.png'
       image_alt: 'CRM de contas a receber no SeaTable: tabela de clientes com número de cliente, comercial e estado de pagamento a vermelho ou verde'
@@ -102,10 +102,10 @@ sections:
         text: 'Em "Invoices", o botão "Create Invoice" abre o plugin de design de página com a fatura já preenchida, que guarda em PDF na coluna "Files". O estado de pagamento escolhe-se na coluna "Payment Status", a data de recebimento fica em "date of Payment", e "Editor" mostra quem trabalhou na fatura por último. Os botões "Dunning Info" e "Receipt of Payment" enviam por e-mail um lembrete ou uma confirmação de pagamento. As vistas agrupam todas as faturas por estado de pagamento.'
         image: '/images/template_page_debitorenbuchhaltung_04.png'
         image_alt: 'Tabela de faturas no SeaTable com estado de pagamento, data de recebimento e botões para lembrete e confirmação de pagamento'
-      - headline: 'Estatísticas de faturação, calendário, mapa e kanban'
-        text: 'Dez estatísticas mostram a distribuição de clientes, o potencial de vendas, o volume de negócios por produto e por mês, o estado das faturas e o volume de negócios por estado de pagamento. O calendário lista as reuniões com clientes, o mapa mostra os clientes por localização, ambos com cores conforme o potencial de vendas. No kanban acompanha as fases de venda e o estado de pagamento. Regras de notificação avisam a chefia quando o potencial de vendas muda e os comerciais dois dias antes de cada reunião.'
+      - headline: 'Calendário, mapa, kanban e notificações'
+        text: 'Outras vistas apoiam as vendas e a contabilidade. O calendário lista as reuniões com clientes, o mapa mostra os clientes por localização, ambos com cores conforme o potencial de vendas. No kanban acompanha as fases de venda e o estado de pagamento. Regras de notificação avisam a chefia quando o potencial de vendas muda e os comerciais dois dias antes de cada reunião.'
         image: '/images/template_page_debitorenbuchhaltung_05.png'
-        image_alt: 'Estatísticas do modelo de contas a receber com volume de negócios por mês, por produto e distribuição por estado de pagamento'
+        image_alt: 'Calendário do modelo de contas a receber no SeaTable com reuniões de clientes em cores conforme o potencial de vendas'
 
     - name: "content-6"
       weight: 12
@@ -115,7 +115,7 @@ sections:
       title: 'A sua app interativa para contas a receber'
       subtitle:
       items:
-      - text: 'Adapta o modelo de contabilidade aos seus processos, sem conhecimentos de programação. Acrescente, por exemplo, um prazo de pagamento, calcule a data de vencimento com uma fórmula a partir da data da fatura e do prazo e filtre as faturas vencidas numa vista própria. Com o app builder no-code integrado, transforma o seu CRM de contas a receber numa app: as vendas veem clientes e propostas, a contabilidade os valores em aberto e os recebimentos, a gerência os indicadores. Através da API REST ou de plataformas de automatização como Make, n8n e Zapier, liga o SeaTable à sua loja online, ao prestador de serviços de pagamento ou ao seu programa de contabilidade.'
+      - text: 'Adapta o modelo de contabilidade aos seus processos, sem conhecimentos de programação. Acrescente, por exemplo, um prazo de pagamento, calcule a data de vencimento com uma fórmula a partir da data da fatura e do prazo e filtre as faturas vencidas numa vista própria. Com o app builder no-code integrado, transforma o seu CRM de contas a receber numa app: as vendas veem clientes e propostas, a contabilidade os valores em aberto e os recebimentos, a gerência a situação de todos os valores em aberto. Através da API REST ou de plataformas de automatização como Make, n8n e Zapier, liga o SeaTable à sua loja online, ao prestador de serviços de pagamento ou ao seu programa de contabilidade.'
       image: '/images/template_page_debitorenbuchhaltung_06.png'
       image_alt: 'Plugin de design de página no SeaTable com uma fatura já preenchida pelo CRM de contas a receber, pronta a exportar em PDF'
 
@@ -130,7 +130,7 @@ sections:
       weight: 16
       title: 'Gestão de contas a receber com IA'
       subtitle: 'Automatização inteligente'
-      description: 'A IA pode ajudar na gestão de contas a receber? Sim, as [funcionalidades de IA]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) do SeaTable assumem no CRM o trabalho de rotina com clientes, faturas e recebimentos. Ordenam mensagens de clientes, extraem dados de textos e imagens e resumem a situação de cada valor em dívida. Assim cria análises e textos de lembrete automaticamente, e a sua equipa concentra-se nos casos que precisam mesmo de atenção. A decisão final continua a ser da sua contabilidade.'
+      description: 'A IA pode ajudar na gestão de contas a receber? Sim, as [funcionalidades de IA]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) do SeaTable assumem no CRM o trabalho de rotina com clientes, faturas e recebimentos. Ordenam mensagens de clientes, extraem dados de textos e imagens e resumem a situação de cada valor em dívida. Assim redige textos de lembrete automaticamente, e a sua equipa concentra-se nos casos que precisam mesmo de atenção. A decisão final continua a ser da sua contabilidade.'
       items:
       - headline: 'Ordenar pedidos de clientes'
         text: 'A função de IA Classify atribui automaticamente as respostas dos clientes a categorias como promessa de pagamento, reclamação, pedido de pagamento em prestações ou dúvida sobre a fatura. Assim, a contabilidade vê logo que valores em aberto há que esclarecer e quem trata deles.'
@@ -162,7 +162,7 @@ sections:
       box-position: [right!]
       items:
       - headline: 'Mais do que uma folha de Excel'
-        text: 'Tabelas ligadas transferem os dados dos clientes para propostas e faturas, botões geram faturas e e-mails, e o estado de pagamento dá cor às linhas em todas as tabelas. Várias pessoas trabalham ao mesmo tempo sobre os mesmos dados.'
+        text: 'Tabelas ligadas transferem os dados dos clientes para propostas e faturas, botões geram faturas e e-mails, e o estado de pagamento dá cor às linhas de clientes, propostas e faturas. Várias pessoas trabalham ao mesmo tempo sobre os mesmos dados.'
       - headline: 'Complementa a contabilidade'
         text: 'Com o modelo, vendas e contabilidade fazem a gestão de contas a receber no SeaTable, e os lançamentos continuam no seu programa de contabilidade. Por exportação para Excel, API REST ou Make, n8n e Zapier, passa os dados sem os registar duas vezes.'
       - headline: 'Dados na Europa conforme o RGPD'
@@ -180,9 +180,9 @@ sections:
       - q: "O CRM de contas a receber substitui um software de contabilidade?"
         a: 'Não, o modelo complementa a sua contabilidade, mas não a substitui. O SeaTable, uma base de dados no-code com IA, organiza clientes, faturas, recebimentos e lembretes de pagamento. Lançamentos, fecho de contas e IVA continuam no seu software de contabilidade ou com o seu contabilista certificado.'
       - q: "Como acompanho as faturas em aberto e os pagamentos dos meus clientes?"
-        a: 'No modelo do SeaTable, cada fatura tem um estado de pagamento e uma data de recebimento. As vistas agrupam as faturas por estado, a cor da linha marca a vermelho os clientes em processo de cobrança e uma estatística mostra o volume de negócios por estado de pagamento. Assim vê logo os valores em aberto.'
+        a: 'No modelo do SeaTable, cada fatura tem um estado de pagamento e uma data de recebimento. As vistas agrupam as faturas por estado, e a cor da linha marca a vermelho os clientes em processo de cobrança. Assim vê logo os valores em aberto.'
       - q: "Posso enviar lembretes de pagamento por e-mail diretamente da tabela?"
-        a: 'Sim, na tabela "Invoices" do modelo, o botão "Dunning Info" envia um lembrete de pagamento e "Receipt of Payment" confirma o recebimento. Os dados da fatura são inseridos automaticamente. Antes, configure uma conta de e-mail no SeaTable, como explica a [ajuda]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}).'
+        a: 'Sim, na tabela "Invoices" do modelo, o botão "Dunning Info" envia um lembrete de pagamento e "Receipt of Payment" confirma o recebimento. Os dados do pagamento são inseridos automaticamente. Antes, configure uma conta de e-mail no SeaTable, como explica a [ajuda]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}).'
       - q: "Como organizar a gestão de contas a receber entre vendas e contabilidade?"
         a: 'O SeaTable junta vendas e contabilidade na gestão de contas a receber, numa só base de dados. As vendas mantêm clientes e propostas e pedem faturas com um botão; a contabilidade emite-as e atualiza o estado de pagamento. Vistas próprias e permissões de acesso definem quem vê que colunas.'
       - q: "O modelo permite descontos de pronto pagamento e níveis de cobrança?"

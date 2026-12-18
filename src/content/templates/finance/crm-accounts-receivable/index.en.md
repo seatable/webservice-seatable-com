@@ -16,7 +16,7 @@ sections:
     - name: hero-5
       weight: 1
       title: 'CRM Accounts Receivable: Free Template for Invoices & Payments'
-      text: 'With the free CRM accounts receivable template from SeaTable, you manage customer data, offers, invoices and incoming payments in one shared online database. It suits companies of every size, from tradespeople and small businesses to mid-sized companies with their own finance team. A button turns an accepted offer into an invoice, which you generate as a PDF with the Page Design plugin. Accounting updates the payment status, and the row color instantly shows the whole team which customer is in the dunning process. Statistics on revenue, invoice status and payment status show open items and cash flow at a glance.'
+      text: 'With the free CRM accounts receivable template from SeaTable, you manage customer data, offers, invoices and incoming payments in one shared online database. It suits companies of every size, from tradespeople and small businesses to mid-sized companies with their own finance team. A button turns an accepted offer into an invoice, which you generate as a PDF with the Page Design plugin. Accounting updates the payment status, and the row color instantly shows the whole team which customer is in the dunning process. A view grouped by payment status shows all open items and outstanding receivables at a glance.'
       classes:
           - bg-white
       template: '9abcb338414a450b8f66'
@@ -42,13 +42,13 @@ sections:
           text: 'Accounting sets the payment status of each invoice and enters the date of payment. Green means paid, red means dunning. The same color also appears for customers and offers, so nobody on the team keeps delivering to customers who are on hold.'
         - icon: 'bell'
           headline: 'Payment reminders in a click'
-          text: 'Two buttons send emails straight from the invoice: a payment reminder when a payment is missing, or a confirmation that payment has been received. SeaTable automatically inserts the invoice amount and payment details into the text.'
+          text: 'Two buttons send emails straight from the invoice: a payment reminder when a payment is missing, or a confirmation that payment has been received. SeaTable automatically inserts the details of the respective payment into the text.'
         - icon: 'bars'
-          headline: 'Statistics & revenue'
-          text: 'Ten ready-made statistics show customers per employee, revenue potential, revenue by product and month, plus invoice and payment status. You always know how much revenue has been paid and how many receivables are still outstanding.'
+          headline: 'Calendar, map & Kanban'
+          text: 'The calendar lists upcoming customer appointments, and the map shows your customers by location, both color-coded by revenue potential. In Kanban, you track sales stages and the payment status of receivables, so no open invoice gets overlooked.'
         - icon: 'lock'
           headline: 'Views for each department'
-          text: 'Each sales rep sees only their own customers and offers in a personal view. The finance team gets a view with exactly the columns it needs, while marketing sees only customers who opted in. Permissions control who can view and edit what.'
+          text: 'Each sales rep sees only their own customers in a personal view, grouped by priority. The finance team gets a view with exactly the columns it needs, while marketing sees only customers who opted in. Permissions control who can view and edit what.'
 
     - name: "customer-1"
       weight: 4
@@ -77,8 +77,8 @@ sections:
       items:
       - text: '**Small businesses & trades:** As a free accounting template for small businesses and tradespeople, it replaces invoice binders and Excel lists. You see at a glance which customer still owes you money.'
       - text: '**Small and mid-sized companies:** Whether B2B or B2C, sales and accounting work with the same customer data. Offers become invoices without anyone retyping a single line.'
-      - text: '**Finance & AR teams:** A dedicated view bundles invoice number, invoice amount, payment status and date of payment. You send payment reminders directly with a button.'
-      - text: '**Owners & management:** Statistics on revenue per month, product and payment status show the state of cash flow and outstanding receivables, without anyone having to compile a report.'
+      - text: '**Finance & AR teams:** A dedicated view shows only the columns the finance team needs. You maintain payment status and date of payment in the invoices and send reminders with a button.'
+      - text: '**Owners & management:** Invoices grouped by payment status and the Kanban board show how many receivables are still outstanding, without anyone having to compile a report.'
       image_position: [left]
       image: '/images/template_page_debitorenbuchhaltung_01.png'
       image_alt: 'CRM accounts receivable in SeaTable: customer table with customer number, employee and payment status marked red or green'
@@ -100,10 +100,10 @@ sections:
         text: 'In "Invoices", the "Create Invoice" button opens the Page Design plugin with a prefilled invoice that you save as a PDF in the "Files" column. You choose the "Payment Status" from a single select, enter the "date of Payment", and "Editor" shows who last worked on it. The "Dunning Info" and "Receipt of Payment" buttons send a payment reminder or payment confirmation by email. Views group all invoices by payment status.'
         image: '/images/template_page_debitorenbuchhaltung_04.png'
         image_alt: 'Invoices table in SeaTable with payment status, date of payment and buttons for dunning and payment confirmation'
-      - headline: 'Revenue statistics, calendar, map and Kanban'
-        text: 'Ten statistics show customer distribution, revenue potential, revenue by product and month, invoice status and revenue by payment status. The calendar lists upcoming customer appointments, the map shows all customers by location, both color-coded by revenue potential. In Kanban, you track sales stages and the payment status of receivables. Notification rules alert the manager when revenue potential changes, and employees two days before a customer appointment.'
+      - headline: 'Calendar, map, Kanban and notifications'
+        text: 'Further views support sales and accounting. The calendar lists upcoming customer appointments, the map shows all customers by location, both color-coded by revenue potential. In Kanban, you track sales stages and the payment status of receivables. Notification rules alert the manager when revenue potential changes, and employees two days before a customer appointment.'
         image: '/images/template_page_debitorenbuchhaltung_05.png'
-        image_alt: 'Statistics in the receivables template showing revenue per month, revenue by product and distribution by payment status'
+        image_alt: 'Calendar in the SeaTable receivables template showing upcoming customer appointments, color-coded by revenue potential'
 
     - name: "content-6"
       weight: 12
@@ -128,7 +128,7 @@ sections:
       weight: 16
       title: 'AI-Powered Accounts Receivable'
       subtitle: 'Smart automation'
-      description: 'Can AI help with accounts receivable? Yes, the [AI features]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) in SeaTable take over routine work around customers, invoices and incoming payments in your CRM accounts receivable. They sort customer messages, read details from texts and images, and summarize the status of a receivable. This lets you create reports and reminder texts automatically, while your team focuses on the cases that really need attention. Your accounting team still makes every decision.'
+      description: 'Can AI help with accounts receivable? Yes, the [AI features]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) in SeaTable take over routine work around customers, invoices and incoming payments in your CRM accounts receivable. They sort customer messages, read details from texts and images, and summarize the status of a receivable. This lets you draft reminder texts automatically, while your team focuses on the cases that really need attention. Your accounting team still makes every decision.'
       items:
       - headline: 'Sort customer replies'
         text: 'The AI feature Classify automatically assigns customer replies to categories such as payment promise, complaint, installment request or question about an invoice. Your accounts receivable team immediately sees which open items need clarifying and who on the team is handling them.'
@@ -160,7 +160,7 @@ sections:
       box-position: [right!]
       items:
       - headline: 'More than an Excel spreadsheet'
-        text: 'Linked tables carry customer data into offers and invoices, buttons generate invoices and emails, and the payment status colors the rows in every table. Several people work on the same data at the same time.'
+        text: 'Linked tables carry customer data into offers and invoices, buttons generate invoices and emails, and the payment status colors the rows for customers, offers and invoices. Several people work on the same data at the same time.'
       - headline: 'Complements your bookkeeping'
         text: 'With CRM accounts receivable, sales and accounting work in SeaTable while bookkeeping entries stay in your accounting software. Via Excel export, REST API or Make, n8n and Zapier, you pass the data on without entering it twice.'
       - headline: 'GDPR-compliant data in Europe'
@@ -178,9 +178,9 @@ sections:
       - q: "Does a CRM accounts receivable template replace accounting software?"
         a: 'No, the template complements your bookkeeping but does not replace it. SeaTable, an AI no-code database, organizes customers, invoices, incoming payments and payment reminders. Bookkeeping entries, year-end closing and tax returns stay in your accounting software or with your accountant.'
       - q: "How do I keep track of unpaid invoices and customer payments?"
-        a: 'In the SeaTable template, every invoice has a payment status and a date of payment. Views group invoices by status, the row color marks customers in the dunning process in red, and a statistic shows revenue by payment status. This way, you spot open items immediately.'
+        a: 'In the SeaTable template, every invoice has a payment status and a date of payment. Views group invoices by status, and the row color marks customers in the dunning process in red. This way, you spot open items immediately.'
       - q: "Can I send payment reminder emails directly from my invoice list?"
-        a: 'Yes, in the "Invoices" table of the SeaTable template, the "Dunning Info" button sends a payment reminder and "Receipt of Payment" confirms that payment has arrived. Invoice data is inserted automatically. First, set up an email account in SeaTable as described in our [help article]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}).'
+        a: 'Yes, in the "Invoices" table of the SeaTable template, the "Dunning Info" button sends a payment reminder and "Receipt of Payment" confirms that payment has arrived. Payment details are inserted automatically. First, set up an email account in SeaTable as described in our [help article]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}).'
       - q: "How can sales and accounting manage receivables together?"
         a: 'SeaTable connects sales and accounting in one database. Sales maintains customers and offers and requests invoices with a button, while accounting creates them and updates the payment status. Dedicated views and permissions define who sees which columns.'
       - q: "Can the template handle early payment discounts and dunning levels?"

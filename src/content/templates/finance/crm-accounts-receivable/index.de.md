@@ -18,7 +18,7 @@ sections:
     - name: hero-5
       weight: 1
       title: 'CRM-Debitorenbuchhaltung: Kostenlose Vorlage für Rechnungen & Forderungen'
-      text: 'Mit der kostenlosen Vorlage für die CRM-Debitorenbuchhaltung von SeaTable verwalten Sie Kundenstammdaten, Angebote, Ausgangsrechnungen und Zahlungseingänge in einer gemeinsamen Online-Datenbank. Sie eignet sich für Unternehmen jeder Größe, vom Handwerksbetrieb und Kleingewerbe bis zum Mittelstand mit eigener Finanzabteilung. Aus einem angenommenen Angebot wird per Schaltfläche eine Rechnung, die Sie mit dem Seitendesign-Plugin als PDF erzeugen. Die Buchhaltung pflegt den Zahlungsstatus, und die Zeilenfarbe zeigt dem ganzen Team sofort, welcher Kunde im Mahnverfahren ist. Statistiken zu Umsatz, Rechnungsstatus und Zahlungsstatus zeigen offene Posten und Liquidität auf einen Blick.'
+      text: 'Mit der kostenlosen Vorlage für die CRM-Debitorenbuchhaltung von SeaTable verwalten Sie Kundenstammdaten, Angebote, Ausgangsrechnungen und Zahlungseingänge in einer gemeinsamen Online-Datenbank. Sie eignet sich für Unternehmen jeder Größe, vom Handwerksbetrieb und Kleingewerbe bis zum Mittelstand mit eigener Finanzabteilung. Aus einem angenommenen Angebot wird per Schaltfläche eine Rechnung, die Sie mit dem Seitendesign-Plugin als PDF erzeugen. Die Buchhaltung pflegt den Zahlungsstatus, und die Zeilenfarbe zeigt dem ganzen Team sofort, welcher Kunde im Mahnverfahren ist. Eine nach Zahlungsstatus gruppierte Ansicht zeigt alle offenen Posten auf einen Blick.'
       classes:
           - bg-white
       template: '9abcb338414a450b8f66'
@@ -44,13 +44,13 @@ sections:
           text: 'Die Buchhaltung setzt den Zahlungsstatus jeder Rechnung und trägt das Datum des Zahlungseingangs ein. Grün heißt bezahlt, Rot heißt Mahnverfahren. Die Farbe erscheint auch bei Kunden und Angeboten, damit niemand gesperrte Kunden beliefert.'
         - icon: 'bell'
           headline: 'Zahlungserinnerung per Klick'
-          text: 'Zwei Schaltflächen versenden E-Mails direkt aus der Rechnung: eine Zahlungserinnerung bei ausbleibender Zahlung oder eine Bestätigung des Zahlungseingangs. Rechnungsbetrag und Zahlungsdaten setzt SeaTable automatisch in den Text ein.'
+          text: 'Zwei Schaltflächen versenden E-Mails direkt aus der Rechnung: eine Zahlungserinnerung bei ausbleibender Zahlung oder eine Bestätigung des Zahlungseingangs. Die Angaben zur jeweiligen Zahlung setzt SeaTable automatisch in den Text ein.'
         - icon: 'bars'
-          headline: 'Statistiken & Umsatz'
-          text: 'Zehn vorbereitete Statistiken zeigen Kundenverteilung je Mitarbeiter, Umsatzpotenzial, Umsatz je Produkt und Monat sowie Rechnungs- und Zahlungsstatus. So sehen Sie jederzeit, wie viel Umsatz bezahlt ist und wie viele Forderungen noch offen sind.'
+          headline: 'Kalender, Karte & Kanban'
+          text: 'Der Kalender listet anstehende Kundentermine, die Karte zeigt Ihre Kunden nach Standort, beide farbig nach Umsatzpotenzial. Im Kanban verfolgen Sie Verkaufsphasen und den Zahlungsstatus der Forderungen, damit keine offene Rechnung untergeht.'
         - icon: 'lock'
           headline: 'Ansichten je Abteilung'
-          text: 'Jeder Vertriebsmitarbeiter sieht in seiner Ansicht nur die eigenen Kunden und Angebote. Die Finanzabteilung erhält eine Ansicht mit den Spalten, die sie braucht, das Marketing nur Kunden mit Opt-in. Zugriffsrechte regeln, wer was bearbeitet.'
+          text: 'Jeder Vertriebsmitarbeiter sieht in seiner Ansicht nur die eigenen Kunden, nach Priorität gruppiert. Die Finanzabteilung erhält eine Ansicht mit den Spalten, die sie braucht, das Marketing nur Kunden mit Opt-in. Rechte regeln, wer was bearbeitet.'
 
     - name: "customer-1"
       weight: 4
@@ -79,8 +79,8 @@ sections:
       items:
       - text: '**Kleingewerbe & Handwerk:** Als kostenlose Buchhaltung Vorlage für Kleingewerbe und Handwerk ersetzt sie Rechnungsordner und Excel-Listen. Sie sehen auf einen Blick, welcher Kunde noch zahlen muss.'
       - text: '**Kleine und mittlere Unternehmen:** Ob B2B oder B2C, Vertrieb und Buchhaltung arbeiten mit denselben Kundenstammdaten. Angebote werden ohne erneutes Abtippen zu Rechnungen.'
-      - text: '**Finanzabteilung & Debitorenbuchhaltung:** Eine eigene Ansicht bündelt Rechnungsnummer, Rechnungsbetrag, Zahlungsstatus und Zahlungseingang. Zahlungserinnerungen versenden Sie direkt per Schaltfläche.'
-      - text: '**Inhaber & Geschäftsführung:** Statistiken zu Umsatz pro Monat, Produkt und Zahlungsstatus zeigen, wie es um Cashflow und offene Forderungen steht, ohne dass jemand einen Bericht zusammenstellt.'
+      - text: '**Finanzabteilung & Debitorenbuchhaltung:** Eine eigene Ansicht zeigt nur die Spalten, die die Finanzabteilung braucht. Zahlungsstatus und Zahlungseingang pflegen Sie in den Rechnungen, Erinnerungen gehen per Schaltfläche raus.'
+      - text: '**Inhaber & Geschäftsführung:** Die nach Zahlungsstatus gruppierten Rechnungen und das Kanban zeigen, wie viele Forderungen offen sind, ohne dass jemand einen Bericht zusammenstellt.'
       image_position: [left]
       image: '/images/template_page_debitorenbuchhaltung_01.png'
       image_alt: 'CRM-Debitorenbuchhaltung in SeaTable: Kundentabelle mit Kundennummer, Mitarbeiter und rot oder grün markiertem Zahlungsstatus'
@@ -102,10 +102,10 @@ sections:
         text: 'In „Invoices“ öffnet die Schaltfläche „Create Invoice“ das Seitendesign-Plugin mit vorausgefüllter Rechnung, die Sie als PDF in der Spalte „Files“ speichern. Den Zahlungsstatus wählen Sie per Einfachauswahl, das Datum des Zahlungseingangs tragen Sie ein, und „Editor“ zeigt, wer zuletzt daran gearbeitet hat. Die Schaltflächen „Dunning Info“ und „Receipt of Payment“ senden Zahlungserinnerung oder Zahlungsbestätigung per E-Mail. Ansichten gruppieren alle Rechnungen nach Zahlungsstatus.'
         image: '/images/template_page_debitorenbuchhaltung_04.png'
         image_alt: 'Rechnungstabelle in SeaTable mit Zahlungsstatus, Datum des Zahlungseingangs und Schaltflächen für Mahnung und Zahlungsbestätigung'
-      - headline: 'Statistiken, Kalender, Karte, Kanban'
-        text: 'Zehn Statistiken zeigen Kundenverteilung, Umsatzpotenzial, Umsatz je Produkt und Monat, Rechnungsstatus und Umsatz nach Zahlungsstatus. Der Kalender listet anstehende Kundentermine, die Karte zeigt alle Kunden nach Standort, beide farbig nach Umsatzpotenzial. Im Kanban verfolgen Sie Verkaufsphasen und den Zahlungsstatus der Forderungen. Benachrichtigungsregeln informieren die Führungskraft, wenn sich das Umsatzpotenzial ändert, und Mitarbeiter zwei Tage vor einem Kundentermin.'
+      - headline: 'Kalender, Karte, Kanban und Benachrichtigungen'
+        text: 'Für Vertrieb und Buchhaltung stehen weitere Ansichten bereit. Der Kalender listet anstehende Kundentermine, die Karte zeigt alle Kunden nach Standort, beide farbig nach Umsatzpotenzial. Im Kanban verfolgen Sie Verkaufsphasen und den Zahlungsstatus der Forderungen. Benachrichtigungsregeln informieren die Führungskraft, wenn sich das Umsatzpotenzial ändert, und Mitarbeiter zwei Tage vor einem Kundentermin.'
         image: '/images/template_page_debitorenbuchhaltung_05.png'
-        image_alt: 'Statistiken der Debitorenbuchhaltung Vorlage mit Umsatz pro Monat, Umsatz je Produkt und Verteilung nach Zahlungsstatus'
+        image_alt: 'Kalender der Debitorenbuchhaltung Vorlage in SeaTable mit anstehenden Kundenterminen, farbig nach Umsatzpotenzial'
 
     - name: "content-6"
       weight: 12
@@ -115,7 +115,7 @@ sections:
       title: 'Ihre interaktive App für Forderungen'
       subtitle:
       items:
-      - text: 'Sie passen die Buchhaltung Vorlage an Ihre Abläufe an, ganz ohne Programmierkenntnisse. Ergänzen Sie zum Beispiel ein Zahlungsziel, lassen Sie die Fälligkeit per Formel aus Rechnungsdatum und Zahlungsziel berechnen und filtern Sie überfällige Rechnungen in einer eigenen Ansicht. Mit dem integrierten No-Code App Builder machen Sie aus Ihrer CRM-Debitorenbuchhaltung eine App: Der Vertrieb sieht Kunden und Angebote, die Buchhaltung offene Posten und Zahlungseingänge, die Geschäftsführung die Kennzahlen. Über die REST-API oder Automatisierungsplattformen wie Make, n8n und Zapier verbinden Sie SeaTable mit Shop, Zahlungsanbieter oder Ihrem Buchhaltungsprogramm.'
+      - text: 'Sie passen die Buchhaltung Vorlage an Ihre Abläufe an, ganz ohne Programmierkenntnisse. Ergänzen Sie zum Beispiel ein Zahlungsziel, lassen Sie die Fälligkeit per Formel aus Rechnungsdatum und Zahlungsziel berechnen und filtern Sie überfällige Rechnungen in einer eigenen Ansicht. Mit dem integrierten No-Code App Builder machen Sie aus Ihrer CRM-Debitorenbuchhaltung eine App: Der Vertrieb sieht Kunden und Angebote, die Buchhaltung offene Posten und Zahlungseingänge, die Geschäftsführung den Stand aller Forderungen. Über die REST-API oder Automatisierungsplattformen wie Make, n8n und Zapier verbinden Sie SeaTable mit Shop, Zahlungsanbieter oder Ihrem Buchhaltungsprogramm.'
       image: '/images/template_page_debitorenbuchhaltung_06.png'
       image_alt: 'Seitendesign-Plugin in SeaTable mit vorausgefüllter Rechnung aus der CRM-Debitorenbuchhaltung, bereit zum Export als PDF'
 
@@ -130,7 +130,7 @@ sections:
       weight: 16
       title: 'KI-gestützte Debitorenbuchhaltung'
       subtitle: 'Smarte Automatisierung'
-      description: 'Kann KI bei der Debitorenbuchhaltung helfen? Ja, die [KI-Funktionen]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) in SeaTable übernehmen in der CRM-Debitorenbuchhaltung Routinearbeit rund um Kunden, Rechnungen und Zahlungseingänge. Sie sortieren Kundennachrichten, lesen Angaben aus Texten und Bildern aus und fassen den Stand einer Forderung zusammen. So erstellen Sie Auswertungen und Mahntexte automatisch, und Ihr Team konzentriert sich auf die Fälle, die wirklich Aufmerksamkeit brauchen. Über alles entscheidet weiterhin Ihre Buchhaltung.'
+      description: 'Kann KI bei der Debitorenbuchhaltung helfen? Ja, die [KI-Funktionen]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) in SeaTable übernehmen in der CRM-Debitorenbuchhaltung Routinearbeit rund um Kunden, Rechnungen und Zahlungseingänge. Sie sortieren Kundennachrichten, lesen Angaben aus Texten und Bildern aus und fassen den Stand einer Forderung zusammen. So entwerfen Sie Mahntexte automatisch, und Ihr Team konzentriert sich auf die Fälle, die wirklich Aufmerksamkeit brauchen. Über alles entscheidet weiterhin Ihre Buchhaltung.'
       items:
       - headline: 'Kundenanfragen sortieren'
         text: 'Die KI-Funktion Classify ordnet Rückmeldungen von Kunden automatisch Kategorien wie Zahlungszusage, Reklamation, Ratenwunsch oder Rückfrage zur Rechnung zu. So sieht die Debitorenbuchhaltung sofort, welche offenen Posten geklärt werden müssen und wer im Team sich darum kümmert.'
@@ -162,7 +162,7 @@ sections:
       box-position: [right!]
       items:
       - headline: 'Mehr als eine Excel-Liste'
-        text: 'Verknüpfte Tabellen übernehmen Kundenstammdaten in Angebote und Rechnungen, Schaltflächen erzeugen Rechnungen und E-Mails, und der Zahlungsstatus färbt die Zeilen in allen Tabellen. Mehrere Personen arbeiten gleichzeitig an denselben Daten.'
+        text: 'Verknüpfte Tabellen übernehmen Kundenstammdaten in Angebote und Rechnungen, Schaltflächen erzeugen Rechnungen und E-Mails, und der Zahlungsstatus färbt die Zeilen bei Kunden, Angeboten und Rechnungen. Mehrere Personen arbeiten gleichzeitig an denselben Daten.'
       - headline: 'Ergänzt die Finanzbuchhaltung'
         text: 'Mit der CRM-Debitorenbuchhaltung arbeiten Vertrieb und Buchhaltung in SeaTable, die Buchungen laufen weiter in Ihrem Buchhaltungsprogramm. Per Excel-Export, REST-API oder Make, n8n und Zapier geben Sie die Daten weiter, ohne sie doppelt zu erfassen.'
       - headline: 'DSGVO-konforme Datenhaltung in Europa'
@@ -180,9 +180,9 @@ sections:
       - q: "Ersetzt die CRM-Debitorenbuchhaltung eine Buchhaltungssoftware?"
         a: 'Nein, die Vorlage ergänzt Ihre Finanzbuchhaltung, ersetzt sie aber nicht. SeaTable, eine KI No-Code Datenbank, organisiert Kunden, Rechnungen, Zahlungseingänge und Zahlungserinnerungen. Buchungen, Jahresabschluss und Umsatzsteuer bleiben in Ihrer Finanzbuchhaltung oder beim Steuerberater.'
       - q: "Wie behalte ich offene Rechnungen und Zahlungseingänge meiner Kunden im Blick?"
-        a: 'In der Vorlage hat jede Rechnung einen Zahlungsstatus und ein Datum für den Zahlungseingang. Ansichten gruppieren die Rechnungen nach Status, die Zeilenfarbe markiert Kunden im Mahnverfahren rot, und eine Statistik zeigt den Umsatz nach Zahlungsstatus. So sehen Sie offene Posten sofort.'
+        a: 'In der Vorlage hat jede Rechnung einen Zahlungsstatus und ein Datum für den Zahlungseingang. Ansichten gruppieren die Rechnungen nach Status, und die Zeilenfarbe markiert Kunden im Mahnverfahren rot. So sehen Sie offene Posten sofort.'
       - q: "Kann ich Zahlungserinnerungen per E-Mail direkt aus der Tabelle versenden?"
-        a: 'Ja, in der Tabelle „Invoices“ der Vorlage versendet die Schaltfläche „Dunning Info“ eine Zahlungserinnerung, „Receipt of Payment“ bestätigt den Zahlungseingang. Rechnungsdaten werden automatisch eingesetzt. Vorher richten Sie ein E-Mail-Konto in SeaTable ein, siehe [Hilfe]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}).'
+        a: 'Ja, in der Tabelle „Invoices“ der Vorlage versendet die Schaltfläche „Dunning Info“ eine Zahlungserinnerung, „Receipt of Payment“ bestätigt den Zahlungseingang. Die Angaben zur Zahlung werden automatisch eingesetzt. Vorher richten Sie ein E-Mail-Konto in SeaTable ein, siehe [Hilfe]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}).'
       - q: "Wie kann ich die CRM-Debitorenbuchhaltung im Team umsetzen?"
         a: 'SeaTable verbindet Vertrieb und Buchhaltung in einer Datenbank. Der Vertrieb pflegt Kunden und Angebote und fordert Rechnungen per Schaltfläche an, die Buchhaltung erstellt sie und pflegt den Zahlungsstatus. Eigene Ansichten und Zugriffsrechte legen fest, wer welche Spalten sieht.'
       - q: "Kann die Debitorenbuchhaltung Vorlage Skonto und Mahnstufen abbilden?"

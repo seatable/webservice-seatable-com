@@ -18,7 +18,7 @@ sections:
     - name: hero-5
       weight: 1
       title: 'Suivi des comptes clients : modèle CRM gratuit pour factures et créances'
-      text: 'Avec le modèle gratuit de SeaTable pour le suivi des comptes clients, vous gérez fiches clients, devis, factures et encaissements dans une base de données en ligne partagée. Il convient aux entreprises de toute taille, des artisans et TPE aux PME dotées d’un service financier. Un bouton transforme un devis accepté en facture, que le plugin Page Design génère au format PDF. La comptabilité met à jour le statut de paiement, et la couleur de la ligne montre à toute l’équipe quels clients font l’objet d’une relance. Des statistiques sur le chiffre d’affaires, le statut des factures et le statut de paiement affichent factures impayées et trésorerie d’un coup d’œil.'
+      text: 'Avec le modèle gratuit de SeaTable pour le suivi des comptes clients, vous gérez fiches clients, devis, factures et encaissements dans une base de données en ligne partagée. Il convient aux entreprises de toute taille, des artisans et TPE aux PME dotées d’un service financier. Un bouton transforme un devis accepté en facture, que le plugin Page Design génère au format PDF. La comptabilité met à jour le statut de paiement, et la couleur de la ligne montre à toute l’équipe quels clients font l’objet d’une relance. Une vue regroupée par statut de paiement affiche toutes les factures impayées d’un coup d’œil.'
       classes:
           - bg-white
       template: '9abcb338414a450b8f66'
@@ -44,13 +44,13 @@ sections:
           text: 'La comptabilité indique le statut de paiement de chaque facture et sa date d’encaissement. Vert signifie payé, rouge signifie relance en cours. La couleur apparaît aussi pour les clients et les devis : personne ne livre un client bloqué.'
         - icon: 'bell'
           headline: 'Relances clients en un clic'
-          text: 'Deux boutons envoient des e-mails directement depuis la facture : un rappel de paiement en cas de retard ou une confirmation d’encaissement. SeaTable insère automatiquement le montant de la facture et les données de paiement dans le texte.'
+          text: 'Deux boutons envoient des e-mails directement depuis la facture : un rappel de paiement en cas de retard ou une confirmation d’encaissement. SeaTable insère automatiquement dans le texte de l’e-mail les informations du paiement concerné.'
         - icon: 'bars'
-          headline: 'Statistiques et ventes'
-          text: 'Dix statistiques prêtes à l’emploi montrent la répartition des clients par collaborateur, le potentiel de ventes, le chiffre d’affaires par produit et par mois, le statut des factures et des paiements. Vous voyez ce qui est payé et ce qui reste dû.'
+          headline: 'Calendrier, carte et kanban'
+          text: 'Le calendrier liste les rendez-vous clients à venir, la carte situe vos clients, tous deux colorés selon le potentiel de ventes. Le kanban suit les étapes de vente et le statut de paiement des créances, pour qu’aucune facture impayée ne soit oubliée.'
         - icon: 'lock'
           headline: 'Une vue pour chaque service'
-          text: 'Chaque commercial ne voit dans sa vue que ses propres clients et devis. Le service financier dispose d’une vue avec les colonnes utiles, le marketing uniquement des clients ayant donné leur accord. Les droits d’accès règlent qui modifie quoi.'
+          text: 'Chaque commercial ne voit dans sa vue que ses propres clients, groupés par priorité. Le service financier dispose d’une vue avec les colonnes utiles, le marketing uniquement des clients ayant donné leur accord. Des droits règlent qui modifie quoi.'
 
     - name: "customer-1"
       weight: 4
@@ -79,8 +79,8 @@ sections:
       items:
       - text: '**TPE, artisans et auto-entrepreneurs :** ce modèle de comptabilité gratuit remplace classeurs de factures et listes Excel. Vous voyez d’un coup d’œil quel client doit encore vous payer, et depuis quand.'
       - text: '**PME :** en B2B comme en B2C, ventes et comptabilité travaillent avec les mêmes fiches clients. Les devis acceptés deviennent des factures sans ressaisie, et chacun voit où en est le paiement.'
-      - text: '**Service financier :** pour le suivi des comptes clients, une vue dédiée regroupe numéro et montant de facture, statut de paiement et date d’encaissement. Vous envoyez les rappels de paiement directement par bouton.'
-      - text: '**Dirigeants :** des statistiques sur le chiffre d’affaires par mois, par produit et par statut de paiement montrent l’état de la trésorerie et des encours clients, sans que personne ne prépare de rapport.'
+      - text: '**Service financier :** pour le suivi des comptes clients, une vue dédiée n’affiche que les colonnes utiles au service financier. Statut de paiement et date d’encaissement se gèrent dans les factures, les rappels partent par bouton.'
+      - text: '**Dirigeants :** les factures regroupées par statut de paiement et le kanban montrent le volume des encours et des relances en cours, sans que personne ne prépare de rapport.'
       image_position: [left]
       image: '/images/template_page_debitorenbuchhaltung_01.png'
       image_alt: 'Suivi des comptes clients dans SeaTable : table clients avec numéro, collaborateur et statut de paiement en rouge ou vert'
@@ -102,10 +102,10 @@ sections:
         text: 'Dans « Invoices », le bouton « Create Invoice » ouvre le plugin Page Design avec une facture pré-remplie, que vous enregistrez en PDF dans la colonne « Files ». Vous choisissez le statut dans « Payment Status », saisissez la date d’encaissement dans « date of Payment », et « Editor » indique qui a travaillé sur la facture en dernier. Les boutons « Dunning Info » et « Receipt of Payment » envoient un rappel ou une confirmation de paiement par e-mail. Des vues regroupent les factures par statut.'
         image: '/images/template_page_debitorenbuchhaltung_04.png'
         image_alt: 'Table des factures dans SeaTable avec statut de paiement, date d’encaissement et boutons de relance et de confirmation'
-      - headline: 'Statistiques des créances, calendrier, carte et kanban'
-        text: 'Dans ce tableau de suivi des paiements clients, dix statistiques montrent la répartition des clients, le potentiel de ventes, le chiffre d’affaires par produit et par mois, le statut des factures et des paiements. Le calendrier liste les rendez-vous clients, la carte situe les clients, en couleur selon le potentiel. Le kanban suit les étapes de vente et le statut de paiement. Des règles de notification alertent le responsable si le potentiel change, et les collaborateurs deux jours avant un rendez-vous.'
+      - headline: 'Calendrier, carte, kanban et notifications'
+        text: 'Dans ce tableau de suivi des paiements clients, d’autres vues aident les ventes et la comptabilité. Le calendrier liste les rendez-vous clients, la carte situe les clients, en couleur selon le potentiel. Le kanban suit les étapes de vente et le statut de paiement. Des règles de notification alertent le responsable si le potentiel change, et les collaborateurs deux jours avant un rendez-vous.'
         image: '/images/template_page_debitorenbuchhaltung_05.png'
-        image_alt: 'Statistiques du tableau de suivi des paiements clients : chiffre d’affaires par mois, par produit et par statut de paiement'
+        image_alt: 'Calendrier du modèle de suivi des paiements clients dans SeaTable : rendez-vous clients en couleur selon le potentiel'
 
     - name: "content-6"
       weight: 12
@@ -130,7 +130,7 @@ sections:
       weight: 16
       title: 'Suivi des comptes clients avec l’IA'
       subtitle: 'Automatisation intelligente'
-      description: 'L’IA peut-elle aider à gérer les créances clients ? Oui : les [fonctions d’IA]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) de SeaTable prennent en charge, dans le suivi des comptes clients, les tâches répétitives autour des clients, des factures et des encaissements. Elles trient les messages des clients, extraient des informations de textes et d’images et résument l’état d’une créance. Vous produisez ainsi analyses et textes de relance automatiquement, et votre équipe se concentre sur les cas qui le méritent. Votre comptabilité garde la décision finale.'
+      description: 'L’IA peut-elle aider à gérer les créances clients ? Oui : les [fonctions d’IA]({{< relref "pages/landing-pages/use-cases/ai-automations" >}}) de SeaTable prennent en charge, dans le suivi des comptes clients, les tâches répétitives autour des clients, des factures et des encaissements. Elles trient les messages des clients, extraient des informations de textes et d’images et résument l’état d’une créance. Vous rédigez ainsi vos textes de relance automatiquement, et votre équipe se concentre sur les cas qui le méritent. Votre comptabilité garde la décision finale.'
       items:
       - headline: 'Trier les retours clients'
         text: 'La fonction d’IA Classify attribue automatiquement les réponses des clients à des catégories comme promesse de paiement, réclamation, demande d’échéancier ou question sur la facture. Le service comptable voit aussitôt quelles factures impayées sont à clarifier et qui s’en charge.'
@@ -162,7 +162,7 @@ sections:
       box-position: [right!]
       items:
       - headline: 'Plus qu’un simple fichier Excel'
-        text: 'Les tables liées reprennent les fiches clients dans les devis et les factures, des boutons génèrent factures et e-mails, et le statut de paiement colore les lignes dans toutes les tables. Plusieurs personnes travaillent en même temps sur les mêmes données.'
+        text: 'Les tables liées reprennent les fiches clients dans les devis et les factures, des boutons génèrent factures et e-mails, et le statut de paiement colore les lignes des clients, devis et factures. Plusieurs personnes travaillent en même temps sur les mêmes données.'
       - headline: 'Complète votre comptabilité'
         text: 'Avec le modèle, ventes et comptabilité travaillent dans SeaTable, tandis que les écritures restent dans votre logiciel de comptabilité. Export Excel, API REST, Make, n8n ou Zapier transmettent les données sans double saisie.'
       - headline: 'Données hébergées en Europe'
@@ -180,9 +180,9 @@ sections:
       - q: "Un CRM comptes clients peut-il remplacer un logiciel de comptabilité ?"
         a: 'Non, le modèle complète votre comptabilité mais ne la remplace pas. SeaTable, base de données no-code IA, organise clients, factures, encaissements et rappels de paiement. Écritures comptables, bilan annuel et déclarations de TVA restent dans votre logiciel de comptabilité ou chez votre expert-comptable.'
       - q: "Comment suivre les factures impayées et les paiements de mes clients ?"
-        a: 'Dans le modèle de suivi des factures clients de SeaTable, chaque facture a un statut de paiement et une date d’encaissement. Des vues regroupent les factures par statut, la couleur de ligne signale en rouge les clients en relance et une statistique montre le chiffre d’affaires par statut de paiement.'
+        a: 'Dans le modèle de suivi des factures clients de SeaTable, chaque facture a un statut de paiement et une date d’encaissement. Des vues regroupent les factures par statut, et la couleur de ligne signale en rouge les clients en relance.'
       - q: "Peut-on envoyer les relances clients par e-mail depuis le tableau ?"
-        a: 'Oui, dans la table « Invoices » du modèle, le bouton « Dunning Info » envoie un rappel de paiement et « Receipt of Payment » confirme l’encaissement. Les données de facture sont insérées automatiquement. Configurez d’abord un compte e-mail dans SeaTable, voir l’[aide]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}).'
+        a: 'Oui, dans la table « Invoices » du modèle, le bouton « Dunning Info » envoie un rappel de paiement et « Receipt of Payment » confirme l’encaissement. Les informations de paiement sont insérées automatiquement. Configurez d’abord un compte e-mail dans SeaTable, voir l’[aide]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}).'
       - q: "Comment organiser la gestion des créances clients en équipe ?"
         a: 'SeaTable réunit ventes et comptabilité dans une même base de données. Les commerciaux gèrent clients et devis et demandent les factures par bouton ; la comptabilité les établit et tient à jour le statut de paiement. Vues et droits d’accès définissent qui voit quelles colonnes.'
       - q: "Le modèle gère-t-il l’escompte et les niveaux de relance ?"
