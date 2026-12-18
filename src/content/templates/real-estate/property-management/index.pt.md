@@ -47,8 +47,8 @@ sections:
           headline: 'Permissões por equipa'
           text: 'As vistas partilhadas com colunas ocultas determinam quem vê os dados dos inquilinos e as contas bancárias. As permissões de coluna definem quem os pode editar. Contabilidade e porteiros trabalham na mesma carteira sem ver mais do que precisam.'
         - icon: 'pencil'
-          headline: 'Manutenção por prioridade'
-          text: 'Tarefas regulares como a limpeza das escadas, a limpeza da chaminé ou a revisão da caldeira surgem ao lado de avarias urgentes como um vidro partido. As urgências recebem maior prioridade e cada trabalho é atribuído a um porteiro ou a uma empresa.'
+          headline: 'Manutenção sob controlo'
+          text: 'Tarefas regulares como a limpeza das escadas, a limpeza da chaminé ou a revisão da caldeira surgem ao lado de avarias urgentes como um vidro partido. Cada trabalho tem data, responsável e uma caixa de «concluído», e as urgências vêm primeiro.'
         - icon: 'bell'
           headline: 'Documentos e organização'
           text: 'Outras duas tabelas reúnem documentos importantes, como contratos de arrendamento, e informações úteis sobre questões de organização. Papéis e notas ficam no mesmo sistema que imóveis e inquilinos, e toda a equipa os encontra depressa.'
@@ -84,7 +84,7 @@ sections:
       - text: '**Administradores de condomínios:** Acrescente tabelas para condóminos, quotas e deliberações da assembleia e alargue o modelo à administração de condomínios e prédios em propriedade horizontal.'
       image_position: [left]
       image: '/images/template_page_immobilienverwaltung_01.png'
-      image_alt: 'Modelo de gestão de arrendamentos no SeaTable: vista de galeria dos imóveis com foto, morada, tipologia e inquilinos'
+      image_alt: 'Modelo de gestão de arrendamentos no SeaTable: ficha do imóvel com morada, tipo, fotos, equipamento e rendas ligadas'
 
     - name: "content-25"
       weight: 10
@@ -94,19 +94,19 @@ sections:
       - headline: 'Tabela «Objects»: todos os imóveis num relance'
         text: 'A tabela «Objects» (imóveis) reúne cada apartamento e cada moradia da sua carteira com morada, tipologia, área, equipamento como varanda ou cozinha equipada e a indicação de mobilado ou não. As colunas ligadas mostram os inquilinos atuais e todas as avarias da fração. Ao agrupar por tipo de imóvel, vê de imediato como a carteira se divide entre apartamentos e moradias e, com um clique, passa aos inquilinos ou às reparações em aberto.'
         image: '/images/template_page_immobilienverwaltung_02.png'
-        image_alt: 'Tabela Objects do modelo SeaTable com morada, tipologia, fotos, equipamento e inquilinos ligados a cada imóvel arrendado'
+        image_alt: 'Tabela Objects do modelo SeaTable agrupada por tipo de imóvel, com morada, fotos e equipamento como varanda ou elevador'
       - headline: 'Tabelas «Tenants» e «Rent» para inquilinos e rendas'
-        text: '«Tenants» (inquilinos) guarda o nome, a fração ocupada, o telefone, os dados bancários, a idade e a profissão de cada inquilino. A tabela «Rent» (rendas) regista todos os meses as rendas pagas e liga-as ao inquilino e ao imóvel. Filtre por mês ou por imóvel para verificar os rendimentos e detetar pagamentos em falta. Com uma coluna de estado «em dívida» ou «paga», obtém ainda um controlo das rendas em atraso.'
+        text: '«Tenants» (inquilinos) guarda o nome, a fração ocupada, o telefone, os dados bancários, a idade e a profissão de cada inquilino. A tabela «Rent» (rendas) regista todos os meses as rendas pagas e liga-as ao inquilino e ao imóvel. Filtre por mês ou por imóvel para verificar os rendimentos e detetar pagamentos em falta. A data de vencimento e um estado como «Paid» mostram que rendas entraram, com o total mensal no fundo.'
         image: '/images/template_page_immobilienverwaltung_03.png'
-        image_alt: 'Tabela Rent no SeaTable com as rendas pagas todos os meses, ligadas aos inquilinos e aos imóveis do modelo de arrendamento'
+        image_alt: 'Tabela Rent no SeaTable com imóveis ligados, renda mensal, data de vencimento e o total de todos os rendimentos de rendas'
       - headline: 'Como organizo a manutenção e as reparações?'
-        text: 'Com a tabela «Maintenance» (manutenção), regista num só lugar as tarefas regulares e as avarias urgentes de cada imóvel. A limpeza das escadas, a limpeza da chaminé e a revisão da caldeira seguem um calendário fixo, enquanto um vidro partido ou uma torneira a pingar recebe maior prioridade. Para cada trabalho indica o porteiro ou a empresa responsável. Para um plano fixo de zeladoria, complemente com o nosso modelo de [serviços de limpeza]({{< relref "templates/real-estate/janitorial-services" >}}).'
+        text: 'Com a tabela «Maintenance» (manutenção), regista num só lugar as tarefas regulares e as avarias urgentes de cada imóvel. A limpeza das escadas, a limpeza da chaminé e a revisão da caldeira seguem um calendário fixo, enquanto um vidro partido ou uma torneira a pingar tem de ser reparado de imediato. Cada trabalho recebe data e responsável, porteiro ou empresa, e é assinalado como concluído no fim. Para um plano fixo de zeladoria, complemente com o nosso modelo de [serviços de limpeza]({{< relref "templates/real-estate/janitorial-services" >}}).'
         image: '/images/template_page_immobilienverwaltung_04.png'
-        image_alt: 'Tabela Maintenance no SeaTable com trabalhos de manutenção, prioridade, empresa responsável e imóvel afetado pela avaria'
+        image_alt: 'Trabalho na tabela Maintenance com assunto, imóvel ligado, data, responsável e caixa de verificação de trabalho concluído'
       - headline: 'Documentos e organização no mesmo lugar'
         text: 'As tabelas cinco e seis reúnem documentos importantes e informações úteis sobre questões de organização. Guarde contratos, autos de entrega ou apólices de seguro como ficheiro e registe o que a sua equipa consulta com frequência. Acrescente colunas para início do contrato, pré-aviso ou data de termo, e um filtro por data lembra-lhe os prazos seguintes. Assim, o conhecimento sobre os seus arrendamentos fica no sistema e não em caixas de correio individuais.'
         image: '/images/template_page_immobilienverwaltung_05.png'
-        image_alt: 'Tabela de documentos do modelo no SeaTable com contratos e papéis guardados para cada um dos imóveis arrendados da carteira'
+        image_alt: 'Janela para carregar ficheiros no SeaTable e guardar contratos e outros documentos diretamente no modelo de arrendamentos'
 
     - name: "content-6"
       weight: 12
@@ -116,9 +116,9 @@ sections:
       title: 'A sua app de gestão de imóveis'
       subtitle:
       items:
-      - text: 'O modelo é um ponto de partida que adapta aos seus processos sem programar. Acrescente colunas para o valor da renda, a quota de condomínio, a caução ou a última atualização da renda, distinga habitações de espaços comerciais ou crie uma tabela para visitas. Com o app builder no-code integrado, transforma o modelo numa app de gestão de imóveis: os porteiros só veem os seus trabalhos, os inquilinos comunicam avarias através de um formulário e a direção acompanha os rendimentos por prédio. Com Make, n8n ou Zapier, liga a base de dados ao e-mail, à contabilidade ou ao calendário.'
+      - text: 'O modelo é um ponto de partida que adapta aos seus processos sem programar. Acrescente colunas para o valor da renda, a quota de condomínio, a caução ou a última atualização da renda, distinga habitações de espaços comerciais ou crie uma tabela para visitas. Com o app builder no-code integrado, transforma o modelo numa app de gestão de imóveis: os porteiros só veem os seus trabalhos, os inquilinos comunicam avarias através de um formulário e a direção acompanha os rendimentos por prédio. Uma vista de mapa mostra cada imóvel com a sua foto na planta da cidade, e com Make, n8n ou Zapier liga a base de dados ao e-mail ou à contabilidade.'
       image: '/images/template_page_immobilienverwaltung_06.png'
-      image_alt: 'App builder no-code no SeaTable com páginas de trabalhos de manutenção, formulário de avarias e lista de imóveis arrendados'
+      image_alt: 'Vista de mapa no SeaTable com a localização dos imóveis arrendados e pré-visualização de fotos, adicionada com um plugin'
 
     - name: "banner-3"
       weight: 15
@@ -149,7 +149,7 @@ sections:
         text: 'Com Custom Prompt, dá à IA as suas próprias instruções. Peça-lhe que redija uma resposta cordial a um inquilino, que transforme uma participação de avaria numa ordem de trabalho clara ou que verifique se todos os dados obrigatórios de cada imóvel estão completos.'
         icon: wand-magic-sparkles
       - headline: 'Vistas de estado com IA'
-        text: 'As vistas de estado com IA analisam automaticamente a sua carteira. Com base na prioridade, no responsável e na data, a IA mostra que trabalhos de manutenção estão concluídos, que reparações estão em aberto há demasiado tempo e que imóveis exigem uma intervenção urgente.'
+        text: 'As vistas de estado com IA analisam automaticamente a sua carteira. Com base na data, no responsável e no estado concluído, a IA mostra que trabalhos de manutenção estão concluídos, que reparações estão em aberto há demasiado tempo e que imóveis exigem uma intervenção urgente.'
         icon: arrow-right
 
     - name: "content-13"
@@ -189,7 +189,7 @@ sections:
       - q: "Posso importar o meu Excel de inquilinos para o modelo de arrendamentos?"
         a: 'Sim, pode importar as suas listas de imóveis e inquilinos em Excel ou CSV para o SeaTable e ligar depois os registos aos imóveis e às rendas. Encontra as instruções passo a passo no nosso [centro de ajuda]({{< relref "help/startseite/import-von-daten/import-von-excel-dateien-in-seatable" >}}).'
       - q: "É possível automatizar avisos e tarefas na gestão de arrendamentos?"
-        a: 'Sim, as automatizações do SeaTable enviam, por exemplo, uma notificação assim que é criada uma avaria urgente. Com Make, n8n ou Zapier, liga também a contabilidade ou o e-mail. O modelo não inclui uma reconciliação bancária automática com as suas contas.'
+        a: 'Sim, as automatizações do SeaTable enviam, por exemplo, uma notificação assim que é criado um novo trabalho de manutenção. Com Make, n8n ou Zapier, liga também a contabilidade ou o e-mail. O modelo não inclui uma reconciliação bancária automática com as suas contas.'
       - q: "O modelo está em inglês: posso passá-lo para português?"
         a: 'Sim, pode mudar o nome de tabelas, colunas e opções do modelo com um clique, por exemplo «Objects» para «Imóveis» ou «Rent» para «Rendas». As ligações entre as tabelas mantêm-se, e a interface do SeaTable está disponível em português para toda a sua equipa.'
 

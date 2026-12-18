@@ -44,8 +44,8 @@ sections:
           headline: 'Permissions for teams'
           text: 'Shared views with hidden columns decide who can see tenant records and bank details in the first place. Column permissions define who may edit them. Accounts staff and caretakers work in the same portfolio without seeing more than they need.'
         - icon: 'pencil'
-          headline: 'Maintenance by priority'
-          text: 'Recurring jobs such as stairwell cleaning, chimney sweeping and boiler servicing sit next to urgent repairs like a broken window. Urgent cases get a higher priority, and every job is assigned to a caretaker or an outside contractor.'
+          headline: 'Maintenance jobs in view'
+          text: 'Recurring jobs such as stairwell cleaning, chimney sweeping and boiler servicing sit next to urgent repairs like a broken window. Every job has a date, a person responsible and a done checkbox, and urgent cases always go to the top.'
         - icon: 'bell'
           headline: 'Documents & organization'
           text: 'Two further tables hold important documents such as leases plus useful notes on organizational matters. Paperwork and know-how live in the same system as your units and tenants, so everyone on the team can find them quickly when needed.'
@@ -81,7 +81,7 @@ sections:
       - text: '**HOA and condo managers:** Add tables for owners, service charges and meeting resolutions to extend the template for owners’ associations and shared residential buildings.'
       image_position: [left]
       image: '/images/template_page_immobilienverwaltung_01.png'
-      image_alt: 'Property management template in SeaTable: gallery view of rental units with photo, address, property type and tenants'
+      image_alt: 'Property management template in SeaTable: unit record with address, type, photos, amenities and linked rent payments'
 
     - name: "content-25"
       weight: 10
@@ -91,19 +91,19 @@ sections:
       - headline: 'The “Objects” table: every rental unit at a glance'
         text: 'The “Objects” table lists every apartment and house in your portfolio with address, property type, size, amenities such as a balcony or fitted kitchen, and whether the unit is let furnished. Linked columns show the current tenants and every maintenance case for that unit. Grouped by property type, you see straight away how your portfolio splits into apartments and houses, and one click takes you to the tenants or to open repairs.'
         image: '/images/template_page_immobilienverwaltung_02.png'
-        image_alt: 'Objects table in the SeaTable template with address, property type, photos, amenities and linked tenants per rental unit'
+        image_alt: 'Objects table in the SeaTable template grouped by property type, with address, photos and amenities such as balcony or lift'
       - headline: 'The “Tenants” and “Rent” tables for people and payments'
-        text: '“Tenants” holds the name, rented unit, phone number, bank details, age and occupation of each tenant. The “Rent” table records the rent paid every month and links each payment to tenant and unit. Filter by month or by unit to check rental income and spot missing payments. Add a status column with “open” or “paid” and you have a simple overview of outstanding rent across your whole portfolio.'
+        text: '“Tenants” holds the name, rented unit, phone number, bank details, age and occupation of each tenant. The “Rent” table records the rent paid every month and links each payment to tenant and unit. Filter by month or by unit to check rental income and spot missing payments. Due date and a status such as “Paid” show which rent has come in, and the total of all monthly rents appears below.'
         image: '/images/template_page_immobilienverwaltung_03.png'
-        image_alt: 'Rent table in SeaTable with monthly rent payments linked to tenants and rental units in the property management template'
+        image_alt: 'Rent table in SeaTable with linked rental units, monthly rent, due date and the total of all rental income in the template'
       - headline: 'How do I organize maintenance and repairs?'
-        text: 'With the “Maintenance” table you record recurring jobs and urgent damage for every rental unit in one place. Stairwell cleaning, chimney sweeping and boiler servicing run on a schedule, while a broken window or a dripping tap gets a higher priority. For each job you enter the caretaker or contractor responsible. For a fixed caretaker schedule, add our [janitorial services template]({{< relref "templates/real-estate/janitorial-services" >}}).'
+        text: 'With the “Maintenance” table you record recurring jobs and urgent damage for every rental unit in one place. Stairwell cleaning, chimney sweeping and boiler servicing run on a schedule, while a broken window or a dripping tap needs fixing right away. Each job gets a date and a caretaker or contractor responsible and is ticked off once done. For a fixed caretaker schedule, add our [janitorial services template]({{< relref "templates/real-estate/janitorial-services" >}}).'
         image: '/images/template_page_immobilienverwaltung_04.png'
-        image_alt: 'Maintenance table in SeaTable with maintenance jobs, priority, responsible contractor and the affected rental unit'
+        image_alt: 'Maintenance job in the Maintenance table with issue, linked rental unit, date, person responsible and a done checkbox'
       - headline: 'Keep documents and organizational notes together'
         text: 'Tables five and six collect important documents and useful information on organizational matters. Store leases, check-in reports or insurance papers as files and note down what your team needs to look up regularly. Add columns for lease start, notice period or expiry date, and a date filter reminds you of upcoming deadlines. Knowledge about your rental management stays in the system instead of in individual inboxes.'
         image: '/images/template_page_immobilienverwaltung_05.png'
-        image_alt: 'Documents table of the template in SeaTable with stored leases and paperwork for the individual rental units'
+        image_alt: 'File upload dialog in SeaTable for storing leases and other documents directly in the property management template'
 
     - name: "content-6"
       weight: 12
@@ -113,9 +113,9 @@ sections:
       title: 'Your own property management app'
       subtitle:
       items:
-      - text: 'The property management template is a starting point that you adapt to your processes without any coding. Add columns for base rent, service charge advances, security deposit or the last rent increase, separate residential and commercial units, or create a table for viewings. With the built-in no-code app builder you turn the template into an app for your property management team: caretakers see only their maintenance jobs, tenants report damage through a form and management gets an overview of rental income per property. Make, n8n or Zapier connect the database to email, accounting or your calendar.'
+      - text: 'The property management template is a starting point that you adapt to your processes without any coding. Add columns for base rent, service charge advances, security deposit or the last rent increase, separate residential and commercial units, or create a table for viewings. With the built-in no-code app builder you turn the template into an app for your property management team: caretakers see only their maintenance jobs, tenants report damage through a form and management gets an overview of rental income per property. A map view shows every property with its photo on a city map, and Make, n8n or Zapier connect the database to email or accounting.'
       image: '/images/template_page_immobilienverwaltung_06.png'
-      image_alt: 'No-code app builder in SeaTable with pages for maintenance jobs, a damage report form and an overview of rental units'
+      image_alt: 'Map view in SeaTable showing the locations of rental units with photo previews, added to the template via a plugin'
 
     - name: "banner-3"
       weight: 15
@@ -146,7 +146,7 @@ sections:
         text: 'With Custom Prompt you give the AI your own instructions. Have it draft a polite reply to a tenant, turn a damage report into a clear work order for a contractor, or check whether all required details are complete for every single rental unit in your portfolio.'
         icon: wand-magic-sparkles
       - headline: 'Use AI-powered status views'
-        text: 'AI-powered status views analyze your whole portfolio automatically. Based on priority, assignee and date, the AI shows which maintenance jobs are done, which repairs have been open for too long and which properties need urgent attention from your team this week.'
+        text: 'AI-powered status views analyze your whole portfolio automatically. Based on date, assignee and done status, the AI shows which maintenance jobs are done, which repairs have been open for too long and which properties need urgent attention from your team this week.'
         icon: arrow-right
 
     - name: "content-13"
@@ -186,7 +186,7 @@ sections:
       - q: "Can I import a tenant spreadsheet into the property management template?"
         a: 'Yes, you can import existing unit and tenant lists as Excel or CSV files into SeaTable and then link the records to units and rent payments. You will find step-by-step instructions in our [help center]({{< relref "help/startseite/import-von-daten/import-von-excel-dateien-in-seatable" >}}).'
       - q: "Can I automate reminders and workflows in rental management?"
-        a: 'Yes, automations in SeaTable send a notification, for example, when a new maintenance case with high priority comes in. Make, n8n or Zapier connect accounting tools or email as well, so routine steps run without manual work. The template does not include direct bank reconciliation.'
+        a: 'Yes, automations in SeaTable send a notification, for example, when a new maintenance job is created. Make, n8n or Zapier connect accounting tools or email as well, so routine steps run without manual work. The template does not include direct bank reconciliation.'
       - q: "Can I rename the tables and columns in the template?"
         a: 'Yes, you can rename every table, column and option in the property management template with a click, for example “Objects” to “Units” or “Rent” to “Rent roll”. Links between the tables are kept, so you can match the template to the terms your team already uses.'
 

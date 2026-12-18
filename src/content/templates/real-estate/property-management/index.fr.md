@@ -47,8 +47,8 @@ sections:
           headline: 'Droits d’accès par équipe'
           text: 'Des vues partagées aux colonnes masquées déterminent qui voit les données des locataires et leurs coordonnées bancaires. Les droits par colonne fixent qui peut les modifier. Comptables et gardiens travaillent sur le même parc, sans en voir trop.'
         - icon: 'pencil'
-          headline: 'Entretien par priorité'
-          text: 'Les tâches récurrentes comme le nettoyage des parties communes, le ramonage ou l’entretien de la chaudière côtoient les urgences comme une vitre cassée. Les urgences reçoivent une priorité plus haute, et chaque intervention a un responsable.'
+          headline: 'Interventions sous contrôle'
+          text: 'Les tâches récurrentes comme le ménage des parties communes, le ramonage ou l’entretien de la chaudière côtoient les urgences comme une vitre cassée. Chaque intervention a une date, un responsable et une case « terminé », et les urgences d’abord.'
         - icon: 'bell'
           headline: 'Documents et organisation'
           text: 'Deux autres tables regroupent les documents importants comme les baux ainsi que des informations utiles sur l’organisation. Pièces et consignes se trouvent dans le même outil que vos biens et locataires, et toute l’équipe les retrouve vite.'
@@ -84,7 +84,7 @@ sections:
       - text: '**Syndics de copropriété :** ajoutez des tables pour les copropriétaires, les appels de charges et les décisions d’assemblée générale pour adapter le modèle à la copropriété.'
       image_position: [left]
       image: '/images/template_page_immobilienverwaltung_01.png'
-      image_alt: 'Modèle de gestion locative dans SeaTable : vue galerie des biens loués avec photo, adresse, type de bien et locataires'
+      image_alt: 'Modèle de gestion locative dans SeaTable : fiche d’un bien avec adresse, type, photos, équipements et loyers liés'
 
     - name: "content-25"
       weight: 10
@@ -94,19 +94,19 @@ sections:
       - headline: 'Table « Objects » : vos biens loués d’un coup d’œil'
         text: 'La table « Objects » (biens) recense chaque appartement et chaque maison de votre parc avec adresse, type de bien, surface, équipements comme un balcon ou une cuisine équipée, et la mention meublé ou non. Des colonnes liées affichent les locataires actuels et toutes les interventions du logement. Regroupés par type de bien, vos biens montrent tout de suite la répartition entre appartements et maisons, et un clic vous mène aux locataires ou aux réparations en cours.'
         image: '/images/template_page_immobilienverwaltung_02.png'
-        image_alt: 'Table Objects du modèle SeaTable avec adresse, type de bien, photos, équipements et locataires liés pour chaque logement'
+        image_alt: 'Table Objects du modèle SeaTable regroupée par type de bien, avec adresse, photos et équipements comme balcon ou ascenseur'
       - headline: 'Tables « Tenants » et « Rent » : locataires et loyers'
-        text: '« Tenants » (locataires) contient le nom, le logement occupé, le téléphone, les coordonnées bancaires, l’âge et la profession de chaque locataire. La table « Rent » (loyers) enregistre chaque mois les loyers payés et les relie au locataire et au logement. Filtrez par mois ou par bien pour contrôler vos revenus locatifs et repérer les paiements manquants. Avec une colonne de statut « à payer » ou « payé », vous obtenez un suivi des impayés.'
+        text: '« Tenants » (locataires) contient le nom, le logement occupé, le téléphone, les coordonnées bancaires, l’âge et la profession de chaque locataire. La table « Rent » (loyers) enregistre chaque mois les loyers payés et les relie au locataire et au logement. Filtrez par mois ou par bien pour contrôler vos revenus locatifs et repérer les paiements manquants. Date d’échéance et statut comme « Paid » montrent les loyers encaissés, avec le total des loyers mensuels en bas.'
         image: '/images/template_page_immobilienverwaltung_03.png'
-        image_alt: 'Table Rent dans SeaTable avec les loyers payés chaque mois, reliés aux locataires et aux biens du modèle de gestion locative'
+        image_alt: 'Table Rent dans SeaTable avec les biens liés, le loyer mensuel, la date d’échéance et le total des revenus locatifs'
       - headline: 'Comment organiser l’entretien et les réparations ?'
-        text: 'La table « Maintenance » (entretien) regroupe les tâches récurrentes et les sinistres urgents de chaque logement au même endroit. Nettoyage des parties communes, ramonage et entretien de la chaudière reviennent à intervalles fixes, tandis qu’une vitre cassée ou un robinet qui fuit reçoit une priorité plus haute. Pour chaque intervention, vous indiquez le gardien ou l’entreprise responsable. Pour un planning de gardiennage, complétez avec notre modèle [Conciergerie]({{< relref "templates/real-estate/janitorial-services" >}}).'
+        text: 'La table « Maintenance » (entretien) regroupe les tâches récurrentes et les sinistres urgents de chaque logement au même endroit. Nettoyage des parties communes, ramonage et entretien de la chaudière reviennent à intervalles fixes, tandis qu’une vitre cassée ou un robinet qui fuit doit être réparé sans attendre. Chaque intervention reçoit une date et un responsable, gardien ou entreprise, puis est cochée une fois terminée. Pour un planning de gardiennage, complétez avec notre modèle [Conciergerie]({{< relref "templates/real-estate/janitorial-services" >}}).'
         image: '/images/template_page_immobilienverwaltung_04.png'
-        image_alt: 'Table Maintenance dans SeaTable avec interventions, priorité, prestataire responsable et logement concerné par la réparation'
+        image_alt: 'Intervention dans la table Maintenance avec objet, logement lié, date, responsable et case à cocher « terminé »'
       - headline: 'Documents et organisation au même endroit'
         text: 'Les tables cinq et six rassemblent les documents importants et les informations utiles sur l’organisation. Classez baux, états des lieux ou attestations d’assurance comme fichiers et notez ce que votre équipe doit consulter régulièrement. Ajoutez des colonnes pour la date d’effet du bail, le préavis ou l’échéance, et un filtre par date vous rappelle les prochaines échéances. Le savoir de votre agence reste dans l’outil et non dans des boîtes mail.'
         image: '/images/template_page_immobilienverwaltung_05.png'
-        image_alt: 'Table des documents du modèle dans SeaTable avec les baux et pièces justificatives classés pour chaque bien loué du parc'
+        image_alt: 'Fenêtre d’ajout de fichiers dans SeaTable pour classer baux et autres documents directement dans le modèle de gestion'
 
     - name: "content-6"
       weight: 12
@@ -116,9 +116,9 @@ sections:
       title: 'Votre application de gestion de biens'
       subtitle:
       items:
-      - text: 'Le modèle est un point de départ que vous adaptez à vos processus sans programmer. Ajoutez des colonnes pour le loyer hors charges, la provision sur charges, le dépôt de garantie ou la dernière révision du loyer selon l’IRL, distinguez logements et locaux commerciaux ou créez une table pour les visites. Avec le générateur d’applications no-code intégré, vous en faites une application de gestion de biens : les gardiens ne voient que leurs interventions, les locataires signalent un sinistre via un formulaire et la direction suit les revenus par immeuble. Make, n8n ou Zapier relient la base à vos e-mails, à la comptabilité ou à l’agenda.'
+      - text: 'Le modèle est un point de départ que vous adaptez à vos processus sans programmer. Ajoutez des colonnes pour le loyer hors charges, la provision sur charges, le dépôt de garantie ou la dernière révision du loyer selon l’IRL, distinguez logements et locaux commerciaux ou créez une table pour les visites. Avec le générateur d’applications no-code intégré, vous en faites une application de gestion de biens : les gardiens ne voient que leurs interventions, les locataires signalent un sinistre via un formulaire et la direction suit les revenus par immeuble. Une vue carte situe chaque bien avec sa photo sur un plan, et Make, n8n ou Zapier relient la base à vos e-mails ou à la comptabilité.'
       image: '/images/template_page_immobilienverwaltung_06.png'
-      image_alt: 'Générateur d’applications no-code dans SeaTable avec pages pour les interventions, un formulaire de sinistre et la liste des biens'
+      image_alt: 'Vue carte dans SeaTable avec l’emplacement des biens loués et un aperçu photo, ajoutée au modèle grâce à un plugin'
 
     - name: "banner-3"
       weight: 15
@@ -149,7 +149,7 @@ sections:
         text: 'Avec Custom Prompt, vous donnez vos propres instructions à l’IA. Faites-lui rédiger une réponse courtoise à un locataire, transformer une déclaration de sinistre en ordre d’intervention clair ou vérifier que toutes les informations obligatoires sont saisies pour chaque bien.'
         icon: wand-magic-sparkles
       - headline: 'Vues de statut par l’IA'
-        text: 'Les vues de statut assistées par l’IA analysent automatiquement votre parc. À partir de la priorité, du responsable et de la date, l’IA montre quelles interventions sont terminées, quelles réparations traînent depuis trop longtemps et quels biens exigent une action rapide.'
+        text: 'Les vues de statut assistées par l’IA analysent automatiquement votre parc. À partir de la date, du responsable et du statut terminé, l’IA montre quelles interventions sont terminées, quelles réparations traînent depuis trop longtemps et quels biens exigent une action rapide.'
         icon: arrow-right
 
     - name: "content-13"
@@ -189,7 +189,7 @@ sections:
       - q: "Puis-je importer mon tableau Excel dans le modèle de gestion locative ?"
         a: 'Oui, vous importez vos listes de biens et de locataires au format Excel ou CSV dans SeaTable, puis vous reliez les lignes aux biens et aux loyers. Vous trouverez la marche à suivre dans notre [centre d’aide]({{< relref "help/startseite/import-von-daten/import-von-excel-dateien-in-seatable" >}}).'
       - q: "Peut-on automatiser les relances et les tâches de suivi locatif ?"
-        a: 'Oui, les automatisations de SeaTable envoient par exemple une notification dès qu’une intervention urgente est créée. Via Make, n8n ou Zapier, vous connectez aussi votre comptabilité ou votre messagerie. Le modèle n’intègre en revanche aucun rapprochement bancaire automatique avec vos comptes.'
+        a: 'Oui, les automatisations de SeaTable envoient par exemple une notification dès qu’une nouvelle intervention est créée. Via Make, n8n ou Zapier, vous connectez aussi votre comptabilité ou votre messagerie. Le modèle n’intègre en revanche aucun rapprochement bancaire automatique avec vos comptes.'
       - q: "Le modèle est en anglais : peut-on le passer en français ?"
         a: 'Oui, vous renommez en un clic les tables, colonnes et options du modèle, par exemple « Objects » en « Biens » ou « Rent » en « Loyers ». Les liens entre les tables sont conservés, et l’interface de SeaTable est disponible en français pour toute votre équipe.'
 

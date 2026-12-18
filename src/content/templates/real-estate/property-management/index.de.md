@@ -46,8 +46,8 @@ sections:
           headline: 'Zugriffsrechte für Teams'
           text: 'Über freigegebene Ansichten mit ausgeblendeten Spalten bestimmen Sie, wer Mieterdaten und Bankverbindungen überhaupt sieht. Spaltenberechtigungen regeln, wer sie bearbeiten darf. So arbeiten Buchhaltung und Hausmeister im selben Bestand.'
         - icon: 'pencil'
-          headline: 'Wartung nach Priorität'
-          text: 'Regelmäßige Aufgaben wie Treppenhausreinigung, Schornsteinfeger und Heizungswartung stehen neben akuten Schäden wie einem kaputten Fenster. Akute Fälle erhalten eine höhere Priorität, und jedem Auftrag ordnen Sie Hausmeister oder Firma zu.'
+          headline: 'Wartungsaufträge im Blick'
+          text: 'Regelmäßige Aufgaben wie Treppenhausreinigung, Schornsteinfeger und Heizungswartung stehen neben akuten Schäden wie einem kaputten Fenster. Jeder Auftrag hat Termin, Verantwortlichen und ein Häkchen für „erledigt“, akute Fälle ziehen Sie vor.'
         - icon: 'bell'
           headline: 'Dokumente & Organisation'
           text: 'Zwei weitere Tabellen sammeln wichtige Dokumente wie Mietverträge sowie hilfreiche Informationen zu organisatorischen Fragen. Unterlagen und Notizen liegen damit im selben System wie Objekte und Mieter und sind für Ihr Team schnell auffindbar.'
@@ -83,7 +83,7 @@ sections:
       - text: '**WEG-Verwalter:** Mit zusätzlichen Tabellen für Eigentümer, Hausgeld und Versammlungsbeschlüsse erweitern Sie die Vorlage für die Verwaltung von Eigentümergemeinschaften.'
       image_position: [left]
       image: '/images/template_page_immobilienverwaltung_01.png'
-      image_alt: 'Immobilienverwaltung Vorlage in SeaTable: Galerieansicht der Mietobjekte mit Foto, Adresse, Objekttyp und Mietern'
+      image_alt: 'Immobilienverwaltung Vorlage in SeaTable: Objektdatensatz mit Adresse, Typ, Fotos, Ausstattung und verknüpften Mietzahlungen'
 
     - name: "content-25"
       weight: 10
@@ -93,19 +93,19 @@ sections:
       - headline: 'Tabelle „Objects“: alle Mietobjekte auf einen Blick'
         text: 'Die Tabelle „Objects“ (Objekte) enthält jede Wohnung und jedes Haus Ihres Bestands mit Adresse, Objekttyp, Wohnungsgröße, Ausstattung wie Balkon oder Einbauküche und der Angabe, ob das Objekt möbliert vermietet wird. Verknüpfte Spalten zeigen die aktuellen Mieter und alle Wartungsfälle des Objekts. Nach Objekttyp gruppiert sehen Sie sofort, wie sich Ihr Immobilienbestand aus Wohnungen und Häusern zusammensetzt, und springen per Klick zu Mietern oder offenen Reparaturen.'
         image: '/images/template_page_immobilienverwaltung_02.png'
-        image_alt: 'Tabelle Objects in der SeaTable-Vorlage mit Adresse, Objekttyp, Fotos, Ausstattung und verknüpften Mietern je Mietobjekt'
+        image_alt: 'Tabelle Objects in der SeaTable-Vorlage, nach Objekttyp gruppiert, mit Adresse, Fotos und Ausstattung wie Balkon oder Aufzug'
       - headline: 'Tabellen „Tenants“ und „Rent“ für Mieter und Mieten'
-        text: 'In „Tenants“ (Mieter) stehen Name, bewohntes Objekt, Telefonnummer, Bankverbindung, Alter und Beruf jedes Mieters. Die Tabelle „Rent“ (Miete) dokumentiert jeden Monat die gezahlten Mieten und verknüpft sie mit Mieter und Objekt. Filtern Sie nach Monat oder Objekt, um Mieteinnahmen zu prüfen und fehlende Zahlungen zu erkennen. Mit einer zusätzlichen Statusspalte „offen“ oder „bezahlt“ bauen Sie daraus eine Übersicht offener Posten.'
+        text: 'In „Tenants“ (Mieter) stehen Name, bewohntes Objekt, Telefonnummer, Bankverbindung, Alter und Beruf jedes Mieters. Die Tabelle „Rent“ (Miete) dokumentiert jeden Monat die gezahlten Mieten und verknüpft sie mit Mieter und Objekt. Filtern Sie nach Monat oder Objekt, um Mieteinnahmen zu prüfen und fehlende Zahlungen zu erkennen. Fälligkeitsdatum und Status wie „Paid“ zeigen, welche Mieten eingegangen sind, und die Summe aller Monatsmieten steht darunter.'
         image: '/images/template_page_immobilienverwaltung_03.png'
-        image_alt: 'Tabelle Rent in SeaTable mit monatlich dokumentierten Mietzahlungen, verknüpft mit Mietern und Mietobjekten der Vorlage'
+        image_alt: 'Tabelle Rent in SeaTable mit verknüpften Mietobjekten, monatlicher Miete, Fälligkeitsdatum und Summe aller Mieteinnahmen'
       - headline: 'Wie organisiere ich Wartung und Reparaturen?'
-        text: 'Mit der Tabelle „Maintenance“ (Wartung) erfassen Sie wiederkehrende Aufgaben und akute Schäden für jedes Mietobjekt an einer Stelle. Treppenhausreinigung, Schornsteinfeger und Heizungswartung laufen regelmäßig, ein kaputtes Fenster oder ein tropfender Wasserhahn erhält eine höhere Priorität. Für jeden Auftrag tragen Sie Hausmeister oder Firma als Verantwortliche ein. Für einen festen Hausmeisterplan nutzen Sie ergänzend unsere Vorlage [Hausmeisterdienste]({{< relref "templates/real-estate/janitorial-services" >}}).'
+        text: 'Mit der Tabelle „Maintenance“ (Wartung) erfassen Sie wiederkehrende Aufgaben und akute Schäden für jedes Mietobjekt an einer Stelle. Treppenhausreinigung, Schornsteinfeger und Heizungswartung laufen regelmäßig, ein kaputtes Fenster oder ein tropfender Wasserhahn muss sofort behoben werden. Jeder Auftrag erhält Termin und Verantwortliche wie Hausmeister oder Firma und wird nach Abschluss abgehakt. Für einen festen Hausmeisterplan nutzen Sie ergänzend unsere Vorlage [Hausmeisterdienste]({{< relref "templates/real-estate/janitorial-services" >}}).'
         image: '/images/template_page_immobilienverwaltung_04.png'
-        image_alt: 'Tabelle Maintenance in SeaTable mit Wartungsaufgaben, Priorität, verantwortlichem Dienstleister und betroffenem Mietobjekt'
+        image_alt: 'Wartungsauftrag in der Tabelle Maintenance mit Anliegen, verknüpftem Mietobjekt, Termin, Verantwortlichem und Erledigt-Status'
       - headline: 'Dokumente und Organisation zentral ablegen'
         text: 'Die Tabellen fünf und sechs bündeln wichtige Dokumente und nützliche Informationen zu organisatorischen Fragen. Hier legen Sie Mietverträge, Übergabeprotokolle oder Versicherungsunterlagen als Datei ab und halten fest, was Ihr Team regelmäßig nachschlagen muss. Ergänzen Sie Spalten für Vertragsbeginn, Kündigungsfrist oder Ablaufdatum, dann erinnert ein Filter nach Datum Sie an anstehende Fristen. So bleibt das Wissen zur Mietverwaltung im System statt in einzelnen Postfächern.'
         image: '/images/template_page_immobilienverwaltung_05.png'
-        image_alt: 'Dokumententabelle der Vorlage in SeaTable mit abgelegten Mietverträgen und Unterlagen zu den einzelnen Mietobjekten'
+        image_alt: 'Dialog zum Hochladen von Dateien in SeaTable, mit dem Sie Mietverträge und weitere Dokumente in der Vorlage ablegen'
 
     - name: "content-6"
       weight: 12
@@ -115,9 +115,9 @@ sections:
       title: 'Ihre eigene App für die Objektverwaltung'
       subtitle:
       items:
-      - text: 'Die Vorlage ist ein Startpunkt, den Sie ohne Programmierkenntnisse an Ihre Abläufe anpassen. Ergänzen Sie Spalten für Kaltmiete, Nebenkostenvorauszahlung, Kaution oder die letzte Mieterhöhung, unterscheiden Sie Wohn- und Gewerbeeinheiten oder legen Sie eine Tabelle für Besichtigungen an. Mit dem integrierten No-Code App Builder machen Sie aus der Vorlage eine App für Ihre Objektverwaltung: Hausmeister sehen nur ihre Wartungsaufträge, Mieter melden Schäden über ein Formular und die Geschäftsführung erhält eine Übersicht über Mieteinnahmen je Objekt. Über Make, n8n oder Zapier verbinden Sie die Datenbank mit E-Mail, Buchhaltung oder Kalender.'
+      - text: 'Die Vorlage ist ein Startpunkt, den Sie ohne Programmierkenntnisse an Ihre Abläufe anpassen. Ergänzen Sie Spalten für Kaltmiete, Nebenkostenvorauszahlung, Kaution oder die letzte Mieterhöhung, unterscheiden Sie Wohn- und Gewerbeeinheiten oder legen Sie eine Tabelle für Besichtigungen an. Mit dem integrierten No-Code App Builder machen Sie aus der Vorlage eine App für Ihre Objektverwaltung: Hausmeister sehen nur ihre Wartungsaufträge, Mieter melden Schäden über ein Formular und die Geschäftsführung erhält eine Übersicht über Mieteinnahmen je Objekt. Eine Kartenansicht zeigt alle Objekte mit Foto auf dem Stadtplan, und über Make, n8n oder Zapier verbinden Sie die Datenbank mit E-Mail oder Buchhaltung.'
       image: '/images/template_page_immobilienverwaltung_06.png'
-      image_alt: 'No-Code App Builder in SeaTable mit Seiten für Wartungsaufträge, Schadensmeldung per Formular und Übersicht der Mietobjekte'
+      image_alt: 'Kartenansicht in SeaTable mit den Standorten der Mietobjekte und Fotovorschau, ergänzt per Plugin zur Immobilienverwaltung'
 
     - name: "banner-3"
       weight: 15
@@ -148,7 +148,7 @@ sections:
         text: 'Mit Custom Prompt geben Sie der KI Ihre eigenen Anweisungen. Lassen Sie zum Beispiel eine Antwort an einen Mieter entwerfen, eine Schadensmeldung in einen Handwerkerauftrag umformulieren oder prüfen, ob für jedes Mietobjekt alle Pflichtangaben vollständig sind.'
         icon: wand-magic-sparkles
       - headline: 'KI-Statusansichten nutzen'
-        text: 'KI-gestützte Statusansichten werten Ihren Bestand automatisch aus. Anhand von Priorität, Verantwortlichem und Datum erkennt die KI, welche Wartungen erledigt sind, welche Reparaturen schon zu lange offen sind und bei welchen Objekten dringender Handlungsbedarf besteht.'
+        text: 'KI-gestützte Statusansichten werten Ihren Bestand automatisch aus. Anhand von Termin, Verantwortlichem und Erledigt-Status erkennt die KI, welche Wartungen erledigt sind, welche Reparaturen schon zu lange offen sind und bei welchen Objekten dringender Handlungsbedarf besteht.'
         icon: arrow-right
 
     - name: "content-13"
@@ -188,7 +188,7 @@ sections:
       - q: "Kann ich Excel-Mieterlisten in die Immobilienverwaltung Vorlage importieren?"
         a: 'Ja, Sie importieren bestehende Objekt- und Mieterlisten als Excel- oder CSV-Datei in SeaTable und verknüpfen die Einträge anschließend mit Objekten und Mietzahlungen. Eine Anleitung finden Sie im [Hilfebereich]({{< relref "help/startseite/import-von-daten/import-von-excel-dateien-in-seatable" >}}).'
       - q: "Kann ich Erinnerungen und Abläufe in der Mietverwaltung automatisieren?"
-        a: 'Ja, Automationen in SeaTable senden zum Beispiel bei einem neuen Wartungsfall mit hoher Priorität eine Benachrichtigung. Wer seine Immobilienverwaltung organisieren und Routinen abgeben möchte, bindet über Make, n8n oder Zapier zusätzlich Buchhaltung oder E-Mail an. Einen Kontoabgleich enthält die Vorlage nicht.'
+        a: 'Ja, Automationen in SeaTable senden zum Beispiel bei einem neuen Wartungsauftrag eine Benachrichtigung. Wer seine Immobilienverwaltung organisieren und Routinen abgeben möchte, bindet über Make, n8n oder Zapier zusätzlich Buchhaltung oder E-Mail an. Einen Kontoabgleich enthält die Vorlage nicht.'
       - q: "Die Vorlage ist auf Englisch. Kann ich sie auf Deutsch umstellen?"
         a: 'Ja, Tabellen, Spalten und Auswahloptionen der Vorlage benennen Sie per Klick um, zum Beispiel „Objects“ in „Objekte“ oder „Rent“ in „Miete“. Die Verknüpfungen zwischen den Tabellen bleiben dabei erhalten, und die Oberfläche von SeaTable ist ohnehin auf Deutsch verfügbar.'
 
