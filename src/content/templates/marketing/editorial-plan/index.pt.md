@@ -186,7 +186,7 @@ sections:
       - q: "Este modelo é adequado para estratégias multicanal?"
         a: 'Sim, é possível incluir todos os canais relevantes, como website, blog, newsletter e redes sociais, no seu modelo, ligar canais e planear a sua estratégia multicanal de forma estruturada no calendário editorial.'
       - q: "É possível combinar o meu plano editorial com o planeamento das redes sociais?"
-        a: 'Sim, é possível associar o modelo do plano editorial ao [modelo de plano de redes sociais]({{< relref "templates/marketing/social-media-plan" >}}) e atribuir conteúdos diretamente a canais, grupos-alvo e campanhas. Desta forma, cria-se uma estrutura de plano de conteúdo consistente para todo o seu marketing.'
+        a: 'Sim, é possível associar o modelo do plano editorial ao modelo do plano de redes sociais e atribuir conteúdos diretamente a canais, grupos-alvo e campanhas. Desta forma, cria-se uma estrutura de plano de conteúdo consistente para todo o seu marketing.'
       - q: "Quantos utilizadores podem trabalhar simultaneamente com o modelo?"
         a: 'Vários utilizadores podem trabalhar simultaneamente na mesma base, apresentar ideias, planear conteúdos ou atualizar o estado. Através de autorizações, pode controlar quem pode ler, comentar ou editar – ideal para equipas de marketing, agências e freelancers externos.'
       - q: "É possível criar campos, visualizações e fluxos de trabalho personalizados no modelo?"

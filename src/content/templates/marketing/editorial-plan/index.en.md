@@ -184,7 +184,7 @@ sections:
       - q: "Is this template suitable for multi-channel strategies?"
         a: 'Yes, you can map all relevant channels such as your website, blog, newsletter, and social media in your template, link channels, and plan your multi-channel strategy in a structured way in the editorial calendar.'
       - q: "Can I combine my editorial plan with social media planning?"
-        a: 'Yes, you can link the editorial plan template to the [social media plan template]({{< relref "templates/marketing/social-media-plan" >}}) and assign content directly to channels, target groups, and campaigns. This creates a consistent content plan structure for your entire marketing strategy.'
+        a: 'Yes, you can link the editorial plan template to the social media plan template and assign content directly to channels, target groups, and campaigns. This creates a consistent content plan structure for your entire marketing strategy.'
       - q: "How many users can work with the template at the same time?"
         a: 'Multiple users can work on the same base at the same time, submitting ideas, planning content, or updating statuses. Permissions allow you to control who can read, comment, or edit—ideal for marketing teams, agencies, and external freelancers.'
       - q: "Can I create my own fields, views, and workflows in the template?"
