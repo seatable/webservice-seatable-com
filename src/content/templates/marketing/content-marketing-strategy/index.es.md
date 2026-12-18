@@ -83,8 +83,8 @@ sections:
       - text: '**Social media managers:** el canal de cada pieza muestra qué se publica en el blog, LinkedIn, Instagram o la newsletter, para planificar sus posts según el calendario de contenidos.'
       - text: '**Agencias de contenidos y SEO:** cree una base para cada cliente, compártala con permisos de solo lectura y muestre planificación y resultados con total transparencia, sin exportar por correo.'
       image_position: [left]
-      image: '/images/template_page_content-marketing-strategie_01.png'
-      image_alt: 'Plantilla de estrategia de marketing de contenidos en SeaTable: tabla Articles con estado, canal, redactor y fecha de entrega'
+      image: '/images/template_page_content-marketing-strategie_03.png'
+      image_alt: 'Vista de calendario de la plantilla de estrategia de marketing de contenidos en SeaTable con fechas de publicación'
 
     - name: "content-25"
       weight: 10
@@ -92,21 +92,21 @@ sections:
       subtitle: 'Un ejemplo práctico'
       items:
       - headline: 'Articles: flujo de contenidos con estados y fechas'
-        text: 'La tabla «Articles» reúne todas las piezas de su estrategia de marketing de contenidos. Cada registro tiene un título, un estado que va de «brainstorming» y «researching» a «revising», «published» y «promoted», el canal, como el blog o Medium, el redactor, el editor y la fecha de entrega del borrador. La vista «All Posts» agrupa los artículos por canal, así que ve cuántos contenidos hay previstos por canal y quién trabaja en qué.'
-        image: '/images/template_page_content-marketing-strategie_02.png'
-        image_alt: 'Tabla Articles en SeaTable agrupada por canal, con estados como brainstorming, revising y published para cada pieza'
+        text: 'La tabla «Articles» reúne todas las piezas de su estrategia de marketing de contenidos. Cada registro tiene un título, un estado que va de «brainstorming», «researching» y «drafting» a «revising», «published» y «promoted», el canal, como el blog, LinkedIn o Medium, el redactor, el editor y las fechas. Vistas ya preparadas filtran la lista por tarea: «Needs revising» muestra piezas en revisión, «Needs images» las que aún no tienen imagen, «Planning view» la planificación y «All Posts» todo por canal.'
+        image: '/images/template_page_content-marketing-strategie_01.png'
+        image_alt: 'Menú de vistas de la tabla Articles en SeaTable con vistas como Needs revising, Planning view y Content pipeline'
       - headline: '¿Cómo controlar su calendario de contenidos?'
-        text: 'Las vistas Kanban, calendario y galería mantienen a la vista el estado y la fecha de entrega de cada pieza. El tablero Kanban ordena los artículos por estado y usted arrastra una pieza de la investigación a la revisión. El calendario muestra las fechas de entrega de todos los borradores del mes, para que ninguna fecha se pase por alto. La galería presenta imágenes de cabecera y gráficos como tarjetas, ideal para acordar los visuales antes de publicar.'
-        image: '/images/template_page_content-marketing-strategie_03.png'
-        image_alt: 'Vista Kanban de la plantilla de estrategia de marketing de contenidos en SeaTable con artículos como tarjetas por estado'
+        text: 'Las vistas Kanban, calendario y galería mantienen a la vista el estado y las fechas de cada pieza. La vista Kanban «Content pipeline» ordena los artículos por estado y usted arrastra una pieza del brainstorming a la redacción. Vistas de calendario como «Draft Due» y «Planned Publication» muestran fechas de entrega y de publicación del mes. La vista de galería «Header Images» presenta la imagen de cabecera de cada pieza, ideal para acordar los visuales antes de publicar.'
+        image: '/images/template_page_content-marketing-strategie_02.png'
+        image_alt: 'Vista Kanban Content pipeline en SeaTable con artículos ordenados por estado: brainstorming, researching y drafting'
       - headline: 'Buyer personas y palabras clave para su público'
-        text: 'La tabla «Personas» describe sus públicos objetivo y está vinculada con los artículos. Para cada buyer persona ve qué contenidos existen ya y dónde faltan a lo largo del customer journey. La tabla «Keywords» recoge las palabras clave relevantes para el SEO y su posicionamiento en Google. Asigne a cada artículo sus palabras clave para que la planificación de temas y la investigación de palabras clave encajen y cada pieza tenga un foco de búsqueda claro.'
+        text: 'La tabla «Personas» describe sus públicos objetivo en una vista de galería con foto, descripción y formatos preferidos: en el ejemplo, un diseñador freelance, equipos creativos y agencias creativas que prefieren tutoriales, casos de éxito o entrevistas. Vinculada a los artículos, muestra para cada buyer persona dónde faltan contenidos a lo largo del customer journey. La tabla «Keywords» recoge palabras clave para el SEO, para que cada pieza tenga un foco de búsqueda claro.'
         image: '/images/template_page_content-marketing-strategie_04.png'
-        image_alt: 'Tabla Personas en SeaTable con la descripción de los públicos objetivo y los artículos vinculados de la planificación'
+        image_alt: 'Vista de galería Personas en SeaTable con foto, descripción y formatos de contenido preferidos de cada público'
       - headline: 'Estrategia de marketing de contenidos: medir objetivos'
-        text: 'Tras la publicación, registre los resultados de cada pieza en la tabla «Published & Analysis», por ejemplo visitas, tiempo en página, leads o conversiones, y analícelos en gráficos con el módulo de estadísticas. Así ve qué formatos y canales contribuyen a los objetivos del marketing de contenidos, qué temas merece la pena mantener como contenido evergreen y dónde conviene una auditoría de contenidos.'
+        text: 'Tras la publicación, registre los resultados de cada pieza en la tabla «Published & Analysis». Cada registro está vinculado a su artículo, la fecha de publicación se toma automáticamente y la columna «Traffic» resalta con colores las piezas fuertes y débiles. Añada otras métricas, como leads o conversiones, como columnas propias. Así ve qué formatos y canales contribuyen a los objetivos del marketing de contenidos y dónde conviene una auditoría de contenidos.'
         image: '/images/template_page_content-marketing-strategie_05.png'
-        image_alt: 'Tabla Published & Analysis en SeaTable con métricas de las piezas publicadas y un gráfico de estadísticas'
+        image_alt: 'Tabla Published & Analysis en SeaTable con artículo vinculado, tráfico resaltado en color y fecha de publicación'
 
     - name: "content-6"
       weight: 12
@@ -116,9 +116,9 @@ sections:
       title: 'Su estrategia de contenidos como app'
       subtitle:
       items:
-      - text: 'Adapte la plantilla sin programar: añada columnas para la fase del funnel, el formato, el presupuesto o el estado de aprobación, amplíe los canales con pódcast, YouTube o LinkedIn y cree sus propias vistas por redactor o campaña. Con el no-code app builder integrado, la convierte en una app de marketing de contenidos para su equipo: un formulario para proponer ideas de contenido, una página Kanban para la redacción y una página de calendario para las fechas de entrega. Los permisos por página determinan quién propone ideas, quién edita las piezas y quién solo consulta los resultados.'
+      - text: 'Adapte la plantilla sin programar: añada columnas para la fase del funnel, el formato o el presupuesto, amplíe los canales con pódcast o YouTube y cree sus propias vistas por redactor o campaña. El módulo de estadísticas convierte sus datos en gráficos, como «Published Content by Date» con el número de publicaciones por día. Con el no-code app builder integrado, la convierte en una app de marketing de contenidos para su equipo: un formulario para nuevas ideas, una página Kanban para la redacción y una página de calendario para las fechas de entrega. En el plan Enterprise, los permisos por página determinan además quién ve cada página.'
       image: '/images/template_page_content-marketing-strategie_06.png'
-      image_alt: 'No-code app builder en SeaTable con un formulario de ideas de contenido y una página Kanban para la redacción'
+      image_alt: 'Estadística Published Content by Date en SeaTable: gráfico de líneas con el número de piezas publicadas por fecha'
 
     - name: "banner-3"
       weight: 15
@@ -140,7 +140,7 @@ sections:
         text: 'Con Extract, la IA lee en briefings de clientes, correos o notas de reuniones datos como tema, público, palabra clave, canal o fecha de entrega y los traslada a las columnas correctas. Agencias y redacciones crean así nuevos encargos y temas en cuestión de segundos.'
         icon: layer-group
       - headline: 'Reconocer texto en imágenes'
-        text: 'La función OCR convierte capturas de estadísticas, fotos de notas de un taller de ideas o documentos escaneados en texto editable. Así incorpora ideas, cifras y notas directamente en la plantilla sin tener que teclearlas a mano y sin el riesgo de cometer errores.'
+        text: 'La función OCR lee el texto de una imagen en la columna de imagen, una imagen por fila: por ejemplo, una captura de sus cifras de tráfico o la foto de las notas de un taller de ideas. El resultado se guarda en una columna de texto, sin teclear ideas ni cifras a mano.'
         icon: image
       - headline: 'Resumir piezas largas'
         text: 'Summarize condensa en pocas frases borradores largos, entrevistas o investigaciones. El resumen sirve como teaser para la newsletter y las redes sociales o como visión general para la aprobación, de modo que los responsables entiendan rápido de qué trata cada pieza.'
@@ -169,7 +169,7 @@ sections:
       - headline: Protección de datos europea
         text: 'Si usa SeaTable Cloud o la IA integrada, sus estrategias, datos de clientes y borradores permanecen en Europa: la infraestructura funciona exclusivamente en servidores ubicados en Alemania, conforme al RGPD. También puede alojar SeaTable usted mismo de forma gratuita.'
       - headline: Acceso seguro y bajo su control
-        text: 'SeaTable admite la autenticación de dos factores y el inicio de sesión único (SSO), de modo que solo su equipo y las personas que elija, como freelancers o clientes, acceden a su planificación y a sus piezas no publicadas.'
+        text: 'SeaTable admite la autenticación de dos factores y, en el plan Enterprise, el inicio de sesión único (SSO), de modo que solo su equipo y las personas que elija, como freelancers o clientes, acceden a su planificación y a sus piezas no publicadas.'
 
     - name: "faq"
       weight: 20
@@ -179,7 +179,7 @@ sections:
       - q: "¿Cómo crear una estrategia de marketing de contenidos con esta plantilla?"
         a: 'Con la plantilla de SeaTable construye su estrategia en cuatro pasos: crear buyer personas, reunir palabras clave, planificar artículos con canal, redactor y fecha, y registrar los resultados en «Published & Analysis» tras publicar. Para empezar, copie la plantilla en su cuenta gratuita de SeaTable.'
       - q: "¿Hay una plantilla gratuita de estrategia de marketing de contenidos?"
-        a: 'Sí, la plantilla de SeaTable es gratuita. Solo necesita una cuenta gratuita para añadir de inmediato artículos, buyer personas y palabras clave. La versión gratuita incluye todas las funciones, entre ellas las vistas Kanban, calendario y galería, las estadísticas y el no-code app builder.'
+        a: 'Sí, la plantilla de SeaTable es gratuita. Las vistas Kanban, calendario y galería, las estadísticas y el no-code app builder ya están incluidos en el plan Free. Algunas funciones, como los permisos por página en las apps o el inicio de sesión único (SSO), solo están disponibles en el plan Enterprise.'
       - q: "¿Cómo fijo objetivos SMART para mi estrategia de contenidos?"
         a: 'Para definir los objetivos del marketing de contenidos, hágalos específicos, medibles, alcanzables, relevantes y con plazo, por ejemplo «40 leads al mes desde el blog antes de finales de junio». En la plantilla, añada una columna de objetivo por artículo o canal y compárela con los resultados en «Published & Analysis».'
       - q: "¿Necesito un plan de contenidos terminado para empezar?"
@@ -191,7 +191,7 @@ sections:
       - q: "¿Puedo trabajar la estrategia de marketing de contenidos en equipo?"
         a: 'Sí, SeaTable permite colaborar en tiempo real. Redacción, redactores, SEO y redes sociales trabajan en la misma plantilla, comentan las piezas y ven cada cambio de estado al instante. Los permisos definen quién edita, aprueba o solo consulta los artículos, también freelancers y clientes.'
       - q: "¿Incluye la plantilla un ejemplo de estrategia de marketing de contenidos?"
-        a: 'Sí, la plantilla de SeaTable incluye datos de ejemplo: artículos de blog y publicaciones en Medium con distintos estados, buyer personas descritas con sus artículos vinculados y palabras clave asociadas. Así ve enseguida cómo se relacionan las tablas y después sustituye los ejemplos por sus propios contenidos.'
+        a: 'Sí, la plantilla de SeaTable incluye datos de ejemplo: artículos de blog, stories de LinkedIn y publicaciones en Medium, buyer personas como un diseñador freelance o agencias creativas y palabras clave asociadas. Así ve enseguida cómo se relacionan las tablas y después sustituye los ejemplos por sus contenidos.'
       - q: "¿Puedo importar mis buyer personas y listas de palabras clave?"
         a: 'Sí, puede importar buyer personas de talleres o listas de palabras clave de su herramienta SEO como archivo Excel o CSV en la tabla correspondiente de la plantilla de SeaTable. Después las vincula con los artículos adecuados y ve al instante dónde faltan contenidos. Consulte el [centro de ayuda]({{< relref "help/startseite/import-von-daten/import-von-excel-dateien-in-seatable" >}}).'
 

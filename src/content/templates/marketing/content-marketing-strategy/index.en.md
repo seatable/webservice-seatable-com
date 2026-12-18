@@ -81,8 +81,8 @@ sections:
       - text: '**Social media managers:** The channel of each post shows what goes out on the blog, LinkedIn, Instagram or in the newsletter, so you can plan posts around the content calendar.'
       - text: '**Content and SEO agencies:** Create a separate base for each client, share it with read-only access and show planning and results transparently, without exports by email.'
       image_position: [left]
-      image: '/images/template_page_content-marketing-strategie_01.png'
-      image_alt: 'Content marketing strategy template in SeaTable: Articles table with status, channel, writer, editor and draft deadline'
+      image: '/images/template_page_content-marketing-strategie_03.png'
+      image_alt: 'Calendar view of the content marketing strategy template in SeaTable with the planned publication dates of the posts'
 
     - name: "content-25"
       weight: 10
@@ -90,21 +90,21 @@ sections:
       subtitle: 'A practical example'
       items:
       - headline: 'Articles: Your Content Pipeline with Status and Dates'
-        text: 'The “Articles” table holds every piece of content in your content marketing strategy. Each entry has a title, a status from “brainstorming” and “researching” through “revising” to “published” and “promoted”, the channel such as the blog or Medium, the writer, the editor and the draft deadline. The “All Posts” view groups articles by channel, so you see how much content is planned per channel and who is working on what.'
-        image: '/images/template_page_content-marketing-strategie_02.png'
-        image_alt: 'Articles table in SeaTable grouped by channel, with statuses such as brainstorming, revising and published for every post'
+        text: 'The “Articles” table holds every piece of content in your content marketing strategy. Each entry has a title, a status from “brainstorming” through “researching”, “drafting” and “revising” to “published” and “promoted”, the channel such as the blog, LinkedIn or Medium, the writer, the editor and the due dates. Ready-made views filter the list for each task: “Needs revising” shows posts in revision, “Needs images” posts without images, “Planning view” the schedule and “All Posts” everything by channel.'
+        image: '/images/template_page_content-marketing-strategie_01.png'
+        image_alt: 'View menu of the Articles table in SeaTable with views such as Needs revising, Planning view and Content pipeline'
       - headline: 'How Do You Keep Track of Your Content Calendar?'
-        text: 'Kanban, calendar and gallery views keep the status and deadline of every post in sight. The Kanban board sorts articles by status, and you drag a post from research to revision. The calendar shows the draft deadlines of all pieces in a monthly overview, so no date slips through. The gallery displays header images and graphics as cards, which makes it easy to agree on visuals before publishing.'
-        image: '/images/template_page_content-marketing-strategie_03.png'
-        image_alt: 'Kanban view of the content marketing strategy template in SeaTable with articles shown as cards sorted by their status'
+        text: 'Kanban, calendar and gallery views keep the status and dates of every post in sight. The “Content pipeline” Kanban view sorts articles by status, and you drag a post from brainstorming to drafting. Calendar views such as “Draft Due” and “Planned Publication” show due dates and publication dates in a monthly overview. The “Header Images” gallery view displays the header image of each post, which makes it easy to agree on visuals before publishing.'
+        image: '/images/template_page_content-marketing-strategie_02.png'
+        image_alt: 'Content pipeline Kanban view in SeaTable with articles sorted by status: brainstorming, researching and drafting'
       - headline: 'Personas and Keywords for Your Target Audience'
-        text: 'The “Personas” table describes your target groups and is linked to the articles. For each buyer persona, you see which content already exists and where content is still missing along the customer journey. The “Keywords” table collects relevant search terms for SEO and your position on Google. Assign keywords to each article so that topic planning and keyword research match and every post has a clear search focus.'
+        text: 'The “Personas” table describes your target groups in a gallery view with photo, description and preferred formats – in the example, a freelance designer, creative teams and creative agencies who like tutorials, success stories or interviews. Linked to the articles, it shows for each buyer persona where content is still missing along the customer journey. The “Keywords” table collects search terms for SEO so that every post has a clear search focus.'
         image: '/images/template_page_content-marketing-strategie_04.png'
-        image_alt: 'Personas table in SeaTable with descriptions of the target groups and the linked articles from the content plan'
+        image_alt: 'Personas gallery view in SeaTable with photo, description and preferred content formats for each target group'
       - headline: 'Content Marketing Strategy: Measure Your Goals'
-        text: 'After publishing, you record the results of each piece in the “Published & Analysis” table, for example page views, time on page, leads or conversions, and evaluate them in charts with the statistics module. You see which formats and channels contribute to your content marketing goals, which topics are worth keeping as evergreen content and where a content audit is due.'
+        text: 'After publishing, you record the results of each piece in the “Published & Analysis” table. Every entry is linked to its article, the publication date is pulled in automatically and the “Traffic” column highlights strong and weak posts in color. Add further metrics such as leads or conversions as your own columns. You see which formats and channels contribute to your content marketing goals and where a content audit is due.'
         image: '/images/template_page_content-marketing-strategie_05.png'
-        image_alt: 'Published & Analysis table in SeaTable with metrics for published posts and a statistics chart for evaluation'
+        image_alt: 'Published & Analysis table in SeaTable with linked article, color-coded traffic and publication date per post'
 
     - name: "content-6"
       weight: 12
@@ -114,9 +114,9 @@ sections:
       title: 'Your Content Strategy as an Interactive App'
       subtitle:
       items:
-      - text: 'You adapt the template without writing code: add columns for funnel stage, content format, budget or approval status, extend the channels with podcast, YouTube or LinkedIn, and create your own views per editor or campaign. With the built-in no-code app builder, you turn it into a content marketing app for your team: a form where colleagues submit content ideas, a Kanban page for the editorial team and a calendar page for deadlines. Page permissions control who submits ideas, who edits posts and who only views the results.'
+      - text: 'You adapt the template without writing code: add columns for funnel stage, content format or budget, extend the channels with podcast or YouTube, and create your own views per editor or campaign. The statistics module turns your data into charts, such as “Published Content by Date” showing the number of publications per day. With the built-in no-code app builder, you turn the template into a content marketing app for your team: a form for new content ideas, a Kanban page for the editorial team and a calendar page for deadlines. On the Enterprise plan, page permissions also control who sees which page.'
       image: '/images/template_page_content-marketing-strategie_06.png'
-      image_alt: 'No-code app builder in SeaTable with a form for content ideas and a Kanban page for the editorial content pipeline'
+      image_alt: 'Published Content by Date statistic in SeaTable as a line chart of the number of published posts per date'
 
     - name: "banner-3"
       weight: 15
@@ -138,7 +138,7 @@ sections:
         text: 'With Extract, AI reads details such as topic, audience, keyword, channel or deadline from client briefs, emails or meeting notes and fills them into the right columns. Agencies and editorial teams create new assignments and topics in a matter of seconds this way.'
         icon: layer-group
       - headline: 'Read text from images'
-        text: 'The OCR feature turns screenshots of analytics, photographed whiteboard notes from a topic workshop or scanned documents into editable text. You add ideas, metrics and notes straight into the template without typing them out by hand, which saves time and avoids typos.'
+        text: 'The OCR feature reads the text from one image in the image column, one image per row – for example a screenshot of your traffic figures or a photo of the whiteboard notes from a topic workshop. The result lands in a text column, so you never type ideas and numbers by hand.'
         icon: image
       - headline: 'Summarize long drafts'
         text: 'Summarize condenses long drafts, interviews or research into a few sentences. The short version works as a teaser for newsletters and social media or as an overview for approval, so decision-makers quickly understand what each post is about before they sign it off.'
@@ -167,7 +167,7 @@ sections:
       - headline: Data Protection to European Standards
         text: 'When you use SeaTable Cloud or the integrated AI, your strategies, client data and drafts stay in Europe – the infrastructure runs exclusively on servers in Germany, in compliance with the GDPR. Alternatively, you can self-host SeaTable for free.'
       - headline: Secure Login, Controlled Access
-        text: 'SeaTable supports two-factor authentication and single sign-on, so only your team and the people you choose, such as freelancers or clients, have access to your content planning and unpublished posts.'
+        text: 'SeaTable supports two-factor authentication and, on the Enterprise plan, single sign-on. Only your team and the people you choose, such as freelancers or clients, have access to your content planning and unpublished posts.'
 
     - name: "faq"
       weight: 20
@@ -177,7 +177,7 @@ sections:
       - q: "How do I create a content marketing strategy with this template?"
         a: 'With the SeaTable template, you build your strategy in four steps: create personas, collect keywords, plan articles with channel, writer and deadline, and record results in “Published & Analysis” after publishing. To start, copy the template into your free SeaTable account.'
       - q: "Is there a free content marketing strategy template?"
-        a: 'Yes, the SeaTable template is free. All you need is a free account, and you can start adding articles, personas and keywords right away. The free plan includes all features, including Kanban, calendar and gallery views, statistics and the no-code app builder.'
+        a: 'Yes, the SeaTable template is free. All you need is a free account. Kanban, calendar and gallery views, statistics and the no-code app builder are already included in the Free plan. Some features, such as page permissions in apps or single sign-on, are only available on the Enterprise plan.'
       - q: "How do I set SMART goals for my content strategy?"
         a: 'To define content marketing goals, make them specific, measurable, achievable, relevant and time-bound, for example “40 leads per month from the blog by the end of June”. In the template, add a goal column per article or channel and compare it with the results in “Published & Analysis”.'
       - q: "Do I need a finished content plan before I start?"
@@ -189,7 +189,7 @@ sections:
       - q: "Can I implement a content marketing strategy as a team?"
         a: 'Yes, SeaTable supports real-time collaboration. Editors, writers, SEO and social media work in the same template, comment on posts and see status changes instantly. Permissions define who can edit, approve or only view articles, including freelancers and clients.'
       - q: "Does the template include a content marketing strategy example?"
-        a: 'Yes, the SeaTable template comes with sample data: planned blog posts and Medium articles in different statuses, described personas with linked articles and matching keywords. You see right away how the tables work together and then replace the examples with your own content.'
+        a: 'Yes, the SeaTable template comes with sample data: blog posts, LinkedIn stories and Medium articles in different statuses, personas such as a freelance designer or creative agencies, and matching keywords. You see right away how the tables work together and then replace the examples with your own content.'
       - q: "Can I import existing personas and keyword lists into the template?"
         a: 'Yes, you can import personas from workshops or keyword lists from your SEO tool as Excel or CSV files into the matching table of the SeaTable template. Then link personas and keywords to the right articles and see immediately where content is missing. See the [help center]({{< relref "help/startseite/import-von-daten/import-von-excel-dateien-in-seatable" >}}) for instructions.'
 
