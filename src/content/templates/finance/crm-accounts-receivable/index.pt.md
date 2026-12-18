@@ -83,7 +83,7 @@ sections:
       - text: '**Proprietários e gerência:** As faturas agrupadas por estado de pagamento e o kanban mostram quantos valores estão em aberto, sem que ninguém tenha de preparar um relatório.'
       image_position: [left]
       image: '/images/template_page_debitorenbuchhaltung_01.png'
-      image_alt: 'CRM de contas a receber no SeaTable: tabela de clientes com número de cliente, comercial e estado de pagamento a vermelho ou verde'
+      image_alt: 'Tabela de faturas do modelo de contas a receber no SeaTable com as vistas All Invoices, Dunning, Pending e Paid'
 
     - name: "content-25"
       weight: 10
@@ -93,15 +93,15 @@ sections:
       - headline: 'Dados de clientes, equipa de vendas e catálogo'
         text: 'Três tabelas formam a base. Em "Product catalogue" regista os seus produtos e preços uma única vez. Em "Sales Team" cada membro da equipa recebe automaticamente um número de colaborador, além do cargo e do potencial de vendas. A tabela "Customer data" é preenchida através de um formulário web personalizável. Cada cliente é atribuído por ligação a um comercial responsável, e vistas filtradas mostram a cada um apenas os seus clientes, agrupados por prioridade.'
         image: '/images/template_page_debitorenbuchhaltung_02.png'
-        image_alt: 'Tabela "Customer data" no SeaTable com número de cliente, morada, prioridade, potencial de vendas e comercial responsável'
+        image_alt: 'Formulário web do modelo de contas a receber para registar novos clientes com nome da empresa, morada e campos obrigatórios'
       - headline: 'Da proposta aceite à fatura em PDF'
         text: 'Na tabela "Offers" cria uma nova proposta. Número, data e autor são gerados automaticamente. Ao escolher o cliente, o SeaTable acrescenta o número de cliente e a morada a partir dos dados de clientes. Ao escolher um produto, o preço aparece, e com a quantidade calcula-se o preço da proposta. A proposta é enviada em PDF. Se o cliente aceitar, o botão "Please create invoice" avisa a contabilidade e transfere todos os dados para a tabela "Invoices".'
         image: '/images/template_page_debitorenbuchhaltung_03.png'
-        image_alt: 'Tabela de propostas do modelo com cliente, produto, quantidade, preço da proposta e botão para pedir a fatura'
+        image_alt: 'Plugin de design de página no SeaTable com o modelo de página Offer, com o qual gera a proposta para o cliente em PDF'
       - headline: 'Faturação, recebimentos e gestão de cobranças'
         text: 'Em "Invoices", o botão "Create Invoice" abre o plugin de design de página com a fatura já preenchida, que guarda em PDF na coluna "Files". O estado de pagamento escolhe-se na coluna "Payment Status", a data de recebimento fica em "date of Payment", e "Editor" mostra quem trabalhou na fatura por último. Os botões "Dunning Info" e "Receipt of Payment" enviam por e-mail um lembrete ou uma confirmação de pagamento. As vistas agrupam todas as faturas por estado de pagamento.'
         image: '/images/template_page_debitorenbuchhaltung_04.png'
-        image_alt: 'Tabela de faturas no SeaTable com estado de pagamento, data de recebimento e botões para lembrete e confirmação de pagamento'
+        image_alt: 'Tabela Invoices no SeaTable com o botão Create Invoice, faturas em PDF guardadas, estado de pagamento e data de recebimento'
       - headline: 'Calendário, mapa, kanban e notificações'
         text: 'Outras vistas apoiam as vendas e a contabilidade. O calendário lista as reuniões com clientes, o mapa mostra os clientes por localização, ambos com cores conforme o potencial de vendas. No kanban acompanha as fases de venda e o estado de pagamento. Regras de notificação avisam a chefia quando o potencial de vendas muda e os comerciais dois dias antes de cada reunião.'
         image: '/images/template_page_debitorenbuchhaltung_05.png'
@@ -117,7 +117,7 @@ sections:
       items:
       - text: 'Adapta o modelo de contabilidade aos seus processos, sem conhecimentos de programação. Acrescente, por exemplo, um prazo de pagamento, calcule a data de vencimento com uma fórmula a partir da data da fatura e do prazo e filtre as faturas vencidas numa vista própria. Com o app builder no-code integrado, transforma o seu CRM de contas a receber numa app: as vendas veem clientes e propostas, a contabilidade os valores em aberto e os recebimentos, a gerência a situação de todos os valores em aberto. Através da API REST ou de plataformas de automatização como Make, n8n e Zapier, liga o SeaTable à sua loja online, ao prestador de serviços de pagamento ou ao seu programa de contabilidade.'
       image: '/images/template_page_debitorenbuchhaltung_06.png'
-      image_alt: 'Plugin de design de página no SeaTable com uma fatura já preenchida pelo CRM de contas a receber, pronta a exportar em PDF'
+      image_alt: 'Kanban do modelo de contas a receber no SeaTable com clientes por fase de venda e potencial de vendas assinalado a cores'
 
     - name: "banner-3"
       weight: 15
