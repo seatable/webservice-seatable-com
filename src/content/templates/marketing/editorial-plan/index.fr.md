@@ -186,7 +186,7 @@ sections:
       - q: "Ce modèle est-il adapté aux stratégies multicanales ?"
         a: 'Oui, vous pouvez intégrer tous les canaux pertinents tels que votre site web, votre blog, votre newsletter et vos réseaux sociaux dans votre modèle, relier les canaux entre eux et planifier votre stratégie multicanale de manière structurée dans le calendrier éditorial.'
       - q: "Puis-je associer mon calendrier éditorial à la planification des réseaux sociaux ?"
-        a: "Oui, vous pouvez associer le modèle de calendrier éditorial au modèle de plan pour les réseaux sociaux et attribuer directement les contenus aux canaux, groupes cibles et campagnes. Vous obtenez ainsi une structure de plan de contenu cohérente pour l'ensemble de votre marketing."
+        a: 'Oui, vous pouvez associer le modèle de calendrier éditorial au [modèle de planning réseaux sociaux]({{< relref "templates/marketing/social-media-plan" >}}) et attribuer directement les contenus aux canaux, groupes cibles et campagnes. Vous obtenez ainsi une structure de plan de contenu cohérente pour l''ensemble de votre marketing.'
       - q: "Combien d'utilisateurs peuvent travailler simultanément sur le modèle ?"
         a: 'Plusieurs utilisateurs peuvent travailler simultanément sur la même base, soumettre des idées, planifier des contenus ou mettre à jour des statuts. Grâce aux autorisations, vous pouvez contrôler qui est autorisé à lire, commenter ou modifier, ce qui est idéal pour les équipes marketing, les agences et les freelances externes.'
       - q: "Puis-je créer mes propres champs, vues et workflows dans le modèle ?"

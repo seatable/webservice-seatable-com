@@ -186,7 +186,7 @@ sections:
       - q: "¿Es adecuada esta plantilla para estrategias multicanal?"
         a: 'Sí, puede incluir todos los canales relevantes, como el sitio web, el blog, el boletín informativo y las redes sociales, en su plantilla, vincular canales y planificar su estrategia multicanal de forma estructurada en el calendario editorial.'
       - q: "¿Puedo combinar mi plan editorial con la planificación de redes sociales?"
-        a: 'Sí, puede vincular la plantilla del plan editorial con la plantilla del plan de redes sociales y asignar contenidos directamente a canales, grupos objetivo y campañas. De este modo, se crea una estructura de planificación de contenidos coherente para todo su marketing.'
+        a: 'Sí, puede vincular la plantilla del plan editorial con la [plantilla de plan de redes sociales]({{< relref "templates/marketing/social-media-plan" >}}) y asignar contenidos directamente a canales, grupos objetivo y campañas. De este modo, se crea una estructura de planificación de contenidos coherente para todo su marketing.'
       - q: "¿Cuántos usuarios pueden trabajar simultáneamente con la plantilla?"
         a: 'Varios usuarios pueden trabajar simultáneamente en la misma base, enviar ideas, planificar contenidos o actualizar estados. Mediante permisos, puede controlar quién puede leer, comentar o editar, lo que resulta ideal para equipos de marketing, agencias y autónomos externos.'
       - q: "¿Puedo crear campos, vistas y flujos de trabajo propios en la plantilla?"
