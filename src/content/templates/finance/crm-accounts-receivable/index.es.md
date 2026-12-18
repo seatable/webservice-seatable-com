@@ -83,7 +83,7 @@ sections:
       - text: '**Gerencia y dirección:** Las facturas agrupadas por estado de pago y el kanban muestran cuántas facturas siguen pendientes, sin que nadie tenga que preparar un informe.'
       image_position: [left]
       image: '/images/template_page_debitorenbuchhaltung_01.png'
-      image_alt: 'CRM de cuentas por cobrar en SeaTable: tabla de clientes con número, empleado y estado de pago marcado en rojo o verde'
+      image_alt: 'Tabla de facturas de la plantilla de cuentas por cobrar en SeaTable con las vistas All Invoices, Dunning, Pending y Paid'
 
     - name: "content-25"
       weight: 10
@@ -93,15 +93,15 @@ sections:
       - headline: 'Datos de clientes, equipo de ventas y catálogo'
         text: 'Tres tablas forman la base. En "Product catalogue" registra sus productos y precios una sola vez. En "Sales Team" cada miembro del equipo recibe automáticamente un número de empleado, además de su puesto y su potencial de ventas. La tabla "Customer data" se llena mediante un formulario web personalizable. Cada cliente se asigna mediante un vínculo a un empleado responsable, y las vistas filtradas muestran a cada uno solo sus clientes, agrupados por prioridad.'
         image: '/images/template_page_debitorenbuchhaltung_02.png'
-        image_alt: 'Tabla "Customer data" en SeaTable con número de cliente, dirección, prioridad, potencial de ventas y empleado responsable'
+        image_alt: 'Formulario web de la plantilla de cuentas por cobrar para dar de alta clientes con razón social, dirección y campos obligatorios'
       - headline: '¿Cómo se convierte una oferta en factura?'
         text: 'En la tabla "Offers" crea una nueva oferta. Número, fecha y autor se generan automáticamente. Al elegir el cliente, SeaTable completa el número de cliente y la dirección a partir de los datos de clientes. Al elegir un producto aparece el precio, y con la cantidad se calcula el precio de la oferta. La oferta se envía como PDF. Si el cliente la acepta, el botón "Please create invoice" avisa al departamento de contabilidad y traslada todos los datos a la tabla "Invoices".'
         image: '/images/template_page_debitorenbuchhaltung_03.png'
-        image_alt: 'Tabla de ofertas de la plantilla con cliente, producto, cantidad, precio de la oferta y botón para solicitar la factura'
+        image_alt: 'Plugin Diseño de página en SeaTable con la plantilla de página Offer, con la que genera la oferta para el cliente en PDF'
       - headline: 'Facturación, cobros y recordatorios de pago'
         text: 'En "Invoices", el botón "Create Invoice" abre el plugin Diseño de página con la factura ya rellenada, que guarda como PDF en la columna "Files". El estado de pago se elige en "Payment Status" mediante selección única, la fecha de cobro se anota en "date of Payment" y "Editor" muestra quién trabajó en ella por última vez. Los botones "Dunning Info" y "Receipt of Payment" envían por correo un recordatorio de pago o una confirmación de cobro. Las vistas agrupan todas las facturas por estado de pago.'
         image: '/images/template_page_debitorenbuchhaltung_04.png'
-        image_alt: 'Tabla de facturas en SeaTable con estado de pago, fecha de cobro y botones para recordatorio y confirmación de pago'
+        image_alt: 'Tabla Invoices en SeaTable con el botón Create Invoice, facturas PDF guardadas, estado de pago y fecha de cobro'
       - headline: 'Calendario, mapa, kanban y notificaciones'
         text: 'Otras vistas apoyan a ventas y contabilidad. El calendario recoge las citas con clientes y el mapa muestra los clientes por ubicación, ambos con colores según el potencial de ventas. En el kanban sigue las fases de venta y el estado de pago de las facturas. Las reglas de notificación avisan al responsable si cambia el potencial de ventas y a los empleados dos días antes de cada cita.'
         image: '/images/template_page_debitorenbuchhaltung_05.png'
@@ -117,7 +117,7 @@ sections:
       items:
       - text: 'Adapte la plantilla de contabilidad a sus procesos sin conocimientos de programación. Añada, por ejemplo, un plazo de pago, calcule el vencimiento con una fórmula a partir de la fecha de factura y el plazo, y filtre las facturas vencidas en una vista propia. Con el app builder no-code integrado convierte su CRM de cuentas por cobrar en una app: el equipo de ventas ve clientes y ofertas, la contabilidad, las partidas abiertas y los cobros, y la dirección, el estado de todas las facturas pendientes. Mediante la API REST o plataformas de automatización como Make, n8n y Zapier conecta SeaTable con su tienda online, su proveedor de pagos o su programa de contabilidad.'
       image: '/images/template_page_debitorenbuchhaltung_06.png'
-      image_alt: 'Plugin Diseño de página en SeaTable con una factura ya rellenada del CRM de cuentas por cobrar, lista para exportar como PDF'
+      image_alt: 'Kanban de la plantilla de cuentas por cobrar en SeaTable con clientes por fase de venta y potencial de ventas en colores'
 
     - name: "banner-3"
       weight: 15

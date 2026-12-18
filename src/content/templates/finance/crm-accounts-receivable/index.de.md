@@ -83,7 +83,7 @@ sections:
       - text: '**Inhaber & Geschäftsführung:** Die nach Zahlungsstatus gruppierten Rechnungen und das Kanban zeigen, wie viele Forderungen offen sind, ohne dass jemand einen Bericht zusammenstellt.'
       image_position: [left]
       image: '/images/template_page_debitorenbuchhaltung_01.png'
-      image_alt: 'CRM-Debitorenbuchhaltung in SeaTable: Kundentabelle mit Kundennummer, Mitarbeiter und rot oder grün markiertem Zahlungsstatus'
+      image_alt: 'Rechnungstabelle der CRM-Debitorenbuchhaltung in SeaTable mit den Ansichten All Invoices, Dunning, Pending und Paid'
 
     - name: "content-25"
       weight: 10
@@ -93,15 +93,15 @@ sections:
       - headline: 'Kundenstammdaten, Vertriebsteam und Produktkatalog'
         text: 'Drei Tabellen bilden die Grundlage. In „Product catalogue“ erfassen Sie Ihre Produkte und Preise einmalig. In „Sales Team“ erhält jedes Teammitglied automatisch eine Mitarbeiternummer, dazu Position und Umsatzpotenzial. Die Tabelle „Customer data“ füllt sich über ein anpassbares Webformular. Jeder Kunde wird per Verknüpfung einem verantwortlichen Mitarbeiter zugeordnet, und gefilterte Ansichten zeigen jedem nur seine Kunden, gruppiert nach Priorität.'
         image: '/images/template_page_debitorenbuchhaltung_02.png'
-        image_alt: 'Tabelle „Customer data“ in SeaTable mit Kundennummer, Adresse, Priorität, Umsatzpotenzial und verantwortlichem Mitarbeiter'
+        image_alt: 'Webformular der Debitorenbuchhaltung Vorlage zum Anlegen neuer Kunden mit Firmenname, Anschrift und Pflichtfeldern'
       - headline: 'So wird aus einem Angebot eine Rechnung'
         text: 'In der Tabelle „Offers“ legen Sie ein neues Angebot an. Nummer, Datum und Ersteller entstehen automatisch. Wählen Sie den Kunden, ergänzt SeaTable Kundennummer und Anschrift aus den Kundenstammdaten. Wählen Sie ein Produkt, steht der Preis da, und mit der Menge errechnet sich der Angebotspreis. Das Angebot versenden Sie als PDF. Nimmt der Kunde an, informiert die Schaltfläche „Please create invoice“ die Buchhaltung und überträgt alle Daten in die Tabelle „Invoices“.'
         image: '/images/template_page_debitorenbuchhaltung_03.png'
-        image_alt: 'Angebotstabelle der Vorlage mit Kunde, Produkt, Menge, Angebotspreis und Schaltfläche zur Rechnungsanforderung'
+        image_alt: 'Seitendesign-Plugin in SeaTable mit der Seitenvorlage Offer, aus der Sie das Angebot für den Kunden als PDF erzeugen'
       - headline: 'Rechnungsstellung, Zahlungseingang und Mahnwesen'
         text: 'In „Invoices“ öffnet die Schaltfläche „Create Invoice“ das Seitendesign-Plugin mit vorausgefüllter Rechnung, die Sie als PDF in der Spalte „Files“ speichern. Den Zahlungsstatus wählen Sie per Einfachauswahl, das Datum des Zahlungseingangs tragen Sie ein, und „Editor“ zeigt, wer zuletzt daran gearbeitet hat. Die Schaltflächen „Dunning Info“ und „Receipt of Payment“ senden Zahlungserinnerung oder Zahlungsbestätigung per E-Mail. Ansichten gruppieren alle Rechnungen nach Zahlungsstatus.'
         image: '/images/template_page_debitorenbuchhaltung_04.png'
-        image_alt: 'Rechnungstabelle in SeaTable mit Zahlungsstatus, Datum des Zahlungseingangs und Schaltflächen für Mahnung und Zahlungsbestätigung'
+        image_alt: 'Tabelle Invoices in SeaTable mit Schaltfläche Create Invoice, gespeicherten PDF-Rechnungen, Zahlungsstatus und Zahlungsdatum'
       - headline: 'Kalender, Karte, Kanban und Benachrichtigungen'
         text: 'Für Vertrieb und Buchhaltung stehen weitere Ansichten bereit. Der Kalender listet anstehende Kundentermine, die Karte zeigt alle Kunden nach Standort, beide farbig nach Umsatzpotenzial. Im Kanban verfolgen Sie Verkaufsphasen und den Zahlungsstatus der Forderungen. Benachrichtigungsregeln informieren die Führungskraft, wenn sich das Umsatzpotenzial ändert, und Mitarbeiter zwei Tage vor einem Kundentermin.'
         image: '/images/template_page_debitorenbuchhaltung_05.png'
@@ -117,7 +117,7 @@ sections:
       items:
       - text: 'Sie passen die Buchhaltung Vorlage an Ihre Abläufe an, ganz ohne Programmierkenntnisse. Ergänzen Sie zum Beispiel ein Zahlungsziel, lassen Sie die Fälligkeit per Formel aus Rechnungsdatum und Zahlungsziel berechnen und filtern Sie überfällige Rechnungen in einer eigenen Ansicht. Mit dem integrierten No-Code App Builder machen Sie aus Ihrer CRM-Debitorenbuchhaltung eine App: Der Vertrieb sieht Kunden und Angebote, die Buchhaltung offene Posten und Zahlungseingänge, die Geschäftsführung den Stand aller Forderungen. Über die REST-API oder Automatisierungsplattformen wie Make, n8n und Zapier verbinden Sie SeaTable mit Shop, Zahlungsanbieter oder Ihrem Buchhaltungsprogramm.'
       image: '/images/template_page_debitorenbuchhaltung_06.png'
-      image_alt: 'Seitendesign-Plugin in SeaTable mit vorausgefüllter Rechnung aus der CRM-Debitorenbuchhaltung, bereit zum Export als PDF'
+      image_alt: 'Kanban der Debitorenbuchhaltung Vorlage in SeaTable mit Kunden nach Verkaufsphase und farbig markiertem Umsatzpotenzial'
 
     - name: "banner-3"
       weight: 15

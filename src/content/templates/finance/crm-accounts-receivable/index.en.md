@@ -81,7 +81,7 @@ sections:
       - text: '**Owners & management:** Invoices grouped by payment status and the Kanban board show how many receivables are still outstanding, without anyone having to compile a report.'
       image_position: [left]
       image: '/images/template_page_debitorenbuchhaltung_01.png'
-      image_alt: 'CRM accounts receivable in SeaTable: customer table with customer number, employee and payment status marked red or green'
+      image_alt: 'Invoices table of the CRM accounts receivable template in SeaTable with the views All Invoices, Dunning, Pending and Paid'
 
     - name: "content-25"
       weight: 10
@@ -91,15 +91,15 @@ sections:
       - headline: 'Customer data, sales team and product catalog'
         text: 'Three tables form the foundation. In "Product catalogue", you enter your products and prices once. In "Sales Team", each team member automatically receives an employee number, plus position and revenue potential. The "Customer data" table fills up via a customizable web form. Each customer is linked to a responsible employee, and filtered views show everyone only their own customers, grouped by priority.'
         image: '/images/template_page_debitorenbuchhaltung_02.png'
-        image_alt: '"Customer data" table in SeaTable with customer number, address, priority, revenue potential and responsible employee'
+        image_alt: 'Web form of the accounts receivable template for creating new customers with company name, address and required fields'
       - headline: 'How an offer becomes an invoice'
         text: 'In the "Offers" table, you create a new offer. Number, date and creator are filled in automatically. Select the customer, and SeaTable adds the customer number and address from the customer data. Select a product, the price appears, and the quantity gives you the offer price. You send the offer as a PDF. Once the customer accepts, the "Please create invoice" button notifies accounting and transfers all data to the "Invoices" table.'
         image: '/images/template_page_debitorenbuchhaltung_03.png'
-        image_alt: 'Offers table of the template with customer, product, quantity, offer price and a button to request an invoice'
+        image_alt: 'Page Design plugin in SeaTable with the Offer page template, which you use to generate the customer offer as a PDF'
       - headline: 'Invoicing, incoming payments and dunning'
         text: 'In "Invoices", the "Create Invoice" button opens the Page Design plugin with a prefilled invoice that you save as a PDF in the "Files" column. You choose the "Payment Status" from a single select, enter the "date of Payment", and "Editor" shows who last worked on it. The "Dunning Info" and "Receipt of Payment" buttons send a payment reminder or payment confirmation by email. Views group all invoices by payment status.'
         image: '/images/template_page_debitorenbuchhaltung_04.png'
-        image_alt: 'Invoices table in SeaTable with payment status, date of payment and buttons for dunning and payment confirmation'
+        image_alt: 'Invoices table in SeaTable with the Create Invoice button, saved PDF invoices, payment status and date of payment'
       - headline: 'Calendar, map, Kanban and notifications'
         text: 'Further views support sales and accounting. The calendar lists upcoming customer appointments, the map shows all customers by location, both color-coded by revenue potential. In Kanban, you track sales stages and the payment status of receivables. Notification rules alert the manager when revenue potential changes, and employees two days before a customer appointment.'
         image: '/images/template_page_debitorenbuchhaltung_05.png'
@@ -115,7 +115,7 @@ sections:
       items:
       - text: 'You adapt the accounting template to your processes, with no programming skills required. For example, add payment terms, let a formula calculate the due date from the invoice date and payment terms, and filter overdue invoices in a separate view. With the integrated no-code app builder, you turn your CRM accounts receivable into an app: sales sees customers and offers, accounting sees open items and incoming payments, management sees the key figures. Via the REST API or automation platforms such as Make, n8n and Zapier, you connect SeaTable with your online shop, payment provider or accounting software.'
       image: '/images/template_page_debitorenbuchhaltung_06.png'
-      image_alt: 'Page Design plugin in SeaTable with a prefilled invoice from CRM accounts receivable, ready for export as a PDF'
+      image_alt: 'Kanban board of the accounts receivable template in SeaTable with customers by sales stage and color-coded revenue potential'
 
     - name: "banner-3"
       weight: 15

@@ -83,7 +83,7 @@ sections:
       - text: '**Dirigeants :** les factures regroupées par statut de paiement et le kanban montrent le volume des encours et des relances en cours, sans que personne ne prépare de rapport.'
       image_position: [left]
       image: '/images/template_page_debitorenbuchhaltung_01.png'
-      image_alt: 'Suivi des comptes clients dans SeaTable : table clients avec numéro, collaborateur et statut de paiement en rouge ou vert'
+      image_alt: 'Table des factures du modèle de suivi des comptes clients dans SeaTable avec les vues All Invoices, Dunning, Pending et Paid'
 
     - name: "content-25"
       weight: 10
@@ -93,15 +93,15 @@ sections:
       - headline: 'Fiches clients, équipe commerciale et catalogue'
         text: 'Trois tables constituent la base. Dans « Product catalogue », vous saisissez une seule fois vos produits et vos prix. Dans « Sales Team », chaque membre de l’équipe reçoit automatiquement un numéro de collaborateur, avec son poste et son potentiel de ventes. La table « Customer data » se remplit via un formulaire web personnalisable. Chaque client est relié à un collaborateur responsable, et des vues filtrées ne montrent à chacun que ses clients, regroupés par priorité.'
         image: '/images/template_page_debitorenbuchhaltung_02.png'
-        image_alt: 'Table « Customer data » dans SeaTable avec numéro client, adresse, priorité, potentiel de ventes et collaborateur responsable'
+        image_alt: 'Formulaire web du modèle de suivi des comptes clients pour créer un client avec raison sociale, adresse et champs obligatoires'
       - headline: 'Comment transformer un devis en facture ?'
         text: 'Dans la table « Offers », vous créez un nouveau devis. Numéro, date et auteur s’ajoutent automatiquement. Choisissez le client : SeaTable complète numéro client et adresse depuis les fiches clients. Choisissez un produit : le prix apparaît, et avec la quantité, le prix du devis se calcule. Vous envoyez le devis en PDF. Si le client accepte, le bouton « Please create invoice » prévient la comptabilité et transfère toutes les données dans la table « Invoices ».'
         image: '/images/template_page_debitorenbuchhaltung_03.png'
-        image_alt: 'Table des devis du modèle avec client, produit, quantité, prix du devis et bouton pour demander la facture'
+        image_alt: 'Plugin Page Design dans SeaTable avec le modèle de page Offer, qui génère le devis destiné au client au format PDF'
       - headline: 'Facturation, encaissements et relances clients'
         text: 'Dans « Invoices », le bouton « Create Invoice » ouvre le plugin Page Design avec une facture pré-remplie, que vous enregistrez en PDF dans la colonne « Files ». Vous choisissez le statut dans « Payment Status », saisissez la date d’encaissement dans « date of Payment », et « Editor » indique qui a travaillé sur la facture en dernier. Les boutons « Dunning Info » et « Receipt of Payment » envoient un rappel ou une confirmation de paiement par e-mail. Des vues regroupent les factures par statut.'
         image: '/images/template_page_debitorenbuchhaltung_04.png'
-        image_alt: 'Table des factures dans SeaTable avec statut de paiement, date d’encaissement et boutons de relance et de confirmation'
+        image_alt: 'Table Invoices dans SeaTable avec le bouton Create Invoice, les factures PDF enregistrées, le statut et la date de paiement'
       - headline: 'Calendrier, carte, kanban et notifications'
         text: 'Dans ce tableau de suivi des paiements clients, d’autres vues aident les ventes et la comptabilité. Le calendrier liste les rendez-vous clients, la carte situe les clients, en couleur selon le potentiel. Le kanban suit les étapes de vente et le statut de paiement. Des règles de notification alertent le responsable si le potentiel change, et les collaborateurs deux jours avant un rendez-vous.'
         image: '/images/template_page_debitorenbuchhaltung_05.png'
@@ -117,7 +117,7 @@ sections:
       items:
       - text: 'Vous adaptez ce modèle de suivi des factures clients à vos processus, sans aucune connaissance en programmation. Ajoutez par exemple un délai de paiement, calculez l’échéance par formule à partir de la date de facture et affichez les factures en retard dans une vue dédiée. Avec le no-code app builder intégré, votre CRM comptes clients devient une application : les commerciaux voient clients et devis, la comptabilité les factures impayées et les encaissements, la direction les indicateurs. Via l’API REST ou des plateformes d’automatisation comme Make, n8n et Zapier, vous connectez SeaTable à votre boutique en ligne, à votre prestataire de paiement ou à votre logiciel de comptabilité.'
       image: '/images/template_page_debitorenbuchhaltung_06.png'
-      image_alt: 'Plugin Page Design dans SeaTable avec une facture pré-remplie issue du suivi des comptes clients, prête pour l’export PDF'
+      image_alt: 'Kanban du modèle de suivi des comptes clients dans SeaTable : clients par étape de vente et potentiel de ventes en couleur'
 
     - name: "banner-3"
       weight: 15
