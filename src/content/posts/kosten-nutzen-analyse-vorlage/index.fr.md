@@ -1,15 +1,16 @@
 ---
-title: "Réaliser facilement une analyse coûts-bénéfices"
-description: "Dans le quotidien professionnel, il est parfois difficile d’évaluer objectivement une décision d’investissement. Quels critères prendre en compte pour comparer coûts et bénéfices ? Découvrez comment l’analyse coûts-bénéfices révèle risques, atouts et vous aide à fonder vos choix sur des bases solides pour l’avenir."
+title: 'Analyse coûts-bénéfices : définition, étapes et exemple'
+description: 'Comment évaluer un investissement de manière objective ? Découvrez ce qu’est une analyse coûts-bénéfices, comment la réaliser en cinq étapes et quels coûts et bénéfices y intégrer – avec un exemple chiffré.'
 date: 2024-03-04
-lastmod: '2025-02-20'
+lastmod: '2026-12-21'
 author: 'cdb'
-url: '/fr/modele-analyse-cout-benefice'
+url: '/fr/analyse-cout-benefice'
 aliases:
+    - '/fr/modele-analyse-cout-benefice'
     - /fr/kosten-nutzen-analyse-vorlage
 seo:
-    title: "Réaliser facilement une analyse coûts-bénéfices"
-    description: "Prenez des décisions éclairées avec une analyse coûts-bénéfices et un modèle gratuit – rapide, pratique et rentable pour votre entreprise."
+    title: 'Analyse coûts-bénéfices : définition, étapes et exemple'
+    description: 'Qu’est-ce qu’une analyse coûts-bénéfices et comment la réaliser ? Cinq étapes, types de coûts, méthodes voisines et un exemple chiffré.'
 categories:
     - 'best-practice'
 tags:
@@ -25,95 +26,119 @@ image_sources:
       author: 'Tim van der Kuip'
 ---
 
-Dans le quotidien d'une entreprise, il n'est pas toujours facile de prendre les bonnes décisions. Vous devez tenir compte de nombreux aspects et facteurs et, souvent, évaluer l'impact de certaines mesures sans disposer de données empiriques. Le succès de votre entreprise dépend en particulier d'une chose : la base sur laquelle vos décisions sont prises. Heureusement, vous pouvez fonder vos décisions sur une base solide grâce à une **analyse coûts-bénéfices**.
+Dans le quotidien de l’entreprise, il n’est pas toujours facile de prendre les bonnes décisions. Vous devez tenir compte de nombreux aspects et facteurs et souvent estimer l’effet de certaines mesures sans disposer de données empiriques. Le succès de votre entreprise dépend en particulier d’une chose : la base sur laquelle vous prenez vos décisions. Heureusement, une **analyse coûts-bénéfices** vous permet de fonder vos décisions sur des bases solides.
 
-Avec le bon modèle, une telle analyse, qui vous permet de vérifier et d'améliorer la rentabilité de vos investissements, est rapidement réalisée. Vous découvrirez dans cet article pourquoi cela est utile et comment vous pouvez facilement créer vous-même un modèle et réaliser une analyse coûts-bénéfices.
+Avec une analyse coûts-bénéfices, vous vérifiez la rentabilité de vos investissements avant d’engager la moindre dépense. Dans cet article, vous découvrirez ce qu’est une analyse coûts-bénéfices, quels coûts et quels bénéfices intégrer au calcul et comment la réaliser en cinq étapes – exemple chiffré à l’appui.
 
-## Qu'est-ce qu'une analyse coûts-bénéfices ?
+## Qu’est-ce qu’une analyse coûts-bénéfices ?
 
-Une analyse coûts-bénéfices, en abrégé ACB (en anglais CBA, cost benefit analysis), est un **calcul de rentabilité**. Elle compare le rapport entre les coûts et les bénéfices afin de créer une **base d'évaluation pour les décisions de l'entreprise**. Ainsi, une ACB sert à examiner les **avantages et les inconvénients des investissements** à estimer les risques financiers, à évaluer les mesures et à analyser la durabilité des investissements. Afin d'obtenir une vue d'ensemble optimale, il est conseillé d'effectuer l'analyse coûts-bénéfices à l'aide d'un modèle.
+L’analyse coûts-bénéfices, ou ACB, est un **calcul de rentabilité**. Elle met en regard les coûts et les bénéfices afin de créer une **base d’évaluation pour les décisions de l’entreprise**. Une ACB sert ainsi à examiner les **avantages et les inconvénients des investissements**, à estimer les risques financiers, à évaluer des mesures et à analyser la durabilité des investissements.
 
-L'avantage ici est que vous pouvez regrouper tous les **facteurs et effets liés à un investissement** dans une seule base de données et ainsi ne pas perdre la vue d'ensemble. En effet, dans le cas de [grands projets]({{< relref "templates/projects/work-breakdown-structure" >}}), il existe une multitude de critères objectifs, mais aussi subjectifs, qui ont des répercussions très différentes sur l'ACB. Un modèle vous aide à garder un œil sur tous ces aspects.
+Le principe est simple : vous additionnez tous les coûts d’une mesure et les comparez aux bénéfices attendus sur une période définie. Si le bénéfice total dépasse le coût total, l’investissement est rentable sur le papier. Si vous comparez plusieurs mesures, l’ACB montre en outre laquelle apporte le plus grand avantage et doit donc être prioritaire.
 
-![Modèle imprimé pour une analyse coûts-bénéfices.](sasun-bughdaryan-njiadDwbgaM-unsplash.jpg)
+![Calculatrice, loupe et graphique sur papier : calculer les coûts et les bénéfices d’un investissement](sasun-bughdaryan-njiadDwbgaM-unsplash.jpg)
 
-Profitez d'une analyse coûts-bénéfices. Droits d'image : © Sasun Bughdaryan / Unsplash
+Profitez d’une analyse coûts-bénéfices. Droits d’image : © Sasun Bughdaryan / Unsplash
 
-## Où utiliser l'analyse coûts-bénéfices ?
+## Où utiliser l’analyse coûts-bénéfices ?
 
-En règle générale, plus un [projet]({{< relref "templates/projects/project-plan" >}}) est important, plus le montant de l'investissement est élevé. Alors que les coûts d'un [investissement]({{< relref "posts/investitionsplan" >}}) sont généralement faciles à déterminer, les bénéfices concrets sont beaucoup plus difficiles à identifier. Cela s'explique par le fait que ni le succès ni l'impact d'une mesure ne peuvent être prédits et chiffrés à l'avance de manière fiable. De plus, l'utilité d'un investissement est souvent évaluée subjectivement par les décideurs.
+En règle générale, plus un [projet]({{< relref "templates/projects/project-plan" >}}) est important, plus le montant de l’investissement est élevé. Alors que les coûts d’un [investissement]({{< relref "posts/investitionsplan" >}}) sont généralement assez faciles à déterminer, le bénéfice concret est beaucoup plus difficile à identifier. En effet, ni le succès ni l’impact d’une mesure ne peuvent être prédits et chiffrés avec certitude à l’avance. De plus, le bénéfice d’un investissement est souvent soumis à l’appréciation subjective des décideurs.
 
-Une ACB aide à documenter de manière claire tous les facteurs possibles qui ont un impact sur une décision d'entreprise et à les évaluer de manière interdépartementale, objective et neutre. Pour cela, il est avantageux de miser sur une [base de données]({{< relref "posts/relationale-datenbank" >}}). En effet, celui qui réalise son analyse coûts-bénéfices à l'aide d'un modèle permet à toutes les personnes concernées de travailler sur la même base. Ainsi, aucune donnée n'est perdue, les aspects importants ne sont pas négligés et les facteurs supplémentaires que d'autres départements jugent pertinents peuvent être facilement ajoutés.
+Une ACB aide à documenter de manière claire tous les facteurs qui ont un impact sur une décision d’entreprise et à les évaluer de manière objective, neutre et transversale entre les services. Il devient ainsi possible de comprendre pourquoi une mesure a été validée ou rejetée.
 
-### Cas d'utilisation d'une ACB
+### Cas d’utilisation d’une ACB
 
-En principe, une analyse coûts-bénéfices est toujours appropriée lorsque des investissements financiers importants sont prévus. Elle est particulièrement adaptée si, par exemple, vous
+En principe, une analyse coûts-bénéfices est toujours pertinente lorsque des investissements financiers importants sont prévus. Elle est particulièrement adaptée si, par exemple, vous
 
 - souhaitez moderniser votre [équipement informatique]({{< relref "posts/it-infrastruktur" >}})
-- planifiez des travaux de transformation pour votre entreprise
+- prévoyez des travaux de transformation dans vos locaux
 - proposez [des mesures de formation et de perfectionnement]({{< relref "posts/workshop-planen" >}}) à vos collaborateurs
-- souhaitez mettre en œuvre de nouveaux procédés de fabrication
-- introduisez de nouveaux processus de gestion d'entreprise
-- souhaitez augmenter votre [parc de véhicules]({{< relref "posts/fuhrparkmanagement" >}})
+- souhaitez mettre en place de nouveaux procédés de fabrication
+- introduisez de nouveaux processus de gestion
+- souhaitez agrandir votre [parc de véhicules]({{< relref "posts/fuhrparkmanagement" >}})
+- souhaitez évaluer et hiérarchiser les suggestions d’amélioration de vos collaborateurs
 
-![Un collaborateur établit un modèle d'analyse coûts-bénéfices.](tim-van-der-kuip-CPs2X8JYmS8-unsplash.jpg)
+![Collaborateur devant son ordinateur réalisant une analyse coûts-bénéfices](tim-van-der-kuip-CPs2X8JYmS8-unsplash.jpg)
 
-Un employé effectue une analyse coûts-bénéfices. Droits d'image : © Tim van der Kuip / Unsplash
+Un employé effectue une analyse coûts-bénéfices. Droits d’image : © Tim van der Kuip / Unsplash
 
-## Les avantages que vous procure une analyse coûts-bénéfices
+## Bénéfices monétaires et non monétaires : qu’est-ce qui compte ?
 
-D'une manière générale, il convient de distinguer deux types d'avantages : en effet, les bénéfices d'un investissement peuvent être **aussi bien matériels qu'immatériels**. Par exemple, outre l'augmentation du chiffre d'affaires et du bénéfice, la satisfaction croissante des collaborateurs, l'amélioration de la qualité du service ou la réduction des heures supplémentaires font partie des points positifs qui peuvent être obtenus grâce à un investissement. Et c'est précisément ce que vous pouvez documenter avec une analyse coûts-bénéfices basée sur un modèle.
+Le bénéfice d’un investissement peut être **aussi bien matériel qu’immatériel**. Les bénéfices monétaires se chiffrent directement en euros : hausse du chiffre d’affaires, économies réalisées ou baisse des rebuts. Les bénéfices non monétaires, comme une meilleure satisfaction des collaborateurs, une qualité de service accrue, moins d’heures supplémentaires ou un risque réduit, sont tout aussi réels, mais plus difficiles à mesurer.
 
-Cela signifie donc que si vous misez sur l'évaluation des décisions d'entreprise à l'aide d'une analyse coûts-bénéfices, vous disposez en un coup d'œil de tous les facteurs qui influencent votre décision. Il est ainsi possible d'utiliser de manière optimale même les petits leviers pour identifier les mesures inutiles et réaliser les investissements appropriés.
+Pour les intégrer malgré tout au calcul, convertissez-les autant que possible en euros. Multipliez la baisse des jours d’absence par le coût d’une journée d’absence, les heures supplémentaires évitées par le taux horaire, la baisse du turnover par le coût d’un recrutement. Lorsque ce n’est pas possible de manière crédible, décrivez le bénéfice de façon qualitative, évaluez-le en complément avec une analyse multicritère (voir plus bas) et indiquez clairement vos hypothèses.
 
-## Ce que doit contenir une analyse coûts-bénéfices
+En d’autres termes : en évaluant vos décisions d’entreprise à l’aide d’une analyse coûts-bénéfices, vous disposez d’un seul coup d’œil de tous les facteurs qui influencent votre choix. Vous pouvez ainsi jouer sur les moindres leviers, écarter les mesures inutiles et privilégier les investissements pertinents.
 
-Les aspects qui seront finalement inclus dans le modèle de vos analyses coûts-bénéfices dépendront toujours du secteur dans lequel elles seront utilisées. En effet, les paramètres qui influent sur les coûts et les bénéfices de chaque mesure varient d'une entreprise à l'autre. Il n'existe donc pas de modèle type applicable à tous les cas. Ce sont plutôt des facteurs très individuels qui varient d'un projet à l'autre.
+## Réaliser une analyse coûts-bénéfices en cinq étapes
 
-Toutefois, ce qui est valable pour toute analyse coûts-bénéfices, ce sont cinq points fondamentaux que vous devez clarifier avant de remplir votre modèle :
+Les facteurs qui entrent dans votre analyse coûts-bénéfices dépendent toujours de votre secteur et de votre entreprise. Il n’existe donc pas de modèle universel applicable à tous les cas. La démarche, en revanche, reste toujours la même :
 
-- La réalisation – qui peut effectuer l'analyse de manière neutre et objective ?
-- Le pouvoir de décision – qui détermine au final les mesures à mettre en œuvre ?
-- La définition des facteurs – quels sont les facteurs pertinents pour l'analyse coûts-bénéfices ?
-- La durée – sur quelle période souhaitez-vous examiner les coûts et les bénéfices de l'investissement ?
-- Les objectifs – que voulez-vous atteindre avec cet investissement ?
+1. **Définir les objectifs et les responsabilités :** que voulez-vous obtenir grâce à l’investissement ? Qui peut mener l’analyse de manière neutre et objective, et qui décide en fin de compte si la mesure est mise en œuvre ?
+2. **Choisir la période d’analyse :** sur quelle durée comparez-vous coûts et bénéfices ? Elle se fonde généralement sur la durée d’utilisation prévue de l’investissement. L’essentiel est d’appliquer la même période à toutes les mesures que vous comparez.
+3. **Recenser les coûts :** listez chaque coût séparément, du prix d’achat jusqu’aux coûts induits (voir ci-dessous).
+4. **Évaluer les bénéfices :** chiffrez le bénéfice monétaire par année et justifiez le bénéfice non monétaire de manière compréhensible.
+5. **Interpréter le résultat et décider :** calculez le bénéfice net, le ROI et, le cas échéant, le délai de récupération, comparez les alternatives, puis validez ou rejetez la mesure.
 
-Une fois ces cinq points clarifiés, vous pouvez établir le modèle de votre analyse.
+### Quels coûts intégrer dans une analyse coûts-bénéfices ?
+
+Une analyse coûts-bénéfices ne vaut que par la qualité de son volet « coûts ». Tenez donc compte de tous les types de coûts :
+
+- **Les coûts directs** sont imputables directement à la mesure, par exemple les prix d’achat, les licences ou les frais de formation.
+- **Les coûts indirects** apparaissent en parallèle, par exemple pour la prise en main, le temps de travail des personnes impliquées ou la charge administrative supplémentaire.
+- **Les coûts ponctuels** n’interviennent qu’au départ, tandis que **les coûts récurrents** comme la maintenance, les abonnements ou l’énergie courent sur toute la période d’analyse.
+- **Le coût d’opportunité** correspond au bénéfice auquel vous renoncez, par exemple un manque à gagner parce que le magasin ferme pour une formation, ou le rendement d’une alternative que vous ne retenez pas.
+
+Les coûts indirects et le coût d’opportunité sont souvent oubliés – et font alors paraître un investissement plus intéressant qu’il ne l’est.
+
+### Interpréter le résultat : bénéfice net, ROI et délai de récupération
+
+Trois indicateurs rendent le résultat d’une analyse coûts-bénéfices comparable :
+
+- **Bénéfice net** = bénéfice total − coût total. S’il est positif, la mesure est rentable sur le papier.
+- **ROI (retour sur investissement)** = bénéfice net ÷ coût total × 100. Il indique en pourcentage ce que rapporte chaque euro investi et permet de comparer des mesures de tailles différentes.
+- **Délai de récupération** = coût de l’investissement ÷ bénéfice annuel moyen. Il indique au bout de combien d’années l’investissement est amorti.
+
+Pour les gros investissements sur une longue durée, il est utile de calculer aussi la valeur actuelle nette (VAN), qui actualise les montants futurs à leur valeur d’aujourd’hui.
 
 ## Exemple : ACB dans la qualification du personnel
 
-L'exemple suivant montre à quoi peut ressembler une analyse coûts-bénéfices dans le domaine du personnel et quels facteurs un modèle doit contenir dans ce cas :
+L’exemple suivant montre à quoi peut ressembler une analyse coûts-bénéfices dans le domaine des ressources humaines :
 
-Le magasin de meubles « Nid Douillet » emploie au total dix conseillers à la clientèle et collaborateurs de service pour son commerce de détail stationnaire et pour sa boutique en ligne, récemment ouverte. Afin d'améliorer le service à la clientèle et la satisfaction des clients, les propriétaires souhaitent envoyer leurs dix employés suivre une **formation de deux jours sur la communication**. En termes simples, cela signifie que le magasin de meubles doit fermer deux jours, que les employés ne peuvent pas réaliser de chiffre d'affaires pendant deux jours, tout en générant des coûts supplémentaires.
+Le magasin de meubles « Nid Douillet » emploie au total dix conseillers clientèle et collaborateurs du service pour son magasin physique et pour sa boutique en ligne, récemment ouverte. Afin d’améliorer le service et la satisfaction des clients, les propriétaires souhaitent envoyer leurs dix collaborateurs à une **formation en communication de deux jours**. Concrètement, le magasin doit fermer pendant deux jours, et pendant deux jours les collaborateurs ne génèrent aucun chiffre d’affaires tout en occasionnant des frais supplémentaires.
 
-En contrepartie, il y a le bénéfice que pourrait apporter cette formation continue. Les **coûts** exacts de la formation, c'est-à-dire les frais de cours, l'hébergement, le déplacement et le manque à gagner, sont connus des propriétaires d'entreprise. Ils ont également défini un chiffre pour l'avenir en ce qui concerne **les bénéfices attendus** sous forme d'amélioration des processus de travail et d'augmentation du chiffre d'affaires. Afin d'évaluer le bien-fondé de cet investissement, les propriétaires d'entreprise réalisent l'analyse coûts-bénéfices suivante :
+En face se trouve le gain que pourrait apporter cette formation. Les propriétaires connaissent les **coûts** exacts : frais de formation, hébergement, déplacement et manque à gagner. Ils ont également chiffré **le bénéfice attendu**, sous forme de processus de travail améliorés et de chiffre d’affaires supplémentaire. Pour évaluer si cet investissement en vaut la peine, ils établissent l’analyse coûts-bénéfices suivante :
 
 | Facteur de coût    | Coûts      | Facteur de bénéfice                   | Bénéfice attendu   |
 | ------------------ | ---------- | ------------------------------------- | ------------------ |
-| Frais de formation | 2.500 €    | amélioration des processus de travail | 3.300 €            |
-| Frais de voyage    | 1.500 €    | augmentation du chiffre d'affaires    | 16.000 €           |
-| Hébergement        | 1.650 €    |                                       |                    |
-| Manque à gagner    | 2.200 €    |                                       |                    |
+| Frais de formation | 2 500 €    | amélioration des processus de travail | 3 300 €            |
+| Frais de voyage    | 1 500 €    | augmentation du chiffre d’affaires    | 16 000 €           |
+| Hébergement        | 1 650 €    |                                       |                    |
+| Manque à gagner    | 2 200 €    |                                       |                    |
 |   |   |   |   |
-| Coût total         | 7.850 €    | Bénéfice total                        | 19.300 €           |
+| Coût total         | 7 850 €    | Bénéfice total                        | 19 300 €           |
 
-Grâce à l'ACB, les propriétaires du magasin peuvent comparer le coût total de 7 850 euros aux bénéfices totaux escomptés de plus de 19 000 euros. Ils voient ainsi que l'investissement prévu serait rentable à long terme.
+Grâce à l’ACB, les propriétaires peuvent comparer le coût total de 7 850 euros au bénéfice total attendu de 19 300 euros. Le bénéfice net s’élève à 11 450 euros, le ROI à environ 146 %. Ils constatent ainsi que l’investissement prévu serait rentable à long terme. Le manque à gagner est un exemple typique de coût d’opportunité : il n’apparaît sur aucune facture, mais il a toute sa place dans l’analyse.
 
-## Formes particulières d'ACB
+## Formes particulières d’ACB et analyse multicritère
 
-Outre l'analyse coûts-bénéfices classique, il existe [d'autres formes et méthodes](https://de.wikipedia.org/wiki/Kosten-Nutzen-Analyse) permettant de chiffrer la rentabilité des projets et de garantir une utilisation efficace des ressources financières.
+Outre l’analyse coûts-bénéfices classique, il existe [d’autres formes et méthodes](https://fr.wikipedia.org/wiki/Analyse_co%C3%BBt-avantage) permettant de chiffrer la rentabilité des projets et de garantir une utilisation efficace des ressources financières.
 
-- **Études de minimisation des coûts / Cost-Minimization Studies :**  
-   Vous évaluez ici les coûts de différentes méthodes (p. ex. traitements dans le domaine de la santé) et les comparez entre elles. Chaque méthode doit produire un résultat comparable (par exemple un rétablissement complet). La méthode la moins chère l'emporte.
-- **Analyse coût-efficacité / Cost-Effectiveness Analysis :**  
-   Il s'agit d'un instrument permettant d'évaluer la rentabilité de projets dont les avantages ne peuvent pas être mesurés en termes monétaires (par exemple, vies humaines sauvées, clients satisfaits, amélioration de la qualité de l'environnement). Le résultat est un quotient des coûts ou des unités monétaires divisé par les bénéfices ou les unités de résultats.
-- **Analyse coût-utilité / Cost-Utility Analysis :**  
-   Cette analyse fait partie des méthodes qualitatives et non monétaires de la théorie de la décision. Elle permet d'évaluer des situations complexes et de minimiser le risque de prendre de mauvaises décisions en intégrant des facteurs non mesurables en termes monétaires, tels que l'amélioration de la qualité.
+- **Analyse multicritère (méthode de notation pondérée) :**  
+   Elle évalue plusieurs alternatives à l’aide de critères pondérés, qui peuvent aussi être qualitatifs, comme la facilité d’utilisation, l’image ou l’importance stratégique. Chaque alternative reçoit des points par critère ; multipliés par la pondération puis additionnés, ils donnent un score global. Contrairement à l’analyse coûts-bénéfices, elle ne raisonne pas en euros, mais en points. De nombreuses entreprises combinent donc les deux méthodes : l’ACB pour le volet financier, l’analyse multicritère pour les facteurs qualitatifs.
+- **Études de minimisation des coûts :**  
+   Vous évaluez ici les coûts de différentes méthodes (par exemple des traitements médicaux) et les comparez entre eux. Chaque méthode doit aboutir à un résultat comparable (par exemple une guérison complète). La méthode la moins chère l’emporte.
+- **Analyse coût-efficacité :**  
+   Cet outil permet d’évaluer la rentabilité de projets dont le bénéfice ne peut pas être mesuré en argent (par exemple des vies sauvées, des clients satisfaits, une meilleure qualité de l’environnement). Le résultat est un ratio entre les coûts, en unités monétaires, et les résultats obtenus, en unités d’effet.
+- **Analyse coût-utilité :**  
+   Elle rapporte les coûts à une valeur d’utilité qui combine la quantité et la qualité du résultat – dans le domaine de la santé, par exemple, les années de vie gagnées en bonne santé. Il devient ainsi possible de comparer des mesures dont les résultats sont de nature différente.
 
-## Vous trouverez ici un modèle adapté
+## De l’analyse à la décision : un modèle pour toute l’équipe
 
-Vous pouvez certes effectuer votre analyse coûts-bénéfices à la main avec de simples tableaux, mais il est plus pratique d'utiliser une base de données intelligente qui calcule automatiquement les valeurs souhaitées à l'aide de formules et de liens.
+Vous pouvez certes réaliser votre analyse coûts-bénéfices à la main avec de simples tableaux. Mais les [grands projets]({{< relref "templates/projects/work-breakdown-structure" >}}) impliquent de nombreux critères objectifs et subjectifs, et plusieurs services y participent le plus souvent. C’est là qu’une [base de données]({{< relref "posts/relationale-datenbank" >}}) fait la différence : tout le monde travaille sur la même base, aucune donnée ne se perd et les facteurs que d’autres services jugent pertinents s’ajoutent facilement.
+
+Le modèle gratuit de SeaTable regroupe vos projets d’investissement dans une table et les coûts détaillés dans une seconde table, liée à la première. Des formules additionnent les coûts et calculent l’avantage financier à partir des bénéfices estimés sur les trois premières années ; des couleurs indiquent immédiatement s’il est positif ou négatif. Sur un tableau Kanban, vous validez ou rejetez chaque mesure par glisser-déposer.
 
 {{< template-box id="96bac4ce0df545daa01f" >}}
 
-Les avantages d'une analyse coûts-bénéfices vous ont convaincu ? Alors vous trouverez [ici]({{< relref "templates/finance/cost-benefit-analysis" >}}) le modèle correspondant. Si vous n'avez pas encore de compte SeaTable, vous pouvez [vous inscrire gratuitement]({{< relref "pages/registration" >}}). Essayez-le !
+Découvrez le fonctionnement détaillé du modèle sur la page [modèle d’analyse coûts-bénéfices]({{< relref "templates/finance/cost-benefit-analysis" >}}). Si vous n’avez pas encore de compte SeaTable, vous pouvez vous [inscrire gratuitement]({{< relref "pages/registration" >}}). Essayez dès maintenant !
