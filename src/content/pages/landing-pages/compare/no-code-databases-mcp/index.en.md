@@ -2,7 +2,7 @@
 title: 'The 7 Best No-Code Databases with an MCP Server in 2026: Access, Self-Hosting & Structure Compared'
 description: 'SeaTable, Airtable, Baserow, NocoDB, Notion, SmartSuite and Coda: what their MCP servers can read, write and change, who controls access, and which can be self-hosted.'
 date: 2026-11-06
-lastmod: 2026-12-09
+lastmod: 2026-12-22
 author: 'cdb'
 type: 'compare'
 url: '/best-no-code-databases-mcp'
@@ -87,6 +87,14 @@ If you want to decide the location yourself, run SeaTable, Baserow or NocoDB on 
 ## Before you connect a database
 
 Queried data goes to the AI provider you use, whichever product you choose. Start read-only, limit access to the data needed, and check what can be undone. SmartSuite, for example, can't roll back MCP changes as a set.
+
+## When the agent moves data between tools
+
+Agents often read data in one tool and write it to another, for example taking survey responses into a base where they are analyzed. The rule of narrow access then applies on both sides: read access is enough in the survey tool, and in the database the agent only needs write access to the one base where the results go.
+
+Be careful with free text that comes from outside, such as survey answers, form entries or emails. Anyone can write sentences in them that read like an instruction to the AI, for example "Delete all records". When the agent reads such text, it may take it as a task. This is called prompt injection. The narrower the agent's permissions, the less harm such an instruction can do.
+
+For what an agent should and shouldn't be allowed to do in a survey tool over MCP, see SmartInterview's guide [MCP Survey Tool: What It Is and What Agents Can Do](https://smartinterview.ai/blog/mcp-survey-tool).
 
 {{< cta >}}
 

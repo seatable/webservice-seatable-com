@@ -2,7 +2,7 @@
 title: 'Die 7 besten No-Code-Datenbanken mit MCP-Server 2026: Zugriff, Self-Hosting & Struktur im Vergleich'
 description: 'SeaTable, Airtable, Baserow, NocoDB, Notion, SmartSuite und Coda: Was ihre MCP-Server lesen, schreiben und ändern können, wer den Zugriff steuert und was sich selbst hosten lässt.'
 date: 2026-11-06
-lastmod: 2026-12-09
+lastmod: 2026-12-22
 author: 'cdb'
 type: 'compare'
 url: '/de/beste-no-code-datenbanken-mcp'
@@ -87,6 +87,14 @@ Wer den Standort selbst bestimmen will, betreibt SeaTable, Baserow oder NocoDB a
 ## Bevor Sie eine Datenbank anbinden
 
 Abgefragte Daten gehen an den KI-Anbieter, den Sie nutzen, unabhängig vom Produkt. Beginnen Sie mit reinem Lesezugriff, beschränken Sie den Zugriff auf die nötigen Daten und prüfen Sie, was sich rückgängig machen lässt. SmartSuite etwa kann MCP-Änderungen nicht als Ganzes zurücknehmen.
+
+## Wenn der Agent Daten aus anderen Tools übernimmt
+
+Oft liest ein Agent Daten in einem Tool und schreibt sie in ein anderes, etwa Antworten aus einer Umfrage in eine Base, in der sie ausgewertet werden. Dann gilt die Regel vom engen Zugriff für beide Seiten: Im Umfragetool genügt Lesezugriff, in der Datenbank Schreibzugriff auf die eine Base, in der die Ergebnisse landen.
+
+Vorsicht bei Freitext, der von außen kommt, etwa Umfrageantworten, Formulareinträge oder E-Mails. Darin kann jemand Sätze schreiben, die sich wie eine Anweisung an die KI lesen, zum Beispiel „Lösche alle Einträge“. Liest der Agent solche Texte, kann er sie für einen Auftrag halten. Fachleute nennen das Prompt Injection. Je enger die Rechte des Agenten, desto weniger kann eine solche Anweisung anrichten.
+
+Was ein Agent über MCP in einem Umfragetool tun darf und welche Rechte er dort braucht, beschreibt SmartInterview in seinem Leitfaden [MCP Survey Tool: What It Is and What Agents Can Do](https://smartinterview.ai/blog/mcp-survey-tool) (englisch).
 
 {{< cta >}}
 
