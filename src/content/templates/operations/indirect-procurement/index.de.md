@@ -2,8 +2,7 @@
 title: 'Indirekter Einkauf'
 description: 'Kostenlose Indirekter Einkauf Vorlage: Bestellungen per Webformular, Produktkatalog und Lieferanten verknüpft – für Einkauf und Office-Management.'
 date: '2024-08-24'
-lastmod: '2026-12-18'
-draft: true
+lastmod: '2026-12-22'
 url: '/de/vorlage/indirekter-einkauf'
 aliases:
     - '/de/vorlage/indirect-procurement'
@@ -84,7 +83,7 @@ sections:
       - text: '**Bedarfsträger in Fachabteilungen:** Mitarbeitende bestellen per Formular direkt aus dem Katalog und sehen in ihrer eigenen Ansicht jederzeit, ob ihre Bestellung noch offen oder bereits erledigt ist.'
       image_position: [left]
       image: '/images/template_page_indirekter_einkauf_01.png'
-      image_alt: 'Indirekter Einkauf Vorlage in SeaTable: Tabelle Orders mit Produkt, Menge, Abteilung, Preis, Status und Bearbeiter'
+      image_alt: 'Indirekter Einkauf Vorlage in SeaTable: Tabelle Orders mit Ansichten je Kategorie wie Foods, Office supplies und Office equipment'
 
     - name: "content-25"
       weight: 10
@@ -94,19 +93,19 @@ sections:
       - headline: 'Bestellprozess im indirekten Einkauf strukturieren'
         text: 'Die Tabelle „Orders“ (Bestellungen) sammelt jede eingehende Bestellung. Mitarbeitende wählen nur Produkt und Menge und tragen ihre Abteilung ein. Über die Verknüpfung zur Tabelle „Catalogue“ erscheinen Kategorie, Preis in Euro, Artikelnummer und die E-Mail-Adresse des Lieferanten automatisch, ebenso die Gesamtkosten. Die Lieferanten-E-Mail stammt aus der Tabelle „Suppliers“ und wird über den Katalog durchgereicht, eine zusätzliche Verknüpfung brauchen Sie dafür nicht.'
         image: '/images/template_page_indirekter_einkauf_02.png'
-        image_alt: 'Tabelle Orders der Vorlage in SeaTable mit verknüpftem Produkt, Kategorie, Preis, Artikelnummer und Lieferanten-E-Mail'
+        image_alt: 'Bestellung in der Tabelle Orders mit Kategorie, verknüpftem Produkt samt Artikelnummer und Preis, Menge, Gesamtkosten und Status'
       - headline: 'Webformular und Automationen für Bestellanforderungen'
         text: 'Über das Webformular stellen Mitarbeitende eine Bestellanforderung, ohne die Tabelle selbst zu öffnen: Produkt, Menge und Abteilung eintragen, fertig. Automationen übernehmen den Rest. Eine Regel setzt den Status jeder neuen Bestellung auf „offen“, weitere Regeln weisen anhand des gewählten Produkts den zuständigen Bearbeiter zu. In seiner Kanban-Ansicht behält jeder Bearbeiter seine Bestellungen im Blick. Wie Sie Formulare anpassen, zeigt die Anleitung zum [Webformular]({{< relref "help/base-editor/webformulare/anlegen-eines-webformulars" >}}).'
         image: '/images/template_page_indirekter_einkauf_03.png'
-        image_alt: 'Webformular der Vorlage für den indirekten Einkauf in SeaTable mit Feldern für Produkt, Menge und Abteilung'
+        image_alt: 'Webformular „Material request“ der Vorlage für den indirekten Einkauf in SeaTable mit Pflichtfeldern für Produkt und Menge'
       - headline: 'Produktkatalog für indirektes Material'
         text: 'Die Tabelle „Catalogue“ ist Ihr Produktkatalog und die Grundlage für jede Bestellung. Sie enthält jeden bestellbaren Artikel vom Papierhandtuch bis zum Computer, mit Kategorie, Preis und Artikelnummer. Jedes Produkt ist mit seinem Lieferanten verknüpft, und die Spalte „Orders“ zeigt alle Bestellungen dieses Artikels. Weil jede Bestellung mit ihrem Artikel verknüpft ist, sehen Sie im Katalog, welche Produkte häufig bestellt werden und wo Sie durch Bedarfsbündelung den indirekten Einkauf optimieren.'
         image: '/images/template_page_indirekter_einkauf_04.png'
-        image_alt: 'Tabelle Catalogue in SeaTable als Produktkatalog mit Kategorie, Preis, Artikelnummer, Lieferant und Bestellungen'
+        image_alt: 'Tabelle Catalogue in SeaTable als Produktkatalog, nach Kategorie gruppiert, mit Büroausstattung wie Kabeln, Headsets und Monitoren'
       - headline: 'Lieferanten verknüpfen und Bestellung senden'
         text: 'In der Tabelle „Suppliers“ erfassen Sie Ihre Lieferanten mit Kontaktdaten und E-Mail-Adresse. Über die Verknüpfung zum Katalog ist jeder Lieferant mit den Produkten verbunden, die er liefert. Wählt jemand ein Produkt in „Orders“, stehen alle Angaben aus Katalog und Lieferantentabelle automatisch bereit. Mit der Schaltfläche „send email“ geht die Bestellung samt Produktangaben und Menge an den Lieferanten. Dafür hinterlegen Sie einmalig ein [E-Mail-Konto]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}) in der Base.'
         image: '/images/template_page_indirekter_einkauf_05.png'
-        image_alt: 'Tabelle Suppliers der Vorlage in SeaTable mit Lieferanten, E-Mail-Adressen und verknüpften Produkten aus dem Katalog'
+        image_alt: 'Lieferant Deutsche Post AG in der Tabelle Suppliers mit verknüpften Produkten, Artikelnummern, Preisen und Bestellungen'
 
     - name: "content-6"
       weight: 12
@@ -118,7 +117,7 @@ sections:
       items:
       - text: 'Sie möchten Beschaffungsprozesse im indirekten Einkauf optimieren? Dann passen Sie die Vorlage an, ohne zu programmieren. Ergänzen Sie zum Beispiel Spalten für Kostenstelle, Budget oder Liefertermin, eine Freigabe durch die Teamleitung oder eine Tabelle für Rahmenverträge mit Laufzeit und Konditionen. Mit dem integrierten No-Code App Builder machen Sie daraus eine interaktive Einkaufs-App: eine Seite mit dem Produktkatalog als Galerie, ein Formular für neue Bestellanforderungen und gefilterte Listen je Abteilung oder Bearbeiter. Über Make, n8n, Zapier oder die REST-API verbinden Sie SeaTable mit Buchhaltung oder ERP-System, und Zugriffsrechte regeln, wer Preise ändern darf.'
       image: '/images/template_page_indirekter_einkauf_06.png'
-      image_alt: 'No-Code App Builder in SeaTable mit einer Einkaufs-App aus Produktkatalog, Bestellformular und Bestellübersicht'
+      image_alt: 'Kanban-Ansicht der Indirekter Einkauf Vorlage mit Bestellungen nach Status open, ordered und done mit Produkt, Menge und Besteller'
 
     - name: "banner-3"
       weight: 15

@@ -2,8 +2,7 @@
 title: 'Compras indirectas'
 description: 'Plantilla de compras indirectas gratis: pedidos por formulario web, catálogo de productos y proveedores vinculados para compras y administración.'
 date: '2024-08-24'
-lastmod: '2026-12-18'
-draft: true
+lastmod: '2026-12-22'
 url: '/es/plantilla/compras-indirectas'
 aliases:
     - '/es/plantilla/indirect-procurement'
@@ -84,7 +83,7 @@ sections:
       - text: '**Solicitantes de otros departamentos:** Los empleados piden desde el catálogo mediante un formulario y ven en su propia vista en todo momento si su pedido sigue abierto o ya está cerrado.'
       image_position: [left]
       image: '/images/template_page_indirekter_einkauf_01.png'
-      image_alt: 'Plantilla de compras indirectas en SeaTable: tabla Orders con producto, cantidad, departamento, precio y estado'
+      image_alt: 'Plantilla de compras indirectas en SeaTable: tabla Orders con vistas por categoría como Foods, Office supplies y Office equipment'
 
     - name: "content-25"
       weight: 10
@@ -94,19 +93,19 @@ sections:
       - headline: 'Estructurar el proceso de pedido'
         text: 'La tabla «Orders» (pedidos) recoge cada pedido entrante. Los empleados solo eligen producto y cantidad e indican su departamento. Gracias al vínculo con la tabla «Catalogue», la categoría, el precio en euros, el número de artículo y el correo del proveedor aparecen automáticamente, igual que el coste total. El correo del proveedor procede de la tabla «Suppliers» y llega a través del catálogo, por lo que no necesita un vínculo adicional.'
         image: '/images/template_page_indirekter_einkauf_02.png'
-        image_alt: 'Tabla Orders de la plantilla en SeaTable con producto vinculado, categoría, precio, número de artículo y correo'
+        image_alt: 'Pedido en la tabla Orders con categoría, producto vinculado con número de artículo y precio, cantidad, coste total y estado'
       - headline: 'Formulario web y automatizaciones para solicitudes'
         text: 'Con el formulario web, los empleados envían una solicitud de compra sin abrir la tabla: producto, cantidad y departamento, y listo. Las automatizaciones hacen el resto. Una regla pone cada pedido nuevo en «abierto» y otras reglas asignan el responsable según el producto elegido. En su vista kanban, cada responsable sigue sus pedidos. Cómo adaptar los formularios lo explica la guía del [formulario web]({{< relref "help/base-editor/webformulare/anlegen-eines-webformulars" >}}).'
         image: '/images/template_page_indirekter_einkauf_03.png'
-        image_alt: 'Formulario web de la plantilla de compras indirectas en SeaTable con campos de producto, cantidad y departamento'
+        image_alt: 'Formulario web «Material request» de la plantilla de compras indirectas en SeaTable con campos obligatorios de producto y cantidad'
       - headline: 'Catálogo de productos para material indirecto'
         text: 'La tabla «Catalogue» es su catálogo de productos y la base de cada pedido. Contiene cada artículo que se puede pedir, desde toallas de papel hasta ordenadores, con categoría, precio y número de artículo. Cada producto está vinculado a su proveedor, y la columna «Orders» muestra todos los pedidos de ese artículo. Como cada pedido está vinculado a su artículo, en el catálogo ve qué productos se piden más y dónde agrupar la demanda ayuda a optimizar las compras indirectas.'
         image: '/images/template_page_indirekter_einkauf_04.png'
-        image_alt: 'Tabla Catalogue en SeaTable como catálogo de productos con categoría, precio, número de artículo, proveedor y pedidos'
+        image_alt: 'Tabla Catalogue en SeaTable como catálogo de productos agrupado por categoría, con equipos como cables, cascos y monitores'
       - headline: 'Vincular proveedores y enviar pedidos'
         text: 'En la tabla «Suppliers» registra a sus proveedores con datos de contacto y correo electrónico. Gracias al vínculo con el catálogo, cada proveedor está conectado con los productos que suministra. Cuando alguien elige un producto en «Orders», todos los datos del catálogo y de proveedores están disponibles. El botón «send email» envía el pedido con producto y cantidad al proveedor. Para ello configura una sola vez una [cuenta de correo]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}) en la base.'
         image: '/images/template_page_indirekter_einkauf_05.png'
-        image_alt: 'Tabla Suppliers de la plantilla en SeaTable con proveedores, direcciones de correo y productos vinculados del catálogo'
+        image_alt: 'Proveedor Deutsche Post AG en la tabla Suppliers con productos vinculados, números de artículo, precios y pedidos'
 
     - name: "content-6"
       weight: 12
@@ -118,7 +117,7 @@ sections:
       items:
       - text: '¿Quiere ir más allá en sus procesos de compra? Adapte la plantilla sin programar. Añada, por ejemplo, columnas para centro de coste, presupuesto o fecha de entrega, una aprobación por parte del responsable de equipo o una tabla de acuerdos marco con vigencia y condiciones. Con el app builder no-code integrado la convierte en una app de compras interactiva: una página con el catálogo en galería, un formulario para nuevas solicitudes de compra y listas filtradas por departamento o responsable. Con Make, n8n, Zapier o la API REST conecta SeaTable con su contabilidad o su ERP, y los permisos definen quién puede cambiar precios.'
       image: '/images/template_page_indirekter_einkauf_06.png'
-      image_alt: 'App builder no-code en SeaTable con una app de compras con catálogo de productos, formulario y resumen de pedidos'
+      image_alt: 'Kanban de la plantilla de compras indirectas: pedidos por estado open, ordered y done con producto, cantidad y solicitante'
 
     - name: "banner-3"
       weight: 15

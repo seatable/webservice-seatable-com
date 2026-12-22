@@ -2,8 +2,7 @@
 title: 'Compras indiretas'
 description: 'Modelo de compras indiretas gratuito: encomendas por formulário web, catálogo de produtos e fornecedores ligados para compras e serviços gerais.'
 date: '2024-08-24'
-lastmod: '2026-12-18'
-draft: true
+lastmod: '2026-12-22'
 url: '/pt/modelo/compras-indiretas'
 aliases:
     - '/pt/modelo/indirect-procurement'
@@ -84,7 +83,7 @@ sections:
       - text: '**Requerentes noutros departamentos:** Os colaboradores encomendam a partir do catálogo através de um formulário e veem na sua vista, a qualquer momento, se a encomenda ainda está aberta ou já foi concluída.'
       image_position: [left]
       image: '/images/template_page_indirekter_einkauf_01.png'
-      image_alt: 'Modelo de compras indiretas no SeaTable: tabela Orders com produto, quantidade, departamento, preço e estado'
+      image_alt: 'Modelo de compras indiretas no SeaTable: tabela Orders com vistas por categoria como Foods, Office supplies e Office equipment'
 
     - name: "content-25"
       weight: 10
@@ -94,19 +93,19 @@ sections:
       - headline: 'Estruturar o processo de encomenda'
         text: 'A tabela «Orders» (encomendas) reúne cada encomenda recebida. Os colaboradores escolhem apenas produto e quantidade e indicam o seu departamento. Através da ligação à tabela «Catalogue», a categoria, o preço em euros, a referência do artigo e o e-mail do fornecedor aparecem automaticamente, tal como o custo total. O e-mail do fornecedor vem da tabela «Suppliers» e passa pelo catálogo, por isso não precisa de uma ligação adicional.'
         image: '/images/template_page_indirekter_einkauf_02.png'
-        image_alt: 'Tabela Orders do modelo no SeaTable com produto ligado, categoria, preço, referência do artigo e e-mail do fornecedor'
+        image_alt: 'Encomenda na tabela Orders com categoria, produto ligado com referência e preço, quantidade, custo total e estado'
       - headline: 'Formulário web e automatizações para pedidos'
         text: 'Com o formulário web, os colaboradores fazem um pedido de compra sem abrir a tabela: produto, quantidade e departamento, e está feito. As automatizações tratam do resto. Uma regra coloca cada nova encomenda em «aberto» e outras regras atribuem o responsável conforme o produto escolhido. Na sua vista kanban, cada responsável acompanha as suas encomendas. Como adaptar formulários explica o guia do [formulário web]({{< relref "help/base-editor/webformulare/anlegen-eines-webformulars" >}}).'
         image: '/images/template_page_indirekter_einkauf_03.png'
-        image_alt: 'Formulário web do modelo de compras indiretas no SeaTable com campos para produto, quantidade e departamento'
+        image_alt: 'Formulário web «Material request» do modelo de compras indiretas no SeaTable com campos obrigatórios de produto e quantidade'
       - headline: 'Catálogo de produtos para material indireto'
         text: 'A tabela «Catalogue» é o seu catálogo de produtos e a base de cada encomenda. Contém cada artigo que pode ser encomendado, desde toalhas de papel a computadores, com categoria, preço e referência. Cada produto está ligado ao seu fornecedor, e a coluna «Orders» mostra todas as encomendas desse artigo. Como cada encomenda está ligada ao seu artigo, vê no catálogo que produtos são mais pedidos e onde agrupar necessidades ajuda a otimizar as compras indiretas.'
         image: '/images/template_page_indirekter_einkauf_04.png'
-        image_alt: 'Tabela Catalogue no SeaTable como catálogo de produtos com categoria, preço, referência, fornecedor e encomendas'
+        image_alt: 'Tabela Catalogue no SeaTable como catálogo de produtos agrupado por categoria, com cabos, auscultadores e monitores'
       - headline: 'Ligar fornecedores e enviar encomendas'
         text: 'Na tabela «Suppliers» regista os seus fornecedores com dados de contacto e endereço de e-mail. Através da ligação ao catálogo, cada fornecedor fica associado aos produtos que fornece. Quando alguém escolhe um produto em «Orders», todos os dados do catálogo e dos fornecedores ficam disponíveis. O botão «send email» envia a encomenda com produto e quantidade ao fornecedor. Para isso, configura uma única vez uma [conta de e-mail]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}) na base.'
         image: '/images/template_page_indirekter_einkauf_05.png'
-        image_alt: 'Tabela Suppliers do modelo no SeaTable com fornecedores, endereços de e-mail e produtos ligados do catálogo'
+        image_alt: 'Fornecedor Deutsche Post AG na tabela Suppliers com produtos ligados, referências, preços e encomendas'
 
     - name: "content-6"
       weight: 12
@@ -118,7 +117,7 @@ sections:
       items:
       - text: 'Quer ir mais longe nos seus processos de compra? Adapte o modelo sem programar. Acrescente, por exemplo, colunas para centro de custo, orçamento ou data de entrega, uma aprovação pelo responsável de equipa ou uma tabela de acordos-quadro com prazo e condições. Com o app builder no-code integrado, transforma-o numa app de compras interativa: uma página com o catálogo em galeria, um formulário para novos pedidos de compra e listas filtradas por departamento ou responsável. Através do Make, n8n, Zapier ou da API REST, liga o SeaTable à sua contabilidade ou ao seu ERP, e as permissões definem quem pode alterar preços.'
       image: '/images/template_page_indirekter_einkauf_06.png'
-      image_alt: 'App builder no-code no SeaTable com uma app de compras com catálogo de produtos, formulário e resumo de encomendas'
+      image_alt: 'Vista kanban do modelo de compras indiretas com encomendas por estado open, ordered e done, com produto, quantidade e requerente'
 
     - name: "banner-3"
       weight: 15

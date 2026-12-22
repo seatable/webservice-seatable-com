@@ -2,8 +2,7 @@
 title: 'Achats indirects'
 description: 'Modèle achats indirects gratuit : commandes par formulaire web, catalogue produits et fournisseurs liés pour les achats et les services généraux.'
 date: '2024-08-24'
-lastmod: '2026-12-18'
-draft: true
+lastmod: '2026-12-22'
 url: '/fr/modele/achats-indirects'
 aliases:
     - '/fr/modele/indirect-procurement'
@@ -84,7 +83,7 @@ sections:
       - text: '**Demandeurs dans les services :** les collaborateurs commandent dans le catalogue via un formulaire et voient à tout moment dans leur propre vue si leur commande est encore ouverte ou déjà traitée.'
       image_position: [left]
       image: '/images/template_page_indirekter_einkauf_01.png'
-      image_alt: 'Modèle achats indirects dans SeaTable : table Orders avec produit, quantité, service, prix, statut et responsable'
+      image_alt: 'Modèle achats indirects dans SeaTable : table Orders avec des vues par catégorie comme Foods, Office supplies et Office equipment'
 
     - name: "content-25"
       weight: 10
@@ -94,19 +93,19 @@ sections:
       - headline: 'Structurer le processus de commande'
         text: 'La table « Orders » (commandes) recueille chaque commande entrante. Les collaborateurs choisissent seulement le produit et la quantité et indiquent leur service. Grâce au lien avec la table « Catalogue », la catégorie, le prix en euros, la référence article et l’adresse e-mail du fournisseur s’affichent automatiquement, tout comme le coût total. L’e-mail du fournisseur provient de la table « Suppliers » et transite par le catalogue : aucun lien supplémentaire n’est nécessaire.'
         image: '/images/template_page_indirekter_einkauf_02.png'
-        image_alt: 'Table Orders du modèle dans SeaTable avec produit lié, catégorie, prix, référence article et e-mail du fournisseur'
+        image_alt: 'Commande dans la table Orders avec catégorie, produit lié avec référence et prix, quantité, coût total et statut'
       - headline: 'Formulaire web et automatisations pour les demandes'
         text: 'Avec le formulaire web, les collaborateurs déposent une demande d’achat sans ouvrir la table : produit, quantité et service, et c’est tout. Les automatisations font le reste. Une règle passe chaque nouvelle commande au statut « ouvert », d’autres règles attribuent le responsable selon le produit choisi. Dans sa vue kanban, chaque responsable suit ses commandes. Pour adapter vos formulaires, consultez le guide du [formulaire web]({{< relref "help/base-editor/webformulare/anlegen-eines-webformulars" >}}).'
         image: '/images/template_page_indirekter_einkauf_03.png'
-        image_alt: 'Formulaire web du modèle achats indirects dans SeaTable avec les champs produit, quantité et service demandeur'
+        image_alt: 'Formulaire web « Material request » du modèle achats indirects dans SeaTable avec champs obligatoires produit et quantité'
       - headline: 'Catalogue produits pour les achats hors production'
         text: 'La table « Catalogue » est votre catalogue produits et la base de chaque commande. Elle contient chaque article commandable, de l’essuie-mains à l’ordinateur, avec catégorie, prix et référence. Chaque produit est relié à son fournisseur, et la colonne « Orders » affiche toutes les commandes de cet article. Comme chaque commande est liée à son article, vous voyez dans le catalogue les produits les plus demandés et où le regroupement des besoins aide à optimiser les achats indirects.'
         image: '/images/template_page_indirekter_einkauf_04.png'
-        image_alt: 'Table Catalogue dans SeaTable servant de catalogue produits avec catégorie, prix, référence, fournisseur et commandes'
+        image_alt: 'Table Catalogue dans SeaTable servant de catalogue produits, groupée par catégorie, avec câbles, casques et écrans de bureau'
       - headline: 'Relier les fournisseurs et envoyer la commande'
         text: 'Dans la table « Suppliers », vous saisissez vos fournisseurs avec leurs coordonnées et leur adresse e-mail. Grâce au lien avec le catalogue, chaque fournisseur est associé aux produits qu’il livre. Dès qu’un produit est choisi dans « Orders », toutes les informations du catalogue et des fournisseurs sont disponibles. Le bouton « send email » envoie la commande avec produit et quantité au fournisseur. Il suffit de configurer une fois un [compte e-mail]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}) dans la base.'
         image: '/images/template_page_indirekter_einkauf_05.png'
-        image_alt: 'Table Suppliers du modèle dans SeaTable avec fournisseurs, adresses e-mail et produits liés issus du catalogue'
+        image_alt: 'Fournisseur Deutsche Post AG dans la table Suppliers avec produits liés, références, prix et commandes'
 
     - name: "content-6"
       weight: 12
@@ -118,7 +117,7 @@ sections:
       items:
       - text: 'Vous souhaitez aller plus loin dans vos processus d’achat ? Adaptez le modèle sans programmer. Ajoutez par exemple des colonnes pour le centre de coûts, le budget ou la date de livraison, une validation par le responsable d’équipe ou une table pour les contrats-cadres avec durée et conditions. Avec le no-code app builder intégré, vous en faites une application d’achats interactive : une page avec le catalogue en galerie, un formulaire pour les nouvelles demandes d’achat et des listes filtrées par service ou par responsable. Via Make, n8n, Zapier ou l’API REST, vous reliez SeaTable à votre comptabilité ou à votre ERP, et les droits d’accès définissent qui peut modifier les prix.'
       image: '/images/template_page_indirekter_einkauf_06.png'
-      image_alt: 'No-code app builder dans SeaTable avec une application d’achats : catalogue produits, formulaire et suivi des commandes'
+      image_alt: 'Vue kanban du modèle achats indirects avec commandes par statut open, ordered et done, produit, quantité et demandeur'
 
     - name: "banner-3"
       weight: 15
