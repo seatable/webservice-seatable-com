@@ -2,8 +2,7 @@
 title: 'Indirect Procurement'
 description: 'Free indirect procurement template: orders via web form, a product catalog and linked suppliers for procurement teams and office managers.'
 date: '2024-08-24'
-lastmod: '2026-12-18'
-draft: true
+lastmod: '2026-12-22'
 url: '/template/indirect-procurement'
 category: 'operations'
 functions:
@@ -82,7 +81,7 @@ sections:
       - text: '**Requesters in other departments:** Employees order from the catalog via a form and see in their own view at any time whether their order is still open or already completed.'
       image_position: [left]
       image: '/images/template_page_indirekter_einkauf_01.png'
-      image_alt: 'Indirect procurement template in SeaTable: Orders table with product, quantity, department, price, status and processor'
+      image_alt: 'Indirect procurement template in SeaTable: Orders table with views per category like Foods, Office supplies and Office equipment'
 
     - name: "content-25"
       weight: 10
@@ -92,19 +91,19 @@ sections:
       - headline: 'Structure the ordering process for indirect spend'
         text: 'The "Orders" table collects every incoming order. Employees only choose product and quantity and enter their department. Through the link to the "Catalogue" table, category, price in euros, article number and the supplier’s email address appear automatically, along with the total cost. The supplier email originally comes from the "Suppliers" table and is passed through the catalog, so you do not need an extra link for it.'
         image: '/images/template_page_indirekter_einkauf_02.png'
-        image_alt: 'Orders table of the template in SeaTable with linked product, category, price, article number and supplier email'
+        image_alt: 'Order in the Orders table with category, linked product including article number and price, amount, total costs and status'
       - headline: 'Web form and automations for purchase requests'
         text: 'With the web form, employees submit a purchase request without opening the table: enter product, quantity and department, and you are done. Automations take care of the rest. One rule sets every new order to "open", further rules assign the right processor based on the product chosen. In their Kanban view, each processor keeps track of their orders. How to adapt forms is shown in our guide to the [web form]({{< relref "help/base-editor/webformulare/anlegen-eines-webformulars" >}}).'
         image: '/images/template_page_indirekter_einkauf_03.png'
-        image_alt: 'Web form of the indirect procurement template in SeaTable with fields for product, quantity and department'
+        image_alt: 'Material request web form of the indirect procurement template in SeaTable with required fields for product and amount'
       - headline: 'Product catalog for indirect materials'
         text: 'The "Catalogue" table is your product catalog and the basis for every order. It contains every item that can be ordered, from paper towels to computers, with category, price and article number. Each product is linked to its supplier, and the "Orders" column shows all orders for that item. Because every order is linked to its item, you can see in the catalog which products are ordered often and where demand bundling helps you optimize indirect procurement.'
         image: '/images/template_page_indirekter_einkauf_04.png'
-        image_alt: 'Catalogue table in SeaTable as a product catalog with category, price, article number, supplier and orders'
+        image_alt: 'Catalogue table in SeaTable as a product catalog grouped by category, listing office equipment like cables, headsets and monitors'
       - headline: 'Link suppliers and send orders'
         text: 'In the "Suppliers" table, you record your suppliers with contact details and email address. Through the link to the catalog, each supplier is connected to the products it delivers. When someone chooses a product in "Orders", all details from the catalog and supplier table are available automatically. The "send email" button sends the order with product details and quantity to the supplier. For this, you set up an [email account]({{< relref "help/base-editor/schaltflaechen/eine-e-mail-per-schaltflaeche-verschicken" >}}) in the base once.'
         image: '/images/template_page_indirekter_einkauf_05.png'
-        image_alt: 'Suppliers table of the template in SeaTable with suppliers, email addresses and linked products from the catalog'
+        image_alt: 'Supplier Deutsche Post AG in the Suppliers table with linked products, article numbers, prices and orders'
 
     - name: "content-6"
       weight: 12
@@ -116,7 +115,7 @@ sections:
       items:
       - text: 'Want to streamline indirect procurement further? Adapt the template to your purchasing processes without writing code. Add columns for cost center, budget or delivery date, an approval by the team lead, or a table for framework agreements with term and conditions. With the built-in no-code app builder, you turn it into an interactive procurement app: a page with the product catalog as a gallery, a form for new purchase requests and filtered lists per department or processor. Via Make, n8n, Zapier or the REST API, you connect SeaTable to your accounting or ERP system, and permissions control who may change prices.'
       image: '/images/template_page_indirekter_einkauf_06.png'
-      image_alt: 'No-code app builder in SeaTable with a procurement app made of product catalog, order form and order overview'
+      image_alt: 'Kanban view of the indirect procurement template with orders by status open, ordered and done, with product, amount and requester'
 
     - name: "banner-3"
       weight: 15

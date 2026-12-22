@@ -102,7 +102,7 @@ Before you get started and begin to set up **cost and process controlling** for 
 
 Traditionally fragmented indirect procurement can be significantly optimized by **modern cloud technologies** such as the **no-code platform SeaTable**. Digital solutions offer a wide range of options for breaking down data silos, creating transparency and optimizing processes. By centralizing all relevant data and collaborating in real time, you gain a complete picture of your suppliers, contracts, budgets and spend.
 
-With SeaTable's free digital template, you can quickly create a procurement system tailored to your needs to simplify your processes and reduce your efforts. With the integrated forms and the gallery view, you can create a **product catalog with supplier selection and order form** in just a few clicks, allowing departments to easily report requirements and place orders. Integrated notifications and **automated workflows** ensure an efficient, fast approval process.
+With SeaTable's free [digital template]({{< relref "templates/operations/indirect-procurement/" >}}), you can quickly create a procurement system tailored to your needs to simplify your processes and reduce your efforts. With the integrated forms and the gallery view, you can create a **product catalog with supplier selection and order form** in just a few clicks, allowing departments to easily report requirements and place orders. Integrated notifications and **automated workflows** ensure an efficient, fast approval process.
 
 {{< template-box id="d0e2ed7353734084ba94" submit="Test our template" text="Scroll through our interactive template and discover the first functions." >}}
 
